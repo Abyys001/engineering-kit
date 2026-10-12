@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="12" y="20" width="26" height="16" rx="3" />
+  <g class="i-shift">
+  <rect x="9" y="15" width="26" height="16" rx="3" />
+  </g>
+  <rect x="6" y="10" width="26" height="16" rx="3" />
+  <rect class="i-pulse" x="6.5" y="10.5" width="5" height="5" rx="3" fill="var(--icon-accent, currentColor)" stroke="none" />
+</svg>

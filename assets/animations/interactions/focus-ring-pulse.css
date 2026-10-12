@@ -1,0 +1,34 @@
+/*
+ * focus-ring-pulse.css — an accessible focus ring that pulses once on focus to draw
+ * the eye without looping forever (loops are a distraction/a11y annoyance on a focus
+ * state that may stay focused a long time, e.g. a form field).
+ * Usage: add class "focus-pulse" to any focusable element.
+ */
+
+.focus-pulse {
+  outline: none;
+}
+
+.focus-pulse:focus-visible {
+  box-shadow: 0 0 0 0 var(--focus-color, #6366f1);
+  animation: focus-ring-pulse 500ms ease-out 1;
+}
+
+@keyframes focus-ring-pulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--focus-color, #6366f1);
+  }
+  70% {
+    box-shadow: 0 0 0 6px color-mix(in srgb, var(--focus-color, #6366f1) 35%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus-color, #6366f1) 55%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .focus-pulse:focus-visible {
+    animation: none;
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus-color, #6366f1) 55%, transparent);
+  }
+}

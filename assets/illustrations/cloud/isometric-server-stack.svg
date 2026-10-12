@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 200" width="160" height="200">
+
+<g fill="none" stroke="currentColor" stroke-width="1.6">
+<path d="M20 60L80 30L140 60L80 90Z"/>
+<path d="M20 60V90L80 120V90"/>
+<path d="M140 60V90L80 120"/>
+<path d="M20 100L80 130L140 100"/>
+<path d="M20 100V130L80 160V130"/>
+<path d="M140 100V130L80 160"/>
+<path d="M20 140L80 170L140 140"/>
+<path d="M20 140V170L80 200V170"/>
+<path d="M140 140V170L80 200"/>
+</g>
+<circle cx="80" cy="45" r="4" style="fill:var(--accent, #6366f1)"/>
+<circle cx="80" cy="115" r="4" style="fill:var(--accent, #6366f1)"/>
+<circle cx="80" cy="155" r="4" style="fill:var(--accent, #6366f1)"/>
+
+</svg>

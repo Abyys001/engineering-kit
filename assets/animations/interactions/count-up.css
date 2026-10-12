@@ -1,0 +1,33 @@
+/*
+ * count-up.css — styling to pair with a JS-driven count-up number (stat tiles, KPIs).
+ * CSS alone can't read/animate arbitrary numeric text content, so the counting itself
+ * still needs a few lines of JS (rAF or a library) that writes the number into
+ * .count-up__value on each frame; this file only supplies the "flip" transition per
+ * digit change plus tabular-nums so digits don't jitter widths as they change.
+ *
+ * Usage:
+ *   <span class="count-up"><span class="count-up__value">0</span></span>
+ *   // JS: element.textContent = String(nextValue) on each animation frame
+ */
+
+.count-up {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+}
+
+.count-up__value {
+  display: inline-block;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+
+/* Add/remove this class in JS right before writing a new digit to get a tiny tick. */
+.count-up__value.is-ticking {
+  transform: translateY(-2px);
+  opacity: 0.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .count-up__value {
+    transition: none;
+  }
+}

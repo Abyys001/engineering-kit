@@ -1,0 +1,145 @@
+/*
+ * Nexora Labs brand icon motion vocabulary.
+ * Fixed class names driven purely by CSS — SVGs only ever reference these.
+ * Motion runs when an ancestor has .group (Tailwind group, on :hover),
+ * [data-active], or .icon-live (always-on). Disabled under reduced motion.
+ */
+
+.i-pulse,
+.i-orbit,
+.i-flow,
+.i-scan,
+.i-shift,
+.i-blink,
+.i-draw {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .group:hover .i-pulse,
+  [data-active] .i-pulse,
+  .icon-live .i-pulse {
+    animation: nx-icon-pulse 1200ms ease-in-out infinite;
+  }
+
+  .group:hover .i-orbit,
+  [data-active] .i-orbit,
+  .icon-live .i-orbit {
+    animation: nx-icon-orbit 1600ms linear infinite;
+  }
+
+  .group:hover .i-flow,
+  [data-active] .i-flow,
+  .icon-live .i-flow {
+    animation: nx-icon-flow 900ms linear infinite;
+  }
+
+  .group:hover .i-scan,
+  [data-active] .i-scan,
+  .icon-live .i-scan {
+    animation: nx-icon-scan 1400ms ease-in-out infinite;
+  }
+
+  .group:hover .i-shift,
+  [data-active] .i-shift,
+  .icon-live .i-shift {
+    animation: nx-icon-shift 900ms ease-in-out infinite;
+  }
+
+  .group:hover .i-blink,
+  [data-active] .i-blink,
+  .icon-live .i-blink {
+    animation: nx-icon-blink 1000ms steps(1, jump-none) infinite;
+  }
+
+  .group:hover .i-draw,
+  [data-active] .i-draw,
+  .icon-live .i-draw {
+    animation: nx-icon-draw 600ms ease-out both;
+  }
+}
+
+@keyframes nx-icon-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes nx-icon-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes nx-icon-flow {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes nx-icon-scan {
+  0%,
+  100% {
+    transform: translateY(-6px);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateY(6px);
+    opacity: 1;
+  }
+}
+
+@keyframes nx-icon-shift {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(2px, -2px);
+  }
+}
+
+@keyframes nx-icon-blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  50.01%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes nx-icon-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .i-pulse,
+  .i-orbit,
+  .i-flow,
+  .i-scan,
+  .i-shift,
+  .i-blink,
+  .i-draw {
+    animation: none !important;
+  }
+}

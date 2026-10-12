@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 120" width="260" height="120">
+
+<g fill="none" stroke="currentColor" stroke-width="2">
+<rect x="8" y="42" width="48" height="36" rx="6"/>
+<rect x="106" y="42" width="48" height="36" rx="6"/>
+<rect x="204" y="42" width="48" height="36" rx="6"/>
+</g>
+<path d="M56 60H106M154 60H204" stroke="currentColor" stroke-width="2" marker-end="url(#arrow)"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="currentColor"/></marker></defs>
+<circle cx="32" cy="60" r="4" style="fill:var(--accent, #6366f1)"/>
+<circle cx="130" cy="60" r="4" style="fill:var(--accent, #6366f1)"/>
+<circle cx="228" cy="60" r="4" style="fill:var(--accent, #6366f1)"/>
+<rect x="4" y="14" width="40" height="8" rx="2" fill="currentColor" opacity="0.3"/>
+<rect x="102" y="14" width="40" height="8" rx="2" fill="currentColor" opacity="0.3"/>
+<rect x="200" y="14" width="40" height="8" rx="2" fill="currentColor" opacity="0.3"/>
+
+</svg>

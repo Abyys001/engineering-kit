@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150">
+
+<circle cx="40" cy="46" r="14" fill="none" stroke="currentColor" stroke-width="2"/>
+<path d="M14 100c0-18 12-30 26-30s26 12 26 30" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="100" cy="40" r="14" style="fill:var(--accent, #6366f1)" opacity="0.85"/>
+<path d="M74 100c0-18 12-30 26-30s26 12 26 30" fill="none" stroke="currentColor" stroke-width="2"/>
+<rect x="140" y="60" width="70" height="50" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+<polyline points="150,100 165,82 178,92 195,68 205,76" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<path d="M195 68l10-2-2 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>

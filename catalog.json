@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-09-27",
+  "updated": "2026-10-12",
   "item_fields": [
     "name",
     "category",
@@ -14,7 +14,878 @@
     "avoid_when",
     "related"
   ],
-  "items": [],
+  "items": [
+    {
+      "name": "icon-library",
+      "category": "assets",
+      "path": "assets/icons",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "icons",
+        "svg",
+        "outline",
+        "tabler",
+        "phosphor",
+        "industries",
+        "services",
+        "technology",
+        "business",
+        "ai",
+        "cloud",
+        "security",
+        "ecommerce",
+        "mobile",
+        "analytics",
+        "automation"
+      ],
+      "source": "Tabler Icons 3.48.0 + Phosphor Icons 2.1.1",
+      "license": "MIT",
+      "dependencies": [],
+      "use_cases": [
+        "domain-specific outline icon for a UI category",
+        "theming via currentColor"
+      ],
+      "avoid_when": [
+        "project already has an icon set installed (e.g. lucide via shadcn/ui) — don't mix icon families"
+      ],
+      "related": [
+        "illustration-set",
+        "decorative-graphics"
+      ]
+    },
+    {
+      "name": "illustration-set",
+      "category": "assets",
+      "path": "assets/illustrations",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "illustration",
+        "svg",
+        "original",
+        "services",
+        "industries",
+        "ai",
+        "cloud",
+        "business"
+      ],
+      "source": "kit-original",
+      "license": "same as kit",
+      "dependencies": [],
+      "use_cases": [
+        "empty state illustration",
+        "marketing section art",
+        "onboarding scene"
+      ],
+      "avoid_when": [
+        "product needs a distinctive custom illustration style — adapt, don't ship as-is"
+      ],
+      "related": [
+        "icon-library",
+        "decorative-graphics"
+      ]
+    },
+    {
+      "name": "decorative-graphics",
+      "category": "assets",
+      "path": "assets/decorative",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "patterns",
+        "gradients",
+        "shapes",
+        "backgrounds",
+        "svg",
+        "css",
+        "original"
+      ],
+      "source": "kit-original",
+      "license": "same as kit",
+      "dependencies": [],
+      "use_cases": [
+        "tileable background pattern",
+        "mesh gradient background",
+        "abstract accent shape",
+        "large section background"
+      ],
+      "avoid_when": [
+        "design system calls for photography or 3D render backgrounds"
+      ],
+      "related": [
+        "illustration-set",
+        "animation-snippets"
+      ]
+    },
+    {
+      "name": "animation-snippets",
+      "category": "assets",
+      "path": "assets/animations",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "css",
+        "svg",
+        "animation",
+        "micro-interaction",
+        "reduced-motion",
+        "original"
+      ],
+      "source": "kit-original",
+      "license": "same as kit",
+      "dependencies": [],
+      "use_cases": [
+        "loading skeleton shimmer",
+        "spinner/pulse/typing-caret",
+        "gradient border sweep",
+        "count-up stat tile",
+        "focus pulse",
+        "button press feedback"
+      ],
+      "avoid_when": [
+        "interaction needs physics/gesture response — use motion-framer or react-spring-physics instead"
+      ],
+      "related": [
+        "decorative-graphics"
+      ]
+    },
+    {
+      "name": "brand-logos",
+      "category": "assets",
+      "path": "assets/logos",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "logos",
+        "brands",
+        "svg",
+        "simple-icons",
+        "technology",
+        "integrations",
+        "platforms"
+      ],
+      "source": "Simple Icons 16.33.0",
+      "license": "CC0-1.0 (SVG data only; brand marks stay the owners' trademarks)",
+      "dependencies": [],
+      "use_cases": [
+        "\"built with\" / \"integrates with\" logo strip"
+      ],
+      "avoid_when": [
+        "use implies endorsement/sponsorship by the brand — check that brand's guidelines first"
+      ],
+      "related": [
+        "icon-library"
+      ]
+    },
+    {
+      "name": "motion-primitives",
+      "category": "components",
+      "path": "components/web/motion",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "motion",
+        "animation",
+        "scroll-reveal",
+        "hover",
+        "parallax",
+        "counter",
+        "magnetic",
+        "tailwind",
+        "react"
+      ],
+      "source": "kit-original (promoted from SoftwareService)",
+      "license": "kit-original",
+      "dependencies": [
+        "react>=19",
+        "tailwindcss>=4"
+      ],
+      "use_cases": [
+        "scroll-in reveals",
+        "count-up stats",
+        "pointer glow / image-shift cards",
+        "magnetic CTAs",
+        "pausing decorative loops off-screen"
+      ],
+      "avoid_when": [
+        "project already uses Motion/GSAP for the same effects"
+      ],
+      "related": [
+        "animation-snippets",
+        "nexora-brand-icons"
+      ]
+    },
+    {
+      "name": "nexora-brand-icons",
+      "category": "assets",
+      "path": "assets/icons/nexora",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "icons",
+        "animated",
+        "svg",
+        "industries",
+        "services",
+        "brand"
+      ],
+      "source": "kit-original (Nexora Labs)",
+      "license": "kit-original",
+      "dependencies": [],
+      "use_cases": [
+        "animated industry (26) and service (16) icons with hover motion via icons.css",
+        "generate a typed React component with build-tsx.mjs"
+      ],
+      "avoid_when": [
+        "a different brand needs its own visual language — fork the generator instead of reusing the Nexora look verbatim"
+      ],
+      "related": [
+        "icon-library",
+        "motion-primitives"
+      ]
+    },
+    {
+      "name": "web-ui-primitives",
+      "category": "components",
+      "path": "components/web/ui",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "shadcn",
+        "base-ui",
+        "primitives",
+        "rtl",
+        "dark-mode",
+        "tailwind-v4"
+      ],
+      "source": "shadcn/ui v4 Base UI registry, adapted 2026-09-28",
+      "license": "MIT",
+      "dependencies": [
+        "@base-ui/react@1.8.0",
+        "class-variance-authority@0.7.1",
+        "cmdk@1.1.1",
+        "sonner@2.0.8",
+        "next-themes@0.4.6",
+        "react-day-picker@10.0.1",
+        "input-otp@1.5.0",
+        "vaul@1.1.2",
+        "recharts@3.10.1",
+        "tw-animate-css@1.4.0",
+        "lucide-react@1.48.0"
+      ],
+      "use_cases": [
+        "base controls, overlays, sidebar, command palette, table, chart for any React app"
+      ],
+      "avoid_when": [
+        "the project already has its own shadcn copy — diff instead of duplicating"
+      ],
+      "related": [
+        "xfam-design-tokens",
+        "web-finance-components",
+        "web-workflow-components"
+      ]
+    },
+    {
+      "name": "web-finance-components",
+      "category": "components",
+      "path": "components/web/finance",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "finance",
+        "money",
+        "currency",
+        "rates",
+        "iban",
+        "rtl",
+        "persian-digits"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "web-ui-primitives",
+        "lucide-react"
+      ],
+      "use_cases": [
+        "amounts with per-currency minor units",
+        "amount input accepting Persian/Arabic-Indic digits",
+        "currency select/pair",
+        "rate board rows and cards",
+        "exchange calculator",
+        "fee breakdown",
+        "payment summary",
+        "IBAN/card identifiers"
+      ],
+      "avoid_when": [
+        "crypto order-book precision"
+      ],
+      "related": [
+        "circle-flags",
+        "kit-ui-flutter"
+      ]
+    },
+    {
+      "name": "web-workflow-components",
+      "category": "components",
+      "path": "components/web/workflow",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "status",
+        "stepper",
+        "timeline",
+        "audit",
+        "sla",
+        "approval",
+        "confirm"
+      ],
+      "source": "kit-original (timeline layout after Origin UI, MIT)",
+      "license": "kit-original",
+      "dependencies": [
+        "web-ui-primitives",
+        "components/web/lib/xfam-status.ts"
+      ],
+      "use_cases": [
+        "request status badges",
+        "progress tracker",
+        "wizard stepper",
+        "activity/audit timeline",
+        "SLA indicator",
+        "approve/reject/request-info",
+        "dangerous confirmation"
+      ],
+      "avoid_when": [],
+      "related": [
+        "xfam-design-tokens"
+      ]
+    },
+    {
+      "name": "web-data-display",
+      "category": "components",
+      "path": "components/web/data-display",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "data-table",
+        "tanstack-table",
+        "kpi",
+        "description-list",
+        "bulk-actions"
+      ],
+      "source": "kit-original (architecture after tablecn/Kiranism, MIT)",
+      "license": "kit-original",
+      "dependencies": [
+        "web-ui-primitives",
+        "@tanstack/react-table@^8.21.3"
+      ],
+      "use_cases": [
+        "dense staff queues",
+        "selection + bulk actions",
+        "expandable rows",
+        "density switch",
+        "request detail key/values",
+        "KPI with delta"
+      ],
+      "avoid_when": [
+        "10k+ rows without adding @tanstack/react-virtual"
+      ],
+      "related": [
+        "web-feedback-components"
+      ]
+    },
+    {
+      "name": "web-feedback-components",
+      "category": "components",
+      "path": "components/web/feedback",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "empty-state",
+        "error-state",
+        "offline",
+        "notification-center"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "web-ui-primitives"
+      ],
+      "use_cases": [
+        "designed empty/error states with retry",
+        "offline banner",
+        "notification center with read/unread and day grouping"
+      ],
+      "avoid_when": [],
+      "related": [
+        "web-data-display"
+      ]
+    },
+    {
+      "name": "web-forms-components",
+      "category": "components",
+      "path": "components/web/forms",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "file-upload",
+        "dropzone",
+        "otp",
+        "multi-step-form",
+        "tanstack-form",
+        "zod"
+      ],
+      "source": "kit-original (drag handling after KokonutUI, MIT)",
+      "license": "kit-original",
+      "dependencies": [
+        "web-ui-primitives"
+      ],
+      "use_cases": [
+        "KYC/document upload",
+        "OTP entry",
+        "long forms",
+        "wizards with TanStack Form + zod"
+      ],
+      "avoid_when": [
+        "phone input — gap, use react-phone-number-input in the app"
+      ],
+      "related": [
+        "web-workflow-components"
+      ]
+    },
+    {
+      "name": "web-navigation-components",
+      "category": "components",
+      "path": "components/web/navigation",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "bottom-nav",
+        "account-switcher",
+        "tenant"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "web-ui-primitives"
+      ],
+      "use_cases": [
+        "mobile-web bottom navigation",
+        "tenant/branch switcher"
+      ],
+      "avoid_when": [],
+      "related": [
+        "web-ui-primitives"
+      ]
+    },
+    {
+      "name": "web-charts",
+      "category": "components",
+      "path": "components/web/charts",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "sparkline",
+        "recharts",
+        "rates"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "recharts@3.10.1"
+      ],
+      "use_cases": [
+        "rate trend sparkline with accessible summary"
+      ],
+      "avoid_when": [
+        "full analytics — use ui/chart"
+      ],
+      "related": [
+        "web-ui-primitives"
+      ]
+    },
+    {
+      "name": "web-editor-patterns",
+      "category": "components",
+      "path": "components/web/editor",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "editor",
+        "undo-redo",
+        "dnd",
+        "builder"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [],
+      "use_cases": [
+        "choosing an editor stack for template editors/website builders",
+        "undo/redo history"
+      ],
+      "avoid_when": [],
+      "related": [
+        "sources/web/workflowbuilder",
+        "sources/dashboards/openterminal"
+      ]
+    },
+    {
+      "name": "kit-ui-flutter",
+      "category": "mobile",
+      "path": "components/flutter",
+      "platform": [
+        "mobile"
+      ],
+      "tags": [
+        "flutter",
+        "material3",
+        "theme",
+        "finance",
+        "workflow",
+        "rtl",
+        "dark-mode",
+        "state-agnostic"
+      ],
+      "source": "kit-original (analysis_options after flutter-structure, MIT)",
+      "license": "kit-original",
+      "dependencies": [
+        "intl@^0.20.0",
+        "flutter_svg@^2.3.0",
+        "lucide_icons_flutter@^3.1.0"
+      ],
+      "use_cases": [
+        "Material 3 theme from tokens with tenant brand",
+        "money/amount/currency/rate widgets",
+        "status badge, progress, stepper, approval bar",
+        "OTP, document picker tile, IBAN field",
+        "empty/error/offline/skeleton",
+        "adaptive bottom-bar/rail shell"
+      ],
+      "avoid_when": [],
+      "related": [
+        "xfam-design-tokens",
+        "web-finance-components"
+      ]
+    },
+    {
+      "name": "xfam-design-tokens",
+      "category": "tokens",
+      "path": "tokens",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "design-tokens",
+        "dtcg",
+        "dark-mode",
+        "rtl",
+        "status",
+        "tenant-brand",
+        "wcag"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "node>=20"
+      ],
+      "use_cases": [
+        "single source for CSS vars, Tailwind v4 theme, TS status map and Flutter ThemeExtension"
+      ],
+      "avoid_when": [
+        "non-XFAM products — copy and re-palette (UI policy §10)"
+      ],
+      "related": [
+        "web-ui-primitives",
+        "kit-ui-flutter"
+      ]
+    },
+    {
+      "name": "lucide-icons",
+      "category": "assets",
+      "path": "assets/icons/lucide",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "icons",
+        "lucide",
+        "svg",
+        "finance"
+      ],
+      "source": "lucide-static 1.48.0",
+      "license": "ISC",
+      "dependencies": [],
+      "use_cases": [
+        "primary icon family for XFAM / shadcn-based UIs"
+      ],
+      "avoid_when": [
+        "projects standardised on Tabler"
+      ],
+      "related": [
+        "icon-library",
+        "xfam-design-tokens"
+      ]
+    },
+    {
+      "name": "circle-flags",
+      "category": "assets",
+      "path": "assets/flags/circle-flags",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "flags",
+        "currency",
+        "country",
+        "svg"
+      ],
+      "source": "circle-flags 2.8.3",
+      "license": "MIT",
+      "dependencies": [],
+      "use_cases": [
+        "currency and country display",
+        "currency → flag + minor units map"
+      ],
+      "avoid_when": [
+        "flag as the only label"
+      ],
+      "related": [
+        "web-finance-components",
+        "kit-ui-flutter"
+      ]
+    },
+    {
+      "name": "font-vazirmatn",
+      "category": "fonts",
+      "path": "fonts/vazirmatn",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "font",
+        "persian",
+        "arabic",
+        "rtl",
+        "tabular"
+      ],
+      "source": "rastikerdar/vazirmatn v33.003",
+      "license": "OFL-1.1",
+      "dependencies": [],
+      "use_cases": [
+        "Persian/Arabic UI and price boards"
+      ],
+      "avoid_when": [],
+      "related": [
+        "font-inter"
+      ]
+    },
+    {
+      "name": "font-inter",
+      "category": "fonts",
+      "path": "fonts/inter",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "font",
+        "latin",
+        "tabular"
+      ],
+      "source": "rsms/inter v4.1 + @fontsource-variable/inter 5.3.0",
+      "license": "OFL-1.1",
+      "dependencies": [],
+      "use_cases": [
+        "Latin UI and numbers"
+      ],
+      "avoid_when": [],
+      "related": [
+        "font-vazirmatn"
+      ]
+    },
+    {
+      "name": "font-ibm-plex-sans-arabic",
+      "category": "fonts",
+      "path": "fonts/ibm-plex-sans-arabic",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "font",
+        "arabic"
+      ],
+      "source": "IBM/plex @ibm/plex-sans-arabic 1.1.0",
+      "license": "OFL-1.1",
+      "dependencies": [],
+      "use_cases": [
+        "Arabic alternative to Vazirmatn"
+      ],
+      "avoid_when": [
+        "tabular numbers — no tnum; render digits in Vazirmatn"
+      ],
+      "related": [
+        "font-vazirmatn"
+      ]
+    },
+    {
+      "name": "font-jetbrains-mono",
+      "category": "fonts",
+      "path": "fonts/jetbrains-mono",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "font",
+        "monospace",
+        "latin",
+        "tabular"
+      ],
+      "source": "JetBrains/JetBrainsMono font 2.211 (upstream 2.304 not adopted)",
+      "license": "OFL-1.1",
+      "dependencies": [],
+      "use_cases": [
+        "identifiers (IBAN, references), terminal-style labels, data cells"
+      ],
+      "avoid_when": [
+        "body text"
+      ],
+      "related": [
+        "font-inter"
+      ]
+    },
+    {
+      "name": "font-dm-sans",
+      "category": "fonts",
+      "path": "fonts/dm-sans",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "font",
+        "latin",
+        "variable"
+      ],
+      "source": "Google Fonts DM Sans (variable opsz+wght; version not recorded)",
+      "license": "OFL-1.1",
+      "dependencies": [],
+      "use_cases": [
+        "body text for marketing sites"
+      ],
+      "avoid_when": [
+        "Persian/Arabic text — no Arabic script"
+      ],
+      "related": [
+        "font-boldonse"
+      ]
+    },
+    {
+      "name": "font-boldonse",
+      "category": "fonts",
+      "path": "fonts/boldonse",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "font",
+        "latin",
+        "display"
+      ],
+      "source": "Google Fonts Boldonse (single weight 400; version not recorded)",
+      "license": "OFL-1.1",
+      "dependencies": [],
+      "use_cases": [
+        "display headings on marketing sites"
+      ],
+      "avoid_when": [
+        "body text, dense UI"
+      ],
+      "related": [
+        "font-dm-sans"
+      ]
+    },
+    {
+      "name": "font-silkscreen",
+      "category": "fonts",
+      "path": "fonts/silkscreen",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "font",
+        "latin",
+        "pixel",
+        "display"
+      ],
+      "source": "Google Fonts Silkscreen (single weight; version not recorded)",
+      "license": "OFL-1.1",
+      "dependencies": [],
+      "use_cases": [
+        "small pixel accents and labels"
+      ],
+      "avoid_when": [
+        "anything longer than a label"
+      ],
+      "related": [
+        "font-dm-sans"
+      ]
+    },
+    {
+      "name": "design-system-docs",
+      "category": "docs",
+      "path": "docs/design-system",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "docs",
+        "design-system",
+        "licensing",
+        "rtl",
+        "typography"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [],
+      "use_cases": [
+        "conventions, catalogs, licensing decisions"
+      ],
+      "avoid_when": [],
+      "related": [
+        "xfam-design-tokens"
+      ]
+    }
+  ],
   "sources": [
     {
       "name": "agent-elements",

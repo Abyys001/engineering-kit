@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 18 L24 10 L42 18 L24 26 Z" />
+  <path d="M14 21 L14 32 C14 35 34 35 34 32 L34 21" />
+  <g class="i-shift">
+  <line x1="42" y1="18" x2="42" y2="30" />
+  </g>
+  <rect class="i-pulse" x="39.5" y="29.5" width="5" height="5" rx="3" fill="var(--icon-accent, currentColor)" stroke="none" />
+</svg>

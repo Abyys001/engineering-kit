@@ -6,6 +6,11 @@ Further repos from external research (not downloaded) are in [`CANDIDATES.md`](C
 
 This is the promotion backlog: for each priority need, the implementation to curate from (**take**), alternatives worth keeping for visual or behavioral variety (**alt**), and what adapting it involves. Work through *Promotion order*; every promotion updates this file, `INDEX.md`, and `catalog.json`.
 
+## Promotions
+
+- **2026-09-28** — Promotion order step 1 (web base) done: 42 shadcn Base UI primitives in `components/web/ui/`, plus finance/workflow/data-display/feedback/forms/navigation/charts groups and the Flutter `kit_ui` package, on XFAM tokens. See `docs/design-system/component-catalog.md`.
+- Decision 5 needs a revisit: `@tanstack/react-table` 9.2.4 exposes the v8-style API (`useReactTable`, `ColumnDef`…) only under `/legacy`, marked deprecated; the kit data table targets `^8.21.3` until it is ported to v9's `createTable` composition API.
+
 ## Decisions to confirm first
 
 These shape how every promotion is adapted. Recommendation in bold.

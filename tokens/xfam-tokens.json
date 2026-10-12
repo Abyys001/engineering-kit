@@ -1,0 +1,257 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "XFAM design tokens (DTCG format). Single source for web (CSS vars / Tailwind v4) and Flutter (ThemeExtension). Run `node tokens/build.mjs` to regenerate tokens/dist/. Theme groups `theme.light` and `theme.dark` must keep identical keys; the build fails otherwise.",
+  "$extensions": {
+    "kit.version": "1.0.0",
+    "kit.naming": "Token path segments are kebab-case. Web: `--<path joined by ->` (theme colors drop the `theme.<mode>.` prefix). Dart: lowerCamelCase of the same segments."
+  },
+
+  "font": {
+    "$type": "fontFamily",
+    "sans-latin": { "$value": ["Inter", "system-ui", "sans-serif"], "$description": "English, German, Spanish, French, Turkish UI and all Latin-digit numbers. Kit: fonts/inter/" },
+    "sans-fa": { "$value": ["Vazirmatn", "Inter", "system-ui", "sans-serif"], "$description": "Persian UI and price boards. Kit: fonts/vazirmatn/" },
+    "sans-ar": { "$value": ["Vazirmatn", "IBM Plex Sans Arabic", "Inter", "system-ui", "sans-serif"], "$description": "Arabic UI. Tenants may swap order to put IBM Plex Sans Arabic first. Kit: fonts/ibm-plex-sans-arabic/" },
+    "mono": { "$value": ["JetBrains Mono", "ui-monospace", "monospace"], "$description": "Request references, IBAN/Sheba, card and reference numbers, technical IDs. Kit: fonts/jetbrains-mono/" }
+  },
+
+  "font-weight": {
+    "$type": "fontWeight",
+    "regular": { "$value": 400 },
+    "medium": { "$value": 500 },
+    "semibold": { "$value": 600 },
+    "bold": { "$value": 700 }
+  },
+
+  "font-size": {
+    "$type": "dimension",
+    "display": { "$value": { "value": 32, "unit": "px" }, "$description": "Hero amounts, rate-board headline" },
+    "title-lg": { "$value": { "value": 24, "unit": "px" }, "$description": "Page titles" },
+    "title": { "$value": { "value": 20, "unit": "px" }, "$description": "Section and sheet titles" },
+    "body-lg": { "$value": { "value": 17, "unit": "px" }, "$description": "Primary mobile body, amount inputs" },
+    "body": { "$value": { "value": 15, "unit": "px" }, "$description": "Default body and table text" },
+    "caption": { "$value": { "value": 13, "unit": "px" }, "$description": "Secondary text, labels, dense tables" },
+    "micro": { "$value": { "value": 11, "unit": "px" }, "$description": "Badges, overlines, chart ticks. Never for body copy" }
+  },
+
+  "line-height": {
+    "$type": "number",
+    "latin": { "$value": 1.4, "$description": "Latin scripts" },
+    "rtl": { "$value": 1.6, "$description": "Persian and Arabic; taller ascenders/descenders and dots" },
+    "tight": { "$value": 1.2, "$description": "Single-line numeric displays only (display amounts, rate cells)" }
+  },
+
+  "space": {
+    "$type": "dimension",
+    "$description": "4pt grid. Keys equal Tailwind spacing steps (1 = 4px), so `p-4` = space.4.",
+    "0": { "$value": { "value": 0, "unit": "px" } },
+    "0-5": { "$value": { "value": 2, "unit": "px" }, "$description": "Hairline offsets only" },
+    "1": { "$value": { "value": 4, "unit": "px" } },
+    "2": { "$value": { "value": 8, "unit": "px" } },
+    "3": { "$value": { "value": 12, "unit": "px" } },
+    "4": { "$value": { "value": 16, "unit": "px" } },
+    "5": { "$value": { "value": 20, "unit": "px" } },
+    "6": { "$value": { "value": 24, "unit": "px" } },
+    "8": { "$value": { "value": 32, "unit": "px" } },
+    "10": { "$value": { "value": 40, "unit": "px" } },
+    "12": { "$value": { "value": 48, "unit": "px" } },
+    "16": { "$value": { "value": 64, "unit": "px" } },
+    "20": { "$value": { "value": 80, "unit": "px" } }
+  },
+
+  "radius": {
+    "$type": "dimension",
+    "sm": { "$value": { "value": 8, "unit": "px" }, "$description": "Inputs, buttons, badges, table cells" },
+    "md": { "$value": { "value": 12, "unit": "px" }, "$description": "Cards, popovers, dialogs" },
+    "lg": { "$value": { "value": 20, "unit": "px" }, "$description": "Bottom sheets, large mobile cards" },
+    "full": { "$value": { "value": 9999, "unit": "px" }, "$description": "Pills, avatars, flag chips" }
+  },
+
+  "size": {
+    "$type": "dimension",
+    "touch-target": { "$value": { "value": 48, "unit": "px" }, "$description": "Minimum interactive size on touch (Material 3 / WCAG 2.5.5 target)" },
+    "control-sm": { "$value": { "value": 32, "unit": "px" } },
+    "control-md": { "$value": { "value": 40, "unit": "px" } },
+    "control-lg": { "$value": { "value": 48, "unit": "px" } },
+    "row-compact": { "$value": { "value": 36, "unit": "px" }, "$description": "Staff dense tables" },
+    "row-default": { "$value": { "value": 44, "unit": "px" } },
+    "row-comfortable": { "$value": { "value": 56, "unit": "px" }, "$description": "Customer lists, mobile cards" },
+    "icon-sm": { "$value": { "value": 16, "unit": "px" } },
+    "icon-md": { "$value": { "value": 20, "unit": "px" } },
+    "icon-lg": { "$value": { "value": 24, "unit": "px" } },
+    "flag-sm": { "$value": { "value": 20, "unit": "px" } },
+    "flag-md": { "$value": { "value": 28, "unit": "px" } }
+  },
+
+  "breakpoint": {
+    "$type": "dimension",
+    "$description": "Web uses Tailwind defaults; Flutter uses Material 3 window size classes. Both listed so layouts can be reasoned about together.",
+    "web-sm": { "$value": { "value": 640, "unit": "px" } },
+    "web-md": { "$value": { "value": 768, "unit": "px" } },
+    "web-lg": { "$value": { "value": 1024, "unit": "px" } },
+    "web-xl": { "$value": { "value": 1280, "unit": "px" } },
+    "web-2xl": { "$value": { "value": 1536, "unit": "px" } },
+    "m3-medium": { "$value": { "value": 600, "unit": "px" }, "$description": "compact < 600 ≤ medium" },
+    "m3-expanded": { "$value": { "value": 840, "unit": "px" } },
+    "m3-large": { "$value": { "value": 1200, "unit": "px" } }
+  },
+
+  "duration": {
+    "$type": "duration",
+    "instant": { "$value": { "value": 0, "unit": "ms" } },
+    "fast": { "$value": { "value": 120, "unit": "ms" }, "$description": "Hover, press, toggles" },
+    "base": { "$value": { "value": 200, "unit": "ms" }, "$description": "Popovers, tabs, list item changes" },
+    "slow": { "$value": { "value": 320, "unit": "ms" }, "$description": "Sheets, dialogs, page transitions" }
+  },
+
+  "easing": {
+    "$type": "cubicBezier",
+    "standard": { "$value": [0.2, 0, 0, 1], "$description": "Material 3 standard" },
+    "decelerate": { "$value": [0.05, 0.7, 0.1, 1], "$description": "Entering elements" },
+    "accelerate": { "$value": [0.3, 0, 0.8, 0.15], "$description": "Exiting elements" }
+  },
+
+  "palette": {
+    "$type": "color",
+    "$description": "Raw ramps. Components never reference these directly; use theme.* roles. Slate/green/amber/red/blue/indigo values are Tailwind CSS v3 palette values (MIT).",
+    "slate": {
+      "50": { "$value": "#f8fafc" }, "100": { "$value": "#f1f5f9" }, "200": { "$value": "#e2e8f0" },
+      "300": { "$value": "#cbd5e1" }, "400": { "$value": "#94a3b8" }, "500": { "$value": "#64748b" },
+      "600": { "$value": "#475569" }, "700": { "$value": "#334155" }, "800": { "$value": "#1e293b" },
+      "900": { "$value": "#0f172a" }, "925": { "$value": "#0a1122", "$description": "Kit addition between 900 and 950 for dark sunken surfaces" }, "950": { "$value": "#020617" }
+    },
+    "green": { "50": { "$value": "#f0fdf4" }, "200": { "$value": "#bbf7d0" }, "300": { "$value": "#86efac" }, "400": { "$value": "#4ade80" }, "700": { "$value": "#15803d" }, "800": { "$value": "#166534" }, "900": { "$value": "#14532d" }, "950": { "$value": "#052e16" } },
+    "amber": { "50": { "$value": "#fffbeb" }, "200": { "$value": "#fde68a" }, "300": { "$value": "#fcd34d" }, "400": { "$value": "#fbbf24" }, "700": { "$value": "#b45309" }, "800": { "$value": "#92400e" }, "900": { "$value": "#78350f" }, "950": { "$value": "#451a03" } },
+    "red": { "50": { "$value": "#fef2f2" }, "200": { "$value": "#fecaca" }, "300": { "$value": "#fca5a5" }, "400": { "$value": "#f87171" }, "600": { "$value": "#dc2626" }, "800": { "$value": "#991b1b" }, "900": { "$value": "#7f1d1d" }, "950": { "$value": "#450a0a" } },
+    "blue": { "50": { "$value": "#eff6ff" }, "200": { "$value": "#bfdbfe" }, "300": { "$value": "#93c5fd" }, "400": { "$value": "#60a5fa" }, "600": { "$value": "#2563eb" }, "800": { "$value": "#1e40af" }, "900": { "$value": "#1e3a8a" }, "950": { "$value": "#172554" } },
+    "indigo": { "50": { "$value": "#eef2ff" }, "300": { "$value": "#a5b4fc" }, "400": { "$value": "#818cf8" }, "700": { "$value": "#4338ca" }, "800": { "$value": "#3730a3" }, "900": { "$value": "#312e81" }, "950": { "$value": "#1e1b4b" } }
+  },
+
+  "theme": {
+    "$description": "Semantic roles per mode. `brand-*` is the only tenant-configurable group; everything else is fixed so status meaning never depends on a tenant's branding.",
+    "light": {
+      "$type": "color",
+      "bg": { "$value": "{palette.slate.50}", "$description": "App background" },
+      "surface": { "$value": "#ffffff", "$description": "Cards, tables, sheets" },
+      "surface-raised": { "$value": "#ffffff", "$description": "Popovers, menus, dialogs (paired with shadow)" },
+      "surface-sunken": { "$value": "{palette.slate.100}", "$description": "Table headers, input wells, code/IBAN chips" },
+      "fg": { "$value": "{palette.slate.900}" },
+      "fg-muted": { "$value": "{palette.slate.600}", "$description": "Secondary text" },
+      "fg-subtle": { "$value": "{palette.slate.500}", "$description": "Placeholders, tertiary metadata; AA on surface and bg only" },
+      "border": { "$value": "{palette.slate.200}" },
+      "border-strong": { "$value": "{palette.slate.300}", "$description": "Input borders, dividers that must be visible" },
+      "overlay": { "$value": "#0f172a80", "$description": "Scrim behind dialogs and sheets" },
+      "brand": { "$value": "{palette.indigo.700}", "$description": "Tenant accent (default). Primary buttons, focus ring, selected nav." },
+      "brand-hover": { "$value": "{palette.indigo.800}" },
+      "brand-fg": { "$value": "#ffffff", "$description": "Text/icons on brand" },
+      "brand-subtle": { "$value": "{palette.indigo.50}", "$description": "Selected rows, active nav background" },
+      "brand-subtle-fg": { "$value": "{palette.indigo.800}" },
+      "ring": { "$value": "{theme.light.brand}" },
+      "success": { "$value": "{palette.green.700}" },
+      "success-fg": { "$value": "#ffffff" },
+      "success-subtle": { "$value": "{palette.green.50}" },
+      "success-subtle-fg": { "$value": "{palette.green.800}" },
+      "success-border": { "$value": "{palette.green.200}" },
+      "warning": { "$value": "{palette.amber.700}" },
+      "warning-fg": { "$value": "#ffffff" },
+      "warning-subtle": { "$value": "{palette.amber.50}" },
+      "warning-subtle-fg": { "$value": "{palette.amber.800}" },
+      "warning-border": { "$value": "{palette.amber.200}" },
+      "danger": { "$value": "{palette.red.600}" },
+      "danger-fg": { "$value": "#ffffff" },
+      "danger-subtle": { "$value": "{palette.red.50}" },
+      "danger-subtle-fg": { "$value": "{palette.red.800}" },
+      "danger-border": { "$value": "{palette.red.200}" },
+      "info": { "$value": "{palette.blue.600}" },
+      "info-fg": { "$value": "#ffffff" },
+      "info-subtle": { "$value": "{palette.blue.50}" },
+      "info-subtle-fg": { "$value": "{palette.blue.800}" },
+      "info-border": { "$value": "{palette.blue.200}" },
+      "neutral-subtle": { "$value": "{palette.slate.100}", "$description": "Neutral status badge background" },
+      "neutral-subtle-fg": { "$value": "{palette.slate.700}" },
+      "neutral-border": { "$value": "{palette.slate.200}" },
+      "market-up": { "$value": "{palette.green.700}", "$description": "Rate/price increase. Separate from success so a market can flip up/down colours without touching status." },
+      "market-down": { "$value": "{palette.red.600}" }
+    },
+    "dark": {
+      "$type": "color",
+      "bg": { "$value": "{palette.slate.950}" },
+      "surface": { "$value": "{palette.slate.900}" },
+      "surface-raised": { "$value": "{palette.slate.800}" },
+      "surface-sunken": { "$value": "{palette.slate.925}" },
+      "fg": { "$value": "{palette.slate.50}" },
+      "fg-muted": { "$value": "{palette.slate.300}" },
+      "fg-subtle": { "$value": "{palette.slate.400}" },
+      "border": { "$value": "{palette.slate.800}" },
+      "border-strong": { "$value": "{palette.slate.700}" },
+      "overlay": { "$value": "#020617b3" },
+      "brand": { "$value": "{palette.indigo.400}" },
+      "brand-hover": { "$value": "{palette.indigo.300}" },
+      "brand-fg": { "$value": "{palette.indigo.950}" },
+      "brand-subtle": { "$value": "#1e1b4b" },
+      "brand-subtle-fg": { "$value": "{palette.indigo.300}" },
+      "ring": { "$value": "{theme.dark.brand}" },
+      "success": { "$value": "{palette.green.400}" },
+      "success-fg": { "$value": "{palette.green.950}" },
+      "success-subtle": { "$value": "#0b2a1a" },
+      "success-subtle-fg": { "$value": "{palette.green.300}" },
+      "success-border": { "$value": "{palette.green.900}" },
+      "warning": { "$value": "{palette.amber.400}" },
+      "warning-fg": { "$value": "{palette.amber.950}" },
+      "warning-subtle": { "$value": "#2d1d06" },
+      "warning-subtle-fg": { "$value": "{palette.amber.300}" },
+      "warning-border": { "$value": "{palette.amber.900}" },
+      "danger": { "$value": "{palette.red.400}" },
+      "danger-fg": { "$value": "{palette.red.950}" },
+      "danger-subtle": { "$value": "#2c1111" },
+      "danger-subtle-fg": { "$value": "{palette.red.300}" },
+      "danger-border": { "$value": "{palette.red.900}" },
+      "info": { "$value": "{palette.blue.400}" },
+      "info-fg": { "$value": "{palette.blue.950}" },
+      "info-subtle": { "$value": "#0f1d36" },
+      "info-subtle-fg": { "$value": "{palette.blue.300}" },
+      "info-border": { "$value": "{palette.blue.900}" },
+      "neutral-subtle": { "$value": "{palette.slate.800}" },
+      "neutral-subtle-fg": { "$value": "{palette.slate.300}" },
+      "neutral-border": { "$value": "{palette.slate.700}" },
+      "market-up": { "$value": "{palette.green.400}" },
+      "market-down": { "$value": "{palette.red.400}" }
+    }
+  },
+
+  "shadow": {
+    "$type": "shadow",
+    "$description": "Light mode only. Dark mode separates layers with surface steps and borders, not shadows.",
+    "sm": { "$value": { "color": "#0f172a0f", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 1, "unit": "px" }, "blur": { "value": 2, "unit": "px" }, "spread": { "value": 0, "unit": "px" } } },
+    "md": { "$value": { "color": "#0f172a14", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 4, "unit": "px" }, "blur": { "value": 12, "unit": "px" }, "spread": { "value": -2, "unit": "px" } } },
+    "lg": { "$value": { "color": "#0f172a1f", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 12, "unit": "px" }, "blur": { "value": 32, "unit": "px" }, "spread": { "value": -8, "unit": "px" } } }
+  },
+
+  "status": {
+    "$description": "Exchange-request lifecycle → presentation. `tone` selects theme.<tone>-subtle / -subtle-fg / -border (neutral uses neutral-*). `icon` is a Lucide name (assets/icons/lucide/). `actor` = who must act next (drives 'what do I need to do' copy). `phase` groups statuses for the customer progress tracker. `terminal` = no further transitions. Labels are i18n keys `status.<key>`, never hard-coded.",
+    "$extensions": {
+      "kit.tones": ["neutral", "info", "warning", "success", "danger"],
+      "kit.actors": ["customer", "staff", "system", "none"],
+      "kit.phases": ["request", "verification", "payment", "review", "transfer", "done"]
+    },
+    "draft": { "$value": { "tone": "neutral", "icon": "circle-dashed", "actor": "customer", "phase": "request", "terminal": false } },
+    "submitted": { "$value": { "tone": "info", "icon": "send", "actor": "system", "phase": "request", "terminal": false } },
+    "kyc_pending": { "$value": { "tone": "warning", "icon": "id-card", "actor": "customer", "phase": "verification", "terminal": false } },
+    "kyc_checking": { "$value": { "tone": "info", "icon": "scan-face", "actor": "staff", "phase": "verification", "terminal": false } },
+    "awaiting_payment": { "$value": { "tone": "warning", "icon": "wallet", "actor": "customer", "phase": "payment", "terminal": false } },
+    "payment_processing": { "$value": { "tone": "info", "icon": "loader-circle", "actor": "system", "phase": "payment", "terminal": false } },
+    "payment_received": { "$value": { "tone": "success", "icon": "check-check", "actor": "staff", "phase": "payment", "terminal": false } },
+    "payment_failed": { "$value": { "tone": "danger", "icon": "circle-x", "actor": "customer", "phase": "payment", "terminal": false } },
+    "under_review": { "$value": { "tone": "info", "icon": "eye", "actor": "staff", "phase": "review", "terminal": false } },
+    "needs_information": { "$value": { "tone": "warning", "icon": "circle-help", "actor": "customer", "phase": "review", "terminal": false } },
+    "manual_review": { "$value": { "tone": "warning", "icon": "user-round-search", "actor": "staff", "phase": "review", "terminal": false } },
+    "approved": { "$value": { "tone": "success", "icon": "badge-check", "actor": "staff", "phase": "review", "terminal": false } },
+    "processing": { "$value": { "tone": "info", "icon": "refresh-cw", "actor": "staff", "phase": "transfer", "terminal": false } },
+    "transfer_pending": { "$value": { "tone": "info", "icon": "hourglass", "actor": "staff", "phase": "transfer", "terminal": false } },
+    "transfer_sent": { "$value": { "tone": "info", "icon": "arrow-up-right", "actor": "system", "phase": "transfer", "terminal": false } },
+    "completed": { "$value": { "tone": "success", "icon": "circle-check", "actor": "none", "phase": "done", "terminal": true } },
+    "cancelled": { "$value": { "tone": "neutral", "icon": "ban", "actor": "none", "phase": "done", "terminal": true } },
+    "rejected": { "$value": { "tone": "danger", "icon": "octagon-x", "actor": "none", "phase": "done", "terminal": true } },
+    "expired": { "$value": { "tone": "neutral", "icon": "clock-alert", "actor": "none", "phase": "done", "terminal": true } },
+    "suspended": { "$value": { "tone": "danger", "icon": "circle-pause", "actor": "staff", "phase": "review", "terminal": false } }
+  }
+}

@@ -1,0 +1,76 @@
+/*
+ * gradients.css — CSS-custom-property-driven gradient utilities.
+ * Set --gradient-1 / --gradient-2 / --gradient-3 on a parent (or :root) to theme;
+ * defaults below are the kit's neutral placeholder palette. Pure CSS, no build step.
+ *
+ * Usage: <div class="bg-mesh-spot"></div>  or override per-component:
+ *   .hero { --gradient-1: #ff6a00; --gradient-2: #ee0979; }
+ */
+
+:root {
+  --gradient-1: #6366f1;
+  --gradient-2: #22d3ee;
+  --gradient-3: #a855f7;
+  --gradient-bg: #0b0f1a;
+}
+
+/* Single soft radial spot, e.g. behind a hero heading. */
+.bg-radial-spot {
+  background: radial-gradient(circle at 30% 20%, var(--gradient-1) 0%, transparent 60%),
+    var(--gradient-bg);
+}
+
+/* Two-tone diagonal wash. */
+.bg-radial-duo {
+  background: radial-gradient(circle at 15% 15%, var(--gradient-1) 0%, transparent 55%),
+    radial-gradient(circle at 85% 85%, var(--gradient-2) 0%, transparent 55%), var(--gradient-bg);
+}
+
+/* Three-color mesh approximation using layered radial gradients. */
+.bg-mesh {
+  background: radial-gradient(circle at 20% 20%, var(--gradient-1) 0%, transparent 50%),
+    radial-gradient(circle at 85% 30%, var(--gradient-2) 0%, transparent 50%),
+    radial-gradient(circle at 30% 90%, var(--gradient-3) 0%, transparent 55%), var(--gradient-bg);
+}
+
+/* Conic sweep, good for a border, ring, or spinner track. */
+.bg-conic-sweep {
+  background: conic-gradient(from 0deg, var(--gradient-1), var(--gradient-2), var(--gradient-3), var(--gradient-1));
+}
+
+/* Animated gradient border: wrap the element in one more div with this class, child gets a solid bg. */
+.bg-conic-border {
+  background: conic-gradient(from var(--angle, 0deg), var(--gradient-1), var(--gradient-2), var(--gradient-3), var(--gradient-1));
+  animation: gradients-spin 6s linear infinite;
+}
+
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes gradients-spin {
+  to {
+    --angle: 360deg;
+  }
+}
+
+/* Linear top-to-bottom fade, useful over a photo or illustration. */
+.bg-linear-fade {
+  background: linear-gradient(180deg, transparent 0%, var(--gradient-bg) 100%);
+}
+
+/* Text gradient utility (apply to a heading/span). */
+.text-gradient {
+  background: linear-gradient(90deg, var(--gradient-1), var(--gradient-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-conic-border {
+    animation: none;
+  }
+}

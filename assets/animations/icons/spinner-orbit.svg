@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" width="60" height="60">
+<!-- spinner-orbit.svg — a dot orbiting a static ring, for inline loading states. Pure CSS transform animation. -->
+<style>
+  .orbit-track { fill: none; stroke: currentColor; stroke-width: 2; opacity: 0.25; }
+  .orbit-group { transform-origin: 30px 30px; animation: orbit-spin 1.2s linear infinite; }
+  .orbit-dot { fill: currentColor; }
+  @keyframes orbit-spin {
+    to { transform: rotate(360deg); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .orbit-group { animation-duration: 4s; }
+  }
+</style>
+<circle class="orbit-track" cx="30" cy="30" r="22"/>
+<g class="orbit-group">
+  <circle class="orbit-dot" cx="30" cy="8" r="4"/>
+</g>
+</svg>

@@ -3,7 +3,7 @@
 Local source library for code reused across `~/Project`: starters, UI components, feature templates, backend modules, mobile core, AI building blocks, and architecture patterns.
 
 - **Policies** (source of truth; they win over this summary): [`engineering-policy.md`](docs/conventions/engineering-policy.md) for stack and reuse, [`curation-and-builder-policy.md`](docs/conventions/curation-and-builder-policy.md) for sources, curation, and building whole products. [`ui-design-policy.md`](docs/conventions/ui-design-policy.md) for UI design: adapt sources, vary visuals per product, keep a `docs/design/DESIGN.md` per app.
-- **What exists:** [`INDEX.md`](INDEX.md) to read, [`catalog.json`](catalog.json) to search. Promotion backlog: [`sources/CURATION.md`](sources/CURATION.md). Not-yet-downloaded candidates: [`sources/CANDIDATES.md`](sources/CANDIDATES.md).
+- **What exists:** [`INVENTORY.md`](INVENTORY.md) for the full generated list (components, features, domains, sources, assets), [`INDEX.md`](INDEX.md) to read, [`catalog.json`](catalog.json) to search. Promotion backlog: [`sources/CURATION.md`](sources/CURATION.md). Not-yet-downloaded candidates: [`sources/CANDIDATES.md`](sources/CANDIDATES.md).
 - **Workflow:** classify → select stack → search project → search kit → reuse → adapt → implement → test.
 - **Empty directories are intentional:** nothing has been promoted there yet. They hold a `.gitkeep` so the layout below survives a fresh checkout. Don't fill them with placeholders.
 - **Domain and product knowledge:** [`domains/INDEX.md`](domains/INDEX.md) (what a product in an industry usually needs) and [`product-builder/PRODUCT-BUILDER.md`](product-builder/PRODUCT-BUILDER.md) (how a request becomes a build plan). Tooling: `tools/kb.py`.
@@ -13,13 +13,15 @@ Local source library for code reused across `~/Project`: starters, UI components
 | Path | Contents |
 |---|---|
 | `starters/` | Project starters: `web-saas`, `backend-api`, `flutter-app`, `ai-service` |
-| `components/` | UI components: `web` (React + Tailwind + shadcn/ui), `flutter` |
+| `components/` | UI components: `web` (shadcn/ui Base UI primitives in `ui/` + finance, workflow, data-display, feedback, forms, navigation, charts, editor), `flutter` (`kit_ui` package) |
+| `tokens/` | Design tokens (DTCG) + `build.mjs` generating CSS, Tailwind v4, TypeScript and Dart outputs |
+| `fonts/`, `assets/` | Licensed fonts (one folder per family) and visual assets (icons, flags, illustrations, animations) — registries in `fonts/README.md`, `assets/README.md` |
 | `features/` | Complete feature templates (components, api, hooks, schemas, types, tests): `auth`, `users`, `dashboard`, `settings`, `billing`, `notifications`, `file-upload`, `search`, `filtering`, `pagination` |
 | `backend/` | NestJS modules: `authentication`, `authorization`, `logging`, `audit-log`, `permissions`, `jobs`, `notifications`, `file-storage` |
 | `mobile/` | Flutter core: `networking`, `storage`, `routing`, `theme`, `common` |
 | `ai/` | Python AI building blocks: `providers`, `rag`, `agents`, `embeddings`, `evaluation` |
 | `patterns/` | Reference patterns: `architecture`, `api`, `database`, `infrastructure` |
-| `docs/` | `conventions/` (standards and policies), `decisions/` (architecture decision records) |
+| `docs/` | `conventions/` (standards and policies), `decisions/` (architecture decision records), `design-system/` (XFAM design library: catalogs, licensing, conventions) |
 | `sources/` | Upstream repositories kept as reference material: `web`, `dashboards`, `ai`, `backend`, `mobile`, `registries`, `domains`. Projects never use them directly |
 | `domains/` | Per-industry product knowledge: features, entities, roles, workflows, dependencies, compliance |
 | `knowledge/` | External standards and ontologies (FHIR, FIBO, GS1 EPCIS, OpenAPI, NACE) and indexes extracted from them |
@@ -137,7 +139,7 @@ Every template ships a short `README.md` covering:
 - assumptions
 - how to adapt it
 
-Every promotion updates `INDEX.md` and `catalog.json` in the same change.
+Every promotion updates `INDEX.md` and `catalog.json` in the same change. Every addition to the kit (component, feature, domain, source, font, asset) ends with `python3 tools/inventory.py` to regenerate `INVENTORY.md`; `--check` fails if it is stale. `python3 tools/license-audit.py` must also pass (both run in `.github/workflows/kit-checks.yml`).
 
 ## Maintaining the kit
 

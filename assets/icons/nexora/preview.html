@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Nexora Labs — brand icon preview</title>
+<style>
+  @import url('icons.css');
+  :root { color-scheme: dark; }
+  html, body {
+    margin: 0;
+    background: #0a0a0a;
+    color: #e8e8e8;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  h1 {
+    padding: 24px 32px 0;
+    font-size: 15px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #BFF747;
+  }
+  h2 {
+    padding: 24px 32px 8px;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #8a8a8a;
+    border-top: 1px solid #1f1f1f;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 1px;
+    padding: 0 32px 24px;
+  }
+  .cell {
+    background: #111;
+    border: 1px solid #1f1f1f;
+    padding: 14px 8px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .cell svg {
+    width: 40px;
+    height: 40px;
+    color: #cfcfcf;
+    --icon-accent: #BFF747;
+    transition: color 200ms;
+  }
+  .cell:hover svg { color: #f2f2f2; }
+  .cell .label {
+    font-size: 9px;
+    color: #7c7c7c;
+    text-align: center;
+    line-height: 1.3;
+    word-break: break-word;
+  }
+  .cell.group:hover .label { color: #BFF747; }
+</style>
+</head>
+<body>
+<h1>Nexora Labs :: brand icons — hover to animate</h1>
+<h2>Services (16)</h2>
+<div class="grid" id="services"></div>
+<h2>Industries (26)</h2>
+<div class="grid" id="industries"></div>
+<script>
+  const services = ["ai-machine-learning","analytics","api-integrations","automation","cloud","crm","cybersecurity","data-engineering","devops","digital-transformation","ecommerce","mobile-development","saas","software-development","ui-ux","web-development"];
+  const industries = ["automotive","aviation","banking-payments","construction","currency-exchange","ecommerce-retail","education","energy-utilities","enterprise","finance","fintech","food-beverage","healthcare","logistics","media-entertainment","mortgage-lending","oil-gas","other","professional-services","publishing","real-estate","retail-fmcg","sme","sports","startups","travel-hospitality"];
+
+  async function render(list, group, containerId) {
+    const container = document.getElementById(containerId);
+    for (const slug of list) {
+      const res = await fetch(`${group}/${slug}.svg`);
+      const svgText = await res.text();
+      const cell = document.createElement('div');
+      cell.className = 'cell group';
+      cell.innerHTML = svgText + `<div class="label">${slug}</div>`;
+      container.appendChild(cell);
+    }
+  }
+  render(services, 'services', 'services');
+  render(industries, 'industries', 'industries');
+</script>
+</body>
+</html>

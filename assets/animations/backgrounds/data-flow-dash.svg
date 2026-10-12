@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+<!-- data-flow-dash.svg — dashes travelling along a network path, for a "data moving" background motif. Animates stroke-dashoffset via CSS, no SMIL. -->
+<style>
+  .flow-path { fill: none; stroke: currentColor; stroke-width: 1.5; opacity: 0.3; }
+  .flow-dash { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 6 18; animation: flow-move 1.6s linear infinite; }
+  @keyframes flow-move {
+    to { stroke-dashoffset: -24; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .flow-dash { animation: none; }
+  }
+</style>
+<path class="flow-path" d="M10 50H90L110 20H190L210 80H290"/>
+<path class="flow-dash" d="M10 50H90L110 20H190L210 80H290"/>
+<circle cx="10" cy="50" r="3" fill="currentColor"/>
+<circle cx="290" cy="80" r="3" fill="currentColor"/>
+</svg>

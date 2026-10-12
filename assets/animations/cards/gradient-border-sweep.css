@@ -1,0 +1,46 @@
+/*
+ * gradient-border-sweep.css — an animated conic-gradient border ring around a card,
+ * e.g. to flag a "featured"/"AI-generated" card. Needs a wrapper + inner content element
+ * since a rotating gradient border can't be drawn with `border` alone.
+ *
+ * Usage:
+ *   <div class="gradient-border-sweep">
+ *     <div class="gradient-border-sweep__content">... card content ...</div>
+ *   </div>
+ */
+
+.gradient-border-sweep {
+  --border-width: 2px;
+  --gradient-1: #6366f1;
+  --gradient-2: #22d3ee;
+  --gradient-3: #a855f7;
+  position: relative;
+  padding: var(--border-width);
+  border-radius: 12px;
+  background: conic-gradient(from var(--angle, 0deg), var(--gradient-1), var(--gradient-2), var(--gradient-3), var(--gradient-1));
+  animation: gradient-border-spin 5s linear infinite;
+}
+
+.gradient-border-sweep__content {
+  border-radius: calc(12px - 2px);
+  background: var(--card-bg, #0b0f1a);
+  height: 100%;
+}
+
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes gradient-border-spin {
+  to {
+    --angle: 360deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gradient-border-sweep {
+    animation: none;
+  }
+}

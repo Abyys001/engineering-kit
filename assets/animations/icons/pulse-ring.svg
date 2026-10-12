@@ -1,0 +1,16 @@
+<!-- pulse-ring.svg — a ring that expands and fades on loop, e.g. over a "live"/notification dot. Pure CSS keyframes, no SMIL. Drop inline or via <img>; <img> usage still animates since the <style> lives inside the SVG. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" width="60" height="60">
+<style>
+  .pulse-core { fill: currentColor; }
+  .pulse-wave { fill: none; stroke: currentColor; stroke-width: 2; transform-origin: 30px 30px; animation: pulse-ring 2s ease-out infinite; }
+  @keyframes pulse-ring {
+    0% { transform: scale(0.4); opacity: 0.9; }
+    100% { transform: scale(1.6); opacity: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pulse-wave { animation: none; opacity: 0.35; }
+  }
+</style>
+<circle class="pulse-wave" cx="30" cy="30" r="16"/>
+<circle class="pulse-core" cx="30" cy="30" r="8"/>
+</svg>

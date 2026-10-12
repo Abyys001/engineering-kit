@@ -6,7 +6,7 @@ Lookup: promoted items below → [`sources/CURATION.md`](sources/CURATION.md) (b
 
 ## Promoted items
 
-None yet. Record each item under an area heading (Web components, Features, Backend, Mobile, AI, Starters, Patterns) in this shape:
+Record each item under an area heading (Web components, Features, Backend, Mobile, AI, Starters, Patterns) in this shape:
 
 ```markdown
 ### <Name>
@@ -15,6 +15,131 @@ None yet. Record each item under an area heading (Web components, Features, Back
 - **Depends on:** … · **Related:** …
 - **Use when:** … · **Avoid when:** …
 ```
+
+### Motion primitives
+- **Purpose:** dependency-free React/Tailwind v4 motion kit — Reveal, AnimatedCounter, PointerSurface (glow/image shift), Magnetic, LiveRegion + card hover utilities · **Platform:** web
+- **Path:** `components/web/motion/` · **Source:** kit-original (from SoftwareService)
+- **Depends on:** react 19, tailwindcss 4 · **Related:** Animation snippets, Nexora brand icons
+- **Use when:** marketing sites need premium, accessible hover/scroll motion without Motion/GSAP · **Avoid when:** the project already standardises on an animation library
+
+### Web components (XFAM design library)
+
+Catalog with every component, example, RTL and dark support: [`docs/design-system/component-catalog.md`](docs/design-system/component-catalog.md). All validated together 2026-09-28 (TS strict, Vite build, Vitest 44/44).
+
+#### UI primitives (shadcn/ui, Base UI)
+- **Purpose:** 42 primitives (button with `loading`, badge tones, field, input-group, OTP, select, combobox, dialog, alert-dialog, sheet `start|end`, drawer, command, calendar, sidebar, table, chart, sonner…) restyled on the XFAM tokens, RTL logical properties · **Platform:** web
+- **Path:** `components/web/ui/` · **Source:** shadcn/ui v4 Base UI registry (MIT, `ui/LICENSE-shadcn.txt`) · **Type:** component set · **Version:** kit 2026-09-28
+- **Depends on:** `@base-ui/react` 1.8.0, `class-variance-authority`, `cmdk`, `sonner`, `react-day-picker` 10, `input-otp`, `vaul`, `recharts` 3, `tw-animate-css` · **Related:** Design tokens, all groups below
+- **Use when:** any new React surface — copy per `ui/README.md` · **Avoid when:** a project already ships its own shadcn copy (diff, don't duplicate)
+
+#### Finance components
+- **Purpose:** Money / formatMoney, CurrencyFlag, AmountInput (Persian/Arabic digits → decimal string), CurrencySelect, CurrencyPair, RateCard / RateBoardRow, ExchangeCalculator, FeeBreakdown, PaymentSummary, Identifier (IBAN/card, masked, copy) · **Platform:** web
+- **Path:** `components/web/finance/` · **Source:** kit-original · **License:** kit
+- **Depends on:** `ui/`, `lucide-react`, `assets/flags/circle-flags` · **Related:** Flutter `kit_ui` finance widgets
+- **Use when:** amounts, rates, currencies, bank identifiers · **Avoid when:** crypto order books (different precision model)
+
+#### Workflow components
+- **Purpose:** StatusBadge (generated status map), RequestProgress, Stepper, Timeline, ActivityFeed, SlaIndicator, ApprovalActions, ConfirmDialog (typed-phrase danger) · **Platform:** web
+- **Path:** `components/web/workflow/` · **Source:** kit-original (timeline layout after Origin UI, MIT) · **License:** kit
+- **Depends on:** `ui/`, `components/web/lib/xfam-status.ts` · **Related:** Design tokens `status`
+- **Use when:** request lifecycles, review/approval queues · **Avoid when:** — 
+
+#### Data display, feedback, forms, navigation, charts
+- **Purpose:** DataTable (TanStack Table 8, selection/bulk/expand/density/URL-state adapter), KpiCard, DescriptionList · EmptyState, ErrorState, OfflineBanner, NotificationCenter · FileDropzone, OtpField, FormSection, useMultiStepForm · MobileBottomNav, AccountSwitcher · RateSparkline · **Platform:** web
+- **Path:** `components/web/{data-display,feedback,forms,navigation,charts}/` · **Source:** kit-original (table architecture after tablecn/Kiranism, MIT) · **License:** kit
+- **Depends on:** `ui/`, `@tanstack/react-table` ^8.21.3, `recharts` · **Related:** `sources/web/tablecn`, `sources/web/data-table-filters` for advanced filters
+- **Use when:** data-heavy staff/owner consoles, customer mobile web · **Avoid when:** virtualized 10k+ rows (add `@tanstack/react-virtual`)
+
+#### Editor patterns
+- **Purpose:** evaluation of dnd-kit / React Flow / react-grid-layout for the price-board template editor and website builder + `useHistory` undo/redo hook · **Platform:** web
+- **Path:** `components/web/editor/` · **Source:** kit-original · **License:** kit
+- **Use when:** starting a canvas/layout editor · **Avoid when:** —
+
+### Mobile
+
+#### kit_ui (Flutter)
+- **Purpose:** Material 3 theme from XFAM tokens (`buildXfamTheme`, `XfamBrand.fromSeed`), Lucide icon map with RTL mirroring, finance (MoneyText, AmountField, CurrencyPicker, RateCard, ExchangeCalculatorCard, IdentifierText…), workflow (StatusBadge, RequestProgress, WizardStepper, TimelineList, SlaIndicator, ApprovalActionBar, ConfirmSheet), forms (OtpField, DocumentPickerTile, IbanField), feedback (EmptyState, ErrorState, OfflineBanner, Skeleton), AdaptiveScaffold, bottom sheet · **Platform:** mobile
+- **Path:** `components/flutter/` (package `kit_ui` 0.1.0) · **Source:** kit-original (analysis_options after flutter-structure, MIT) · **License:** kit
+- **Depends on:** `intl` ^0.20, `flutter_svg` ^2.3, `lucide_icons_flutter` ^3.1 · **Related:** web finance/workflow components (same names and rules)
+- **Use when:** XFAM customer and staff apps; any Riverpod/go_router app (widgets are state-agnostic) · **Avoid when:** —
+- Validated 2026-09-28: `flutter analyze` 0 issues, `flutter test` 30/30.
+
+### Tokens
+
+#### XFAM design tokens
+- **Purpose:** DTCG tokens — type scale 32…11, line-height 1.4 Latin / 1.6 RTL, 4pt spacing, radius 8/12/20/full, light + dark semantic colours, one tenant `brand` group, fixed success/warning/danger/info, market up/down, 20-status mapping (tone, Lucide icon, actor, phase) · **Platform:** web | mobile
+- **Path:** `tokens/xfam-tokens.json` + `tokens/build.mjs` → `tokens/dist/xfam.css`, `xfam.tailwind.css`, `components/web/lib/xfam-status.ts`, `components/flutter/lib/src/tokens/xfam_tokens.dart` · **Source:** kit-original · **Version:** 1.0.0
+- **Depends on:** Node ≥ 20 (build), `dart` (formats the Dart output) · **Related:** `docs/design-system/`
+- **Use when:** XFAM surfaces · **Avoid when:** another product — copy and re-palette (UI policy §10)
+
+### Fonts
+
+Registry: [`fonts/README.md`](fonts/README.md).
+
+- **Vazirmatn** 33.003 · `fonts/vazirmatn/` · OFL-1.1 · web + mobile · Persian/Arabic UI, price boards
+- **Inter** 4.1 · `fonts/inter/` · OFL-1.1 · web + mobile · Latin UI, tabular numbers
+- **IBM Plex Sans Arabic** 1.1.0 · `fonts/ibm-plex-sans-arabic/` · OFL-1.1 · web + mobile · Arabic alternative
+- **JetBrains Mono** 2.211 · `fonts/jetbrains-mono/` · OFL-1.1 · web + mobile · identifiers, data cells
+- **DM Sans** variable (opsz+wght) · `fonts/dm-sans/` · OFL-1.1 · web + mobile · marketing body text (SoftwareService)
+- **Boldonse** 400 · `fonts/boldonse/` · OFL-1.1 · web + mobile · display headings (SoftwareService)
+- **Silkscreen** 400 · `fonts/silkscreen/` · OFL-1.1 · web + mobile · pixel accents (SoftwareService)
+
+### Documentation
+
+#### Design system docs
+- **Purpose:** typography, RTL, web and mobile conventions, component catalog, asset catalog, licensing (approved/rejected/needs review), acquisition report · **Platform:** web | mobile
+- **Path:** `docs/design-system/` · **Source:** kit-original
+
+### Assets
+
+Visual asset library: [`assets/README.md`](assets/README.md) for layout and licence summary.
+
+#### Icon library
+- **Purpose:** outline icons across 11 use-case categories (industries, services, technology, business, ai, cloud, security, ecommerce, mobile, analytics, automation) · **Platform:** web | mobile
+- **Path:** `assets/icons/<category>/` (incl. `finance/`) · **Source:** Tabler Icons `tabler-*` 3.48.0 + Phosphor Icons `ph-*` 2.1.1 (MIT); `assets/icons/nexora/` and `assets/icons/lucide/` are separate sets
+- **Depends on:** none · **Related:** Illustration set, Decorative graphics
+- **Use when:** a themeable (`currentColor`) SVG icon is needed for a specific domain/category · **Avoid when:** the project already has an icon set installed (e.g. lucide via shadcn/ui) — don't mix icon families in one UI
+
+#### Lucide icons
+- **Purpose:** 151 Lucide SVGs curated for financial/exchange UI; the primary icon family for XFAM (file name = Lucide name, same in `lucide-react` and `lucide_icons_flutter`) · **Platform:** web | mobile
+- **Path:** `assets/icons/lucide/` · **Source:** `lucide-static` 1.48.0 (ISC, `lucide/LICENSE`)
+- **Depends on:** none · **Related:** Icon library (`assets/icons/finance/ph-*` fills Lucide's gaps), icon-role map in `docs/design-system/README.md`
+- **Use when:** XFAM or any Lucide-based UI (shadcn default) · **Avoid when:** a project standardised on Tabler — don't mix families
+
+#### Circle flags
+- **Purpose:** 41 circular flags + `currencies.json` (33 ISO 4217 → flag, display minor units) for currencies, pairs, country selectors · **Platform:** web | mobile
+- **Path:** `assets/flags/circle-flags/` · **Source:** `circle-flags` 2.8.3 (MIT, `LICENSE.md`)
+- **Depends on:** none (`flutter_svg` in Flutter) · **Related:** finance components
+- **Use when:** currency/country display · **Avoid when:** a flag is the only label — always show the ISO code too
+
+#### Nexora brand icons
+- **Purpose:** 42 original animated icons (26 industries, 16 services) on a 48px/2px-stroke grid with a shared motion vocabulary (`i-pulse`, `i-flow`, `i-scan`…) · **Platform:** web
+- **Path:** `assets/icons/nexora/` (`generate-icons.mjs` → SVGs, `build-tsx.mjs` → React, `icons.css`, `preview.html`) · **Source:** kit-original
+- **Use when:** a site needs industry/service icons that animate on hover · **Avoid when:** another brand needs its own look; fork the generator
+
+#### Illustration set
+- **Purpose:** original SVG scene illustrations (mockups, network/server/pipeline art) for empty states, marketing sections, onboarding · **Platform:** web | mobile
+- **Path:** `assets/illustrations/<services|industries|ai|cloud|business>/` · **Source:** kit-original (same licence as the kit)
+- **Depends on:** none · **Related:** Icon library, Decorative graphics
+- **Use when:** a hero/empty-state/section needs a simple flat illustration that themes via `currentColor`/`--accent` · **Avoid when:** the product needs a distinctive custom illustration style — adapt, don't ship as-is on a marketing hero
+
+#### Decorative graphics
+- **Purpose:** tileable patterns, mesh gradients + `gradients.css` utilities, abstract shapes, and larger background scenes · **Platform:** web | mobile
+- **Path:** `assets/decorative/{patterns,gradients,shapes,backgrounds}/` · **Source:** kit-original (same licence as the kit)
+- **Depends on:** none · **Related:** Illustration set, Animation snippets
+- **Use when:** a section background, card accent, or empty-space filler is needed without commissioning custom art · **Avoid when:** a product's design system calls for photography or 3D render backgrounds instead
+
+#### Animation snippets
+- **Purpose:** small self-contained CSS/SVG animations (pulse ring, spinner, typing caret, shimmer, gradient border sweep, count-up, focus pulse, button press), all `prefers-reduced-motion`-aware. No Lottie files; selection process in `assets/animations/lottie/README.md` · **Platform:** web | mobile
+- **Path:** `assets/animations/{icons,cards,backgrounds,interactions}/` · **Source:** kit-original (same licence as the kit)
+- **Depends on:** none · **Related:** Decorative graphics
+- **Use when:** a loading/attention/feedback micro-interaction is needed without pulling in an animation library · **Avoid when:** the interaction needs physics/gesture response — use `motion-framer` or `react-spring-physics` instead
+
+#### Brand logos
+- **Purpose:** third-party technology/integration/platform brand logos for "built with" or "integrates with" sections · **Platform:** web | mobile
+- **Path:** `assets/logos/{technology,integrations,platforms}/` · **Source:** Simple Icons `si-*` (CC0-1.0 for the SVG data; brand marks stay the owners' trademarks)
+- **Depends on:** none · **Related:** Icon library
+- **Use when:** listing which stacks/services a product works with · **Avoid when:** the use implies endorsement/sponsorship by the brand — check that brand's guidelines first; `openai`/`amazonwebservices`/`microsoftazure`/`salesforce`/`slack`/`twilio` are not available in this set (removed upstream) and must be sourced from the brand directly if needed
 
 ## Sources
 

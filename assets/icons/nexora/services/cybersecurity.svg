@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M24 6 L38 11 L38 24 C38 33 32 39 24 42 C16 39 10 33 10 24 L10 11 Z" />
+  <g class="i-scan">
+  <line x1="13" y1="24" x2="35" y2="24" />
+  </g>
+  <rect class="i-pulse" x="21" y="21" width="6" height="6" rx="3" fill="var(--icon-accent, currentColor)" stroke="none" />
+</svg>

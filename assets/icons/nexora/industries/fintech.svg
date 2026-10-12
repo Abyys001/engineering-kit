@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="24" cy="24" r="16" />
+  <path class="i-flow" pathLength="1" stroke-dasharray="1" d="M12 20 L20 20 L20 28 L28 28 L28 32 L36 32" />
+  <rect class="i-pulse" x="17.5" y="17.5" width="5" height="5" rx="3" fill="var(--icon-accent, currentColor)" stroke="none" />
+</svg>

@@ -1,0 +1,29 @@
+/*
+ * button-press.css — tactile scale-down feedback on press, plus a disabled/loading state.
+ * Usage: <button class="btn-press">...</button>
+ */
+
+.btn-press {
+  transition: transform 100ms ease;
+}
+
+.btn-press:active {
+  transform: scale(0.96);
+}
+
+.btn-press:disabled,
+.btn-press[aria-busy="true"] {
+  cursor: default;
+  opacity: 0.6;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-press {
+    transition: none;
+  }
+
+  .btn-press:active {
+    transform: none;
+  }
+}

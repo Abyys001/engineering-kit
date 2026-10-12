@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+
+<rect x="10" y="10" width="220" height="140" rx="8" fill="none" stroke="currentColor" stroke-width="2"/>
+<rect x="10" y="10" width="60" height="140" fill="currentColor" opacity="0.06"/>
+<rect x="22" y="30" width="36" height="6" rx="2" fill="currentColor" opacity="0.4"/>
+<rect x="22" y="46" width="36" height="6" rx="2" fill="currentColor" opacity="0.4"/>
+<rect x="22" y="62" width="36" height="6" rx="2" style="fill:var(--accent, #6366f1)"/>
+<rect x="86" y="28" width="60" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<rect x="156" y="28" width="60" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<polyline points="86,120 106,100 126,112 146,88 166,96 186,80 206,92" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<circle cx="206" cy="92" r="4" style="fill:var(--accent, #6366f1)"/>
+
+</svg>

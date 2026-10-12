@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 40" width="20" height="40">
+<!-- blinking-cursor.svg — a terminal/text-input caret. Opacity step animation, no SMIL. -->
+<style>
+  .caret { fill: currentColor; animation: caret-blink 1s steps(1) infinite; }
+  @keyframes caret-blink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .caret { animation: none; opacity: 1; }
+  }
+</style>
+<rect class="caret" x="6" y="4" width="8" height="32" rx="1"/>
+</svg>

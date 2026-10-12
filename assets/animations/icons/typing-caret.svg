@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 20" width="160" height="20">
+<!-- typing-caret.svg — a text line that reveals left-to-right (typewriter) with a blinking caret at the leading edge. Pure CSS clip animation, no SMIL. -->
+<style>
+  .type-line { clip-path: inset(0 100% 0 0); animation: type-reveal 2.4s steps(20) infinite; }
+  .type-caret { fill: currentColor; animation: caret-blink 1s steps(1) infinite; }
+  @keyframes type-reveal {
+    0% { clip-path: inset(0 100% 0 0); }
+    70% { clip-path: inset(0 0 0 0); }
+    100% { clip-path: inset(0 0 0 0); }
+  }
+  @keyframes caret-blink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .type-line { animation: none; clip-path: none; }
+    .type-caret { animation: none; }
+  }
+</style>
+<g class="type-line" fill="currentColor">
+  <rect x="0" y="7" width="130" height="6" rx="3"/>
+</g>
+<rect class="type-caret" x="134" y="2" width="4" height="16"/>
+</svg>

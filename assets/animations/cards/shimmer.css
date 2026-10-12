@@ -1,0 +1,46 @@
+/*
+ * shimmer.css — loading-skeleton shimmer sweep for cards/rows.
+ * Usage: <div class="skeleton skeleton-line" style="width: 60%"></div>
+ * Theme with --skeleton-base / --skeleton-highlight; falls back to neutral greys.
+ */
+
+.skeleton {
+  --skeleton-base: rgba(148, 163, 184, 0.18);
+  --skeleton-highlight: rgba(148, 163, 184, 0.35);
+  position: relative;
+  overflow: hidden;
+  background: var(--skeleton-base);
+  border-radius: 6px;
+}
+
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, var(--skeleton-highlight), transparent);
+  transform: translateX(-100%);
+  animation: shimmer-sweep 1.6s ease-in-out infinite;
+}
+
+.skeleton-line {
+  display: block;
+  height: 0.9em;
+}
+
+.skeleton-avatar {
+  border-radius: 50%;
+}
+
+@keyframes shimmer-sweep {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton::after {
+    animation: none;
+    opacity: 0.6;
+    transform: translateX(0);
+  }
+}
