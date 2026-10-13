@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-10-12",
+  "updated": "2026-10-13",
   "item_fields": [
     "name",
     "category",
@@ -883,6 +883,276 @@
       "avoid_when": [],
       "related": [
         "xfam-design-tokens"
+      ]
+    },
+    {
+      "name": "hdri-library",
+      "category": "assets",
+      "path": "assets/3d/hdri",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "3d",
+        "hdri",
+        "environment",
+        "lighting"
+      ],
+      "source": "Poly Haven (API, 2026-10-12)",
+      "license": "CC0-1.0",
+      "dependencies": [
+        "three (EXRLoader/HDRLoader)"
+      ],
+      "use_cases": [
+        "3D product hero lighting",
+        "model viewer environment",
+        "pre-rendered 3D icons"
+      ],
+      "avoid_when": [
+        "flat 2D UIs — no 3D in the design direction"
+      ],
+      "related": [
+        "pbr-materials",
+        "models-photoreal",
+        "asset-pipeline"
+      ]
+    },
+    {
+      "name": "pbr-materials",
+      "category": "assets",
+      "path": "assets/3d/materials",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "3d",
+        "pbr",
+        "material",
+        "texture"
+      ],
+      "source": "Poly Haven + ambientCG",
+      "license": "CC0-1.0",
+      "dependencies": [
+        "three"
+      ],
+      "use_cases": [
+        "floors, walls and surfaces in 3D scenes"
+      ],
+      "avoid_when": [
+        "UI backgrounds — use decorative generators instead"
+      ],
+      "related": [
+        "hdri-library",
+        "models-photoreal"
+      ]
+    },
+    {
+      "name": "models-photoreal",
+      "category": "assets",
+      "path": "assets/3d/models/photoreal",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "3d",
+        "glb",
+        "meshopt",
+        "props",
+        "office"
+      ],
+      "source": "Poly Haven",
+      "license": "CC0-1.0",
+      "dependencies": [
+        "three GLTFLoader + MeshoptDecoder"
+      ],
+      "use_cases": [
+        "product/office hero scenes",
+        "pre-rendered illustrations"
+      ],
+      "avoid_when": [
+        "low-end mobile runtime 3D — ship pre-rendered images"
+      ],
+      "related": [
+        "hdri-library",
+        "models-stylized"
+      ]
+    },
+    {
+      "name": "models-stylized",
+      "category": "assets",
+      "path": "assets/3d/models/stylized",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "3d",
+        "glb",
+        "low-poly",
+        "vehicles",
+        "furniture",
+        "food",
+        "factory",
+        "city",
+        "retail"
+      ],
+      "source": "Kenney (8 packs)",
+      "license": "CC0-1.0",
+      "dependencies": [
+        "three GLTFLoader + MeshoptDecoder"
+      ],
+      "use_cases": [
+        "isometric domain scenes (logistics, restaurant, hotel, retail, manufacturing, real estate)",
+        "3D empty states"
+      ],
+      "avoid_when": [
+        "photoreal brand direction"
+      ],
+      "related": [
+        "models-photoreal",
+        "hdri-library"
+      ]
+    },
+    {
+      "name": "icons-3d",
+      "category": "assets",
+      "path": "assets/icons-3d/fluent-emoji",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "3d",
+        "emoji",
+        "icons",
+        "feedback",
+        "empty-state",
+        "onboarding"
+      ],
+      "source": "Microsoft Fluent Emoji @1ffb34c",
+      "license": "MIT",
+      "dependencies": [],
+      "use_cases": [
+        "success/error feedback",
+        "empty states",
+        "onboarding",
+        "reactions"
+      ],
+      "avoid_when": [
+        "inline in buttons or tables — use the flat icon family"
+      ],
+      "related": [
+        "icon-library",
+        "illustrations-people"
+      ]
+    },
+    {
+      "name": "illustrations-people",
+      "category": "assets",
+      "path": "assets/illustrations/people/doodles",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "illustration",
+        "people",
+        "svg",
+        "hand-drawn",
+        "themeable"
+      ],
+      "source": "Open Doodles (Pablo Stanley)",
+      "license": "CC0-1.0",
+      "dependencies": [],
+      "use_cases": [
+        "empty states",
+        "onboarding",
+        "friendly marketing sections"
+      ],
+      "avoid_when": [
+        "formal finance/healthcare surfaces where the tone is too playful"
+      ],
+      "related": [
+        "illustration-set",
+        "icons-3d"
+      ]
+    },
+    {
+      "name": "decorative-generators",
+      "category": "assets",
+      "path": "assets/decorative/generators",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "svg",
+        "generator",
+        "background",
+        "seeded",
+        "mesh-gradient",
+        "topographic",
+        "grain"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "node >= 20"
+      ],
+      "use_cases": [
+        "unique reproducible per-product backgrounds"
+      ],
+      "avoid_when": [
+        "data-dense screens — UI policy §7"
+      ],
+      "related": [
+        "decorative-graphics",
+        "xfam-design-tokens"
+      ]
+    },
+    {
+      "name": "asset-pipeline",
+      "category": "tools",
+      "path": "tools/assets",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "gltf",
+        "meshopt",
+        "webp",
+        "avif",
+        "svgo",
+        "thumbhash",
+        "fetch",
+        "manifest"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "@gltf-transform/* 4.5.1",
+        "sharp 0.35.5",
+        "svgo 4.1.0",
+        "meshoptimizer 1.3.0",
+        "thumbhash 0.1.1",
+        "gltf-validator"
+      ],
+      "use_cases": [
+        "ingesting new licensed assets",
+        "restoring git-ignored originals",
+        "budget and validity checks"
+      ],
+      "avoid_when": [
+        "runtime use — dev tooling only"
+      ],
+      "related": [
+        "hdri-library",
+        "models-stylized",
+        "icons-3d"
       ]
     }
   ],

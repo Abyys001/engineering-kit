@@ -1,0 +1,27 @@
+{
+  "name": "engineering-kit-asset-pipeline",
+  "private": true,
+  "type": "module",
+  "description": "Local asset optimisation for the kit (never shipped). See README.md.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "gltf": "node optimize-gltf.mjs",
+    "raster": "node optimize-raster.mjs",
+    "svg": "node optimize-svg.mjs",
+    "budget": "python3 -I check-budget.py",
+    "check-glb": "node check-glb.mjs"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "4.5.1",
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "meshoptimizer": "1.3.0",
+    "sharp": "0.35.5",
+    "svgo": "4.1.0",
+    "thumbhash": "0.1.1"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "source": "kit-original",
+  "source_url": null,
+  "license": "kit-original",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "generator": "assets/decorative/generators/generate.mjs (seeds 11, 42, 2026; default XFAM palette.blue)",
+  "tags": [
+    "decorative",
+    "svg",
+    "generated",
+    "background"
+  ],
+  "use_cases": [
+    "unique per-product backgrounds",
+    "hero and empty-state backdrops"
+  ],
+  "files": [
+    {
+      "path": "blobs-11.svg",
+      "sha256": "512606f5a3f3a407dd78c5a64dfcb09d77e755727dd2d717fb722ef7ef03b117",
+      "bytes": 1558,
+      "variant": "11"
+    },
+    {
+      "path": "blobs-2026.svg",
+      "sha256": "e5978ba4865af7ded9ae3c36b132207412d4f84ea25f019e8a203aad377c2fde",
+      "bytes": 1514,
+      "variant": "2026"
+    },
+    {
+      "path": "blobs-42.svg",
+      "sha256": "dee6cb03b76cd080fc27278cb84fcdd55c19f8bddf660793c0cf25c55e7a91b5",
+      "bytes": 1563,
+      "variant": "42"
+    },
+    {
+      "path": "grain-11.svg",
+      "sha256": "2df4b3d003c58483f5e9e05e5399ecfcded61fed8f67b176f535f7e4ec551a30",
+      "bytes": 372,
+      "variant": "11"
+    },
+    {
+      "path": "grain-2026.svg",
+      "sha256": "530545bd4b9734cb52ecbb398cc4d6c28e0b427fcfbd8d606e54857bdbd2a224",
+      "bytes": 375,
+      "variant": "2026"
+    },
+    {
+      "path": "grain-42.svg",
+      "sha256": "140eb6dce9f3d7d06a82ac796525685a1e932ad114ed1bb44f2bd6e134a12b05",
+      "bytes": 372,
+      "variant": "42"
+    },
+    {
+      "path": "isometric-grid-11.svg",
+      "sha256": "17c12cd9e777795eedf95d183af97bb393560860840055a65a0904e812c6b441",
+      "bytes": 383,
+      "variant": "11"
+    },
+    {
+      "path": "isometric-grid-2026.svg",
+      "sha256": "e11dee026d7d9933498258fc4bb43ee3f7dca4bd9aac5ea9cc2ff33568781832",
+      "bytes": 383,
+      "variant": "2026"
+    },
+    {
+      "path": "isometric-grid-42.svg",
+      "sha256": "c4a89242427536774cd6db4911675e0471a78fe95fa1e6df015dc0681a28f574",
+      "bytes": 383,
+      "variant": "42"
+    },
+    {
+      "path": "mesh-gradient-11.svg",
+      "sha256": "7e1695799d518a817b6e3d86e54c2d69cd4901841c39cf74afc71057f54b7b1d",
+      "bytes": 808,
+      "variant": "11"
+    },
+    {
+      "path": "mesh-gradient-2026.svg",
+      "sha256": "3ae7ab13a484a9d6a0a82a4ab1477500b55f8927135db97c23415618f570dda9",
+      "bytes": 812,
+      "variant": "2026"
+    },
+    {
+      "path": "mesh-gradient-42.svg",
+      "sha256": "b8745f79858f1756c8aa860fb77883a02c1583fbf35fde13e01dcfb4eeddafdb",
+      "bytes": 808,
+      "variant": "42"
+    },
+    {
+      "path": "topographic-11.svg",
+      "sha256": "6172fe1dd7436e6685a1d94c18f046a6925a6bf2b1750412b0780739e04198dd",
+      "bytes": 45897,
+      "variant": "11"
+    },
+    {
+      "path": "topographic-2026.svg",
+      "sha256": "0183682f7ebf3b496de703fbcd258f8fd2fff30c587114965b144ceec953857d",
+      "bytes": 50174,
+      "variant": "2026"
+    },
+    {
+      "path": "topographic-42.svg",
+      "sha256": "6c3366603bc6026166e21f1d11e14af335208b9c5885b0ab46e1c2e017d13837",
+      "bytes": 51281,
+      "variant": "42"
+    }
+  ]
+}

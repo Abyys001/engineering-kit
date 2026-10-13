@@ -1,0 +1,512 @@
+{
+  "source": "Kenney",
+  "source_url": "https://kenney.nl/assets/furniture-kit",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "furniture",
+    "hotel",
+    "office",
+    "home"
+  ],
+  "use_cases": [
+    "hotel room and lobby",
+    "office and real-estate interiors"
+  ],
+  "files": [
+    {
+      "path": "bathroom-cabinet-drawer.glb",
+      "sha256": "321194d420c177605eb9d01d8cb28f1b3947c8e7ceb2e6fc8d585d6692940b7b",
+      "bytes": 10696,
+      "budget": "prop"
+    },
+    {
+      "path": "bathroom-cabinet.glb",
+      "sha256": "74a551ced79899213c3c3db61f137e8862d915a3bcb6ee44f2fe5cf9b0af8f7e",
+      "bytes": 4936,
+      "budget": "prop"
+    },
+    {
+      "path": "bathroom-mirror.glb",
+      "sha256": "ade48d6611bba69faa5c2e275e33b1d8a21171a6ab3e442eff9b67880d8db069",
+      "bytes": 4988,
+      "budget": "prop"
+    },
+    {
+      "path": "bathroom-sink-square.glb",
+      "sha256": "3cc00304db5939a3a7c39527dac8ce39bcb385d404fd1d0473aa5e99b127ac2d",
+      "bytes": 6748,
+      "budget": "prop"
+    },
+    {
+      "path": "bathroom-sink.glb",
+      "sha256": "d52d80a11d2bd0ec647d1300b8e055c09fda5b9eb6ac7492a7b82271d7124ad4",
+      "bytes": 7892,
+      "budget": "prop"
+    },
+    {
+      "path": "bed-bunk.glb",
+      "sha256": "499cb0e6c72b5c2757c6019f392b1c2d7248fc6a7ddc575f1e2380872f53ea84",
+      "bytes": 10852,
+      "budget": "prop"
+    },
+    {
+      "path": "bed-double.glb",
+      "sha256": "9b2f2829a154adc681f5e0f623c77cc7ca5fae9870c5b396fd24703b04bfc87b",
+      "bytes": 8868,
+      "budget": "prop"
+    },
+    {
+      "path": "bed-single.glb",
+      "sha256": "abc317826b8dc1128dd3ab3c7766fe6e87a140ee9bc349a42639a9b6205c4141",
+      "bytes": 8060,
+      "budget": "prop"
+    },
+    {
+      "path": "bench-cushion-low.glb",
+      "sha256": "97852cfb87de7e05486978310e02d5b07f753a4d803483c70d2f99064cf3574b",
+      "bytes": 5392,
+      "budget": "prop"
+    },
+    {
+      "path": "bench-cushion.glb",
+      "sha256": "4ac45cc1b12c8b65c87c7a0b6ec6fe70038981513365bd9f9c9fb4467e1fe37b",
+      "bytes": 4928,
+      "budget": "prop"
+    },
+    {
+      "path": "bench.glb",
+      "sha256": "96a15af1003f3005e4bfba0f6d40997d0795dc7265bcc9da1e98f882d87397f6",
+      "bytes": 3584,
+      "budget": "prop"
+    },
+    {
+      "path": "bookcase-closed-doors.glb",
+      "sha256": "e1bdeb7e14707c0ed2e853b49427db1fe6b01a5b90ec7da3bcf4426a805bea40",
+      "bytes": 6476,
+      "budget": "prop"
+    },
+    {
+      "path": "bookcase-closed-wide.glb",
+      "sha256": "0bef95c3f88b5ef8f46c00cc22620c07c12a5ad494ae253f751c33a789d85cfb",
+      "bytes": 5680,
+      "budget": "prop"
+    },
+    {
+      "path": "bookcase-closed.glb",
+      "sha256": "47c13df2916dcb7368c31e90738d570065bd0039f0141c99d7b2ac77b0840ffa",
+      "bytes": 5456,
+      "budget": "prop"
+    },
+    {
+      "path": "bookcase-open-low.glb",
+      "sha256": "1cde18d9844537c03c94aa460687f9c92ae6f89c977858fb5e35163235488f2e",
+      "bytes": 3588,
+      "budget": "prop"
+    },
+    {
+      "path": "bookcase-open.glb",
+      "sha256": "c63356bef926a0ef9b9675c245340aefd656aab0c2772847b31d0c39ab9adf84",
+      "bytes": 4512,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-cushion.glb",
+      "sha256": "1eae46bd915fcc672feac5b4a67e3446f276b083d3563bb623ac88230fa178d8",
+      "bytes": 4944,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-desk.glb",
+      "sha256": "b618c3a15af113bc355ff0c0173af0b4f62193a254d3db2781122b1a26825868",
+      "bytes": 11028,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-modern-cushion.glb",
+      "sha256": "dca9911635ba19a6fbd4d7ca1d2e8e105b40eedd2a36f1b2d48d10f5347fa1d1",
+      "bytes": 4056,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-modern-frame-cushion.glb",
+      "sha256": "8676d44facb9041d4e9321041bfb6c210d841ddc59acbded89b6638a12bca72a",
+      "bytes": 6368,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-rounded.glb",
+      "sha256": "4c0ad2006684e9f191bc2819adaa6584ef5c5861f9f887f3152387bbc465a451",
+      "bytes": 5024,
+      "budget": "prop"
+    },
+    {
+      "path": "chair.glb",
+      "sha256": "64fba1d5d436c8e35f2c22125e353f2614fe181f9ba7c0a3ed39466f6e033e79",
+      "bytes": 3592,
+      "budget": "prop"
+    },
+    {
+      "path": "coat-rack-standing.glb",
+      "sha256": "056486a0aaafab09d173f0539eb47e9a3ca886cda68c9c9f442a5facc99a8193",
+      "bytes": 4212,
+      "budget": "prop"
+    },
+    {
+      "path": "coat-rack.glb",
+      "sha256": "ec66ae95fb2e2449d33e091b6e32e1bef7cd3532f9333f1c79b88cb0b689213a",
+      "bytes": 4556,
+      "budget": "prop"
+    },
+    {
+      "path": "computer-keyboard.glb",
+      "sha256": "95c4c66500dcdc6ae4fe98621d6ceb787a0e89fb16bafe478d8d49ac87f5231e",
+      "bytes": 3344,
+      "budget": "prop"
+    },
+    {
+      "path": "computer-mouse.glb",
+      "sha256": "398ee6fa46ae7fda9809ebda33e0485a40991857a3fe1716bc4aa60b0645c394",
+      "bytes": 2924,
+      "budget": "prop"
+    },
+    {
+      "path": "computer-screen.glb",
+      "sha256": "9ccd873c6e977d62cee111988b663d0f55d8460010dda73fe7d5fcde3842f480",
+      "bytes": 3952,
+      "budget": "prop"
+    },
+    {
+      "path": "desk-corner.glb",
+      "sha256": "c50c71d6a77f4ce9efece771d35645f71c6d8cbb42dbb4e66b0979c264811ad7",
+      "bytes": 5968,
+      "budget": "prop"
+    },
+    {
+      "path": "desk.glb",
+      "sha256": "8e8586c6ea1f797c26a30ce81532aca2f07e39d87d06b2b03743ae90939625f4",
+      "bytes": 5420,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-bar-end.glb",
+      "sha256": "7de2e3022f3bea178e4eb60602456bc75ace2b0ed74106538d87fb0961aa43f5",
+      "bytes": 5152,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-bar.glb",
+      "sha256": "54724983e93bccd171d379f4c2c734a9ae4c729048f466aa61b2573ce918819e",
+      "bytes": 4716,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-blender.glb",
+      "sha256": "78770c53d0ec645489876031dc3e76baebb68d5bc278bd7b8b172848cef56698",
+      "bytes": 7412,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-cabinet-corner-inner.glb",
+      "sha256": "78ee6ff4fbaae25436e7f8db54dbfea19c523b6237a04e894ca5fd7286e5d314",
+      "bytes": 3668,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-cabinet-corner-round.glb",
+      "sha256": "1155464c1692a232b6ec486ce3a9ab4e3bf4a4e53e1355bbad73d8892d496586",
+      "bytes": 5716,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-cabinet-drawer.glb",
+      "sha256": "2e0d100f692d5b26cfb77c4e0b94b0ab008100f5b1d335534ee806e5ea8af1f0",
+      "bytes": 6268,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-cabinet-upper-corner.glb",
+      "sha256": "3b09f285698503c430c8f5bcbf981301dfa171ee03b6947004fd79930607be91",
+      "bytes": 4556,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-cabinet-upper-double.glb",
+      "sha256": "06c72f614667271e17da7f1b86ae48914ceae7d50cc76078ee1701412c96d474",
+      "bytes": 6512,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-cabinet-upper-low.glb",
+      "sha256": "e26b7be082f098cff0a6d053f7cb103f9c0a6cfd8b319de146a95d3f8cdc6c63",
+      "bytes": 5012,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-cabinet-upper.glb",
+      "sha256": "0b09214796faffd52ab498f0f11e1c5ccd093a598ead9de3670c96fdc528ee4a",
+      "bytes": 5168,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-cabinet.glb",
+      "sha256": "db75db3c337da85158c2cfda284af114e77cfad97d5a06e4dd0066c2a050f32c",
+      "bytes": 5572,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-coffee-machine.glb",
+      "sha256": "68b33bfd57949a0b596396f455b48baf5707ffa331b82064b138e6e87294d14a",
+      "bytes": 6448,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-fridge-built-in.glb",
+      "sha256": "2d3562e5e29c8b4cee99c4e0973e8022f50597fb56971946add9e75fda272c17",
+      "bytes": 9608,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-fridge-large.glb",
+      "sha256": "b2cc6c8d214e9cf99af37f7495f8171b0ec4807a73dc6d645df490483f343cc6",
+      "bytes": 8472,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-fridge-small.glb",
+      "sha256": "f51588f616dd6f78a08aba2808003e1af367070c0837753dde807f7b5bd34088",
+      "bytes": 7044,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-fridge.glb",
+      "sha256": "fc73bf2a300ec03b28475e1a49ce564771fd63de7d7fa0e6650d8dd0a365f392",
+      "bytes": 8180,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-microwave.glb",
+      "sha256": "0da2bea1286832b3bf9b3552a823eaec7828522dbadf3af77136c2a9fc17f53c",
+      "bytes": 6848,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-sink.glb",
+      "sha256": "6440b1dc2043852c8199381c45e61de2ed6a6349298c3dc90dd1f2a7ff885105",
+      "bytes": 11148,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-stove-electric.glb",
+      "sha256": "5ed0187ca8c8dd7d49e42274daf0a6dd6785792373cdb296fd30edd4f1997988",
+      "bytes": 10140,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchen-stove.glb",
+      "sha256": "5929ede0429f414b0416e53b7e7fedfd7e4dba2937624da87e68831ba8437f55",
+      "bytes": 15708,
+      "budget": "prop"
+    },
+    {
+      "path": "lamp-round-floor.glb",
+      "sha256": "59525e7d1d96a5e5b73b80dacc89a48934c6af076f5ab62a25874ba2ec5af884",
+      "bytes": 3936,
+      "budget": "prop"
+    },
+    {
+      "path": "lamp-round-table.glb",
+      "sha256": "890713285cd5f2b82904a004bacd1df30d8199e9d4b8e9e2d3b1563acce38ee8",
+      "bytes": 3960,
+      "budget": "prop"
+    },
+    {
+      "path": "lamp-square-ceiling.glb",
+      "sha256": "42f0c299382354aae5320ce06580f87f7689d21ef8eac5e3bd08ca4dea823fb9",
+      "bytes": 3696,
+      "budget": "prop"
+    },
+    {
+      "path": "lamp-square-floor.glb",
+      "sha256": "900f23cd42a2e4f2a57316f40b60a0c85496821a1cb1fd8f195c366f83e0f331",
+      "bytes": 3672,
+      "budget": "prop"
+    },
+    {
+      "path": "lamp-square-table.glb",
+      "sha256": "e42dd1703ea042659126c40b5bd7e41f0ff1dafb9cb0666ad0e6d0b065895eba",
+      "bytes": 3704,
+      "budget": "prop"
+    },
+    {
+      "path": "lamp-wall.glb",
+      "sha256": "8cc28c9c552f7068e6627ec9e0d7b44bbaa68091fa05b83741609e23c752c863",
+      "bytes": 3664,
+      "budget": "prop"
+    },
+    {
+      "path": "lounge-sofa-corner.glb",
+      "sha256": "ea280775670982870fd0cc7c17494087d626f331feac3fe919a0312a399ab029",
+      "bytes": 5292,
+      "budget": "prop"
+    },
+    {
+      "path": "lounge-sofa-long.glb",
+      "sha256": "f2aaed4dadd10626d074d0ada93fc421a15bd32da07245301264a8d1c515b933",
+      "bytes": 5220,
+      "budget": "prop"
+    },
+    {
+      "path": "lounge-sofa-ottoman.glb",
+      "sha256": "2c07080662541cb21c6ffa007c020e4789a07afecd0311aeb6aa1ee88c927d1d",
+      "bytes": 4024,
+      "budget": "prop"
+    },
+    {
+      "path": "lounge-sofa.glb",
+      "sha256": "8929340f5707e697b08a93d70a93d933bc490f10a54b4ef57a663e54bde68e75",
+      "bytes": 4588,
+      "budget": "prop"
+    },
+    {
+      "path": "plant-small1.glb",
+      "sha256": "ce4716e86cfdd74ff978126f6a9cf011080ac89a05ece146acfb19fb3ae799aa",
+      "bytes": 4432,
+      "budget": "prop"
+    },
+    {
+      "path": "plant-small2.glb",
+      "sha256": "45211ed60fb1cdaca6e318100d7ef1d91dc5b85c65d2ceda306a1b39d5bc17d2",
+      "bytes": 5640,
+      "budget": "prop"
+    },
+    {
+      "path": "plant-small3.glb",
+      "sha256": "dd54bea983441840b9f6bba25e890242bdb4dc031ce20f1bbbc9680a74cf6d45",
+      "bytes": 4536,
+      "budget": "prop"
+    },
+    {
+      "path": "preview-512.webp",
+      "sha256": "1c3845ff44c0a8f639534846e6d568d7b64460949e236bb4cfa3178b60164a80",
+      "bytes": 16944,
+      "variant": "512"
+    },
+    {
+      "path": "rug-doormat.glb",
+      "sha256": "4d0639806878ea7ea758fcca8cc828b150e80e6251884599a95d5e50cf802b45",
+      "bytes": 4312,
+      "budget": "prop"
+    },
+    {
+      "path": "rug-rectangle.glb",
+      "sha256": "15b03e4680e406e177ceb912023c0ffbf5e7dd0aa50af2713a93a610940594fd",
+      "bytes": 3232,
+      "budget": "prop"
+    },
+    {
+      "path": "rug-round.glb",
+      "sha256": "65b8835c6c66c191a91a4e4a4f8898bf4a3ef6b184d98c037c81768927bdd673",
+      "bytes": 4720,
+      "budget": "prop"
+    },
+    {
+      "path": "rug-rounded.glb",
+      "sha256": "53fb47962e17288f71f13fb8cf60f9ecd1e75f8cbce3367ee71bcb8b35316bfc",
+      "bytes": 4852,
+      "budget": "prop"
+    },
+    {
+      "path": "rug-square.glb",
+      "sha256": "f5d935896a4ade44045f37a174e45c89ccddb228230f9039a4eed15789fe7117",
+      "bytes": 3232,
+      "budget": "prop"
+    },
+    {
+      "path": "table-cloth.glb",
+      "sha256": "774f08b0e7dd4ecbc19054ca6e3e93f8ea6a693d3a64f081a32e61ac3222f66f",
+      "bytes": 4400,
+      "budget": "prop"
+    },
+    {
+      "path": "table-coffee-glass-square.glb",
+      "sha256": "36fb485dac5f490e95bff99d60110f207f409878626a762255c95c6f3d93657c",
+      "bytes": 4228,
+      "budget": "prop"
+    },
+    {
+      "path": "table-coffee-glass.glb",
+      "sha256": "c07ca61df063ddfb2a6e30cbb98665e6502fd3d20806c2efbf52b8e10a1d653a",
+      "bytes": 4252,
+      "budget": "prop"
+    },
+    {
+      "path": "table-coffee-square.glb",
+      "sha256": "26e8156625cba887551e72aca6bd98876c7675c7b51fdceb0d253511efe78026",
+      "bytes": 3032,
+      "budget": "prop"
+    },
+    {
+      "path": "table-coffee.glb",
+      "sha256": "7b8be880ebdb3ddc11fc299eedc8bb32c4b0a144a626d8dc7303a033df8ed642",
+      "bytes": 3064,
+      "budget": "prop"
+    },
+    {
+      "path": "table-cross-cloth.glb",
+      "sha256": "f96fa95923405bd5b5f0f9199c6172852d80ca38ea49f32b5d9ab85df32e94a1",
+      "bytes": 5212,
+      "budget": "prop"
+    },
+    {
+      "path": "table-cross.glb",
+      "sha256": "b99c07d63d0b9dcc5266f3d2405a8e7009237a256678384f4b2dc694c0e14f89",
+      "bytes": 3868,
+      "budget": "prop"
+    },
+    {
+      "path": "table-glass.glb",
+      "sha256": "c90ded5857705df101a71bb7bbb8d029a2cc4c02e784de42d8ed0869d422dbbd",
+      "bytes": 4336,
+      "budget": "prop"
+    },
+    {
+      "path": "table-round.glb",
+      "sha256": "7b0eaae033aaaa629f6b1080d6c4692b3e2a33e44ff1d9b3430c6f7377fb8805",
+      "bytes": 2888,
+      "budget": "prop"
+    },
+    {
+      "path": "table.glb",
+      "sha256": "3e510b1b302acf3d2e2ecb7ec4528b521b3dd5bcb041836009efe6dfea268eef",
+      "bytes": 3084,
+      "budget": "prop"
+    },
+    {
+      "path": "television-antenna.glb",
+      "sha256": "f952b20512ffd13338ecac86b04a80de12dda5128df42de1309e14414969b787",
+      "bytes": 2656,
+      "budget": "prop"
+    },
+    {
+      "path": "television-modern.glb",
+      "sha256": "9a9d7657311b1bbc5973b65b5bbb14b512f6c2c2ac2f9c8c65df428c72cc3810",
+      "bytes": 3748,
+      "budget": "prop"
+    },
+    {
+      "path": "television-vintage.glb",
+      "sha256": "a4a4c313527dc7998db34528df4fa16b8f06878637ebe61c81193f045c98449f",
+      "bytes": 8768,
+      "budget": "prop"
+    }
+  ]
+}

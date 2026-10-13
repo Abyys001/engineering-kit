@@ -1,0 +1,3336 @@
+{
+  "source": "Microsoft Fluent Emoji",
+  "source_url": "https://github.com/microsoft/fluentui-emoji",
+  "commit": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+  "license": "MIT",
+  "license_url": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+  "retrieved": "2026-10-12",
+  "attribution_required": true,
+  "attribution_text": "Fluent Emoji © Microsoft Corporation, MIT License",
+  "tags": [
+    "3d",
+    "emoji",
+    "icons",
+    "fluent"
+  ],
+  "use_cases": [
+    "feedback and success states",
+    "empty states",
+    "onboarding",
+    "reactions"
+  ],
+  "files": [
+    {
+      "path": "articulated-lorry-128.avif",
+      "sha256": "55782664948178f65e52dc83bbace7baf6519ceb252cc734754876d9229120f6",
+      "bytes": 3804,
+      "variant": "128",
+      "emoji": "Articulated lorry",
+      "use": "domain",
+      "thumbhash": "qOeFBQY4Ybp/lsBauMAKCGe5RkhzeICZWQ=="
+    },
+    {
+      "path": "articulated-lorry-128.webp",
+      "sha256": "91abd579632cd6b6be41436747a13f115e2e190e8f7788c7d043e6e94086abbd",
+      "bytes": 3468,
+      "variant": "128",
+      "emoji": "Articulated lorry",
+      "use": "domain",
+      "thumbhash": "qOeFBQY4Ybp/lsBauMAKCGe5RkhzeICZWQ=="
+    },
+    {
+      "path": "articulated-lorry-256.avif",
+      "sha256": "5b7dcc55c80e77684646762ac29e88d78c8f7708033d4b10e92be641f758ae4c",
+      "bytes": 5422,
+      "variant": "256",
+      "emoji": "Articulated lorry",
+      "use": "domain",
+      "thumbhash": "qOeFBQY4Ybp/lsBauMAKCGe5RkhzeICZWQ=="
+    },
+    {
+      "path": "articulated-lorry-256.webp",
+      "sha256": "097f3e37440214978e1a05a3fcbbb6a3a1dfb370942b46b7ef9ccf1bdb225bad",
+      "bytes": 4494,
+      "variant": "256",
+      "emoji": "Articulated lorry",
+      "use": "domain",
+      "thumbhash": "qOeFBQY4Ybp/lsBauMAKCGe5RkhzeICZWQ=="
+    },
+    {
+      "path": "bank-128.avif",
+      "sha256": "37ac9cacd3c4f659e6f0455b0767c440510d2eda5c8a19538ee35aa6ac6e5c2c",
+      "bytes": 2876,
+      "variant": "128",
+      "emoji": "Bank",
+      "use": "domain",
+      "thumbhash": "pgeGBQA51EiIpI4DifhzWPCnB0eDiIFpVw=="
+    },
+    {
+      "path": "bank-128.webp",
+      "sha256": "4db823530e7a9184a3a510889d06c590bc60c681fe1d9b7c791ff6a48f1ada2d",
+      "bytes": 2548,
+      "variant": "128",
+      "emoji": "Bank",
+      "use": "domain",
+      "thumbhash": "pgeGBQA51EiIpI4DifhzWPCnB0eDiIFpVw=="
+    },
+    {
+      "path": "bank-256.avif",
+      "sha256": "d0b09cf5a973c8f6efe89761d64da0205ec18e390c3d71d5331c95fae9a5aeb8",
+      "bytes": 4228,
+      "variant": "256",
+      "emoji": "Bank",
+      "use": "domain",
+      "thumbhash": "pgeGBQA51EiIpI4DifhzWPCnB0eDiIFpVw=="
+    },
+    {
+      "path": "bank-256.webp",
+      "sha256": "87bf84a6f3a5f7d6f5efeb7ed76b9f303eab6daf76f93d71094e808da3478062",
+      "bytes": 3182,
+      "variant": "256",
+      "emoji": "Bank",
+      "use": "domain",
+      "thumbhash": "pgeGBQA51EiIpI4DifhzWPCnB0eDiIFpVw=="
+    },
+    {
+      "path": "bar-chart-128.avif",
+      "sha256": "667921e8c0891808f802d5fece22c3df17a71591b84cbcbf0a1ec3467f6f08fc",
+      "bytes": 2597,
+      "variant": "128",
+      "emoji": "Bar chart",
+      "use": "domain",
+      "thumbhash": "bPeFJQoriLN/dYloh294h2CZCBiHh4B4GA=="
+    },
+    {
+      "path": "bar-chart-128.webp",
+      "sha256": "3fef1ff5012285c3f96d7686127a168708fe16cae68545ad584855b9c41aee22",
+      "bytes": 2308,
+      "variant": "128",
+      "emoji": "Bar chart",
+      "use": "domain",
+      "thumbhash": "bPeFJQoriLN/dYloh294h2CZCBiHh4B4GA=="
+    },
+    {
+      "path": "bar-chart-256.avif",
+      "sha256": "6513a2dbe4bafe4672fcd1532a9da5d87941532f286e05fe32557d59de71d47b",
+      "bytes": 3293,
+      "variant": "256",
+      "emoji": "Bar chart",
+      "use": "domain",
+      "thumbhash": "bPeFJQoriLN/dYloh294h2CZCBiHh4B4GA=="
+    },
+    {
+      "path": "bar-chart-256.webp",
+      "sha256": "e6fa40e96afbdaef52f5dfbbf3b1b3c970101a5d746dfec00821942cc2ce9356",
+      "bytes": 2268,
+      "variant": "256",
+      "emoji": "Bar chart",
+      "use": "domain",
+      "thumbhash": "bPeFJQoriLN/dYloh294h2CZCBiHh4B4GA=="
+    },
+    {
+      "path": "bell-128.avif",
+      "sha256": "89587cdb562933c44660dc3ee142d644d1535adb2bb0e542f7cf01c1b5c26bf8",
+      "bytes": 3051,
+      "variant": "128",
+      "emoji": "Bell",
+      "use": "onboarding",
+      "thumbhash": "anyGBQI3gn+Yd5eIhwG+8GeWCHd1d3OaSA=="
+    },
+    {
+      "path": "bell-128.webp",
+      "sha256": "3f19a2d94222c366a74f2127acba37b4dea78f36fc7382ee302d5dfdc2ddccaf",
+      "bytes": 2632,
+      "variant": "128",
+      "emoji": "Bell",
+      "use": "onboarding",
+      "thumbhash": "anyGBQI3gn+Yd5eIhwG+8GeWCHd1d3OaSA=="
+    },
+    {
+      "path": "bell-256.avif",
+      "sha256": "b6e4415c86dc5220daff6c0e87133806b669f827b1e8487c9d6e658de002a152",
+      "bytes": 4068,
+      "variant": "256",
+      "emoji": "Bell",
+      "use": "onboarding",
+      "thumbhash": "anyGBQI3gn+Yd5eIhwG+8GeWCHd1d3OaSA=="
+    },
+    {
+      "path": "bell-256.webp",
+      "sha256": "17a9af42a6421d29aed5a349922baee437665a4efafc86b312f2942d5bb2b0e5",
+      "bytes": 2938,
+      "variant": "256",
+      "emoji": "Bell",
+      "use": "onboarding",
+      "thumbhash": "anyGBQI3gn+Yd5eIhwG+8GeWCHd1d3OaSA=="
+    },
+    {
+      "path": "bell-with-slash-128.avif",
+      "sha256": "313a50c7f51380060bfda2ee495b2b741ce89b5ab48563c708478de65bb42af6",
+      "bytes": 3589,
+      "variant": "128",
+      "emoji": "Bell with slash",
+      "use": "empty-states",
+      "thumbhash": "qLuGDQI3cX94hpZniAoc422/CGeFh4OaSA=="
+    },
+    {
+      "path": "bell-with-slash-128.webp",
+      "sha256": "b79715cad7d08b958a1b02cb86b7627f4011abdf826afbcf0444f1d497a39fc1",
+      "bytes": 3390,
+      "variant": "128",
+      "emoji": "Bell with slash",
+      "use": "empty-states",
+      "thumbhash": "qLuGDQI3cX94hpZniAoc422/CGeFh4OaSA=="
+    },
+    {
+      "path": "bell-with-slash-256.avif",
+      "sha256": "83d601be7c493539b0595b1a4be4b15298a383a7434213f81704eacfe11f8e3b",
+      "bytes": 4476,
+      "variant": "256",
+      "emoji": "Bell with slash",
+      "use": "empty-states",
+      "thumbhash": "qLuGDQI3cX94hpZniAoc422/CGeFh4OaSA=="
+    },
+    {
+      "path": "bell-with-slash-256.webp",
+      "sha256": "04b4c857063f21e025354524a7f374843ab8671d00f9d01ac23d6e1dc72a6d52",
+      "bytes": 3948,
+      "variant": "256",
+      "emoji": "Bell with slash",
+      "use": "empty-states",
+      "thumbhash": "qLuGDQI3cX94hpZniAoc422/CGeFh4OaSA=="
+    },
+    {
+      "path": "bellhop-bell-128.avif",
+      "sha256": "9dd6d083c5cefb80bdd44543f35576a21147a43a977086f0884dae1ab294a5b8",
+      "bytes": 3672,
+      "variant": "128",
+      "emoji": "Bellhop bell",
+      "use": "domain",
+      "thumbhash": "Y5uGFQInc42ddZCKl1eNkJQICGhyeHGKiA=="
+    },
+    {
+      "path": "bellhop-bell-128.webp",
+      "sha256": "cfb2593461ea627d67f4f959398d38ab47faa176238c7c90c2ded66653f38473",
+      "bytes": 2894,
+      "variant": "128",
+      "emoji": "Bellhop bell",
+      "use": "domain",
+      "thumbhash": "Y5uGFQInc42ddZCKl1eNkJQICGhyeHGKiA=="
+    },
+    {
+      "path": "bellhop-bell-256.avif",
+      "sha256": "f68bf5c0f3a7b8b3c499017995b4fb3abe5b0a214ceff75f484c895b906b5f10",
+      "bytes": 3888,
+      "variant": "256",
+      "emoji": "Bellhop bell",
+      "use": "domain",
+      "thumbhash": "Y5uGFQInc42ddZCKl1eNkJQICGhyeHGKiA=="
+    },
+    {
+      "path": "bellhop-bell-256.webp",
+      "sha256": "3a06ee7b904fdee3c3c63507d734508b67e6438c8d02c0acfee9cbf6f513b609",
+      "bytes": 3192,
+      "variant": "256",
+      "emoji": "Bellhop bell",
+      "use": "domain",
+      "thumbhash": "Y5uGFQInc42ddZCKl1eNkJQICGhyeHGKiA=="
+    },
+    {
+      "path": "books-128.avif",
+      "sha256": "4f90056749f9fb2c12f27de8375d0b75e715a9e190ca764639a0da7ef2d9dc02",
+      "bytes": 2081,
+      "variant": "128",
+      "emoji": "Books",
+      "use": "onboarding",
+      "thumbhash": "5NeBLQg4s0CaZJdGp19+VnCFN1imaHB5Vw=="
+    },
+    {
+      "path": "books-128.webp",
+      "sha256": "8aa726bf99fb7a461935c7810ff6986acc4b576e876d715e13e2f9cebe97df59",
+      "bytes": 1764,
+      "variant": "128",
+      "emoji": "Books",
+      "use": "onboarding",
+      "thumbhash": "5NeBLQg4s0CaZJdGp19+VnCFN1imaHB5Vw=="
+    },
+    {
+      "path": "books-256.avif",
+      "sha256": "ba7051f7ac24599a3a3ca3edaaa275b92587feaa9d3227709cce239dfcef995d",
+      "bytes": 2617,
+      "variant": "256",
+      "emoji": "Books",
+      "use": "onboarding",
+      "thumbhash": "5NeBLQg4s0CaZJdGp19+VnCFN1imaHB5Vw=="
+    },
+    {
+      "path": "books-256.webp",
+      "sha256": "7d02aac40b10ed5fb8b5c55bc299c72ed21a233108d4198f779b4d9af94b32d5",
+      "bytes": 1818,
+      "variant": "256",
+      "emoji": "Books",
+      "use": "onboarding",
+      "thumbhash": "5NeBLQg4s0CaZJdGp19+VnCFN1imaHB5Vw=="
+    },
+    {
+      "path": "brain-128.avif",
+      "sha256": "738b6d8793d0b8d42447e5de7f0aa8d14fa436481590098a3ceed9cc77e0ee6a",
+      "bytes": 3842,
+      "variant": "128",
+      "emoji": "Brain",
+      "use": "onboarding",
+      "thumbhash": "7/eCDQI3YJt0mce5iIV/1wKoN1iHd3CJZw=="
+    },
+    {
+      "path": "brain-128.webp",
+      "sha256": "db5c129c063928ce1765c24062235672278fb7956b7bc668970581f33003b184",
+      "bytes": 2974,
+      "variant": "128",
+      "emoji": "Brain",
+      "use": "onboarding",
+      "thumbhash": "7/eCDQI3YJt0mce5iIV/1wKoN1iHd3CJZw=="
+    },
+    {
+      "path": "brain-256.avif",
+      "sha256": "b0e4212559f7f93e0b3c2f701a5d9a6e98094fdb889c92154ceacaca65847969",
+      "bytes": 4781,
+      "variant": "256",
+      "emoji": "Brain",
+      "use": "onboarding",
+      "thumbhash": "7/eCDQI3YJt0mce5iIV/1wKoN1iHd3CJZw=="
+    },
+    {
+      "path": "brain-256.webp",
+      "sha256": "c469676c269276bde4752e3f74899b93d5c08f7b4283806b0e86d79431949075",
+      "bytes": 3638,
+      "variant": "256",
+      "emoji": "Brain",
+      "use": "onboarding",
+      "thumbhash": "7/eCDQI3YJt0mce5iIV/1wKoN1iHd3CJZw=="
+    },
+    {
+      "path": "bullseye-128.avif",
+      "sha256": "aa151d41a2fcb7e7ec57d3f30daed33396b76b88c71a258ade364b6091a83b68",
+      "bytes": 4611,
+      "variant": "128",
+      "emoji": "Bullseye",
+      "use": "onboarding",
+      "thumbhash": "poeCHQY3NkWHenD9V32g6QmaCVhmiGB5WA=="
+    },
+    {
+      "path": "bullseye-128.webp",
+      "sha256": "48b5a9f4281a5c720be63685551375eb520410946c334a57175a142aef959bc1",
+      "bytes": 4036,
+      "variant": "128",
+      "emoji": "Bullseye",
+      "use": "onboarding",
+      "thumbhash": "poeCHQY3NkWHenD9V32g6QmaCVhmiGB5WA=="
+    },
+    {
+      "path": "bullseye-256.avif",
+      "sha256": "e7db00d4bd932675fd1bb68d3fdff9754b30ced9904be896ed7882f5588a5933",
+      "bytes": 6727,
+      "variant": "256",
+      "emoji": "Bullseye",
+      "use": "onboarding",
+      "thumbhash": "poeCHQY3NkWHenD9V32g6QmaCVhmiGB5WA=="
+    },
+    {
+      "path": "bullseye-256.webp",
+      "sha256": "5280bd7cff2558e278ec92c7a83617a84d04408c9dcdc5bb9b9e14bbc76f575d",
+      "bytes": 5364,
+      "variant": "256",
+      "emoji": "Bullseye",
+      "use": "onboarding",
+      "thumbhash": "poeCHQY3NkWHenD9V32g6QmaCVhmiGB5WA=="
+    },
+    {
+      "path": "calendar-128.avif",
+      "sha256": "23fb41640a4fe6d5257868bb0895e94d0b53016e3315495fc2c77a6de0003698",
+      "bytes": 2448,
+      "variant": "128",
+      "emoji": "Calendar",
+      "use": "empty-states",
+      "thumbhash": "ceaFJQgrlYdwiYOHqIhwkQg5Bxd3eIB4Fw=="
+    },
+    {
+      "path": "calendar-128.webp",
+      "sha256": "7cd1d834e1c289d6f8d0d3efc676956172e128e8d6aaac8e8072bf6b89a72ec2",
+      "bytes": 2146,
+      "variant": "128",
+      "emoji": "Calendar",
+      "use": "empty-states",
+      "thumbhash": "ceaFJQgrlYdwiYOHqIhwkQg5Bxd3eIB4Fw=="
+    },
+    {
+      "path": "calendar-256.avif",
+      "sha256": "0bb8d78c662411a4591a624d384fb31508c4f0bd7ae24d1995a387a25e919de2",
+      "bytes": 3250,
+      "variant": "256",
+      "emoji": "Calendar",
+      "use": "empty-states",
+      "thumbhash": "ceaFJQgrlYdwiYOHqIhwkQg5Bxd3eIB4Fw=="
+    },
+    {
+      "path": "calendar-256.webp",
+      "sha256": "2bdf82222d1d74aa55c815868421cb6ec36aef3bdb4740f0b3b6219d6207758b",
+      "bytes": 2582,
+      "variant": "256",
+      "emoji": "Calendar",
+      "use": "empty-states",
+      "thumbhash": "ceaFJQgrlYdwiYOHqIhwkQg5Bxd3eIB4Fw=="
+    },
+    {
+      "path": "card-index-dividers-128.avif",
+      "sha256": "b9b17a59579adf8d55db3f7faea23b58e5509d7db6f9705d3e0607f043a1b09f",
+      "bytes": 2221,
+      "variant": "128",
+      "emoji": "Card index dividers",
+      "use": "empty-states",
+      "thumbhash": "bFyCDQQq52dze6DYyuaFsAiKNzh1iHBoJw=="
+    },
+    {
+      "path": "card-index-dividers-128.webp",
+      "sha256": "e827b7a5ee7e778ea7d12e78c4fc295261e1a249f67452837de9d1ee38a1d2e0",
+      "bytes": 1642,
+      "variant": "128",
+      "emoji": "Card index dividers",
+      "use": "empty-states",
+      "thumbhash": "bFyCDQQq52dze6DYyuaFsAiKNzh1iHBoJw=="
+    },
+    {
+      "path": "card-index-dividers-256.avif",
+      "sha256": "085181c565e3b88465ead5d63dd6da21b5c5a93505c569014ae69fb8850da86b",
+      "bytes": 2581,
+      "variant": "256",
+      "emoji": "Card index dividers",
+      "use": "empty-states",
+      "thumbhash": "bFyCDQQq52dze6DYyuaFsAiKNzh1iHBoJw=="
+    },
+    {
+      "path": "card-index-dividers-256.webp",
+      "sha256": "d7181b2ba2b5f694460c87542fc5b913afb42bd30a2e018ece5ef5d0304d2b90",
+      "bytes": 1740,
+      "variant": "256",
+      "emoji": "Card index dividers",
+      "use": "empty-states",
+      "thumbhash": "bFyCDQQq52dze6DYyuaFsAiKNzh1iHBoJw=="
+    },
+    {
+      "path": "chart-decreasing-128.avif",
+      "sha256": "f03152f3af55f8717410f7474208c9fad777a70e830381f58dba371b7b0558fa",
+      "bytes": 2796,
+      "variant": "128",
+      "emoji": "Chart decreasing",
+      "use": "domain",
+      "thumbhash": "sDeCDQIrgJY+hb5TbZmvgjcNCBiIiICIFw=="
+    },
+    {
+      "path": "chart-decreasing-128.webp",
+      "sha256": "56c5b7de2f6107ace234278af75391e62924a96e51b8b0f836141780222b6010",
+      "bytes": 2496,
+      "variant": "128",
+      "emoji": "Chart decreasing",
+      "use": "domain",
+      "thumbhash": "sDeCDQIrgJY+hb5TbZmvgjcNCBiIiICIFw=="
+    },
+    {
+      "path": "chart-decreasing-256.avif",
+      "sha256": "53dfe45590944b02fac25e1e16955ac0b67f000d29ab59bbc7cd7960a7d426a0",
+      "bytes": 3222,
+      "variant": "256",
+      "emoji": "Chart decreasing",
+      "use": "domain",
+      "thumbhash": "sDeCDQIrgJY+hb5TbZmvgjcNCBiIiICIFw=="
+    },
+    {
+      "path": "chart-decreasing-256.webp",
+      "sha256": "61760846cb5b37698679a46b9ded95e95dc8826610d23cfd8eaf55558c4d21da",
+      "bytes": 2612,
+      "variant": "256",
+      "emoji": "Chart decreasing",
+      "use": "domain",
+      "thumbhash": "sDeCDQIrgJY+hb5TbZmvgjcNCBiIiICIFw=="
+    },
+    {
+      "path": "chart-increasing-128.avif",
+      "sha256": "89b3418be3f89628e0330a9fd8c2b0e87f09cf4242d0709f08ea16da4f11b335",
+      "bytes": 2914,
+      "variant": "128",
+      "emoji": "Chart increasing",
+      "use": "domain",
+      "thumbhash": "MfeBDQIrgIW8ZaxzYpjfnUb8CBh4eICIGA=="
+    },
+    {
+      "path": "chart-increasing-128.webp",
+      "sha256": "ce00c7aa7c919b3c73ae0b8e31d6dbf931c7cb0743dca09b3d816e5c021f71c2",
+      "bytes": 2612,
+      "variant": "128",
+      "emoji": "Chart increasing",
+      "use": "domain",
+      "thumbhash": "MfeBDQIrgIW8ZaxzYpjfnUb8CBh4eICIGA=="
+    },
+    {
+      "path": "chart-increasing-256.avif",
+      "sha256": "8d4922b2fa2c374696a5fbd04a6ef1750c8aaf1afd6730fa3e1b5a4d7d2e5a75",
+      "bytes": 3585,
+      "variant": "256",
+      "emoji": "Chart increasing",
+      "use": "domain",
+      "thumbhash": "MfeBDQIrgIW8ZaxzYpjfnUb8CBh4eICIGA=="
+    },
+    {
+      "path": "chart-increasing-256.webp",
+      "sha256": "f4957dd06532233ac90aa302191ed35034527b8c39b4dccadd05ebe735b2b867",
+      "bytes": 2836,
+      "variant": "256",
+      "emoji": "Chart increasing",
+      "use": "domain",
+      "thumbhash": "MfeBDQIrgIW8ZaxzYpjfnUb8CBh4eICIGA=="
+    },
+    {
+      "path": "check-mark-button-128.avif",
+      "sha256": "f9719a99cf469d49da659893eccce82e36648d6c8be6a2ca6147aa1c984ce416",
+      "bytes": 2247,
+      "variant": "128",
+      "emoji": "Check mark button",
+      "use": "feedback",
+      "thumbhash": "JCiFBQIrEGRvl5KsqrWPxgQWCBiIh4CIFw=="
+    },
+    {
+      "path": "check-mark-button-128.webp",
+      "sha256": "5126dff7c555a5937e29358344906818e5c9f62d0d9f1488fb9e4cb029657d9e",
+      "bytes": 1758,
+      "variant": "128",
+      "emoji": "Check mark button",
+      "use": "feedback",
+      "thumbhash": "JCiFBQIrEGRvl5KsqrWPxgQWCBiIh4CIFw=="
+    },
+    {
+      "path": "check-mark-button-256.avif",
+      "sha256": "22e7c7bf2ef42f4cfc70b32a6fa2fc0bf96abfebc664f24a6597f8e50c866192",
+      "bytes": 3071,
+      "variant": "256",
+      "emoji": "Check mark button",
+      "use": "feedback",
+      "thumbhash": "JCiFBQIrEGRvl5KsqrWPxgQWCBiIh4CIFw=="
+    },
+    {
+      "path": "check-mark-button-256.webp",
+      "sha256": "a1c835cda14985dc55c5744de01d94122532f1d08a1b9e33c8110d768a9c90bf",
+      "bytes": 2442,
+      "variant": "256",
+      "emoji": "Check mark button",
+      "use": "feedback",
+      "thumbhash": "JCiFBQIrEGRvl5KsqrWPxgQWCBiIh4CIFw=="
+    },
+    {
+      "path": "clapping-hands-128.avif",
+      "sha256": "5fce6c2067603aebb7e432db045dbe7508ad98e05dffd2a23af1a7766350c21e",
+      "bytes": 4592,
+      "variant": "128",
+      "emoji": "Clapping hands",
+      "use": "feedback",
+      "thumbhash": "qIyCFQI3oG6XZraHhlBV0SCUFGiVeZCKZw=="
+    },
+    {
+      "path": "clapping-hands-128.webp",
+      "sha256": "1afdac77ec201b3e6de4b73eb81ebe1a18194492dc6d2d11cae5af0066f0f01e",
+      "bytes": 3754,
+      "variant": "128",
+      "emoji": "Clapping hands",
+      "use": "feedback",
+      "thumbhash": "qIyCFQI3oG6XZraHhlBV0SCUFGiVeZCKZw=="
+    },
+    {
+      "path": "clapping-hands-256.avif",
+      "sha256": "819c5b87bf5dd8b0f7ff7dbfbf0812f517b45df85a327c2e7adac7fdd0f49d42",
+      "bytes": 5951,
+      "variant": "256",
+      "emoji": "Clapping hands",
+      "use": "feedback",
+      "thumbhash": "qIyCFQI3oG6XZraHhlBV0SCUFGiVeZCKZw=="
+    },
+    {
+      "path": "clapping-hands-256.webp",
+      "sha256": "c09957c3a27b965a1b9ac5ba0471728ea03d5a3f021ada00958b5736d324c6dc",
+      "bytes": 4918,
+      "variant": "256",
+      "emoji": "Clapping hands",
+      "use": "feedback",
+      "thumbhash": "qIyCFQI3oG6XZraHhlBV0SCUFGiVeZCKZw=="
+    },
+    {
+      "path": "clipboard-128.avif",
+      "sha256": "eed673983d38310aea285a973b8b8107fa8c4ec571013f4cc052c039394db90b",
+      "bytes": 1949,
+      "variant": "128",
+      "emoji": "Clipboard",
+      "use": "empty-states",
+      "thumbhash": "sDiGFQI5V3d4mYCMaPaGbk/4CEh3eHR5Vw=="
+    },
+    {
+      "path": "clipboard-128.webp",
+      "sha256": "9831730accfea0a46ca1378bce5a67e70653007ce571367708a040a6ef8a0bf5",
+      "bytes": 1484,
+      "variant": "128",
+      "emoji": "Clipboard",
+      "use": "empty-states",
+      "thumbhash": "sDiGFQI5V3d4mYCMaPaGbk/4CEh3eHR5Vw=="
+    },
+    {
+      "path": "clipboard-256.avif",
+      "sha256": "0a6c0cb156785d78537fc7ed989d8eccc2ac050832096bc855f0b2297b4e73d8",
+      "bytes": 2522,
+      "variant": "256",
+      "emoji": "Clipboard",
+      "use": "empty-states",
+      "thumbhash": "sDiGFQI5V3d4mYCMaPaGbk/4CEh3eHR5Vw=="
+    },
+    {
+      "path": "clipboard-256.webp",
+      "sha256": "a7ea78282254dffbbb17894ff7b5104d18aa875bb4614c9596afac15b6be8d3a",
+      "bytes": 1654,
+      "variant": "256",
+      "emoji": "Clipboard",
+      "use": "empty-states",
+      "thumbhash": "sDiGFQI5V3d4mYCMaPaGbk/4CEh3eHR5Vw=="
+    },
+    {
+      "path": "coin-128.avif",
+      "sha256": "fe8c3d039320123fb009ccce8f04d946b5b73c9368383c90a243063eb738f04f",
+      "bytes": 4100,
+      "variant": "128",
+      "emoji": "Coin",
+      "use": "domain",
+      "thumbhash": "aIyCBQA52cV2iG+CeNqfrSAoCFd4h4CHVw=="
+    },
+    {
+      "path": "coin-128.webp",
+      "sha256": "018187e125f4d4a7609d5f7cb91605fc766b3ba26db15371b875fbce5ecb57e4",
+      "bytes": 3190,
+      "variant": "128",
+      "emoji": "Coin",
+      "use": "domain",
+      "thumbhash": "aIyCBQA52cV2iG+CeNqfrSAoCFd4h4CHVw=="
+    },
+    {
+      "path": "coin-256.avif",
+      "sha256": "73a3b9fa963f90b56d50aeb68dac1625e421506a265ae97fa7396d4c7ab84a20",
+      "bytes": 5806,
+      "variant": "256",
+      "emoji": "Coin",
+      "use": "domain",
+      "thumbhash": "aIyCBQA52cV2iG+CeNqfrSAoCFd4h4CHVw=="
+    },
+    {
+      "path": "coin-256.webp",
+      "sha256": "21a3ebc4b4ac178b494ac27e824a6ae4c0022e02437dc1d0e45729bd45fcb6b6",
+      "bytes": 4336,
+      "variant": "256",
+      "emoji": "Coin",
+      "use": "domain",
+      "thumbhash": "aIyCBQA52cV2iG+CeNqfrSAoCFd4h4CHVw=="
+    },
+    {
+      "path": "compass-128.avif",
+      "sha256": "e3b72b9fb64abc87256cbae575a1856b2a4e5b7c92210c6c0e7e3bee794810d3",
+      "bytes": 4951,
+      "variant": "128",
+      "emoji": "Compass",
+      "use": "onboarding",
+      "thumbhash": "a0mCHQI5EV+HiMKLOPZ6r4/nCEh3eHB4Rw=="
+    },
+    {
+      "path": "compass-128.webp",
+      "sha256": "c560fd00dc9f9176ec4956d2f277bba4b01feafa1cea808bdb22963bc10ed716",
+      "bytes": 4392,
+      "variant": "128",
+      "emoji": "Compass",
+      "use": "onboarding",
+      "thumbhash": "a0mCHQI5EV+HiMKLOPZ6r4/nCEh3eHB4Rw=="
+    },
+    {
+      "path": "compass-256.avif",
+      "sha256": "8f8198c65b64dc7f13c6f750abcfd0af45e8248c276305191abfca434c543f6e",
+      "bytes": 6903,
+      "variant": "256",
+      "emoji": "Compass",
+      "use": "onboarding",
+      "thumbhash": "a0mCHQI5EV+HiMKLOPZ6r4/nCEh3eHB4Rw=="
+    },
+    {
+      "path": "compass-256.webp",
+      "sha256": "71d0ded3f54ef1da5924ee21c8003327e0c192a2ac1e75c0d9dbb8f37c0e2fef",
+      "bytes": 5512,
+      "variant": "256",
+      "emoji": "Compass",
+      "use": "onboarding",
+      "thumbhash": "a0mCHQI5EV+HiMKLOPZ6r4/nCEh3eHB4Rw=="
+    },
+    {
+      "path": "confetti-ball-128.avif",
+      "sha256": "247eb1329ac944e2864efad87ff63d77977ebbf75a35ec07ba53010f0b648528",
+      "bytes": 6692,
+      "variant": "128",
+      "emoji": "Confetti ball",
+      "use": "feedback",
+      "thumbhash": "IzmCFQI191WKiHoQONeP9JGFaEd2iIB4qA=="
+    },
+    {
+      "path": "confetti-ball-128.webp",
+      "sha256": "5ae10600a0bcc366548843ed691053c4471ad273c3be57842ea8cdec4d440a1a",
+      "bytes": 5736,
+      "variant": "128",
+      "emoji": "Confetti ball",
+      "use": "feedback",
+      "thumbhash": "IzmCFQI191WKiHoQONeP9JGFaEd2iIB4qA=="
+    },
+    {
+      "path": "confetti-ball-256.avif",
+      "sha256": "7f32d2e0f5752dbe122d6a2f5e9e5485d3e781eae9cef681c5ae5129eb4bd4a2",
+      "bytes": 8939,
+      "variant": "256",
+      "emoji": "Confetti ball",
+      "use": "feedback",
+      "thumbhash": "IzmCFQI191WKiHoQONeP9JGFaEd2iIB4qA=="
+    },
+    {
+      "path": "confetti-ball-256.webp",
+      "sha256": "5f5c4979448fe5120de5aa9277dd1cfd042ee9a8f6e076159d2d4ce6efea9169",
+      "bytes": 7324,
+      "variant": "256",
+      "emoji": "Confetti ball",
+      "use": "feedback",
+      "thumbhash": "IzmCFQI191WKiHoQONeP9JGFaEd2iIB4qA=="
+    },
+    {
+      "path": "construction-128.avif",
+      "sha256": "d9b901b3920e7d14c99405e2d277ac24df50f5b76ba8cf369edc746eb92b4bd1",
+      "bytes": 2723,
+      "variant": "128",
+      "emoji": "Construction",
+      "use": "empty-states",
+      "thumbhash": "n0mCDQA2pCZwh5+nSEZ/8vepWEeIh3BZlw=="
+    },
+    {
+      "path": "construction-128.webp",
+      "sha256": "4027c89769841f1f6c319913492c90c769989a8ea7fd2e0e4d66530ddf6872fe",
+      "bytes": 2552,
+      "variant": "128",
+      "emoji": "Construction",
+      "use": "empty-states",
+      "thumbhash": "n0mCDQA2pCZwh5+nSEZ/8vepWEeIh3BZlw=="
+    },
+    {
+      "path": "construction-256.avif",
+      "sha256": "3ff7c0507d110140fec6a5ce69337d58fd56b41c985c490a37573f4e1ccac7cd",
+      "bytes": 3483,
+      "variant": "256",
+      "emoji": "Construction",
+      "use": "empty-states",
+      "thumbhash": "n0mCDQA2pCZwh5+nSEZ/8vepWEeIh3BZlw=="
+    },
+    {
+      "path": "construction-256.webp",
+      "sha256": "4f6cd70cd2f0f0bd8d36055306fb5875c1826ebb48869c2330c18c100f10c36c",
+      "bytes": 3244,
+      "variant": "256",
+      "emoji": "Construction",
+      "use": "empty-states",
+      "thumbhash": "n0mCDQA2pCZwh5+nSEZ/8vepWEeIh3BZlw=="
+    },
+    {
+      "path": "credit-card-128.avif",
+      "sha256": "fbdd20bfceb9357eeb42e8710f7075e52eb8d3f08e0c20dc4f05b0631fb73f53",
+      "bytes": 1810,
+      "variant": "128",
+      "emoji": "Credit card",
+      "use": "domain",
+      "thumbhash": "5mWFDQI3aHeHiHmoCGWqkIQIV1eAiYK4hw=="
+    },
+    {
+      "path": "credit-card-128.webp",
+      "sha256": "a8b8a2a2d564dcf5e2387ab549f4debae1a602a32cb8779cf2ce950bc3b7759f",
+      "bytes": 1404,
+      "variant": "128",
+      "emoji": "Credit card",
+      "use": "domain",
+      "thumbhash": "5mWFDQI3aHeHiHmoCGWqkIQIV1eAiYK4hw=="
+    },
+    {
+      "path": "credit-card-256.avif",
+      "sha256": "8c89c5fc4d9f3a8a8facb28ad194dae1d808f04e88bef1ed6036695bbba7fb73",
+      "bytes": 2216,
+      "variant": "256",
+      "emoji": "Credit card",
+      "use": "domain",
+      "thumbhash": "5mWFDQI3aHeHiHmoCGWqkIQIV1eAiYK4hw=="
+    },
+    {
+      "path": "credit-card-256.webp",
+      "sha256": "3e003421bd5002db3bb5b3623d44a07fad6541b03134b1d2f201d8d7c41c6b3e",
+      "bytes": 1750,
+      "variant": "256",
+      "emoji": "Credit card",
+      "use": "domain",
+      "thumbhash": "5mWFDQI3aHeHiHmoCGWqkIQIV1eAiYK4hw=="
+    },
+    {
+      "path": "cross-mark-128.avif",
+      "sha256": "754233f10511549f67035e3d0e53fa0d64e895af53ee1fad82d3cef2cbac1480",
+      "bytes": 2967,
+      "variant": "128",
+      "emoji": "Cross mark",
+      "use": "feedback",
+      "thumbhash": "o1mDDQATdobfSIdYhHhwhwVkSDiIiISPOA=="
+    },
+    {
+      "path": "cross-mark-128.webp",
+      "sha256": "ce80aef348190dc9a63e1173662143ade2e6a7983c8202def7914bb2cdec702e",
+      "bytes": 2436,
+      "variant": "128",
+      "emoji": "Cross mark",
+      "use": "feedback",
+      "thumbhash": "o1mDDQATdobfSIdYhHhwhwVkSDiIiISPOA=="
+    },
+    {
+      "path": "cross-mark-256.avif",
+      "sha256": "121a5dd84aec40d1912b554a55653534575bd080a558b5fc0e6d66eec62d7c39",
+      "bytes": 4044,
+      "variant": "256",
+      "emoji": "Cross mark",
+      "use": "feedback",
+      "thumbhash": "o1mDDQATdobfSIdYhHhwhwVkSDiIiISPOA=="
+    },
+    {
+      "path": "cross-mark-256.webp",
+      "sha256": "da2a56ff33ca4b59972b9f43943e3ef706eb8ddec9a496eb297cd75630fb7b81",
+      "bytes": 4444,
+      "variant": "256",
+      "emoji": "Cross mark",
+      "use": "feedback",
+      "thumbhash": "o1mDDQATdobfSIdYhHhwhwVkSDiIiISPOA=="
+    },
+    {
+      "path": "delivery-truck-128.avif",
+      "sha256": "3e583af69e39ada48fa0a2aa2e017e82f12634b3bf6c68c69cb421f9ccbfaee3",
+      "bytes": 3271,
+      "variant": "128",
+      "emoji": "Delivery truck",
+      "use": "domain",
+      "thumbhash": "Y3qGHQQ3aKZ+hnBa6VBsFQTpRkhziICpaQ=="
+    },
+    {
+      "path": "delivery-truck-128.webp",
+      "sha256": "8549534ad282390214521d070994a4f5ee02b59661a3b69fb983cf223db0b156",
+      "bytes": 2926,
+      "variant": "128",
+      "emoji": "Delivery truck",
+      "use": "domain",
+      "thumbhash": "Y3qGHQQ3aKZ+hnBa6VBsFQTpRkhziICpaQ=="
+    },
+    {
+      "path": "delivery-truck-256.avif",
+      "sha256": "3b894058e1849fd53ded602c3358b6e71fd6b336261089197d8d7392a519bcf8",
+      "bytes": 4695,
+      "variant": "256",
+      "emoji": "Delivery truck",
+      "use": "domain",
+      "thumbhash": "Y3qGHQQ3aKZ+hnBa6VBsFQTpRkhziICpaQ=="
+    },
+    {
+      "path": "delivery-truck-256.webp",
+      "sha256": "d3a6f2cef185801a51f33f409fffec99dd501e15b55c6771454f9ede3b68197e",
+      "bytes": 3746,
+      "variant": "256",
+      "emoji": "Delivery truck",
+      "use": "domain",
+      "thumbhash": "Y3qGHQQ3aKZ+hnBa6VBsFQTpRkhziICpaQ=="
+    },
+    {
+      "path": "exploding-head-128.avif",
+      "sha256": "4501c6840297fc672b40a74685c49d7f5632fbf091589bf67e7ba97f30e3917f",
+      "bytes": 5413,
+      "variant": "128",
+      "emoji": "Exploding head",
+      "use": "feedback",
+      "thumbhash": "rWmGHQQ5ZFl/g5p4Z/eEkAiYCEiIh4KXWA=="
+    },
+    {
+      "path": "exploding-head-128.webp",
+      "sha256": "0e7c97163ac680ac548f88f171ed8f43c095a4df5f345e7b81f33edf9c5c0506",
+      "bytes": 4746,
+      "variant": "128",
+      "emoji": "Exploding head",
+      "use": "feedback",
+      "thumbhash": "rWmGHQQ5ZFl/g5p4Z/eEkAiYCEiIh4KXWA=="
+    },
+    {
+      "path": "exploding-head-256.avif",
+      "sha256": "2da8c48d9967363814a74ee2272bbe25594bf312c535c33fd20b669b7b22ba6c",
+      "bytes": 7986,
+      "variant": "256",
+      "emoji": "Exploding head",
+      "use": "feedback",
+      "thumbhash": "rWmGHQQ5ZFl/g5p4Z/eEkAiYCEiIh4KXWA=="
+    },
+    {
+      "path": "exploding-head-256.webp",
+      "sha256": "8ba09a5308cacbd293cbd822802958c044bf8bec1a7d9f74935dd0ed25ea7481",
+      "bytes": 6282,
+      "variant": "256",
+      "emoji": "Exploding head",
+      "use": "feedback",
+      "thumbhash": "rWmGHQQ5ZFl/g5p4Z/eEkAiYCEiIh4KXWA=="
+    },
+    {
+      "path": "face-with-monocle-128.avif",
+      "sha256": "1e19b8f12501ca75cd277c2798a2ee54792568512602970f1c075cc71a3a24f9",
+      "bytes": 4623,
+      "variant": "128",
+      "emoji": "Face with monocle",
+      "use": "feedback",
+      "thumbhash": "pXqCDQQ5wKdxbLnSuc+Tvge4B0iIh3CHRw=="
+    },
+    {
+      "path": "face-with-monocle-128.webp",
+      "sha256": "5ec67cc97a58a03ca516c310ef425b87024585e1542a20e7378d9f7097997094",
+      "bytes": 4202,
+      "variant": "128",
+      "emoji": "Face with monocle",
+      "use": "feedback",
+      "thumbhash": "pXqCDQQ5wKdxbLnSuc+Tvge4B0iIh3CHRw=="
+    },
+    {
+      "path": "face-with-monocle-256.avif",
+      "sha256": "f79e480b67c806cc35afe9ba145eb68fb945e92ee358e8a133f554bbfba13452",
+      "bytes": 6915,
+      "variant": "256",
+      "emoji": "Face with monocle",
+      "use": "feedback",
+      "thumbhash": "pXqCDQQ5wKdxbLnSuc+Tvge4B0iIh3CHRw=="
+    },
+    {
+      "path": "face-with-monocle-256.webp",
+      "sha256": "b680e297bd45c6b2a12759efdc50420975efefdc60996ccab71bd4463c7697ef",
+      "bytes": 5656,
+      "variant": "256",
+      "emoji": "Face with monocle",
+      "use": "feedback",
+      "thumbhash": "pXqCDQQ5wKdxbLnSuc+Tvge4B0iIh3CHRw=="
+    },
+    {
+      "path": "factory-128.avif",
+      "sha256": "ba39de1060c90e3d81cc8604b02470d4790b7f84a53e877d0720c40fb954815c",
+      "bytes": 2845,
+      "variant": "128",
+      "emoji": "Factory",
+      "use": "domain",
+      "thumbhash": "pyeGDQQnk5WKpqDoWG+L+uW5R0eQeJS4Vw=="
+    },
+    {
+      "path": "factory-128.webp",
+      "sha256": "2ebf905e81f92a865fe5be905497ef24c141a3ce1c2acc34909fa6815c909f95",
+      "bytes": 2766,
+      "variant": "128",
+      "emoji": "Factory",
+      "use": "domain",
+      "thumbhash": "pyeGDQQnk5WKpqDoWG+L+uW5R0eQeJS4Vw=="
+    },
+    {
+      "path": "factory-256.avif",
+      "sha256": "eea00895351e7a39eec59c6bd9c37bd59d29b46ac145cf1415432aa61bc56057",
+      "bytes": 3842,
+      "variant": "256",
+      "emoji": "Factory",
+      "use": "domain",
+      "thumbhash": "pyeGDQQnk5WKpqDoWG+L+uW5R0eQeJS4Vw=="
+    },
+    {
+      "path": "factory-256.webp",
+      "sha256": "ce5cb936e1a5afd1ec4d6d2a30a13e7120ef968ac38c9b54fd22d114bb7c4311",
+      "bytes": 3070,
+      "variant": "256",
+      "emoji": "Factory",
+      "use": "domain",
+      "thumbhash": "pyeGDQQnk5WKpqDoWG+L+uW5R0eQeJS4Vw=="
+    },
+    {
+      "path": "file-folder-128.avif",
+      "sha256": "a8b4e404835ccdf3a04c378eb696f907caea6986ccdf1f455a65704287747ea4",
+      "bytes": 1633,
+      "variant": "128",
+      "emoji": "File folder",
+      "use": "empty-states",
+      "thumbhash": "bWyCDQI6l4Z4h4DY+JePgib3SUeTeIB5Rw=="
+    },
+    {
+      "path": "file-folder-128.webp",
+      "sha256": "47a5c31fa710164bf0581f84e747c9e1028df61199ee6108d23dd26c2dacda5f",
+      "bytes": 1244,
+      "variant": "128",
+      "emoji": "File folder",
+      "use": "empty-states",
+      "thumbhash": "bWyCDQI6l4Z4h4DY+JePgib3SUeTeIB5Rw=="
+    },
+    {
+      "path": "file-folder-256.avif",
+      "sha256": "60c9a2b3908c2c0270024903ab465d2c8f0e4ea7881fc307a329b28052be1638",
+      "bytes": 1967,
+      "variant": "256",
+      "emoji": "File folder",
+      "use": "empty-states",
+      "thumbhash": "bWyCDQI6l4Z4h4DY+JePgib3SUeTeIB5Rw=="
+    },
+    {
+      "path": "file-folder-256.webp",
+      "sha256": "34b3a18eb458568982b55c8c5c2302127a9470a069752f701df4a1d5f24e01cf",
+      "bytes": 1326,
+      "variant": "256",
+      "emoji": "File folder",
+      "use": "empty-states",
+      "thumbhash": "bWyCDQI6l4Z4h4DY+JePgib3SUeTeIB5Rw=="
+    },
+    {
+      "path": "fire-128.avif",
+      "sha256": "5ade4aced48056e6c962c236c7993d9e839cdf24137455854e86de84a26d18d9",
+      "bytes": 3734,
+      "variant": "128",
+      "emoji": "Fire",
+      "use": "feedback",
+      "thumbhash": "5NuCDQI2g4+TW6qmZkOQmPd3CHeGiHOJZw=="
+    },
+    {
+      "path": "fire-128.webp",
+      "sha256": "9b8311c0e5fd5236cc3794dd20a44451e6a58319955d34fab3b8315a766dc3d0",
+      "bytes": 2912,
+      "variant": "128",
+      "emoji": "Fire",
+      "use": "feedback",
+      "thumbhash": "5NuCDQI2g4+TW6qmZkOQmPd3CHeGiHOJZw=="
+    },
+    {
+      "path": "fire-256.avif",
+      "sha256": "9c7f616c7a23b2fd5951da3e816d5ce9d294dd3f856d43ce0f854ea3818770fb",
+      "bytes": 4630,
+      "variant": "256",
+      "emoji": "Fire",
+      "use": "feedback",
+      "thumbhash": "5NuCDQI2g4+TW6qmZkOQmPd3CHeGiHOJZw=="
+    },
+    {
+      "path": "fire-256.webp",
+      "sha256": "98d967aace797bb1f024e544cfa0cab3dd212bf94ffdd2e50979cf5e8e901094",
+      "bytes": 3720,
+      "variant": "256",
+      "emoji": "Fire",
+      "use": "feedback",
+      "thumbhash": "5NuCDQI2g4+TW6qmZkOQmPd3CHeGiHOJZw=="
+    },
+    {
+      "path": "fork-and-knife-with-plate-128.avif",
+      "sha256": "4d2e1ba9820fdf344ef72d0db5c11a87c7c6d70236d12f0e7d99af8f5c9a8a6c",
+      "bytes": 3425,
+      "variant": "128",
+      "emoji": "Fork and knife with plate",
+      "use": "domain",
+      "thumbhash": "MxeGBQA4CKVmiGeqefmIOpBXR2eHiIB5Vw=="
+    },
+    {
+      "path": "fork-and-knife-with-plate-128.webp",
+      "sha256": "f16ba1677907d6c742161ce933f444d62b42816b8327707b9114b533b3c1339d",
+      "bytes": 3042,
+      "variant": "128",
+      "emoji": "Fork and knife with plate",
+      "use": "domain",
+      "thumbhash": "MxeGBQA4CKVmiGeqefmIOpBXR2eHiIB5Vw=="
+    },
+    {
+      "path": "fork-and-knife-with-plate-256.avif",
+      "sha256": "907973208c35ea43c00f696a8ee1e0542980157cb275a8699e449cfc1e80e45e",
+      "bytes": 4495,
+      "variant": "256",
+      "emoji": "Fork and knife with plate",
+      "use": "domain",
+      "thumbhash": "MxeGBQA4CKVmiGeqefmIOpBXR2eHiIB5Vw=="
+    },
+    {
+      "path": "fork-and-knife-with-plate-256.webp",
+      "sha256": "e26c319a2bce873b49a68e5ad8714a6f110c3796a9ac038f71b852d274682daf",
+      "bytes": 3348,
+      "variant": "256",
+      "emoji": "Fork and knife with plate",
+      "use": "domain",
+      "thumbhash": "MxeGBQA4CKVmiGeqefmIOpBXR2eHiIB5Vw=="
+    },
+    {
+      "path": "gear-128.avif",
+      "sha256": "a053e53e7e608599f4545982ea2be898e041860235ca93709a54c3fcad0407de",
+      "bytes": 4369,
+      "variant": "128",
+      "emoji": "Gear",
+      "use": "onboarding",
+      "thumbhash": "cReCBQAmoG97hspFaId/hgeYBziHeIB3Nw=="
+    },
+    {
+      "path": "gear-128.webp",
+      "sha256": "aac3bd22b73c08c29cb253b5209ac59465780c6ead1e74915ebc4666263ea3c7",
+      "bytes": 4154,
+      "variant": "128",
+      "emoji": "Gear",
+      "use": "onboarding",
+      "thumbhash": "cReCBQAmoG97hspFaId/hgeYBziHeIB3Nw=="
+    },
+    {
+      "path": "gear-256.avif",
+      "sha256": "9ed380a3416698b42da2aef39b3c81e3975f020a2e0c94ea61514e701d7a95ba",
+      "bytes": 6124,
+      "variant": "256",
+      "emoji": "Gear",
+      "use": "onboarding",
+      "thumbhash": "cReCBQAmoG97hspFaId/hgeYBziHeIB3Nw=="
+    },
+    {
+      "path": "gear-256.webp",
+      "sha256": "6d5023ac238486aae631f5eaa5c3c14edc177415f6a517f3d7e7a1b6e10f0cfb",
+      "bytes": 4716,
+      "variant": "256",
+      "emoji": "Gear",
+      "use": "onboarding",
+      "thumbhash": "cReCBQAmoG97hspFaId/hgeYBziHeIB3Nw=="
+    },
+    {
+      "path": "ghost-128.avif",
+      "sha256": "9141081ce775f53060e4e4ea813f869e2ad4af78a31d9a978afaa401acd85a5e",
+      "bytes": 3519,
+      "variant": "128",
+      "emoji": "Ghost",
+      "use": "empty-states",
+      "thumbhash": "tDeGDQI40g2FiazSN6mPo3EIB1iGh4OJVw=="
+    },
+    {
+      "path": "ghost-128.webp",
+      "sha256": "d717c958a70eead1ef790c7ea84b6accf984e0eda25e1d1d1d3643e97ca3e9df",
+      "bytes": 3366,
+      "variant": "128",
+      "emoji": "Ghost",
+      "use": "empty-states",
+      "thumbhash": "tDeGDQI40g2FiazSN6mPo3EIB1iGh4OJVw=="
+    },
+    {
+      "path": "ghost-256.avif",
+      "sha256": "371072d76de1ba2979b8edd16aacd6f4c84141c04e29ce509bcf37d980ad4181",
+      "bytes": 4722,
+      "variant": "256",
+      "emoji": "Ghost",
+      "use": "empty-states",
+      "thumbhash": "tDeGDQI40g2FiazSN6mPo3EIB1iGh4OJVw=="
+    },
+    {
+      "path": "ghost-256.webp",
+      "sha256": "aefcaf87b7c5a5b6741392b1a1be784b3a5ecda2f87e8b043d0022d7999b2ce3",
+      "bytes": 3758,
+      "variant": "256",
+      "emoji": "Ghost",
+      "use": "empty-states",
+      "thumbhash": "tDeGDQI40g2FiazSN6mPo3EIB1iGh4OJVw=="
+    },
+    {
+      "path": "globe-with-meridians-128.avif",
+      "sha256": "fcfc336cf4d6925d7bb3cacb0653c32ba871dc3f156717ce35c7a48930c35412",
+      "bytes": 7722,
+      "variant": "128",
+      "emoji": "Globe with meridians",
+      "use": "onboarding",
+      "thumbhash": "rDSBDQImYpmPdJhYiKR/xgp3B1d3eIJ2OA=="
+    },
+    {
+      "path": "globe-with-meridians-128.webp",
+      "sha256": "a70aa370e892e4e9ac0d55b2ee3b86c6ba5a4a9cf13448b5a84f818db01fdd4b",
+      "bytes": 6874,
+      "variant": "128",
+      "emoji": "Globe with meridians",
+      "use": "onboarding",
+      "thumbhash": "rDSBDQImYpmPdJhYiKR/xgp3B1d3eIJ2OA=="
+    },
+    {
+      "path": "globe-with-meridians-256.avif",
+      "sha256": "9980254a5c3e9f761b50e276e90f7f7f89e846e2c7c6583c01d3973c9cf6cd2a",
+      "bytes": 10469,
+      "variant": "256",
+      "emoji": "Globe with meridians",
+      "use": "onboarding",
+      "thumbhash": "rDSBDQImYpmPdJhYiKR/xgp3B1d3eIJ2OA=="
+    },
+    {
+      "path": "globe-with-meridians-256.webp",
+      "sha256": "fc01154b661dc3f3f10abcebe705e9d4b67f6e3027fd0ab7ead70a8175512ef2",
+      "bytes": 9452,
+      "variant": "256",
+      "emoji": "Globe with meridians",
+      "use": "onboarding",
+      "thumbhash": "rDSBDQImYpmPdJhYiKR/xgp3B1d3eIJ2OA=="
+    },
+    {
+      "path": "graduation-cap-128.avif",
+      "sha256": "76400a24d9153a09edc673d15cfdb9194d66f20ba22ff9d99fc3b74c703efbf8",
+      "bytes": 3279,
+      "variant": "128",
+      "emoji": "Graduation cap",
+      "use": "onboarding",
+      "thumbhash": "1SeGDQI1kE+UaLqmaKDDHwnaJ2iId3Bqhw=="
+    },
+    {
+      "path": "graduation-cap-128.webp",
+      "sha256": "26c0253de4b1be097b97dd33272607002c7e3d7b747241710b137fb232417fc1",
+      "bytes": 2880,
+      "variant": "128",
+      "emoji": "Graduation cap",
+      "use": "onboarding",
+      "thumbhash": "1SeGDQI1kE+UaLqmaKDDHwnaJ2iId3Bqhw=="
+    },
+    {
+      "path": "graduation-cap-256.avif",
+      "sha256": "d2d1fb2d8662a98a78a891dbb975674a2640024eb8b0e4a5a033a409e723c440",
+      "bytes": 4101,
+      "variant": "256",
+      "emoji": "Graduation cap",
+      "use": "onboarding",
+      "thumbhash": "1SeGDQI1kE+UaLqmaKDDHwnaJ2iId3Bqhw=="
+    },
+    {
+      "path": "graduation-cap-256.webp",
+      "sha256": "42e369e2fdec4b588acf2006341a91c70d7290ddd018588856687976ebc6bac5",
+      "bytes": 3394,
+      "variant": "256",
+      "emoji": "Graduation cap",
+      "use": "onboarding",
+      "thumbhash": "1SeGDQI1kE+UaLqmaKDDHwnaJ2iId3Bqhw=="
+    },
+    {
+      "path": "hammer-and-wrench-128.avif",
+      "sha256": "611318249013e89cc58ab738c39a0409e7305c9c076be36269859af83c521479",
+      "bytes": 4113,
+      "variant": "128",
+      "emoji": "Hammer and wrench",
+      "use": "onboarding",
+      "thumbhash": "qyeGBQIlfZA9uJc1e5D1FgisFzaGd2BrSA=="
+    },
+    {
+      "path": "hammer-and-wrench-128.webp",
+      "sha256": "582c015c8987aaac5e9df66db94d6ec1a0dae9185a2c33521570d8cc1a864777",
+      "bytes": 4128,
+      "variant": "128",
+      "emoji": "Hammer and wrench",
+      "use": "onboarding",
+      "thumbhash": "qyeGBQIlfZA9uJc1e5D1FgisFzaGd2BrSA=="
+    },
+    {
+      "path": "hammer-and-wrench-256.avif",
+      "sha256": "f0abe2f145e4b77b107fcd4c0310a7dfd9a02690fe315821a6aa62fd9f381fb7",
+      "bytes": 5566,
+      "variant": "256",
+      "emoji": "Hammer and wrench",
+      "use": "onboarding",
+      "thumbhash": "qyeGBQIlfZA9uJc1e5D1FgisFzaGd2BrSA=="
+    },
+    {
+      "path": "hammer-and-wrench-256.webp",
+      "sha256": "f3905146cf40c9d56df7be5462ee102f3794d7867ca47cfde294c8e143565cc1",
+      "bytes": 5242,
+      "variant": "256",
+      "emoji": "Hammer and wrench",
+      "use": "onboarding",
+      "thumbhash": "qyeGBQIlfZA9uJc1e5D1FgisFzaGd2BrSA=="
+    },
+    {
+      "path": "handshake-128.avif",
+      "sha256": "1511b333e0f66dd2231051bae617ba77edba734762c87d39532b7b8fd8b519cd",
+      "bytes": 4429,
+      "variant": "128",
+      "emoji": "Handshake",
+      "use": "onboarding",
+      "thumbhash": "qnyCDQI4MMmIWLaLp3iP4wvXKFh3iXBoaA=="
+    },
+    {
+      "path": "handshake-128.webp",
+      "sha256": "6c38ee931f3be86dc1a424ee079f88668d1ae06eb468d1272ec450b5dde10e7a",
+      "bytes": 3264,
+      "variant": "128",
+      "emoji": "Handshake",
+      "use": "onboarding",
+      "thumbhash": "qnyCDQI4MMmIWLaLp3iP4wvXKFh3iXBoaA=="
+    },
+    {
+      "path": "handshake-256.avif",
+      "sha256": "92af735875f649c9c943994441a471b865d888eec5d0c40719ecdd73ea7976fc",
+      "bytes": 5495,
+      "variant": "256",
+      "emoji": "Handshake",
+      "use": "onboarding",
+      "thumbhash": "qnyCDQI4MMmIWLaLp3iP4wvXKFh3iXBoaA=="
+    },
+    {
+      "path": "handshake-256.webp",
+      "sha256": "f97a2c14cf0767f9c236e61d501d31e6eb331b464c488475b73f7df0ee8bbafd",
+      "bytes": 4052,
+      "variant": "256",
+      "emoji": "Handshake",
+      "use": "onboarding",
+      "thumbhash": "qnyCDQI4MMmIWLaLp3iP4wvXKFh3iXBoaA=="
+    },
+    {
+      "path": "hospital-128.avif",
+      "sha256": "516d01362d9cd87a9c8d416192584cf350bcffdaa60a8c13eaa544081ab87b39",
+      "bytes": 2152,
+      "variant": "128",
+      "emoji": "Hospital",
+      "use": "domain",
+      "thumbhash": "bTeGDQJIMOylWZvXJoiPh3X6CFeGd3WJVw=="
+    },
+    {
+      "path": "hospital-128.webp",
+      "sha256": "76c5298b72c76cdd52c750601fcf747c4e817900aaa629c967e5c77d5605bca3",
+      "bytes": 1972,
+      "variant": "128",
+      "emoji": "Hospital",
+      "use": "domain",
+      "thumbhash": "bTeGDQJIMOylWZvXJoiPh3X6CFeGd3WJVw=="
+    },
+    {
+      "path": "hospital-256.avif",
+      "sha256": "bc29bb89811e8751288e534e97b1323305714c9083b9a0ffd8a7ea9f5f1eccd4",
+      "bytes": 3122,
+      "variant": "256",
+      "emoji": "Hospital",
+      "use": "domain",
+      "thumbhash": "bTeGDQJIMOylWZvXJoiPh3X6CFeGd3WJVw=="
+    },
+    {
+      "path": "hospital-256.webp",
+      "sha256": "ba6542c3dcd6ad93e7d79fcc7bf6827eab3d614d9824c84a690ae1eb1e0f9860",
+      "bytes": 2562,
+      "variant": "256",
+      "emoji": "Hospital",
+      "use": "domain",
+      "thumbhash": "bTeGDQJIMOylWZvXJoiPh3X6CFeGd3WJVw=="
+    },
+    {
+      "path": "hot-beverage-128.avif",
+      "sha256": "f59136893a3b40ff2dec10a6592629b25e707cc1dd5d137066eb062f488ffed4",
+      "bytes": 3312,
+      "variant": "128",
+      "emoji": "Hot beverage",
+      "use": "domain",
+      "thumbhash": "pSeGDQI4xkpxjJ3ySVmfksA5CWd3eHKIWA=="
+    },
+    {
+      "path": "hot-beverage-128.webp",
+      "sha256": "26295584507bd02e86fc6ebe9f4b0ceb6f0b4b208de6143eed2d9f42880f8b21",
+      "bytes": 3426,
+      "variant": "128",
+      "emoji": "Hot beverage",
+      "use": "domain",
+      "thumbhash": "pSeGDQI4xkpxjJ3ySVmfksA5CWd3eHKIWA=="
+    },
+    {
+      "path": "hot-beverage-256.avif",
+      "sha256": "2535af0ce73816516622f1931b732745922c228c51ae50b4e1f288250ebccb6d",
+      "bytes": 5015,
+      "variant": "256",
+      "emoji": "Hot beverage",
+      "use": "domain",
+      "thumbhash": "pSeGDQI4xkpxjJ3ySVmfksA5CWd3eHKIWA=="
+    },
+    {
+      "path": "hot-beverage-256.webp",
+      "sha256": "dd4c3d533a614c4cf21936f661c4e46eb1755caf4ace82892329f685585a5a7f",
+      "bytes": 4078,
+      "variant": "256",
+      "emoji": "Hot beverage",
+      "use": "domain",
+      "thumbhash": "pSeGDQI4xkpxjJ3ySVmfksA5CWd3eHKIWA=="
+    },
+    {
+      "path": "hotel-128.avif",
+      "sha256": "2374c1201b7f9745f4c4e3693c64178258624645fcf551385e83111424c54bd1",
+      "bytes": 3648,
+      "variant": "128",
+      "emoji": "Hotel",
+      "use": "domain",
+      "thumbhash": "KnmCFQYqtTqAZIJ511eMj9X3BzeFiIFpKA=="
+    },
+    {
+      "path": "hotel-128.webp",
+      "sha256": "8b724a127fc37028a1dfad459046757a42a39eceea6617d4b9c834198d8b5777",
+      "bytes": 2832,
+      "variant": "128",
+      "emoji": "Hotel",
+      "use": "domain",
+      "thumbhash": "KnmCFQYqtTqAZIJ511eMj9X3BzeFiIFpKA=="
+    },
+    {
+      "path": "hotel-256.avif",
+      "sha256": "5ad95beed81c13734ab8e14c61dfca92375cb1c79e02f0435bd5486809f1fad6",
+      "bytes": 5463,
+      "variant": "256",
+      "emoji": "Hotel",
+      "use": "domain",
+      "thumbhash": "KnmCFQYqtTqAZIJ511eMj9X3BzeFiIFpKA=="
+    },
+    {
+      "path": "hotel-256.webp",
+      "sha256": "ae463a95269991ebc7aa6408304ee5563366caca432648a12e8f6c939ddc325c",
+      "bytes": 3566,
+      "variant": "256",
+      "emoji": "Hotel",
+      "use": "domain",
+      "thumbhash": "KnmCFQYqtTqAZIJ511eMj9X3BzeFiIFpKA=="
+    },
+    {
+      "path": "hourglass-not-done-128.avif",
+      "sha256": "9d0ac9f115e2961105bb141984832ebcc8f888f51bc620edc4019dad0c516921",
+      "bytes": 3582,
+      "variant": "128",
+      "emoji": "Hourglass not done",
+      "use": "empty-states",
+      "thumbhash": "rviFDQJGg292eHTKaAaLdXCICId3iHiISA=="
+    },
+    {
+      "path": "hourglass-not-done-128.webp",
+      "sha256": "3286dbf98e84c098fc5efbe863961a40a269dd0a2836c898b0879bcf4993106c",
+      "bytes": 2886,
+      "variant": "128",
+      "emoji": "Hourglass not done",
+      "use": "empty-states",
+      "thumbhash": "rviFDQJGg292eHTKaAaLdXCICId3iHiISA=="
+    },
+    {
+      "path": "hourglass-not-done-256.avif",
+      "sha256": "b7d3a905197e981cf2307ba772322abac1191e76b3eff75b898e59a44a6b3b4e",
+      "bytes": 4848,
+      "variant": "256",
+      "emoji": "Hourglass not done",
+      "use": "empty-states",
+      "thumbhash": "rviFDQJGg292eHTKaAaLdXCICId3iHiISA=="
+    },
+    {
+      "path": "hourglass-not-done-256.webp",
+      "sha256": "99ef17b4be9a43b9e043cfec8c8b931362bd440a227e8f2bee795e14ee47f4a1",
+      "bytes": 3684,
+      "variant": "256",
+      "emoji": "Hourglass not done",
+      "use": "empty-states",
+      "thumbhash": "rviFDQJGg292eHTKaAaLdXCICId3iHiISA=="
+    },
+    {
+      "path": "house-with-garden-128.avif",
+      "sha256": "7de2dbedd5a799530fd5e93c7947ef842be4493761ed3aa618e24afe59a247c5",
+      "bytes": 3547,
+      "variant": "128",
+      "emoji": "House with garden",
+      "use": "domain",
+      "thumbhash": "IgmGDQY3UK+qZsVrpDhvY/IGB1iCeXGaeA=="
+    },
+    {
+      "path": "house-with-garden-128.webp",
+      "sha256": "41c26f0d93b89915d2ced6a5f690c1c26bc51baf90eccf3c07486e71b58448bc",
+      "bytes": 3004,
+      "variant": "128",
+      "emoji": "House with garden",
+      "use": "domain",
+      "thumbhash": "IgmGDQY3UK+qZsVrpDhvY/IGB1iCeXGaeA=="
+    },
+    {
+      "path": "house-with-garden-256.avif",
+      "sha256": "f61b95fd7230297daba24aedf458893e300dabdac84f5a6c7d9d151e39550c49",
+      "bytes": 5015,
+      "variant": "256",
+      "emoji": "House with garden",
+      "use": "domain",
+      "thumbhash": "IgmGDQY3UK+qZsVrpDhvY/IGB1iCeXGaeA=="
+    },
+    {
+      "path": "house-with-garden-256.webp",
+      "sha256": "cbe00d5bc102a0112efab11a11e3d749f9634f3282b26d4a80577a28b9397d27",
+      "bytes": 3818,
+      "variant": "256",
+      "emoji": "House with garden",
+      "use": "domain",
+      "thumbhash": "IgmGDQY3UK+qZsVrpDhvY/IGB1iCeXGaeA=="
+    },
+    {
+      "path": "hugging-face-128.avif",
+      "sha256": "88cb1aca42df8e7bb271ad4239f553e7986fb68f4b9676bc9fcbc7c31f7d9aed",
+      "bytes": 4958,
+      "variant": "128",
+      "emoji": "Hugging face",
+      "use": "feedback",
+      "thumbhash": "J4yCDQIqwYpVqL+xSveIzweZGEh1doCHNw=="
+    },
+    {
+      "path": "hugging-face-128.webp",
+      "sha256": "74d82985c3cbf9fddbbe5db5112110b979d7853500f5396e904b153bdfb6bc48",
+      "bytes": 4194,
+      "variant": "128",
+      "emoji": "Hugging face",
+      "use": "feedback",
+      "thumbhash": "J4yCDQIqwYpVqL+xSveIzweZGEh1doCHNw=="
+    },
+    {
+      "path": "hugging-face-256.avif",
+      "sha256": "b8d37ee902ca1ce24f1362172bedc099129aa63c5e714d0b560088c6ecdad536",
+      "bytes": 7503,
+      "variant": "256",
+      "emoji": "Hugging face",
+      "use": "feedback",
+      "thumbhash": "J4yCDQIqwYpVqL+xSveIzweZGEh1doCHNw=="
+    },
+    {
+      "path": "hugging-face-256.webp",
+      "sha256": "4f4eca748c57f68eec1f960e6ac7baa403d764df4af4c12ff8910ff192b4523f",
+      "bytes": 5500,
+      "variant": "256",
+      "emoji": "Hugging face",
+      "use": "feedback",
+      "thumbhash": "J4yCDQIqwYpVqL+xSveIzweZGEh1doCHNw=="
+    },
+    {
+      "path": "hundred-points-128.avif",
+      "sha256": "9551f77f18c14c5a16b8990953251cfd4e2207952d7654fa61377bf2cce354fa",
+      "bytes": 6969,
+      "variant": "128",
+      "emoji": "Hundred points",
+      "use": "feedback",
+      "thumbhash": "X5mDDQAlVJaAa63mR5Z/RAGpR1hniXBpeA=="
+    },
+    {
+      "path": "hundred-points-128.webp",
+      "sha256": "7dd022aa35dd8a3e15777bf53bbffac6da7687005bf93e177534b6793269be5d",
+      "bytes": 6252,
+      "variant": "128",
+      "emoji": "Hundred points",
+      "use": "feedback",
+      "thumbhash": "X5mDDQAlVJaAa63mR5Z/RAGpR1hniXBpeA=="
+    },
+    {
+      "path": "hundred-points-256.avif",
+      "sha256": "5e28e16e8e50d7dffe8a240c65b41cc7d6caf613f8d410bcb73b05da81aba656",
+      "bytes": 9189,
+      "variant": "256",
+      "emoji": "Hundred points",
+      "use": "feedback",
+      "thumbhash": "X5mDDQAlVJaAa63mR5Z/RAGpR1hniXBpeA=="
+    },
+    {
+      "path": "hundred-points-256.webp",
+      "sha256": "d228562273ecdc3a46036f37c7c7b3e2b8bb55eb9b81ed089f45ae8e690f48dd",
+      "bytes": 8492,
+      "variant": "256",
+      "emoji": "Hundred points",
+      "use": "feedback",
+      "thumbhash": "X5mDDQAlVJaAa63mR5Z/RAGpR1hniXBpeA=="
+    },
+    {
+      "path": "identification-card-128.avif",
+      "sha256": "e2e6417e561f1a5b5766fcc95788e850e3f1d0bd945c0a541b4101d73a2631e5",
+      "bytes": 1987,
+      "variant": "128",
+      "emoji": "Identification card",
+      "use": "domain",
+      "thumbhash": "Z1WBDQI3gdq8Z4QHtI959VeHV1eAiYK4hw=="
+    },
+    {
+      "path": "identification-card-128.webp",
+      "sha256": "f1ee4ef2503dccf1aad92e51bc56e47703871acdc80251ad7313cd5d040d179a",
+      "bytes": 1538,
+      "variant": "128",
+      "emoji": "Identification card",
+      "use": "domain",
+      "thumbhash": "Z1WBDQI3gdq8Z4QHtI959VeHV1eAiYK4hw=="
+    },
+    {
+      "path": "identification-card-256.avif",
+      "sha256": "a0b7d37064c9e908b06839cee32b8884f25d24120f1810cc59168bbb5bd94db9",
+      "bytes": 2603,
+      "variant": "256",
+      "emoji": "Identification card",
+      "use": "domain",
+      "thumbhash": "Z1WBDQI3gdq8Z4QHtI959VeHV1eAiYK4hw=="
+    },
+    {
+      "path": "identification-card-256.webp",
+      "sha256": "c68cb16b348307b70c7978a0a34706a25be4c73420cda2f55fb9c82f692a66f5",
+      "bytes": 1936,
+      "variant": "256",
+      "emoji": "Identification card",
+      "use": "domain",
+      "thumbhash": "Z1WBDQI3gdq8Z4QHtI959VeHV1eAiYK4hw=="
+    },
+    {
+      "path": "inbox-tray-128.avif",
+      "sha256": "50c65894f649ccb350cc0de59c03f0a95389552647833833d48824112be7bfbb",
+      "bytes": 2174,
+      "variant": "128",
+      "emoji": "Inbox tray",
+      "use": "empty-states",
+      "thumbhash": "qQaGFQY35wiDentzOJiLj+X3B1h0iHOJaA=="
+    },
+    {
+      "path": "inbox-tray-128.webp",
+      "sha256": "60da2346f424641d99a7e46fdd5768d13f1f6e8811ca2f988cf4f54dc2d401f7",
+      "bytes": 1718,
+      "variant": "128",
+      "emoji": "Inbox tray",
+      "use": "empty-states",
+      "thumbhash": "qQaGFQY35wiDentzOJiLj+X3B1h0iHOJaA=="
+    },
+    {
+      "path": "inbox-tray-256.avif",
+      "sha256": "f277a60687ea622dcfffa21641846736646a294ce2f82904c156f942b51b0a8e",
+      "bytes": 3091,
+      "variant": "256",
+      "emoji": "Inbox tray",
+      "use": "empty-states",
+      "thumbhash": "qQaGFQY35wiDentzOJiLj+X3B1h0iHOJaA=="
+    },
+    {
+      "path": "inbox-tray-256.webp",
+      "sha256": "f43d09c49e52ad417aca8e86c4b9b82ed375454fcaf907d28dd0f3c1f180ea0f",
+      "bytes": 2450,
+      "variant": "256",
+      "emoji": "Inbox tray",
+      "use": "empty-states",
+      "thumbhash": "qQaGFQY35wiDentzOJiLj+X3B1h0iHOJaA=="
+    },
+    {
+      "path": "key-128.avif",
+      "sha256": "3510631ef3dcdc39a7503ba51df562b158bf8826ca42ddf996ed2a293aa91507",
+      "bytes": 3353,
+      "variant": "128",
+      "emoji": "Key",
+      "use": "onboarding",
+      "thumbhash": "qmyCDQIUcHuOiHc1iXCP9giHBFsL1aBMXA=="
+    },
+    {
+      "path": "key-128.webp",
+      "sha256": "79736d99c39441b86b861710554d6105d38f3dcd139088ff756ea658bfd56a5b",
+      "bytes": 2754,
+      "variant": "128",
+      "emoji": "Key",
+      "use": "onboarding",
+      "thumbhash": "qmyCDQIUcHuOiHc1iXCP9giHBFsL1aBMXA=="
+    },
+    {
+      "path": "key-256.avif",
+      "sha256": "4ed34940c2b6b95fa145fa74015aed26733cc3db6b83244029adb140859ddddd",
+      "bytes": 4495,
+      "variant": "256",
+      "emoji": "Key",
+      "use": "onboarding",
+      "thumbhash": "qmyCDQIUcHuOiHc1iXCP9giHBFsL1aBMXA=="
+    },
+    {
+      "path": "key-256.webp",
+      "sha256": "d3c120316c9895e9ac6e492317e2da5243823d7e688b1e72fc0a6d8973a49498",
+      "bytes": 3388,
+      "variant": "256",
+      "emoji": "Key",
+      "use": "onboarding",
+      "thumbhash": "qmyCDQIUcHuOiHc1iXCP9giHBFsL1aBMXA=="
+    },
+    {
+      "path": "laptop-128.avif",
+      "sha256": "5241262b80f96dbc0d1c176ecd8f4bac7215c5936f6da56935be8a1632371598",
+      "bytes": 1837,
+      "variant": "128",
+      "emoji": "Laptop",
+      "use": "domain",
+      "thumbhash": "7HWBJQw6VHp0hZxZCJZwjAq4CCh3d3R5SA=="
+    },
+    {
+      "path": "laptop-128.webp",
+      "sha256": "d6a1d9ef1430e63cd1da563b2729385adbdfbe8e8220e9017b229a5e0af57490",
+      "bytes": 1838,
+      "variant": "128",
+      "emoji": "Laptop",
+      "use": "domain",
+      "thumbhash": "7HWBJQw6VHp0hZxZCJZwjAq4CCh3d3R5SA=="
+    },
+    {
+      "path": "laptop-256.avif",
+      "sha256": "af906a8473540436a4a529113fc8eb4cab35c57d62195b66086c026f56ad8a63",
+      "bytes": 2841,
+      "variant": "256",
+      "emoji": "Laptop",
+      "use": "domain",
+      "thumbhash": "7HWBJQw6VHp0hZxZCJZwjAq4CCh3d3R5SA=="
+    },
+    {
+      "path": "laptop-256.webp",
+      "sha256": "a74d9af1ce578a47a10b27f30e1352d80bd91cf609185710a67c76185357e6ec",
+      "bytes": 2326,
+      "variant": "256",
+      "emoji": "Laptop",
+      "use": "domain",
+      "thumbhash": "7HWBJQw6VHp0hZxZCJZwjAq4CCh3d3R5SA=="
+    },
+    {
+      "path": "light-bulb-128.avif",
+      "sha256": "90eefafd1fe54287e51f37f2a9439796fe4c7ba6a79c1bf3cb5543bca1f89752",
+      "bytes": 3371,
+      "variant": "128",
+      "emoji": "Light bulb",
+      "use": "onboarding",
+      "thumbhash": "rWuCFQA1dJ9qpYqGSZme4KkKB6iJd4VpZw=="
+    },
+    {
+      "path": "light-bulb-128.webp",
+      "sha256": "42cacaa19eb9aef55d5367aa2389842388161ef38fdf3bef3aa77db8c5f707b7",
+      "bytes": 2822,
+      "variant": "128",
+      "emoji": "Light bulb",
+      "use": "onboarding",
+      "thumbhash": "rWuCFQA1dJ9qpYqGSZme4KkKB6iJd4VpZw=="
+    },
+    {
+      "path": "light-bulb-256.avif",
+      "sha256": "48f9db5793370c5e1fd7de5b369dd755f8525e9be34b2c07db50c6e47d4b680b",
+      "bytes": 4451,
+      "variant": "256",
+      "emoji": "Light bulb",
+      "use": "onboarding",
+      "thumbhash": "rWuCFQA1dJ9qpYqGSZme4KkKB6iJd4VpZw=="
+    },
+    {
+      "path": "light-bulb-256.webp",
+      "sha256": "beced71e6013268c1f4b4440163741d618b28d100c5a977bc7fff53138733960",
+      "bytes": 3476,
+      "variant": "256",
+      "emoji": "Light bulb",
+      "use": "onboarding",
+      "thumbhash": "rWuCFQA1dJ9qpYqGSZme4KkKB6iJd4VpZw=="
+    },
+    {
+      "path": "link-128.avif",
+      "sha256": "d2d63ea61c4cc154c30b938f2ebd87f44414a144567de6821c66344ecd3cb8b1",
+      "bytes": 4432,
+      "variant": "128",
+      "emoji": "Link",
+      "use": "onboarding",
+      "thumbhash": "cBeCBQAUxnJvdWkEWpWPpganCHg3mHB6eQ=="
+    },
+    {
+      "path": "link-128.webp",
+      "sha256": "219ba7c50a8a5aa8bc4fa8f40f1701b80c4c468c6dd1c536584c3110ec42609d",
+      "bytes": 4222,
+      "variant": "128",
+      "emoji": "Link",
+      "use": "onboarding",
+      "thumbhash": "cBeCBQAUxnJvdWkEWpWPpganCHg3mHB6eQ=="
+    },
+    {
+      "path": "link-256.avif",
+      "sha256": "28372a85947ad87b96d204fc7a706021b966b88ae5bcca073494154bc6253352",
+      "bytes": 5965,
+      "variant": "256",
+      "emoji": "Link",
+      "use": "onboarding",
+      "thumbhash": "cBeCBQAUxnJvdWkEWpWPpganCHg3mHB6eQ=="
+    },
+    {
+      "path": "link-256.webp",
+      "sha256": "9ea21405dc7aba694336d7b84acfbc408619ad5716b88ffc942c307b6fb840b1",
+      "bytes": 5040,
+      "variant": "256",
+      "emoji": "Link",
+      "use": "onboarding",
+      "thumbhash": "cBeCBQAUxnJvdWkEWpWPpganCHg3mHB6eQ=="
+    },
+    {
+      "path": "locked-with-key-128.avif",
+      "sha256": "9d52446964a55ddbe205bfd9720521c900d5ba59b0f80f25ea42a62ac21d8a96",
+      "bytes": 3563,
+      "variant": "128",
+      "emoji": "Locked with key",
+      "use": "onboarding",
+      "thumbhash": "KXqGHQQowyiPdKcUiG9itgbGCThjeYCYaQ=="
+    },
+    {
+      "path": "locked-with-key-128.webp",
+      "sha256": "e4256242417a7d49112250ea7e7a5baf5f24ffb533c391c5ee260cbb2164d823",
+      "bytes": 3184,
+      "variant": "128",
+      "emoji": "Locked with key",
+      "use": "onboarding",
+      "thumbhash": "KXqGHQQowyiPdKcUiG9itgbGCThjeYCYaQ=="
+    },
+    {
+      "path": "locked-with-key-256.avif",
+      "sha256": "5d7fff53837a667d24c29486dba2b060839c3bbc1dcbe2317e5d53d96147129e",
+      "bytes": 5020,
+      "variant": "256",
+      "emoji": "Locked with key",
+      "use": "onboarding",
+      "thumbhash": "KXqGHQQowyiPdKcUiG9itgbGCThjeYCYaQ=="
+    },
+    {
+      "path": "locked-with-key-256.webp",
+      "sha256": "bbb02b23782563e5525055184e382cf8cc0cf8441aff5dc512a8d7365cf8604f",
+      "bytes": 3826,
+      "variant": "256",
+      "emoji": "Locked with key",
+      "use": "onboarding",
+      "thumbhash": "KXqGHQQowyiPdKcUiG9itgbGCThjeYCYaQ=="
+    },
+    {
+      "path": "magnifying-glass-tilted-left-128.avif",
+      "sha256": "7ef09a1f696c1ba9e646ddbc501d80886a9c413829238a27d3742c2bece57f16",
+      "bytes": 3583,
+      "variant": "128",
+      "emoji": "Magnifying glass tilted left",
+      "use": "empty-states",
+      "thumbhash": "5KWFDQQnHNFbh2ENybGQCg3qCVe5ZVB7Vg=="
+    },
+    {
+      "path": "magnifying-glass-tilted-left-128.webp",
+      "sha256": "474889a20912072d8e14e576ffeed77e297c74e487d197ef496f0021efa63828",
+      "bytes": 3346,
+      "variant": "128",
+      "emoji": "Magnifying glass tilted left",
+      "use": "empty-states",
+      "thumbhash": "5KWFDQQnHNFbh2ENybGQCg3qCVe5ZVB7Vg=="
+    },
+    {
+      "path": "magnifying-glass-tilted-left-256.avif",
+      "sha256": "5a22768701d68c6ea8bcf051eabd06a51fd1f9ef542e76009b609a3b097e407c",
+      "bytes": 4714,
+      "variant": "256",
+      "emoji": "Magnifying glass tilted left",
+      "use": "empty-states",
+      "thumbhash": "5KWFDQQnHNFbh2ENybGQCg3qCVe5ZVB7Vg=="
+    },
+    {
+      "path": "magnifying-glass-tilted-left-256.webp",
+      "sha256": "dd295837ea2494d07c7c1c08c86e039704415322adb7ef0d9ef0b6d4e9a471e2",
+      "bytes": 4182,
+      "variant": "256",
+      "emoji": "Magnifying glass tilted left",
+      "use": "empty-states",
+      "thumbhash": "5KWFDQQnHNFbh2ENybGQCg3qCVe5ZVB7Vg=="
+    },
+    {
+      "path": "megaphone-128.avif",
+      "sha256": "7105a0ef0f92a26b30d2d706c76fac9abe516638162b07a03735e202be0ab129",
+      "bytes": 4053,
+      "variant": "128",
+      "emoji": "Megaphone",
+      "use": "onboarding",
+      "thumbhash": "Z5uCBQA2gl1wvrjXiEwGCFc3CHdmh5GaaQ=="
+    },
+    {
+      "path": "megaphone-128.webp",
+      "sha256": "a1af288d1aba46a2bc7c5566d00be584ab8ed51f26accb8e4da764aa701aa728",
+      "bytes": 3444,
+      "variant": "128",
+      "emoji": "Megaphone",
+      "use": "onboarding",
+      "thumbhash": "Z5uCBQA2gl1wvrjXiEwGCFc3CHdmh5GaaQ=="
+    },
+    {
+      "path": "megaphone-256.avif",
+      "sha256": "599b1c9f73ae10a544f5bdebd09f5c97f82123d019f8613c20b79db8bb15c745",
+      "bytes": 5151,
+      "variant": "256",
+      "emoji": "Megaphone",
+      "use": "onboarding",
+      "thumbhash": "Z5uCBQA2gl1wvrjXiEwGCFc3CHdmh5GaaQ=="
+    },
+    {
+      "path": "megaphone-256.webp",
+      "sha256": "a039d86f873fb73b0a07995b31ca4b47fcb0036423a56b9800bfaa6714f5179e",
+      "bytes": 4860,
+      "variant": "256",
+      "emoji": "Megaphone",
+      "use": "onboarding",
+      "thumbhash": "Z5uCBQA2gl1wvrjXiEwGCFc3CHdmh5GaaQ=="
+    },
+    {
+      "path": "memo-128.avif",
+      "sha256": "a19727ff39075188ebee9c8c9ada071fe1745d6ca148af0b116f39d4db5ed3e0",
+      "bytes": 2395,
+      "variant": "128",
+      "emoji": "Memo",
+      "use": "empty-states",
+      "thumbhash": "cTiGDQI5nESfYkonaVNwJwdYCEeHd4R4WA=="
+    },
+    {
+      "path": "memo-128.webp",
+      "sha256": "cc47f711154b4c22f0622ac30986dd570a24f0e39b0f588b9b56cc321bc2c62e",
+      "bytes": 2014,
+      "variant": "128",
+      "emoji": "Memo",
+      "use": "empty-states",
+      "thumbhash": "cTiGDQI5nESfYkonaVNwJwdYCEeHd4R4WA=="
+    },
+    {
+      "path": "memo-256.avif",
+      "sha256": "0b4bb6a8cb776d0038284e18dafe8f33cb6e1eaff79dfd578a31fb2bffd10229",
+      "bytes": 3476,
+      "variant": "256",
+      "emoji": "Memo",
+      "use": "empty-states",
+      "thumbhash": "cTiGDQI5nESfYkonaVNwJwdYCEeHd4R4WA=="
+    },
+    {
+      "path": "memo-256.webp",
+      "sha256": "f412978e745a93b4930f948cd6e698d1d4aa3a3bf49b531a20a77f58001fcda5",
+      "bytes": 3052,
+      "variant": "256",
+      "emoji": "Memo",
+      "use": "empty-states",
+      "thumbhash": "cTiGDQI5nESfYkonaVNwJwdYCEeHd4R4WA=="
+    },
+    {
+      "path": "mobile-phone-128.avif",
+      "sha256": "f2e4791121579c42698d1e02921cdb07e7722b5e8ec972060ca3bba71885cb83",
+      "bytes": 2362,
+      "variant": "128",
+      "emoji": "Mobile phone",
+      "use": "domain",
+      "thumbhash": "2yaCFQBIEvx8hZypt4aHYB9oB1h3eHV5WA=="
+    },
+    {
+      "path": "mobile-phone-128.webp",
+      "sha256": "e622c618e6183c29c8280b2e95ce730b5c442378025a166f25fdac6f6105daad",
+      "bytes": 1888,
+      "variant": "128",
+      "emoji": "Mobile phone",
+      "use": "domain",
+      "thumbhash": "2yaCFQBIEvx8hZypt4aHYB9oB1h3eHV5WA=="
+    },
+    {
+      "path": "mobile-phone-256.avif",
+      "sha256": "37ed40aebdac72c1236c4161024c817f47f1142f94acd64d3d1f541e99055d14",
+      "bytes": 3090,
+      "variant": "256",
+      "emoji": "Mobile phone",
+      "use": "domain",
+      "thumbhash": "2yaCFQBIEvx8hZypt4aHYB9oB1h3eHV5WA=="
+    },
+    {
+      "path": "mobile-phone-256.webp",
+      "sha256": "8a2c4bdc463761a22f804977f98d6673cb8bc28d13d32c69859f16371cf50e89",
+      "bytes": 2578,
+      "variant": "256",
+      "emoji": "Mobile phone",
+      "use": "domain",
+      "thumbhash": "2yaCFQBIEvx8hZypt4aHYB9oB1h3eHV5WA=="
+    },
+    {
+      "path": "money-bag-128.avif",
+      "sha256": "1488bbdd4f69e0f50b4098fe52f2017f4a16e461d2f419c6381fcfbfb1a865fd",
+      "bytes": 3875,
+      "variant": "128",
+      "emoji": "Money bag",
+      "use": "domain",
+      "thumbhash": "pIuCDQI2si+dZKF51cSfsBn4B3iEiIOpZw=="
+    },
+    {
+      "path": "money-bag-128.webp",
+      "sha256": "892e6f6a138f761010bbe1422b32c54516bc6effc8b33a097033fc16d6eab90c",
+      "bytes": 3354,
+      "variant": "128",
+      "emoji": "Money bag",
+      "use": "domain",
+      "thumbhash": "pIuCDQI2si+dZKF51cSfsBn4B3iEiIOpZw=="
+    },
+    {
+      "path": "money-bag-256.avif",
+      "sha256": "6b548482cfe13d7c132e37cd4a70b551305ddbe0b22e4c5a448b341024923e42",
+      "bytes": 5508,
+      "variant": "256",
+      "emoji": "Money bag",
+      "use": "domain",
+      "thumbhash": "pIuCDQI2si+dZKF51cSfsBn4B3iEiIOpZw=="
+    },
+    {
+      "path": "money-bag-256.webp",
+      "sha256": "18ac52e3134eca3d07724dd9c8e46a8aef2fd1ed42c125ff2fcd0569099dc971",
+      "bytes": 4212,
+      "variant": "256",
+      "emoji": "Money bag",
+      "use": "domain",
+      "thumbhash": "pIuCDQI2si+dZKF51cSfsBn4B3iEiIOpZw=="
+    },
+    {
+      "path": "no-entry-128.avif",
+      "sha256": "a860e4631e83caf2684be4221a9edb4a479d396e6ca329fa5cfc1e8fbb3cce3e",
+      "bytes": 3729,
+      "variant": "128",
+      "emoji": "No entry",
+      "use": "feedback",
+      "thumbhash": "KCmHFQQ5Znh6hoJr+Idwe2n3CFeId3CHVw=="
+    },
+    {
+      "path": "no-entry-128.webp",
+      "sha256": "67ac1747da15a9bf51180fa65edacbbbf98e57a1cf1a00efbf36b7598448495c",
+      "bytes": 3012,
+      "variant": "128",
+      "emoji": "No entry",
+      "use": "feedback",
+      "thumbhash": "KCmHFQQ5Znh6hoJr+Idwe2n3CFeId3CHVw=="
+    },
+    {
+      "path": "no-entry-256.avif",
+      "sha256": "c585574ce2f65a832b7c4d14c569a53bf20743768fe13c714341e66be2b5d6e6",
+      "bytes": 4644,
+      "variant": "256",
+      "emoji": "No entry",
+      "use": "feedback",
+      "thumbhash": "KCmHFQQ5Znh6hoJr+Idwe2n3CFeId3CHVw=="
+    },
+    {
+      "path": "no-entry-256.webp",
+      "sha256": "fa8158f174b2da81f6d6579c92da3f94c42857e652b3ad163e89acad5b1d5062",
+      "bytes": 4036,
+      "variant": "256",
+      "emoji": "No entry",
+      "use": "feedback",
+      "thumbhash": "KCmHFQQ5Znh6hoJr+Idwe2n3CFeId3CHVw=="
+    },
+    {
+      "path": "office-building-128.avif",
+      "sha256": "19a5e50c4625a501ed88af759faa2df6eb95ba519d96a75f935f6b8f6934473c",
+      "bytes": 2905,
+      "variant": "128",
+      "emoji": "Office building",
+      "use": "domain",
+      "thumbhash": "KueFDQIrgFmKhZaJiOiGjz73CCiFhoB3Jw=="
+    },
+    {
+      "path": "office-building-128.webp",
+      "sha256": "7d1d5f43aa285875dcc49728dc3dbcd8450e8f16949356923eb08969c7496fcf",
+      "bytes": 2270,
+      "variant": "128",
+      "emoji": "Office building",
+      "use": "domain",
+      "thumbhash": "KueFDQIrgFmKhZaJiOiGjz73CCiFhoB3Jw=="
+    },
+    {
+      "path": "office-building-256.avif",
+      "sha256": "33a0ae78ea0bd300ddbc9a6f1da172214d7039352b3cc3008ece8ee599842b8c",
+      "bytes": 3859,
+      "variant": "256",
+      "emoji": "Office building",
+      "use": "domain",
+      "thumbhash": "KueFDQIrgFmKhZaJiOiGjz73CCiFhoB3Jw=="
+    },
+    {
+      "path": "office-building-256.webp",
+      "sha256": "dfbe1c7ca4ee08cc8333b5d753c06f6e8f74d244b19c54285a0de9c534d71ef4",
+      "bytes": 2338,
+      "variant": "256",
+      "emoji": "Office building",
+      "use": "domain",
+      "thumbhash": "KueFDQIrgFmKhZaJiOiGjz73CCiFhoB3Jw=="
+    },
+    {
+      "path": "open-mailbox-with-lowered-flag-128.avif",
+      "sha256": "f7c7fd01e32224a1af2e69f273024099558bb6ca55900fe6e7501f4ac7d5e119",
+      "bytes": 2608,
+      "variant": "128",
+      "emoji": "Open mailbox with lowered flag",
+      "use": "empty-states",
+      "thumbhash": "HPaFDQI2ga+Jd9hnV/FjqV9nOGd2iICJiA=="
+    },
+    {
+      "path": "open-mailbox-with-lowered-flag-128.webp",
+      "sha256": "e73bc3e921a06625b60ab93a08174693f694020186b97cf5fffa3e50af106299",
+      "bytes": 2336,
+      "variant": "128",
+      "emoji": "Open mailbox with lowered flag",
+      "use": "empty-states",
+      "thumbhash": "HPaFDQI2ga+Jd9hnV/FjqV9nOGd2iICJiA=="
+    },
+    {
+      "path": "open-mailbox-with-lowered-flag-256.avif",
+      "sha256": "354f7e917e64393dede7b6d726b96778102277948062b13c288f44110919cf7c",
+      "bytes": 3256,
+      "variant": "256",
+      "emoji": "Open mailbox with lowered flag",
+      "use": "empty-states",
+      "thumbhash": "HPaFDQI2ga+Jd9hnV/FjqV9nOGd2iICJiA=="
+    },
+    {
+      "path": "open-mailbox-with-lowered-flag-256.webp",
+      "sha256": "c63b83d184ce6e30efb042bec2346d444acefcd574139da38bc3cdd4bc1441bf",
+      "bytes": 2476,
+      "variant": "256",
+      "emoji": "Open mailbox with lowered flag",
+      "use": "empty-states",
+      "thumbhash": "HPaFDQI2ga+Jd9hnV/FjqV9nOGd2iICJiA=="
+    },
+    {
+      "path": "outbox-tray-128.avif",
+      "sha256": "b892baaad504541bbb478ae3472f28541db4bb3eb9baa595ec29821d8575996c",
+      "bytes": 2590,
+      "variant": "128",
+      "emoji": "Outbox tray",
+      "use": "empty-states",
+      "thumbhash": "qQaGFQQ35wiDentzSJiMj/T4CFeEeIKJZw=="
+    },
+    {
+      "path": "outbox-tray-128.webp",
+      "sha256": "adab06247b09bbe1aff16cfbbb4899764dfc2c14c08ce691e8bf786ede5c4d35",
+      "bytes": 2072,
+      "variant": "128",
+      "emoji": "Outbox tray",
+      "use": "empty-states",
+      "thumbhash": "qQaGFQQ35wiDentzSJiMj/T4CFeEeIKJZw=="
+    },
+    {
+      "path": "outbox-tray-256.avif",
+      "sha256": "7e0b42fcfae7027972660cc83865ea82d9b988d91de9e9eac6a2a9115d1195e3",
+      "bytes": 3461,
+      "variant": "256",
+      "emoji": "Outbox tray",
+      "use": "empty-states",
+      "thumbhash": "qQaGFQQ35wiDentzSJiMj/T4CFeEeIKJZw=="
+    },
+    {
+      "path": "outbox-tray-256.webp",
+      "sha256": "17ffe85ae531e364217ce25cfd1d8be6bd3eb5bdf4f12a9528de7b6b071393ff",
+      "bytes": 2730,
+      "variant": "256",
+      "emoji": "Outbox tray",
+      "use": "empty-states",
+      "thumbhash": "qQaGFQQ35wiDentzSJiMj/T4CFeEeIKJZw=="
+    },
+    {
+      "path": "package-128.avif",
+      "sha256": "c3577e8ce0f091d90cf6025361c7fd96f6c9f5995a4be5a9d7676320048de59e",
+      "bytes": 3211,
+      "variant": "128",
+      "emoji": "Package",
+      "use": "empty-states",
+      "thumbhash": "5mmCDQA3pmtvhbUou6CoKAiJB2h4h4B5WA=="
+    },
+    {
+      "path": "package-128.webp",
+      "sha256": "097f95637a855713c84757dc225e5f6f00e50d37a14702f48415363f0d27ad8c",
+      "bytes": 2820,
+      "variant": "128",
+      "emoji": "Package",
+      "use": "empty-states",
+      "thumbhash": "5mmCDQA3pmtvhbUou6CoKAiJB2h4h4B5WA=="
+    },
+    {
+      "path": "package-256.avif",
+      "sha256": "423c1896b0e726de072fed5395a3dd287af20336abd9833a18d2c8fab8955292",
+      "bytes": 4063,
+      "variant": "256",
+      "emoji": "Package",
+      "use": "empty-states",
+      "thumbhash": "5mmCDQA3pmtvhbUou6CoKAiJB2h4h4B5WA=="
+    },
+    {
+      "path": "package-256.webp",
+      "sha256": "656ba0a040d244fb3f8128a574fa0b39418748a4423d9f02d08a7c9cd7f0ee75",
+      "bytes": 3448,
+      "variant": "256",
+      "emoji": "Package",
+      "use": "empty-states",
+      "thumbhash": "5mmCDQA3pmtvhbUou6CoKAiJB2h4h4B5WA=="
+    },
+    {
+      "path": "party-popper-128.avif",
+      "sha256": "8d5daf1a53a1fe5e7d12103363a4e4bc066de29858f5dd9ac8c8c51b45eb2baf",
+      "bytes": 7027,
+      "variant": "128",
+      "emoji": "Party popper",
+      "use": "feedback",
+      "thumbhash": "40eCDQIlQFa7mqo0pJ+j1Y95HENUl3CqWQ=="
+    },
+    {
+      "path": "party-popper-128.webp",
+      "sha256": "8b174115a08436a560bca2be0ab060cea1178c4cb74afbb8608d50154444559a",
+      "bytes": 6156,
+      "variant": "128",
+      "emoji": "Party popper",
+      "use": "feedback",
+      "thumbhash": "40eCDQIlQFa7mqo0pJ+j1Y95HENUl3CqWQ=="
+    },
+    {
+      "path": "party-popper-256.avif",
+      "sha256": "4200bbdc2208be7850daa84b62accc1d8c030fd7f245d054e9999ae1055e3c69",
+      "bytes": 9167,
+      "variant": "256",
+      "emoji": "Party popper",
+      "use": "feedback",
+      "thumbhash": "40eCDQIlQFa7mqo0pJ+j1Y95HENUl3CqWQ=="
+    },
+    {
+      "path": "party-popper-256.webp",
+      "sha256": "8ab9e89aa18567ba192b2eac20cd291e171eb04709a0dd82308db0d27b6a1ed3",
+      "bytes": 8224,
+      "variant": "256",
+      "emoji": "Party popper",
+      "use": "feedback",
+      "thumbhash": "40eCDQIlQFa7mqo0pJ+j1Y95HENUl3CqWQ=="
+    },
+    {
+      "path": "partying-face-128.avif",
+      "sha256": "aeaf14382ae52c275ae8d884c82cf8d84d98f5219e974c810b16ec7c6109ce89",
+      "bytes": 5336,
+      "variant": "128",
+      "emoji": "Partying face",
+      "use": "feedback",
+      "thumbhash": "JWqCHQQ5YKpWp5uFWgU2tQDDCDeJiIB4Rw=="
+    },
+    {
+      "path": "partying-face-128.webp",
+      "sha256": "4808684eb3f85d1c283d350bf51273e8865b11bb90ec7e43948bf959e7838b10",
+      "bytes": 4286,
+      "variant": "128",
+      "emoji": "Partying face",
+      "use": "feedback",
+      "thumbhash": "JWqCHQQ5YKpWp5uFWgU2tQDDCDeJiIB4Rw=="
+    },
+    {
+      "path": "partying-face-256.avif",
+      "sha256": "a9b894eee28eed0ec97c2662cb6b7171d541e664497940eb0bc882dc4d501809",
+      "bytes": 8404,
+      "variant": "256",
+      "emoji": "Partying face",
+      "use": "feedback",
+      "thumbhash": "JWqCHQQ5YKpWp5uFWgU2tQDDCDeJiIB4Rw=="
+    },
+    {
+      "path": "partying-face-256.webp",
+      "sha256": "d756e1275374676f1affba447678d76e42bd68ae9cbc00e9b5b474194daa53d6",
+      "bytes": 6344,
+      "variant": "256",
+      "emoji": "Partying face",
+      "use": "feedback",
+      "thumbhash": "JWqCHQQ5YKpWp5uFWgU2tQDDCDeJiIB4Rw=="
+    },
+    {
+      "path": "pill-128.avif",
+      "sha256": "7cfa13d7856823b99fa3bbf1c2d42164093e68ce8acbc84ebf3e3a657237f740",
+      "bytes": 3099,
+      "variant": "128",
+      "emoji": "Pill",
+      "use": "domain",
+      "thumbhash": "JAqDFQQnmFFgj4joaW+CBteHCFg4t3CLWw=="
+    },
+    {
+      "path": "pill-128.webp",
+      "sha256": "458843298c415b3a4e36544bddc57fee83044f913dfee4cca360fb22a0db4fde",
+      "bytes": 2304,
+      "variant": "128",
+      "emoji": "Pill",
+      "use": "domain",
+      "thumbhash": "JAqDFQQnmFFgj4joaW+CBteHCFg4t3CLWw=="
+    },
+    {
+      "path": "pill-256.avif",
+      "sha256": "5a9ef5e28559bd6d6fe8dc590d9d126754f0589bb46984b4f158edfdabbb1947",
+      "bytes": 3969,
+      "variant": "256",
+      "emoji": "Pill",
+      "use": "domain",
+      "thumbhash": "JAqDFQQnmFFgj4joaW+CBteHCFg4t3CLWw=="
+    },
+    {
+      "path": "pill-256.webp",
+      "sha256": "ef5ea5662a493b40cdbb8eb03dcb98d4d43269995ef25810bbf573cfa45dbab7",
+      "bytes": 3134,
+      "variant": "256",
+      "emoji": "Pill",
+      "use": "domain",
+      "thumbhash": "JAqDFQQnmFFgj4joaW+CBteHCFg4t3CLWw=="
+    },
+    {
+      "path": "potted-plant-128.avif",
+      "sha256": "4a4d03524e3c9bfd43b8be5fd51f35fff84c1ee5a9f24447283a278fae404050",
+      "bytes": 5042,
+      "variant": "128",
+      "emoji": "Potted plant",
+      "use": "empty-states",
+      "thumbhash": "oyqCDQY0hF6gPY+xJqWfiAaoB4h2iXZ5SA=="
+    },
+    {
+      "path": "potted-plant-128.webp",
+      "sha256": "e342166070d0c17b6bef8258119fcbc9666ef15d199a2469326e41ed8966a3c8",
+      "bytes": 4574,
+      "variant": "128",
+      "emoji": "Potted plant",
+      "use": "empty-states",
+      "thumbhash": "oyqCDQY0hF6gPY+xJqWfiAaoB4h2iXZ5SA=="
+    },
+    {
+      "path": "potted-plant-256.avif",
+      "sha256": "d6aa51d7917b654f3416d9321a7cd809237e2b01f0a7c90ce4d9054a82a17212",
+      "bytes": 6328,
+      "variant": "256",
+      "emoji": "Potted plant",
+      "use": "empty-states",
+      "thumbhash": "oyqCDQY0hF6gPY+xJqWfiAaoB4h2iXZ5SA=="
+    },
+    {
+      "path": "potted-plant-256.webp",
+      "sha256": "ac2faa04cb83c393c240262dc49bb858afd472baaa9793627e50d77542f592f0",
+      "bytes": 6780,
+      "variant": "256",
+      "emoji": "Potted plant",
+      "use": "empty-states",
+      "thumbhash": "oyqCDQY0hF6gPY+xJqWfiAaoB4h2iXZ5SA=="
+    },
+    {
+      "path": "prohibited-128.avif",
+      "sha256": "2ea7055229063865ab96d6c1c87bfecb74f520031c04eb6e64599b77715f9fc5",
+      "bytes": 4073,
+      "variant": "128",
+      "emoji": "Prohibited",
+      "use": "feedback",
+      "thumbhash": "8LiGDQQ5Bphop4B+ivyZj3/5CFh4h3CHVw=="
+    },
+    {
+      "path": "prohibited-128.webp",
+      "sha256": "3658851c4de768cc0bb4464fa65d5651bb14c6c4735f423d5d4c0deed91bd58d",
+      "bytes": 3536,
+      "variant": "128",
+      "emoji": "Prohibited",
+      "use": "feedback",
+      "thumbhash": "8LiGDQQ5Bphop4B+ivyZj3/5CFh4h3CHVw=="
+    },
+    {
+      "path": "prohibited-256.avif",
+      "sha256": "2c30098d4ac143d8a4151d7732099252f16855b45a14ee3132cb413cfd43a3a3",
+      "bytes": 5800,
+      "variant": "256",
+      "emoji": "Prohibited",
+      "use": "feedback",
+      "thumbhash": "8LiGDQQ5Bphop4B+ivyZj3/5CFh4h3CHVw=="
+    },
+    {
+      "path": "prohibited-256.webp",
+      "sha256": "5f74457a939c81f56309707c0394cac0940cdbb74ce575632639c859b479f9e7",
+      "bytes": 5402,
+      "variant": "256",
+      "emoji": "Prohibited",
+      "use": "feedback",
+      "thumbhash": "8LiGDQQ5Bphop4B+ivyZj3/5CFh4h3CHVw=="
+    },
+    {
+      "path": "puzzle-piece-128.avif",
+      "sha256": "a9d281adba303c262fdd93bfcfb2da73cceed0519318ee301508d9d732791479",
+      "bytes": 4068,
+      "variant": "128",
+      "emoji": "Puzzle piece",
+      "use": "empty-states",
+      "thumbhash": "7KmBDQImoHqWSbtlVWR/BseYB2d4h4B5aA=="
+    },
+    {
+      "path": "puzzle-piece-128.webp",
+      "sha256": "322cb78930d9baa9d429d41c22c4da0fd9c42380f5b4ebfce5b9036d4b56cac7",
+      "bytes": 4032,
+      "variant": "128",
+      "emoji": "Puzzle piece",
+      "use": "empty-states",
+      "thumbhash": "7KmBDQImoHqWSbtlVWR/BseYB2d4h4B5aA=="
+    },
+    {
+      "path": "puzzle-piece-256.avif",
+      "sha256": "99e959f9a6e0ea945db29136b447d68c4f7588b3da2ed08d2b2382426c4ddadc",
+      "bytes": 6245,
+      "variant": "256",
+      "emoji": "Puzzle piece",
+      "use": "empty-states",
+      "thumbhash": "7KmBDQImoHqWSbtlVWR/BseYB2d4h4B5aA=="
+    },
+    {
+      "path": "puzzle-piece-256.webp",
+      "sha256": "6da28878fe693fb28907a235b7432aabceef2dde3ca815748e22577117c72565",
+      "bytes": 5762,
+      "variant": "256",
+      "emoji": "Puzzle piece",
+      "use": "empty-states",
+      "thumbhash": "7KmBDQImoHqWSbtlVWR/BseYB2d4h4B5aA=="
+    },
+    {
+      "path": "raising-hands-128.avif",
+      "sha256": "4cf81e6c3e69c56f323950cb9ba724bddb55cb9b03a5a83373ea8e69a295bc29",
+      "bytes": 5560,
+      "variant": "128",
+      "emoji": "Raising hands",
+      "use": "feedback",
+      "thumbhash": "aHyCDQIm94mEdoqVd+eAcQmIiBhwh3DYdw=="
+    },
+    {
+      "path": "raising-hands-128.webp",
+      "sha256": "685ebcd8bdfd75118c0f24b5ee26d9f42910b51cf7b79005ec08d5db89e01fc3",
+      "bytes": 4706,
+      "variant": "128",
+      "emoji": "Raising hands",
+      "use": "feedback",
+      "thumbhash": "aHyCDQIm94mEdoqVd+eAcQmIiBhwh3DYdw=="
+    },
+    {
+      "path": "raising-hands-256.avif",
+      "sha256": "0a58960d03fb64f35df6b73f0b9c8dcbdc5c062ddef0d3424d0bef03935a719c",
+      "bytes": 6924,
+      "variant": "256",
+      "emoji": "Raising hands",
+      "use": "feedback",
+      "thumbhash": "aHyCDQIm94mEdoqVd+eAcQmIiBhwh3DYdw=="
+    },
+    {
+      "path": "raising-hands-256.webp",
+      "sha256": "73a78223d12865859e38ca4f893c42e1ab6e73eb2fce14c56589668419fbea4a",
+      "bytes": 5470,
+      "variant": "256",
+      "emoji": "Raising hands",
+      "use": "feedback",
+      "thumbhash": "aHyCDQIm94mEdoqVd+eAcQmIiBhwh3DYdw=="
+    },
+    {
+      "path": "receipt-128.avif",
+      "sha256": "1c497206ecfe0c18f0a5067dcdb8e89ec82b411f05e382f2d23404180036f763",
+      "bytes": 2472,
+      "variant": "128",
+      "emoji": "Receipt",
+      "use": "domain",
+      "thumbhash": "tQeCBQBI1AuEanzTaXafpAjGCFh3eIV5Vw=="
+    },
+    {
+      "path": "receipt-128.webp",
+      "sha256": "450405b9e77afc6cc302d576469f0d55308516e948e8cf2bd2f0f53c457d84c6",
+      "bytes": 2290,
+      "variant": "128",
+      "emoji": "Receipt",
+      "use": "domain",
+      "thumbhash": "tQeCBQBI1AuEanzTaXafpAjGCFh3eIV5Vw=="
+    },
+    {
+      "path": "receipt-256.avif",
+      "sha256": "e9cd2c55f37ad2420a4456326efedcf344240b9c8564d8c90ea5259e9ccde4ab",
+      "bytes": 2849,
+      "variant": "256",
+      "emoji": "Receipt",
+      "use": "domain",
+      "thumbhash": "tQeCBQBI1AuEanzTaXafpAjGCFh3eIV5Vw=="
+    },
+    {
+      "path": "receipt-256.webp",
+      "sha256": "4f47172fcbfe4df36115592b05fb28a5672b89e6821bee9baaba7bf837415905",
+      "bytes": 2574,
+      "variant": "256",
+      "emoji": "Receipt",
+      "use": "domain",
+      "thumbhash": "tQeCBQBI1AuEanzTaXafpAjGCFh3eIV5Vw=="
+    },
+    {
+      "path": "red-heart-128.avif",
+      "sha256": "443a6ec87ade7fe3b05ce03ba645583f3773b2c13a08955ca8f91a627c0f856d",
+      "bytes": 3642,
+      "variant": "128",
+      "emoji": "Red heart",
+      "use": "feedback",
+      "thumbhash": "YXmDFQI3QKh0Wsm5iqePVUBYOFh3iXBpaA=="
+    },
+    {
+      "path": "red-heart-128.webp",
+      "sha256": "bbac4c795a286edfbfd9f1faa7ac2a8a447724582556254087036744d9a80d99",
+      "bytes": 2948,
+      "variant": "128",
+      "emoji": "Red heart",
+      "use": "feedback",
+      "thumbhash": "YXmDFQI3QKh0Wsm5iqePVUBYOFh3iXBpaA=="
+    },
+    {
+      "path": "red-heart-256.avif",
+      "sha256": "50fc3b302274167be9270f4d53d58acac6e12d5e2c3087ae2460427cddcd7715",
+      "bytes": 4646,
+      "variant": "256",
+      "emoji": "Red heart",
+      "use": "feedback",
+      "thumbhash": "YXmDFQI3QKh0Wsm5iqePVUBYOFh3iXBpaA=="
+    },
+    {
+      "path": "red-heart-256.webp",
+      "sha256": "1340d38cb4e97b1d61d4881cc773b79f3317649a32a2d03a5d87b3e3ddf13b95",
+      "bytes": 3718,
+      "variant": "256",
+      "emoji": "Red heart",
+      "use": "feedback",
+      "thumbhash": "YXmDFQI3QKh0Wsm5iqePVUBYOFh3iXBpaA=="
+    },
+    {
+      "path": "robot-128.avif",
+      "sha256": "261cac6d6cc6466d738d9db582ce5fc284077603a9ea92512b204ebc4d31616f",
+      "bytes": 4193,
+      "variant": "128",
+      "emoji": "Robot",
+      "use": "onboarding",
+      "thumbhash": "pkeGFQY5lUeEiI7EB6iPjJ+oGEd2iIB4Rw=="
+    },
+    {
+      "path": "robot-128.webp",
+      "sha256": "7b3880d407370b4e7e9ef79cdaa45d4fb665f575e7be4ab9de375ce1653b8ea0",
+      "bytes": 3650,
+      "variant": "128",
+      "emoji": "Robot",
+      "use": "onboarding",
+      "thumbhash": "pkeGFQY5lUeEiI7EB6iPjJ+oGEd2iIB4Rw=="
+    },
+    {
+      "path": "robot-256.avif",
+      "sha256": "4aa3cbbaca09dca4cbae7f89d117d100d2bfa97d319fd89130db8ed1dacc5f10",
+      "bytes": 5796,
+      "variant": "256",
+      "emoji": "Robot",
+      "use": "onboarding",
+      "thumbhash": "pkeGFQY5lUeEiI7EB6iPjJ+oGEd2iIB4Rw=="
+    },
+    {
+      "path": "robot-256.webp",
+      "sha256": "cd418071f6e3bda278ee28147e2e30ceed2d46aac1096517ecd1a043d489e1ff",
+      "bytes": 4406,
+      "variant": "256",
+      "emoji": "Robot",
+      "use": "onboarding",
+      "thumbhash": "pkeGFQY5lUeEiI7EB6iPjJ+oGEd2iIB4Rw=="
+    },
+    {
+      "path": "rocket-128.avif",
+      "sha256": "d9c26aef7b97c0e0159d61f38a17be19d2e431da757eb548778f12882bda8de3",
+      "bytes": 4193,
+      "variant": "128",
+      "emoji": "Rocket",
+      "use": "onboarding",
+      "thumbhash": "bIiGDQImMb+8ZrIptv00/g70B1gnuHB8Ww=="
+    },
+    {
+      "path": "rocket-128.webp",
+      "sha256": "6f32fd8a6934f8f5a3189288019d8cf9a19be580aa8e30220df31d540eeccba0",
+      "bytes": 3676,
+      "variant": "128",
+      "emoji": "Rocket",
+      "use": "onboarding",
+      "thumbhash": "bIiGDQImMb+8ZrIptv00/g70B1gnuHB8Ww=="
+    },
+    {
+      "path": "rocket-256.avif",
+      "sha256": "95ff391f2bc39540fbc39da99238337a46fb14de34f1e7ca2455511af86a4b58",
+      "bytes": 6190,
+      "variant": "256",
+      "emoji": "Rocket",
+      "use": "onboarding",
+      "thumbhash": "bIiGDQImMb+8ZrIptv00/g70B1gnuHB8Ww=="
+    },
+    {
+      "path": "rocket-256.webp",
+      "sha256": "3c46054063953a985083f4f0341aabbf06fbd6d51980508726d07e649cde9694",
+      "bytes": 4782,
+      "variant": "256",
+      "emoji": "Rocket",
+      "use": "onboarding",
+      "thumbhash": "bIiGDQImMb+8ZrIptv00/g70B1gnuHB8Ww=="
+    },
+    {
+      "path": "school-128.avif",
+      "sha256": "198a00bd76cf735ebe11e0a514b5e1453a69d4228f2e8516af1bde6df19ce6f0",
+      "bytes": 3108,
+      "variant": "128",
+      "emoji": "School",
+      "use": "domain",
+      "thumbhash": "KDmGDQIoUoqzZ4f/ZgtX62BlJ1hwh3Cpdw=="
+    },
+    {
+      "path": "school-128.webp",
+      "sha256": "b5e2c05a498807ee849934fa608a41899b9ada3b7b5c2f8c889e7e09e6b3b96e",
+      "bytes": 2762,
+      "variant": "128",
+      "emoji": "School",
+      "use": "domain",
+      "thumbhash": "KDmGDQIoUoqzZ4f/ZgtX62BlJ1hwh3Cpdw=="
+    },
+    {
+      "path": "school-256.avif",
+      "sha256": "120623c69c9c5f8a5e800bc79585e871803462e2ae633cd72ba010fe5c83ffa0",
+      "bytes": 4472,
+      "variant": "256",
+      "emoji": "School",
+      "use": "domain",
+      "thumbhash": "KDmGDQIoUoqzZ4f/ZgtX62BlJ1hwh3Cpdw=="
+    },
+    {
+      "path": "school-256.webp",
+      "sha256": "981d13866b64bb319b0bf02359c2f01ccca01386f3e5dcfba2fabcd3652e36aa",
+      "bytes": 3140,
+      "variant": "256",
+      "emoji": "School",
+      "use": "domain",
+      "thumbhash": "KDmGDQIoUoqzZ4f/ZgtX62BlJ1hwh3Cpdw=="
+    },
+    {
+      "path": "seedling-128.avif",
+      "sha256": "e6e1e43bf59567350b782ffdbaaeba16449549c1ba74f3e72f847186d81b1dde",
+      "bytes": 3584,
+      "variant": "128",
+      "emoji": "Seedling",
+      "use": "empty-states",
+      "thumbhash": "ouqBHQYllHufNIZHiZePhQanCHeIeqlIKg=="
+    },
+    {
+      "path": "seedling-128.webp",
+      "sha256": "87561b5cddf5092e0f10a7ccfc31ff4d5e463b0335f33542b3fca7f18d198fb4",
+      "bytes": 3276,
+      "variant": "128",
+      "emoji": "Seedling",
+      "use": "empty-states",
+      "thumbhash": "ouqBHQYllHufNIZHiZePhQanCHeIeqlIKg=="
+    },
+    {
+      "path": "seedling-256.avif",
+      "sha256": "400b1eaedae1f65993f24269f01dd7922e01009a3d63eed6d2442b247edf589a",
+      "bytes": 4027,
+      "variant": "256",
+      "emoji": "Seedling",
+      "use": "empty-states",
+      "thumbhash": "ouqBHQYllHufNIZHiZePhQanCHeIeqlIKg=="
+    },
+    {
+      "path": "seedling-256.webp",
+      "sha256": "7f410d9105c831131c61543b79feb52d6288afb62450ba48f42452fcf174bb35",
+      "bytes": 3214,
+      "variant": "256",
+      "emoji": "Seedling",
+      "use": "empty-states",
+      "thumbhash": "ouqBHQYllHufNIZHiZePhQanCHeIeqlIKg=="
+    },
+    {
+      "path": "shield-128.avif",
+      "sha256": "90ec59f626d0913f961bce2afe27750f2a8ebd321036cde79678ad0727eac4ba",
+      "bytes": 3116,
+      "variant": "128",
+      "emoji": "Shield",
+      "use": "onboarding",
+      "thumbhash": "6GSBDQJHo194mJl2iPZ5zm74B2iJd4N5Zw=="
+    },
+    {
+      "path": "shield-128.webp",
+      "sha256": "aff879d3af84a971cf256b16a287e260f8b1331c5ae383b983570829a075d138",
+      "bytes": 2740,
+      "variant": "128",
+      "emoji": "Shield",
+      "use": "onboarding",
+      "thumbhash": "6GSBDQJHo194mJl2iPZ5zm74B2iJd4N5Zw=="
+    },
+    {
+      "path": "shield-256.avif",
+      "sha256": "4d81366a51bebef7c4fa27c3dc2e5511ee74a218fdc6aa7ed77625fd42f3e359",
+      "bytes": 4030,
+      "variant": "256",
+      "emoji": "Shield",
+      "use": "onboarding",
+      "thumbhash": "6GSBDQJHo194mJl2iPZ5zm74B2iJd4N5Zw=="
+    },
+    {
+      "path": "shield-256.webp",
+      "sha256": "04abd4c345efa13c56e00b3f019d9941aca85e7bcfab26233d5f5d9d38d49f0d",
+      "bytes": 3400,
+      "variant": "256",
+      "emoji": "Shield",
+      "use": "onboarding",
+      "thumbhash": "6GSBDQJHo194mJl2iPZ5zm74B2iJd4N5Zw=="
+    },
+    {
+      "path": "shopping-bags-128.avif",
+      "sha256": "31dee4dd61257242a112da9fbd8e962084a175e4acd77e45e6e6eb67d05cdf65",
+      "bytes": 3000,
+      "variant": "128",
+      "emoji": "Shopping bags",
+      "use": "domain",
+      "thumbhash": "qLaBRQo4ZZishYUKdrClCEqaOVeSaGCpVg=="
+    },
+    {
+      "path": "shopping-bags-128.webp",
+      "sha256": "7e61c725557f240e711ed857b3f87b45a69fd849d179951d0f0b5b3ae523f7f9",
+      "bytes": 2300,
+      "variant": "128",
+      "emoji": "Shopping bags",
+      "use": "domain",
+      "thumbhash": "qLaBRQo4ZZishYUKdrClCEqaOVeSaGCpVg=="
+    },
+    {
+      "path": "shopping-bags-256.avif",
+      "sha256": "edae5d9908759f88ad267ff63f12f776473222f32b997be13295704b947960a3",
+      "bytes": 3809,
+      "variant": "256",
+      "emoji": "Shopping bags",
+      "use": "domain",
+      "thumbhash": "qLaBRQo4ZZishYUKdrClCEqaOVeSaGCpVg=="
+    },
+    {
+      "path": "shopping-bags-256.webp",
+      "sha256": "c0ec1a47d6f67072668d455a6b13123710f94eb5daa7f9b416130dc6d8175b24",
+      "bytes": 2908,
+      "variant": "256",
+      "emoji": "Shopping bags",
+      "use": "domain",
+      "thumbhash": "qLaBRQo4ZZishYUKdrClCEqaOVeSaGCpVg=="
+    },
+    {
+      "path": "shopping-cart-128.avif",
+      "sha256": "539a09bee7316eeea96383c80b7ce2a7f7bbdad4a51ef026adb6586312c86a89",
+      "bytes": 4876,
+      "variant": "128",
+      "emoji": "Shopping cart",
+      "use": "empty-states",
+      "thumbhash": "qweCDQAVnKK4t3DSR1mroIIKRxt3eHB5Jg=="
+    },
+    {
+      "path": "shopping-cart-128.webp",
+      "sha256": "5db7258bbb2f0994834587d6cf705a5d9326d2a1bb5f65f9c0392640bc3601bb",
+      "bytes": 5426,
+      "variant": "128",
+      "emoji": "Shopping cart",
+      "use": "empty-states",
+      "thumbhash": "qweCDQAVnKK4t3DSR1mroIIKRxt3eHB5Jg=="
+    },
+    {
+      "path": "shopping-cart-256.avif",
+      "sha256": "292cfe3aad6841c00445c98cc0005dd22bf9cba03de0a039bd71e4dfd62de8c6",
+      "bytes": 5997,
+      "variant": "256",
+      "emoji": "Shopping cart",
+      "use": "empty-states",
+      "thumbhash": "qweCDQAVnKK4t3DSR1mroIIKRxt3eHB5Jg=="
+    },
+    {
+      "path": "shopping-cart-256.webp",
+      "sha256": "a35578d0e4e8bd4f0e7b62f186e9254e33ea7277c19ef8244dc2d69553c4b5db",
+      "bytes": 5520,
+      "variant": "256",
+      "emoji": "Shopping cart",
+      "use": "empty-states",
+      "thumbhash": "qweCDQAVnKK4t3DSR1mroIIKRxt3eHB5Jg=="
+    },
+    {
+      "path": "sleeping-face-128.avif",
+      "sha256": "2990480fa38ac5ed3a5b19f593ec695aa9b17532d36b3e9318f1b438446d9931",
+      "bytes": 5058,
+      "variant": "128",
+      "emoji": "Sleeping face",
+      "use": "feedback",
+      "thumbhash": "aHuCFQY5gJuJhsw0N2/34gSKB0d4eHCHRw=="
+    },
+    {
+      "path": "sleeping-face-128.webp",
+      "sha256": "2b4498efb5ea6cfe759fd8a995043ef67a6925d97fb39ac019f238363bfedeee",
+      "bytes": 4166,
+      "variant": "128",
+      "emoji": "Sleeping face",
+      "use": "feedback",
+      "thumbhash": "aHuCFQY5gJuJhsw0N2/34gSKB0d4eHCHRw=="
+    },
+    {
+      "path": "sleeping-face-256.avif",
+      "sha256": "0a70ad7c0df7093b1ead1d522cd2e49120fab5eb0b8495194ee4af900aa2c0cf",
+      "bytes": 7293,
+      "variant": "256",
+      "emoji": "Sleeping face",
+      "use": "feedback",
+      "thumbhash": "aHuCFQY5gJuJhsw0N2/34gSKB0d4eHCHRw=="
+    },
+    {
+      "path": "sleeping-face-256.webp",
+      "sha256": "4718b2a1d733f2c6f3c9ddd9af5e0dfd01caff2d34c2b62d967853bfb9e74b30",
+      "bytes": 5422,
+      "variant": "256",
+      "emoji": "Sleeping face",
+      "use": "feedback",
+      "thumbhash": "aHuCFQY5gJuJhsw0N2/34gSKB0d4eHCHRw=="
+    },
+    {
+      "path": "sparkles-128.avif",
+      "sha256": "0442386710c6f270c1820923e3249c99dad50f6e9da46f3b1b26e77432ded90b",
+      "bytes": 4510,
+      "variant": "128",
+      "emoji": "Sparkles",
+      "use": "feedback",
+      "thumbhash": "q5uCBQIkoBychtVFpodvsga3Fmt1eJCrdw=="
+    },
+    {
+      "path": "sparkles-128.webp",
+      "sha256": "b46850020b661cc94f27377e4fa47faa8d10fdc6935a99b16d0944c1bb43f4e8",
+      "bytes": 4248,
+      "variant": "128",
+      "emoji": "Sparkles",
+      "use": "feedback",
+      "thumbhash": "q5uCBQIkoBychtVFpodvsga3Fmt1eJCrdw=="
+    },
+    {
+      "path": "sparkles-256.avif",
+      "sha256": "4f893bd63c54d25f18037274c88fab20d1818505473c82e5ef8972e7d877cf87",
+      "bytes": 5689,
+      "variant": "256",
+      "emoji": "Sparkles",
+      "use": "feedback",
+      "thumbhash": "q5uCBQIkoBychtVFpodvsga3Fmt1eJCrdw=="
+    },
+    {
+      "path": "sparkles-256.webp",
+      "sha256": "1c62e4621d3a58fb6066719124347fa62e9197d1a955c662d4c412f1cc4ce0c7",
+      "bytes": 5490,
+      "variant": "256",
+      "emoji": "Sparkles",
+      "use": "feedback",
+      "thumbhash": "q5uCBQIkoBychtVFpodvsga3Fmt1eJCrdw=="
+    },
+    {
+      "path": "speech-balloon-128.avif",
+      "sha256": "5d69dc431c2cad5f4c69a204ec813027247925cb9d99b2259fb9fbda0b1b7890",
+      "bytes": 2846,
+      "variant": "128",
+      "emoji": "Speech balloon",
+      "use": "empty-states",
+      "thumbhash": "eAeCBQBGVZh9hKkIaJePiAZ3OGd4h4BpeA=="
+    },
+    {
+      "path": "speech-balloon-128.webp",
+      "sha256": "dd9a89281029b98d37f8b223afeee0b44100e6fb8c8f07c98c94a0a8ee8532a6",
+      "bytes": 2388,
+      "variant": "128",
+      "emoji": "Speech balloon",
+      "use": "empty-states",
+      "thumbhash": "eAeCBQBGVZh9hKkIaJePiAZ3OGd4h4BpeA=="
+    },
+    {
+      "path": "speech-balloon-256.avif",
+      "sha256": "5028bc69d8211c049276dbeb321913a04c26e6cc1bd1dcf4eece429f4fec182d",
+      "bytes": 3049,
+      "variant": "256",
+      "emoji": "Speech balloon",
+      "use": "empty-states",
+      "thumbhash": "eAeCBQBGVZh9hKkIaJePiAZ3OGd4h4BpeA=="
+    },
+    {
+      "path": "speech-balloon-256.webp",
+      "sha256": "59a3d6a16ac155be52e5278a329b65108787f7ef3370956ec937e5e9138ada9d",
+      "bytes": 2882,
+      "variant": "256",
+      "emoji": "Speech balloon",
+      "use": "empty-states",
+      "thumbhash": "eAeCBQBGVZh9hKkIaJePiAZ3OGd4h4BpeA=="
+    },
+    {
+      "path": "spiral-notepad-128.avif",
+      "sha256": "854a43a12468a63c99712c8aaa9e12ca81e4b5f4beb25f1e12f3756444116952",
+      "bytes": 2339,
+      "variant": "128",
+      "emoji": "Spiral notepad",
+      "use": "empty-states",
+      "thumbhash": "tweCBQBHpzhiu4mWB4ePhAe3CGeHeHV5WA=="
+    },
+    {
+      "path": "spiral-notepad-128.webp",
+      "sha256": "b780ea12ed28ccf9c561c9a69e6f914161c74c9e8a544bcc1bc9d10c6f3539ed",
+      "bytes": 1920,
+      "variant": "128",
+      "emoji": "Spiral notepad",
+      "use": "empty-states",
+      "thumbhash": "tweCBQBHpzhiu4mWB4ePhAe3CGeHeHV5WA=="
+    },
+    {
+      "path": "spiral-notepad-256.avif",
+      "sha256": "cb81073ef06ae44d9498873ab004225b8d077550bc7594e1e57decb76c703e6d",
+      "bytes": 2815,
+      "variant": "256",
+      "emoji": "Spiral notepad",
+      "use": "empty-states",
+      "thumbhash": "tweCBQBHpzhiu4mWB4ePhAe3CGeHeHV5WA=="
+    },
+    {
+      "path": "spiral-notepad-256.webp",
+      "sha256": "61ebde971976c6f69757e7455b26519fe8358822786c253f5e767af57b48361c",
+      "bytes": 2338,
+      "variant": "256",
+      "emoji": "Spiral notepad",
+      "use": "empty-states",
+      "thumbhash": "tweCBQBHpzhiu4mWB4ePhAe3CGeHeHV5WA=="
+    },
+    {
+      "path": "star-128.avif",
+      "sha256": "84ac4c0380e6d39e93dd2a9140f44dc6885367105a86b4892982cf15f1469fe7",
+      "bytes": 3544,
+      "variant": "128",
+      "emoji": "Star",
+      "use": "feedback",
+      "thumbhash": "KF2CBQA3UJ2LhrV6aFCNoAV3CGd2eHF5eA=="
+    },
+    {
+      "path": "star-128.webp",
+      "sha256": "dc37df8375bf7e52ce33c78f5bedc9e9fbfd7f2aab8226e501adf5dcb0dd4914",
+      "bytes": 3078,
+      "variant": "128",
+      "emoji": "Star",
+      "use": "feedback",
+      "thumbhash": "KF2CBQA3UJ2LhrV6aFCNoAV3CGd2eHF5eA=="
+    },
+    {
+      "path": "star-256.avif",
+      "sha256": "740a13c8dbe8c7647f062b3aed0d6bf8757f9eeb038ac4ea10eedfe28a0d808f",
+      "bytes": 4018,
+      "variant": "256",
+      "emoji": "Star",
+      "use": "feedback",
+      "thumbhash": "KF2CBQA3UJ2LhrV6aFCNoAV3CGd2eHF5eA=="
+    },
+    {
+      "path": "star-256.webp",
+      "sha256": "8c314dac8f70ec9be3d93f17908d4dbdaf2e0d744393a3cdd4e0db8ea2605e40",
+      "bytes": 3564,
+      "variant": "256",
+      "emoji": "Star",
+      "use": "feedback",
+      "thumbhash": "KF2CBQA3UJ2LhrV6aFCNoAV3CGd2eHF5eA=="
+    },
+    {
+      "path": "star-struck-128.avif",
+      "sha256": "2b49a8a30e8e79c24571447504804ac9a99c1c1d6271b3986d389181ec481b69",
+      "bytes": 4744,
+      "variant": "128",
+      "emoji": "Star-struck",
+      "use": "feedback",
+      "thumbhash": "ZNmGFQI6dLiEd6aW96aA4xCXCEiIeHB3Rw=="
+    },
+    {
+      "path": "star-struck-128.webp",
+      "sha256": "046b79edece4f06db2aae36fe8baacfa26d75e15a89458be069e5e97d6453064",
+      "bytes": 4322,
+      "variant": "128",
+      "emoji": "Star-struck",
+      "use": "feedback",
+      "thumbhash": "ZNmGFQI6dLiEd6aW96aA4xCXCEiIeHB3Rw=="
+    },
+    {
+      "path": "star-struck-256.avif",
+      "sha256": "4f221474995769c227034cdc24b0e4fb0f530719cc6890fd5ab9b377052f2f28",
+      "bytes": 6721,
+      "variant": "256",
+      "emoji": "Star-struck",
+      "use": "feedback",
+      "thumbhash": "ZNmGFQI6dLiEd6aW96aA4xCXCEiIeHB3Rw=="
+    },
+    {
+      "path": "star-struck-256.webp",
+      "sha256": "e1d424a3ce741cc090befb8ff328d545db217d6797fe4fd832b40bc28c517ad5",
+      "bytes": 5222,
+      "variant": "256",
+      "emoji": "Star-struck",
+      "use": "feedback",
+      "thumbhash": "ZNmGFQI6dLiEd6aW96aA4xCXCEiIeHB3Rw=="
+    },
+    {
+      "path": "stethoscope-128.avif",
+      "sha256": "e32eb7b97165e46ce09a293485b7178aeeb533e61ad81f032ba5de409626929b",
+      "bytes": 4796,
+      "variant": "128",
+      "emoji": "Stethoscope",
+      "use": "domain",
+      "thumbhash": "HeWBBQIT1pm7lJtmBA03tRBCKnfEmoDHUw=="
+    },
+    {
+      "path": "stethoscope-128.webp",
+      "sha256": "b554f23bf44ceef463f9b9cd13bd97bea1aade04965adef8f7170645cc6f2c83",
+      "bytes": 4540,
+      "variant": "128",
+      "emoji": "Stethoscope",
+      "use": "domain",
+      "thumbhash": "HeWBBQIT1pm7lJtmBA03tRBCKnfEmoDHUw=="
+    },
+    {
+      "path": "stethoscope-256.avif",
+      "sha256": "96d248257cc965f750952929fc970ed71638b4e8b7d4b89031ca232389707f21",
+      "bytes": 5815,
+      "variant": "256",
+      "emoji": "Stethoscope",
+      "use": "domain",
+      "thumbhash": "HeWBBQIT1pm7lJtmBA03tRBCKnfEmoDHUw=="
+    },
+    {
+      "path": "stethoscope-256.webp",
+      "sha256": "c54bbaabc469b92ef60a91747b53f1a23586513e1b0b2bda85cfed7181d64f93",
+      "bytes": 5348,
+      "variant": "256",
+      "emoji": "Stethoscope",
+      "use": "domain",
+      "thumbhash": "HeWBBQIT1pm7lJtmBA03tRBCKnfEmoDHUw=="
+    },
+    {
+      "path": "stop-sign-128.avif",
+      "sha256": "3652436a06de3a662dba5cfd98712d6f3b17d5c5fba631c9ae5856b819509e6c",
+      "bytes": 2115,
+      "variant": "128",
+      "emoji": "Stop sign",
+      "use": "feedback",
+      "thumbhash": "4/iGDQY59HZ6h46BiCCJYnAHB0eId4CHRw=="
+    },
+    {
+      "path": "stop-sign-128.webp",
+      "sha256": "11f30abd3e7f4d8579c0eeabeed64e4cd6bc256bc4ab1006044a9904298b94c5",
+      "bytes": 2110,
+      "variant": "128",
+      "emoji": "Stop sign",
+      "use": "feedback",
+      "thumbhash": "4/iGDQY59HZ6h46BiCCJYnAHB0eId4CHRw=="
+    },
+    {
+      "path": "stop-sign-256.avif",
+      "sha256": "7dc865ddffd546285c7e21bbe9b2a32beae870a1714fe14898557d47ae062940",
+      "bytes": 3071,
+      "variant": "256",
+      "emoji": "Stop sign",
+      "use": "feedback",
+      "thumbhash": "4/iGDQY59HZ6h46BiCCJYnAHB0eId4CHRw=="
+    },
+    {
+      "path": "stop-sign-256.webp",
+      "sha256": "6ed29ec0df05446b984656cab077fbd051c16f93a9288a248866a936ba517eb7",
+      "bytes": 3022,
+      "variant": "256",
+      "emoji": "Stop sign",
+      "use": "feedback",
+      "thumbhash": "4/iGDQY59HZ6h46BiCCJYnAHB0eId4CHRw=="
+    },
+    {
+      "path": "thinking-face-128.avif",
+      "sha256": "03e2a591d773f481389d47d92de5bf46b01dfc024a39ff73cff4671282255f35",
+      "bytes": 4920,
+      "variant": "128",
+      "emoji": "Thinking face",
+      "use": "feedback",
+      "thumbhash": "Z3uCDQQ6oIhjmrmkqNpRrwi5CTd2h4F3Rw=="
+    },
+    {
+      "path": "thinking-face-128.webp",
+      "sha256": "22403e17315792ae3ba7b3c53dfd96396458047c76b5a14aca37a9c2083f07c7",
+      "bytes": 4158,
+      "variant": "128",
+      "emoji": "Thinking face",
+      "use": "feedback",
+      "thumbhash": "Z3uCDQQ6oIhjmrmkqNpRrwi5CTd2h4F3Rw=="
+    },
+    {
+      "path": "thinking-face-256.avif",
+      "sha256": "6aef5c894743e989602acf7dfff496f36ca2ea2031c5ca7712af08b059158e56",
+      "bytes": 7061,
+      "variant": "256",
+      "emoji": "Thinking face",
+      "use": "feedback",
+      "thumbhash": "Z3uCDQQ6oIhjmrmkqNpRrwi5CTd2h4F3Rw=="
+    },
+    {
+      "path": "thinking-face-256.webp",
+      "sha256": "0b58816f90fb9153559c08c79c73d961ee34b19a4abe3c8872b34b0d521a644a",
+      "bytes": 5652,
+      "variant": "256",
+      "emoji": "Thinking face",
+      "use": "feedback",
+      "thumbhash": "Z3uCDQQ6oIhjmrmkqNpRrwi5CTd2h4F3Rw=="
+    },
+    {
+      "path": "thought-balloon-128.avif",
+      "sha256": "ffed2782ff16a63e20d2d48f658e88f42320188138e6301c72eeeeb707ea84cd",
+      "bytes": 3304,
+      "variant": "128",
+      "emoji": "Thought balloon",
+      "use": "empty-states",
+      "thumbhash": "ugeCBQA3UIt7hsc5ead/iAZ4OFh4d4B6dw=="
+    },
+    {
+      "path": "thought-balloon-128.webp",
+      "sha256": "fbba099cf03a5e045afd6b0bb2605944a867e44c21ba4ebe7cb8a58f1f0d0a6a",
+      "bytes": 2800,
+      "variant": "128",
+      "emoji": "Thought balloon",
+      "use": "empty-states",
+      "thumbhash": "ugeCBQA3UIt7hsc5ead/iAZ4OFh4d4B6dw=="
+    },
+    {
+      "path": "thought-balloon-256.avif",
+      "sha256": "1cd1329954df4e7720981baa017fe24f04acc44fd682d25053146e4fbbacbfc5",
+      "bytes": 4130,
+      "variant": "256",
+      "emoji": "Thought balloon",
+      "use": "empty-states",
+      "thumbhash": "ugeCBQA3UIt7hsc5ead/iAZ4OFh4d4B6dw=="
+    },
+    {
+      "path": "thought-balloon-256.webp",
+      "sha256": "91343ae062c289526e0c4e7785fd2f40841512fc7edb5c54a5debe3b33366ced",
+      "bytes": 3090,
+      "variant": "256",
+      "emoji": "Thought balloon",
+      "use": "empty-states",
+      "thumbhash": "ugeCBQA3UIt7hsc5ead/iAZ4OFh4d4B6dw=="
+    },
+    {
+      "path": "thumbs-down-128.avif",
+      "sha256": "827cf3fa0b1195fd20b7826a37bbfd1ade895ff63e4950de73b46bc0f07e7ec7",
+      "bytes": 3739,
+      "variant": "128",
+      "emoji": "Thumbs down",
+      "use": "feedback",
+      "thumbhash": "6nyCDQI2YZ9blatXOkWP6wcKCHeLd3RpeA=="
+    },
+    {
+      "path": "thumbs-down-128.webp",
+      "sha256": "547fc5457af49f9c2f2618e95666ca795d083b7b4d598be7ff800d90b4ef6afa",
+      "bytes": 2868,
+      "variant": "128",
+      "emoji": "Thumbs down",
+      "use": "feedback",
+      "thumbhash": "6nyCDQI2YZ9blatXOkWP6wcKCHeLd3RpeA=="
+    },
+    {
+      "path": "thumbs-down-256.avif",
+      "sha256": "760e30088355840f792b6d8e3d0b7cd85da7f6d79932ae3ac4cc19671af8ad34",
+      "bytes": 4561,
+      "variant": "256",
+      "emoji": "Thumbs down",
+      "use": "feedback",
+      "thumbhash": "6nyCDQI2YZ9blatXOkWP6wcKCHeLd3RpeA=="
+    },
+    {
+      "path": "thumbs-down-256.webp",
+      "sha256": "2a955df22461187c66e6911840c52d432592cf70fafd46fb6499a5c8316e4613",
+      "bytes": 3434,
+      "variant": "256",
+      "emoji": "Thumbs down",
+      "use": "feedback",
+      "thumbhash": "6nyCDQI2YZ9blatXOkWP6wcKCHeLd3RpeA=="
+    },
+    {
+      "path": "thumbs-up-128.avif",
+      "sha256": "b3227f0c9ab9518ea6d3ce8a5f98fb19bd001eb3baa627a2ee1ae284455044dd",
+      "bytes": 3738,
+      "variant": "128",
+      "emoji": "Thumbs up",
+      "use": "feedback",
+      "thumbhash": "qYyCDQI2sB2egaVXl3WOwATHB3iEeHOZeA=="
+    },
+    {
+      "path": "thumbs-up-128.webp",
+      "sha256": "0f8660ce2a7ff6e2e5caea88d2f040e8d5effe6e0394b34cb39928b43d3554f4",
+      "bytes": 2850,
+      "variant": "128",
+      "emoji": "Thumbs up",
+      "use": "feedback",
+      "thumbhash": "qYyCDQI2sB2egaVXl3WOwATHB3iEeHOZeA=="
+    },
+    {
+      "path": "thumbs-up-256.avif",
+      "sha256": "53c61596bf4d34a92d0ab8f7d2e1ae2aa536876bfb1aa3b4730c1c6fb6220fba",
+      "bytes": 4383,
+      "variant": "256",
+      "emoji": "Thumbs up",
+      "use": "feedback",
+      "thumbhash": "qYyCDQI2sB2egaVXl3WOwATHB3iEeHOZeA=="
+    },
+    {
+      "path": "thumbs-up-256.webp",
+      "sha256": "8944d7c7e60f348198ad90115a8986ac286fc5d25645ca95fe7a50ea21e4c6ad",
+      "bytes": 3452,
+      "variant": "256",
+      "emoji": "Thumbs up",
+      "use": "feedback",
+      "thumbhash": "qYyCDQI2sB2egaVXl3WOwATHB3iEeHOZeA=="
+    },
+    {
+      "path": "ticket-128.avif",
+      "sha256": "7be314aa03698760942ab3b6f4e3633b5e38bffadf1445a49aa5cd29f728ed04",
+      "bytes": 2556,
+      "variant": "128",
+      "emoji": "Ticket",
+      "use": "domain",
+      "thumbhash": "qlyCBQJGobprd8gGeoB/+FZ4aGeId3B4hw=="
+    },
+    {
+      "path": "ticket-128.webp",
+      "sha256": "15f9ee926ca62fbec3192b282679a093e9654ae1d34b4bfecbdc944ee3648864",
+      "bytes": 2226,
+      "variant": "128",
+      "emoji": "Ticket",
+      "use": "domain",
+      "thumbhash": "qlyCBQJGobprd8gGeoB/+FZ4aGeId3B4hw=="
+    },
+    {
+      "path": "ticket-256.avif",
+      "sha256": "42e3071d8e60e53c896e7ba19676c49b78dc0ee73e8ca5e2e5f41eee4bfc7a91",
+      "bytes": 3187,
+      "variant": "256",
+      "emoji": "Ticket",
+      "use": "domain",
+      "thumbhash": "qlyCBQJGobprd8gGeoB/+FZ4aGeId3B4hw=="
+    },
+    {
+      "path": "ticket-256.webp",
+      "sha256": "8d5987667c88f5565ab234fb500b3d2e1b3e7fdbe511fa4677427dc26a614bad",
+      "bytes": 2620,
+      "variant": "256",
+      "emoji": "Ticket",
+      "use": "domain",
+      "thumbhash": "qlyCBQJGobprd8gGeoB/+FZ4aGeId3B4hw=="
+    },
+    {
+      "path": "trophy-128.avif",
+      "sha256": "486559e8218c921917ee09a6ad37efe19fea7118f65d3d9cbed6c3cc39879505",
+      "bytes": 4154,
+      "variant": "128",
+      "emoji": "Trophy",
+      "use": "feedback",
+      "thumbhash": "5YqGHQI2Zbx/lHdoeHd/9VgMB4h4h3hoNw=="
+    },
+    {
+      "path": "trophy-128.webp",
+      "sha256": "2c2ec0dc027c20a409ec8bbd0130677d1829852ee00af8617bec007c3713282d",
+      "bytes": 3692,
+      "variant": "128",
+      "emoji": "Trophy",
+      "use": "feedback",
+      "thumbhash": "5YqGHQI2Zbx/lHdoeHd/9VgMB4h4h3hoNw=="
+    },
+    {
+      "path": "trophy-256.avif",
+      "sha256": "1f51a4fb0f61c223401f226cc3f56f376435af236cbd4e75deb73db5ab24ee1b",
+      "bytes": 5383,
+      "variant": "256",
+      "emoji": "Trophy",
+      "use": "feedback",
+      "thumbhash": "5YqGHQI2Zbx/lHdoeHd/9VgMB4h4h3hoNw=="
+    },
+    {
+      "path": "trophy-256.webp",
+      "sha256": "98c930e0add0a5ba158f6186092df0de53f72ca07f116d7ea7834709ac8ca663",
+      "bytes": 3944,
+      "variant": "256",
+      "emoji": "Trophy",
+      "use": "feedback",
+      "thumbhash": "5YqGHQI2Zbx/lHdoeHd/9VgMB4h4h3hoNw=="
+    },
+    {
+      "path": "warning-128.avif",
+      "sha256": "f2728ff132a3c767d7ff5c86d78c8957e64bfa6fd772fbb25fdd733084767a16",
+      "bytes": 3188,
+      "variant": "128",
+      "emoji": "Warning",
+      "use": "feedback",
+      "thumbhash": "qIuCDQI2tgiIhol1V/h4mxz3B3hxeYWbVw=="
+    },
+    {
+      "path": "warning-128.webp",
+      "sha256": "8899b4adee62541f2ff78a935de94329d806dd70b09101eb3d64ed8cc17febf4",
+      "bytes": 2394,
+      "variant": "128",
+      "emoji": "Warning",
+      "use": "feedback",
+      "thumbhash": "qIuCDQI2tgiIhol1V/h4mxz3B3hxeYWbVw=="
+    },
+    {
+      "path": "warning-256.avif",
+      "sha256": "00b1eab3aebd19b47af2a875a4bfff195c4164054be5d377af2ac92fde5cd864",
+      "bytes": 3839,
+      "variant": "256",
+      "emoji": "Warning",
+      "use": "feedback",
+      "thumbhash": "qIuCDQI2tgiIhol1V/h4mxz3B3hxeYWbVw=="
+    },
+    {
+      "path": "warning-256.webp",
+      "sha256": "061471a51d0b4549103a6a3b61536fea3ef9c5dc5ab4fab78501e02916bf1497",
+      "bytes": 3166,
+      "variant": "256",
+      "emoji": "Warning",
+      "use": "feedback",
+      "thumbhash": "qIuCDQI2tgiIhol1V/h4mxz3B3hxeYWbVw=="
+    },
+    {
+      "path": "waving-hand-128.avif",
+      "sha256": "e4473cba0ea61a0ed77acd4dfb506b1316de1a8534d35177d080384457cc5686",
+      "bytes": 5040,
+      "variant": "128",
+      "emoji": "Waving hand",
+      "use": "onboarding",
+      "thumbhash": "KGyCDQIm8GjDV7fUcjHlUBBtEnyUeJCqaA=="
+    },
+    {
+      "path": "waving-hand-128.webp",
+      "sha256": "3bb6c4a9fcb6d5b16efb06b960b18653b9b77fe72c0b1456106500eab37dc540",
+      "bytes": 4692,
+      "variant": "128",
+      "emoji": "Waving hand",
+      "use": "onboarding",
+      "thumbhash": "KGyCDQIm8GjDV7fUcjHlUBBtEnyUeJCqaA=="
+    },
+    {
+      "path": "waving-hand-256.avif",
+      "sha256": "e5164811b511977144c2670f6e6b003577a9a172b2a828e2ee46ba90f8023063",
+      "bytes": 6696,
+      "variant": "256",
+      "emoji": "Waving hand",
+      "use": "onboarding",
+      "thumbhash": "KGyCDQIm8GjDV7fUcjHlUBBtEnyUeJCqaA=="
+    },
+    {
+      "path": "waving-hand-256.webp",
+      "sha256": "a30513ee594e38a9a03761db4e33dfd6256f6e252101ec57383b145b67e2b58b",
+      "bytes": 6204,
+      "variant": "256",
+      "emoji": "Waving hand",
+      "use": "onboarding",
+      "thumbhash": "KGyCDQIm8GjDV7fUcjHlUBBtEnyUeJCqaA=="
+    },
+    {
+      "path": "wrapped-gift-128.avif",
+      "sha256": "e83490253224a3e9c1b62fa14d3247436ffdd69bd10327585267f4903f48d13f",
+      "bytes": 3195,
+      "variant": "128",
+      "emoji": "Wrapped gift",
+      "use": "onboarding",
+      "thumbhash": "YsuGHQQ51AqDeZWHl/OGxPDnCDh3iHNpRw=="
+    },
+    {
+      "path": "wrapped-gift-128.webp",
+      "sha256": "3108bb5add97fadc1adcfd064cc174014ee7909317673aed27f4e76195625038",
+      "bytes": 2510,
+      "variant": "128",
+      "emoji": "Wrapped gift",
+      "use": "onboarding",
+      "thumbhash": "YsuGHQQ51AqDeZWHl/OGxPDnCDh3iHNpRw=="
+    },
+    {
+      "path": "wrapped-gift-256.avif",
+      "sha256": "2841881203896ced36a76d3ec245271ac71b80bad369780f754a0c1e7cc8514c",
+      "bytes": 4078,
+      "variant": "256",
+      "emoji": "Wrapped gift",
+      "use": "onboarding",
+      "thumbhash": "YsuGHQQ51AqDeZWHl/OGxPDnCDh3iHNpRw=="
+    },
+    {
+      "path": "wrapped-gift-256.webp",
+      "sha256": "0d87b751914eda634effc3848fe547df0974123e8539e3fb1ca38b847d0e0c99",
+      "bytes": 3106,
+      "variant": "256",
+      "emoji": "Wrapped gift",
+      "use": "onboarding",
+      "thumbhash": "YsuGHQQ51AqDeZWHl/OGxPDnCDh3iHNpRw=="
+    }
+  ]
+}

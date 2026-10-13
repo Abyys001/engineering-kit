@@ -1,0 +1,121 @@
+{
+  "source": "Kenney",
+  "source_url": "https://kenney.nl/assets/car-kit",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "vehicles",
+    "logistics",
+    "delivery"
+  ],
+  "use_cases": [
+    "logistics yard",
+    "delivery tracking hero"
+  ],
+  "files": [
+    {
+      "path": "ambulance.glb",
+      "sha256": "978378920a630d7c04cdf203e575ddc4ec051a97723ca29e9731b9a8147092d3",
+      "bytes": 42772,
+      "budget": "prop"
+    },
+    {
+      "path": "box.glb",
+      "sha256": "8dc7cdb0f6fe2e08584523636aa71246d2eef4152fee04861b94e7ffc2310834",
+      "bytes": 7036,
+      "budget": "prop"
+    },
+    {
+      "path": "cone.glb",
+      "sha256": "c419f2dc6765815156a02c0e9e395d5b78f9ffbd181ccf1d5f1e2730bf3fd226",
+      "bytes": 7420,
+      "budget": "prop"
+    },
+    {
+      "path": "delivery-flat.glb",
+      "sha256": "a8d37e5d80a3d8e004ef86a04fce3e1e28a656af1dfbae21f4c0b9ab23e85386",
+      "bytes": 40444,
+      "budget": "prop"
+    },
+    {
+      "path": "delivery.glb",
+      "sha256": "07ed6c302476611a0c6fa69ddf021c68d09fe4764aed95e3cbc7182e36bdb03d",
+      "bytes": 38468,
+      "budget": "prop"
+    },
+    {
+      "path": "firetruck.glb",
+      "sha256": "89d0d69f3a8b01a4be19ed1dea172a7aaa5d7d3cc5febc0ed2ec04a3cca30754",
+      "bytes": 42828,
+      "budget": "prop"
+    },
+    {
+      "path": "garbage-truck.glb",
+      "sha256": "64b807a7b6ce933e50ca7fcc59f54abfd36e411bff5a34a883f334be0f332387",
+      "bytes": 48256,
+      "budget": "prop"
+    },
+    {
+      "path": "police.glb",
+      "sha256": "7146b4338fd6a319b27cf8d05efda55895c6dcf2d025987dbd8810ab15e6fdb9",
+      "bytes": 39852,
+      "budget": "prop"
+    },
+    {
+      "path": "preview-512.webp",
+      "sha256": "69c300cb2712de9082995919515274b54c6e9eed31f37ec47fe0e384e20fc48b",
+      "bytes": 16922,
+      "variant": "512"
+    },
+    {
+      "path": "sedan.glb",
+      "sha256": "31fa00b3ac6fff88303c21d9fc4fd63e7bfbef4d82a6b6eabfc85aa0b1a68bb6",
+      "bytes": 34892,
+      "budget": "prop"
+    },
+    {
+      "path": "suv.glb",
+      "sha256": "87993f4b4514841b57f7779f83237662a02ebe890c6489ab81c7e61d87087f71",
+      "bytes": 41244,
+      "budget": "prop"
+    },
+    {
+      "path": "taxi.glb",
+      "sha256": "566dabe20de31823669746767346285ccf4b200f27e859f6157db274347799a1",
+      "bytes": 36776,
+      "budget": "prop"
+    },
+    {
+      "path": "tractor.glb",
+      "sha256": "fa680d58138ec4879ad787bb15b9af0f24b169f6d57fe9742e170e45927d6263",
+      "bytes": 39632,
+      "budget": "prop"
+    },
+    {
+      "path": "truck-flat.glb",
+      "sha256": "4d08b832d92a8d7c8ebc22ebb098683a6cc22c0b7984d4eaf2f20aa2a18cbcdc",
+      "bytes": 38572,
+      "budget": "prop"
+    },
+    {
+      "path": "truck.glb",
+      "sha256": "46f53ea50e337dec1c912852642b2a7cf0935bb7d065750284c6aa996c8e6b86",
+      "bytes": 35664,
+      "budget": "prop"
+    },
+    {
+      "path": "van.glb",
+      "sha256": "0aaa430b5253292aa10e4b3b3384604635d63d99335b436deebae67cb79da9ec",
+      "bytes": 35504,
+      "budget": "prop"
+    }
+  ]
+}

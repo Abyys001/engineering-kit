@@ -15,6 +15,11 @@ upstream repository, not just the registry's `license` field. Registry-only chec
 | Phosphor icons (3 more: hand-deposit, hand-withdraw, receipt-x) | 2.1.1 | https://github.com/phosphor-icons/core · npm `@phosphor-icons/core` | MIT (verified, already recorded) | `assets/icons/LICENSES.md` | 2026-09-28 | Finance glyphs Lucide lacks | Yes |
 | Circle Flags (41 flags) | 2.8.3 | https://github.com/HatScripts/circle-flags · npm `circle-flags` | MIT (verified) | `assets/flags/circle-flags/LICENSE.md` | 2026-09-28 | Currencies, countries, pairs | Yes. Flags depict states and aren't trademarks, but don't imply endorsement |
 | JetBrains Mono | 2.211 | already in kit | OFL-1.1 | `fonts/jetbrains-mono/OFL.txt` | earlier | Identifiers | Yes |
+| Poly Haven HDRIs (10), materials (13), models (16) | API 2026-10-12 | https://polyhaven.com/license · https://api.polyhaven.com | CC0-1.0 (verified on the licence page). API ToS: unique User-Agent, no scraping. The "Powered by Poly Haven" credit applies only to apps calling the live API | `assets/3d/{hdri,materials,models/photoreal}/LICENSE.txt` (CC0 legal code + provenance) | 2026-10-12 | 3D lighting, materials, product props | Yes, no attribution |
+| ambientCG materials (7) | API v3 2026-10-12 | https://docs.ambientcg.com/license/ | CC0-1.0 (verified) | `assets/3d/materials/LICENSE.txt` | 2026-10-12 | Brushed metal, marble, plastic, rubber, terrazzo, cork, paper | Yes |
+| Kenney packs (8: car, roads, commercial, industrial, factory, furniture, food, mini-market) | per-pack zip (pinned URL) | https://kenney.nl/support | CC0-1.0 (verified in each pack's `License.txt`). Don't use the Kenney logo | `assets/3d/models/stylized/kenney/<pack>/LICENSE.txt` (verbatim) | 2026-10-12 | Stylised domain scenes | Yes |
+| Microsoft Fluent Emoji 3D (92) | commit `1ffb34c` | https://github.com/microsoft/fluentui-emoji | MIT (LICENSE verified; README states no exclusions). The kit takes no flags or Microsoft marks | `assets/icons-3d/fluent-emoji/LICENSE.txt` (verbatim) | 2026-10-12 | Feedback, empty states, onboarding | Yes, keep the notice |
+| Open Doodles (31) | site 2026-10-13 | https://www.opendoodles.com | CC0-1.0 (verified on the site) | `assets/illustrations/people/doodles/LICENSE.txt` | 2026-10-13 | Friendly people illustrations | Yes |
 
 Web and Flutter packages recommended in `web-ui.md` and `mobile-ui.md` are MIT, ISC, BSD-3-Clause, or
 Apache-2.0 per their registries (npm `license` field; pub mirror `license:` score tags). Packages that the
@@ -29,6 +34,9 @@ kit components actually import are listed with versions in `asset-catalog.md` �
 | React Bits (in `sources/`) | MIT + Commons Clause forbids redistribution in a kit (existing kit decision) | `sources/CURATION.md` |
 | `lucide_icons` (pub) 0.257.0 | Stale since 2023-06, Lucide names drifted. Licence is fine (ISC); rejected on maintenance | pub mirror |
 | Vazirmatn FD/UI/NL/RD variants | Not a licence issue. Rejected as unnecessary duplication (digits come from formatting) | — |
+| Remix Icon (copied into the kit) | Remix Icon License v1.0 (Jan 2026) bans standalone icon packs/libraries, rival sets and logo use. npm still says Apache-2.0; the repo licence wins | https://github.com/Remix-Design/RemixIcon/blob/master/License (read 2026-10-13) |
+| Unsplash / Pexels / Pixabay libraries | Anti-compilation or anti-standalone-redistribution terms. Projects take individual files | `assets/LINK-ONLY.md` |
+| illlustrations.co new/premium sets | Forbids standalone packs and kits whose primary value is the illustrations | https://illlustrations.co/license (read 2026-10-12) |
 
 ## Needs review (not downloaded)
 
@@ -37,3 +45,5 @@ kit components actually import are listed with versions in `asset-catalog.md` �
 | LottieFiles animations | "Lottie Simple License" allows commercial use and redistribution on the same terms, but forbids compiling files "to replicate … a similar or competing service". The full text returned 403 to automated fetch, and per-file terms vary | A human reads the licence on each chosen file's page and keeps the file in the XFAM project. Process: `assets/animations/lottie/README.md` |
 | unDraw, used by hand in XFAM only | Allowed for a single product if downloaded by hand from undraw.co. It must not enter the kit | Designer downloads ≤ 6 scenes into the XFAM repo and records them in XFAM's own asset list |
 | JetBrains Mono 2.211 → 2.304 | Not a licence issue (same OFL). Replacing the files affects SoftwareService | Owner decision |
+| Humaaans | **Resolved: CC0** per humaaans.com ("CC0 Free for commercial or personal use") | Download the zip by hand (Gumroad/Blush), then ingest |
+| 3dicons, Open Peeps, Quaternius packs, KayKit packs | CC0, but there's no stable download URL (Gumroad, Google Drive, itch.io) | Download the zip by hand, then ingest with `--from`. Each pack's own licence file is re-checked |

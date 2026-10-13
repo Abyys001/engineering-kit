@@ -1,0 +1,180 @@
+{
+  "source": "Kenney",
+  "source_url": "https://kenney.nl/assets/city-kit-industrial",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "industrial",
+    "factory",
+    "warehouse"
+  ],
+  "use_cases": [
+    "manufacturing and warehouse scenes"
+  ],
+  "files": [
+    {
+      "path": "building-a.glb",
+      "sha256": "c0f4b1ecf4e42b9f2910127b9ac207e078dc4f91fdf399e6572187ef3085f0f6",
+      "bytes": 33744,
+      "budget": "prop"
+    },
+    {
+      "path": "building-b.glb",
+      "sha256": "5c749a1b515c101953995caf502d0b21f676732b33c7abef9bfc37e0a804bba1",
+      "bytes": 39028,
+      "budget": "prop"
+    },
+    {
+      "path": "building-c.glb",
+      "sha256": "9f8243e52bc804618aa4a391db48ed47f97e3bea822bc838d9147e9d3dbf22d8",
+      "bytes": 35396,
+      "budget": "prop"
+    },
+    {
+      "path": "building-d.glb",
+      "sha256": "66c8d8ad3503b49614482a21550550f380daedc6267098826816f6f0971eb305",
+      "bytes": 21488,
+      "budget": "prop"
+    },
+    {
+      "path": "building-e.glb",
+      "sha256": "2692cb4d04d996b2df4b65809b88b558085e15a054deca3be47a1e86a6f387b3",
+      "bytes": 26680,
+      "budget": "prop"
+    },
+    {
+      "path": "building-f.glb",
+      "sha256": "825d5a2100ae29539e30c61f1fe8fce0f5c1bd8c2d62bbaf73f89ba2ea807c88",
+      "bytes": 28024,
+      "budget": "prop"
+    },
+    {
+      "path": "building-g.glb",
+      "sha256": "cec541128b6bc39e902e17f096e3e798fb3a2071e0f2074e12842f69969c3cb0",
+      "bytes": 23112,
+      "budget": "prop"
+    },
+    {
+      "path": "building-h.glb",
+      "sha256": "6f057da99a2977eae41dc5afc4973f4e17439fc9b010729fb7483d9f9c3d2750",
+      "bytes": 15348,
+      "budget": "prop"
+    },
+    {
+      "path": "building-i.glb",
+      "sha256": "7b2fbd7f76450cc57b0609e8cc8fbc13ab79eda2b4f182d6150ad457665fd398",
+      "bytes": 17860,
+      "budget": "prop"
+    },
+    {
+      "path": "building-j.glb",
+      "sha256": "7dc25b6de8ef8cadbf14ba6cf58334828be1e7e0efb9fe1f3b4628e1c97e7386",
+      "bytes": 18552,
+      "budget": "prop"
+    },
+    {
+      "path": "building-k.glb",
+      "sha256": "11b21cc3cb2aad09745b984161368953078cd5f8e45c912cfcbedfd5a041b20a",
+      "bytes": 15956,
+      "budget": "prop"
+    },
+    {
+      "path": "building-l.glb",
+      "sha256": "abdc18b98b617e05d8385394fac859d2a602e37c8281d5e54a8d069f59076813",
+      "bytes": 32320,
+      "budget": "prop"
+    },
+    {
+      "path": "building-m.glb",
+      "sha256": "c18ff0e14b45250a271aca1e05cff1941672f179fb28524907beccc6874b818e",
+      "bytes": 29704,
+      "budget": "prop"
+    },
+    {
+      "path": "building-n.glb",
+      "sha256": "341c47bdb3d10a6b3a483f5f5223746e245e862d2ec60dd982fe673b3d45fe12",
+      "bytes": 22424,
+      "budget": "prop"
+    },
+    {
+      "path": "building-o.glb",
+      "sha256": "db6380d5ba05118c51216c3267c721c1184ccb1763dd676daae9c842c7e39fb7",
+      "bytes": 17192,
+      "budget": "prop"
+    },
+    {
+      "path": "building-p.glb",
+      "sha256": "5af8d194bd3a054ec5a304f43bee604cb36e6e773a83dd721e2119a10db04489",
+      "bytes": 23072,
+      "budget": "prop"
+    },
+    {
+      "path": "building-q.glb",
+      "sha256": "b4297624fd440782744baf2493d501cc708ed903ad9576cc4bbef67ef0783ad0",
+      "bytes": 35632,
+      "budget": "prop"
+    },
+    {
+      "path": "building-r.glb",
+      "sha256": "2dca9c10fe15dd925339f00207039ceb9b7e2e4d5db4bd5dd4490a61d1f25245",
+      "bytes": 34928,
+      "budget": "prop"
+    },
+    {
+      "path": "building-s.glb",
+      "sha256": "cc3bf4a41a9881a32b5633c62ff12b1739fc61cdd2f7949b6991b07db5b56e37",
+      "bytes": 17584,
+      "budget": "prop"
+    },
+    {
+      "path": "building-t.glb",
+      "sha256": "f19102bfa8a24730b0b40ef78325563afe17b3e3b578031d60f398a63ca9ab23",
+      "bytes": 29972,
+      "budget": "prop"
+    },
+    {
+      "path": "chimney-basic.glb",
+      "sha256": "69a3574f754cd51a1e2619bf63838f7aa3f6aeed79e3929e53d265e86239fd2e",
+      "bytes": 5540,
+      "budget": "prop"
+    },
+    {
+      "path": "chimney-large.glb",
+      "sha256": "1f4cebefd35eb3d8242ec54e0a8474c60d343bb5aa9e9348dd4b2be6dae1980a",
+      "bytes": 8652,
+      "budget": "prop"
+    },
+    {
+      "path": "chimney-medium.glb",
+      "sha256": "38a6773560571240aa5f55d842ce64f069e023b72cc107089565bdf12847e527",
+      "bytes": 6764,
+      "budget": "prop"
+    },
+    {
+      "path": "chimney-small.glb",
+      "sha256": "516fa64fec6ed9925c151625d7cf782f1a188c2d297879ee536113629b741dc7",
+      "bytes": 5644,
+      "budget": "prop"
+    },
+    {
+      "path": "detail-tank.glb",
+      "sha256": "51da6f9f9ec80c68bf8ec39a062bd4eff6c33d0d567bfda9ddb9f9e807b42670",
+      "bytes": 10680,
+      "budget": "prop"
+    },
+    {
+      "path": "preview-512.webp",
+      "sha256": "69f320f385a50d1e4c68ecd3d9fed3bd8c93d0f7cc9207c0ecb3f66bda84e948",
+      "bytes": 16280,
+      "variant": "512"
+    }
+  ]
+}

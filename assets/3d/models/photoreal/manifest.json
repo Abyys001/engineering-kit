@@ -1,0 +1,182 @@
+{
+  "source": "Poly Haven",
+  "source_url": "https://polyhaven.com",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "photoreal",
+    "props"
+  ],
+  "use_cases": [
+    "product/office hero scenes",
+    "pre-rendered 3D illustrations"
+  ],
+  "files": [
+    {
+      "path": "armchair-modern.glb",
+      "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "ca9db465ed23986e4db812eb108fab0c3dd81b94bf2659664b3f224ab2c576b3",
+      "bytes": 171948
+    },
+    {
+      "path": "camera.glb",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "texture_size": 256,
+      "budget": "prop",
+      "triangle_ratio": 0.5,
+      "sha256": "00ad49c342a555208c6b6c7dee0314c289f246b2fa077c6dc64f03a54a60ee2f",
+      "bytes": 263872
+    },
+    {
+      "path": "cardboard-box.glb",
+      "source_url": "https://polyhaven.com/a/cardboard_box_01",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "acf6c9d5b2b00f7d76d0facbd10f466dc202a3aa3faa39c4579cbde6a7b644d1",
+      "bytes": 205496
+    },
+    {
+      "path": "ceiling-lamp.glb",
+      "source_url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "3520b21c14caf042031d49609acb6f270972689a6a1baaa785b06a84b9c6af27",
+      "bytes": 94936
+    },
+    {
+      "path": "coffee-cart.glb",
+      "source_url": "https://polyhaven.com/a/CoffeeCart_01",
+      "license": "CC0-1.0",
+      "texture_size": 256,
+      "budget": "prop",
+      "triangle_ratio": 0.5,
+      "sha256": "d2da25239d7990d2ffd0e250cd46fdf724ac53417457ce6ad42378857665983d",
+      "bytes": 263944
+    },
+    {
+      "path": "coffee-table.glb",
+      "source_url": "https://polyhaven.com/a/coffee_table_round_01",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "c6a523f960813aac1bd15c35e5be93f4ba6515cdab76b34ff5d1f4a0fe09d488",
+      "bytes": 98856
+    },
+    {
+      "path": "desk-lamp.glb",
+      "source_url": "https://polyhaven.com/a/desk_lamp_arm_01",
+      "license": "CC0-1.0",
+      "texture_size": 256,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "36ea3979581b9c4979365630b3c304d1f510a7dcd66c663c46a55c628397573f",
+      "bytes": 278980
+    },
+    {
+      "path": "food-apple.glb",
+      "source_url": "https://polyhaven.com/a/food_apple_01",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "8ba2e6981b701a9c92e97e3d95ec9bdbeff62b9f13aac92459d5cd7555b60391",
+      "bytes": 115576
+    },
+    {
+      "path": "food-croissant.glb",
+      "source_url": "https://polyhaven.com/a/croissant",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "a01c47818e4e6036ccd4bd8362e6cef9add490cd9f79fbe7d143623567258208",
+      "bytes": 127384
+    },
+    {
+      "path": "laptop.glb",
+      "source_url": "https://polyhaven.com/a/classic_laptop",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "cc55538133ffa818e991145a1f92355d5e6d25fdd3f36b11040c9a04c3caf2df",
+      "bytes": 265148
+    },
+    {
+      "path": "notepads.glb",
+      "source_url": "https://polyhaven.com/a/office_notepads",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "040201531b7c64848bdf1dc6851200cab35b44d6644977983a38885df573954e",
+      "bytes": 25972
+    },
+    {
+      "path": "office-desk.glb",
+      "source_url": "https://polyhaven.com/a/metal_office_desk",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "9ca1a49da4a277b1dd2323c43713a8fbeb47a189bbc40e3bb3147e03689f5166",
+      "bytes": 119392
+    },
+    {
+      "path": "plant-potted-a.glb",
+      "source_url": "https://polyhaven.com/a/potted_plant_02",
+      "license": "CC0-1.0",
+      "texture_size": 256,
+      "budget": "hero",
+      "triangle_ratio": 0.25,
+      "sha256": "4d5e516b091c739bd2abacda0428109c61d86541cb7e17423734c020f5f7d3bc",
+      "bytes": 627848
+    },
+    {
+      "path": "plant-potted-b.glb",
+      "source_url": "https://polyhaven.com/a/potted_plant_04",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "cabc563fd8046de80a6bab0a8d2d0c691edd3ae184128083bdbd560b8dfb67c2",
+      "bytes": 202256
+    },
+    {
+      "path": "stationery.glb",
+      "source_url": "https://polyhaven.com/a/stationery_supplies",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "8a39ae0d685890473d9bcc7204fa9f1033a9ebb93f8702faa9b9094c24bc2997",
+      "bytes": 115552
+    },
+    {
+      "path": "television.glb",
+      "source_url": "https://polyhaven.com/a/Television_01",
+      "license": "CC0-1.0",
+      "texture_size": 512,
+      "budget": "prop",
+      "triangle_ratio": 1,
+      "sha256": "c424ad7f7aed0f857a2bfc4837aa11c1dad4d10d743085bf022c798e06eca77f",
+      "bytes": 93384
+    }
+  ]
+}

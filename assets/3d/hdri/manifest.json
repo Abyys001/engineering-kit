@@ -1,0 +1,173 @@
+{
+  "source": "Poly Haven",
+  "source_url": "https://polyhaven.com",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "hdri",
+    "environment",
+    "lighting"
+  ],
+  "use_cases": [
+    "3D product hero lighting",
+    "3D icon renders",
+    "model viewer environment"
+  ],
+  "files": [
+    {
+      "path": "dawn-warm-1k.exr",
+      "variant": "1k",
+      "source_url": "https://polyhaven.com/a/kiara_1_dawn",
+      "license": "CC0-1.0",
+      "sha256": "f111c387cfe4be12313357680cdca7cfade88b1066823d9ef8aecdfa4d006881",
+      "bytes": 1296516
+    },
+    {
+      "path": "dawn-warm-preview-512.avif",
+      "variant": "512",
+      "source_url": "https://polyhaven.com/a/kiara_1_dawn",
+      "license": "CC0-1.0",
+      "sha256": "2957dbf3be9ef9758ec49abde4441b5a50c761efbfe8bda2c4ca7f53f8a46388",
+      "bytes": 14267
+    },
+    {
+      "path": "daylight-partly-cloudy-1k.hdr",
+      "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798",
+      "bytes": 1435119,
+      "variant": "1k",
+      "source_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "daylight-partly-cloudy-preview-512.avif",
+      "variant": "512",
+      "source_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "license": "CC0-1.0",
+      "sha256": "a8553bc99c707ec11a9d8e4c0c16480489a86d796e8a7a6adc259c4e174ffdba",
+      "bytes": 6717
+    },
+    {
+      "path": "dusk-sunset-sky-1k.hdr",
+      "sha256": "cec532d8dd382bcdca98d7010fa951a782f3295f98e8bd72ee453be8d0a64e98",
+      "bytes": 1190247,
+      "variant": "1k",
+      "source_url": "https://polyhaven.com/a/belfast_sunset_puresky",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "dusk-sunset-sky-preview-512.avif",
+      "variant": "512",
+      "source_url": "https://polyhaven.com/a/belfast_sunset_puresky",
+      "license": "CC0-1.0",
+      "sha256": "e07b6ad22ca123befef3596f16434142ada67c10942561f6bfed57171e0f9f83",
+      "bytes": 3393
+    },
+    {
+      "path": "interior-lounge-1k.exr",
+      "variant": "1k",
+      "source_url": "https://polyhaven.com/a/lebombo",
+      "license": "CC0-1.0",
+      "sha256": "f6fa4dce451bceba7848f815a1401527c5edf16f8e8bd2ff297bb700fb1bc695",
+      "bytes": 955051
+    },
+    {
+      "path": "interior-lounge-preview-512.avif",
+      "variant": "512",
+      "source_url": "https://polyhaven.com/a/lebombo",
+      "license": "CC0-1.0",
+      "sha256": "36584ec43bcb35ca88768232781543469d8c8eb1811713926a882447b8e2932e",
+      "bytes": 4723
+    },
+    {
+      "path": "interior-neutral-room-preview-512.avif",
+      "variant": "512",
+      "source_url": "https://polyhaven.com/a/cayley_interior",
+      "license": "CC0-1.0",
+      "sha256": "36b01e4c9fc4ad64e66a0f9d79bc5176d6f36fa99350eb4066d57e9f0313f4e4",
+      "bytes": 13251
+    },
+    {
+      "path": "overcast-soft-1k.hdr",
+      "sha256": "c18aa40364d1b5aa788f309f1c64d891c386e6f8e7d958c329f7470489e04f8a",
+      "bytes": 1282823,
+      "variant": "1k",
+      "source_url": "https://polyhaven.com/a/kloppenheim_07_puresky",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "overcast-soft-preview-512.avif",
+      "variant": "512",
+      "source_url": "https://polyhaven.com/a/kloppenheim_07_puresky",
+      "license": "CC0-1.0",
+      "sha256": "f666c227e8bbd2bfb3e22215a408b5a6bd97a4f33892cbcecb13a83de84c6e22",
+      "bytes": 4397
+    },
+    {
+      "path": "studio-loft-daylight-1k.exr",
+      "variant": "1k",
+      "source_url": "https://polyhaven.com/a/photo_studio_loft_hall",
+      "license": "CC0-1.0",
+      "sha256": "ae706a5f618ac2c19026760b9eb5d96c53953ba7d2badb5a70ee309877132168",
+      "bytes": 1515646
+    },
+    {
+      "path": "studio-loft-daylight-preview-512.avif",
+      "variant": "512",
+      "source_url": "https://polyhaven.com/a/photo_studio_loft_hall",
+      "license": "CC0-1.0",
+      "sha256": "6efe57ea49313ffa0e9a1a419b3347fa0adc823ccd1cc4bc0f4f127566f48de2",
+      "bytes": 14377
+    },
+    {
+      "path": "studio-photo-bright-1k.exr",
+      "variant": "1k",
+      "source_url": "https://polyhaven.com/a/photo_studio_01",
+      "license": "CC0-1.0",
+      "sha256": "30434853f58e4929efd4a2b6e3aa1cd17d4e7eef2a71b601842b083dd78055df",
+      "bytes": 1196935
+    },
+    {
+      "path": "studio-photo-bright-preview-512.avif",
+      "variant": "512",
+      "source_url": "https://polyhaven.com/a/photo_studio_01",
+      "license": "CC0-1.0",
+      "sha256": "257ddfdbbe57049d70370c3efa0f9b78eef700cb837c19a084888b99873774ce",
+      "bytes": 6333
+    },
+    {
+      "path": "studio-softbox-neutral-1k.exr",
+      "variant": "1k",
+      "source_url": "https://polyhaven.com/a/studio_small_09",
+      "license": "CC0-1.0",
+      "sha256": "44dcbed056512ecd8afd2a3d7ba73d2dd4c24694d0c72005fafcb2469bbc8fd4",
+      "bytes": 1319434
+    },
+    {
+      "path": "studio-softbox-neutral-preview-512.avif",
+      "variant": "512",
+      "source_url": "https://polyhaven.com/a/studio_small_09",
+      "license": "CC0-1.0",
+      "sha256": "747dff49b34644b81523fa632d0da1d006fa9073256e74e89cbec54252aae28f",
+      "bytes": 5397
+    },
+    {
+      "path": "studio-warm-wood-1k.exr",
+      "variant": "1k",
+      "source_url": "https://polyhaven.com/a/brown_photostudio_02",
+      "license": "CC0-1.0",
+      "sha256": "9f09167a4d104c84045750451b0aee0c513372d3adee23c3b3fa2a2f40888196",
+      "bytes": 1352580
+    },
+    {
+      "path": "studio-warm-wood-preview-512.avif",
+      "variant": "512",
+      "source_url": "https://polyhaven.com/a/brown_photostudio_02",
+      "license": "CC0-1.0",
+      "sha256": "2694d2b7fe49ad2f7f67f3a3997273315dafd43ca78a2dc37d93b72a4c1cc2c8",
+      "bytes": 9583
+    }
+  ]
+}

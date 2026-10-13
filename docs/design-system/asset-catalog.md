@@ -20,6 +20,13 @@ Provenance for every design asset and package the XFAM design library uses. Lice
 | CSS/SVG animation snippets | motion | — | existing kit-original | kit | `assets/animations/` | reused (spinner, shimmer, count-up) |
 | Lottie animations | motion | — | none downloaded | — | `assets/animations/lottie/README.md` (process only) | — |
 | Illustrations | illustration | — | existing kit-original; unDraw rejected | kit | `assets/illustrations/` | reuse for empty states if needed |
+| HDRIs (10, 1K committed + 512 AVIF previews; 2K restorable) | hdri | API 2026-10-12 | Poly Haven | CC0-1.0 | `assets/3d/hdri/` | ModelViewer / HdriStage (Phase 2) |
+| PBR materials (20; colour + normal + ARM, 1K WebP) | material | 2026-10-12 | Poly Haven + ambientCG | CC0-1.0 | `assets/3d/materials/` | 3D scenes |
+| Photoreal props (16 GLB, meshopt + WebP) | 3d model | 2026-10-12 | Poly Haven | CC0-1.0 | `assets/3d/models/photoreal/` | 3D heroes |
+| Stylised packs (8 Kenney packs, 525 GLB) | 3d model | 2026-10-12 | Kenney | CC0-1.0 | `assets/3d/models/stylized/kenney/` | IsoScene (Phase 2), domain presets |
+| Fluent Emoji 3D (92 × 128/256 AVIF + WebP) | 3d icon | `1ffb34c` | Microsoft | MIT | `assets/icons-3d/fluent-emoji/` | Empty/success states |
+| Open Doodles (31 SVG, CSS-variable colours) | illustration | 2026-10-13 | Pablo Stanley | CC0-1.0 | `assets/illustrations/people/doodles/` | Empty states, onboarding |
+| Decorative generators (5 kinds, seeded) + 15 samples | generator | kit 2026-10-12 | kit-original | MIT (kit) | `assets/decorative/generators/` | Per-product backgrounds |
 
 Downloaded 2026-09-28. Upstream archives were unpacked in a scratch directory. Only the files listed above were
 copied into the kit.

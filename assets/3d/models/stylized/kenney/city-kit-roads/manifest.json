@@ -1,0 +1,156 @@
+{
+  "source": "Kenney",
+  "source_url": "https://kenney.nl/assets/city-kit-roads",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "roads",
+    "city",
+    "logistics"
+  ],
+  "use_cases": [
+    "route and delivery scenes"
+  ],
+  "files": [
+    {
+      "path": "construction-barrier.glb",
+      "sha256": "f79dbed5a99a3e8789d5e3c0608ea85aa7981d912d3f6db6a7d58ad568528669",
+      "bytes": 5324,
+      "budget": "prop"
+    },
+    {
+      "path": "construction-cone.glb",
+      "sha256": "ef4ac6bb40ed2f625586683aaabd8ac84bebf774c154930c11e4a178b5d9f0b6",
+      "bytes": 4952,
+      "budget": "prop"
+    },
+    {
+      "path": "construction-fence.glb",
+      "sha256": "a64e9d058e65f1b95206f93f87b05d1b2e7d17bb40a4328307c0ffdae931cc9d",
+      "bytes": 6936,
+      "budget": "prop"
+    },
+    {
+      "path": "construction-light.glb",
+      "sha256": "803882464a8a99da13bef9ddb79ed5cdfb4619c044de8901a6155f2d5c1fcc11",
+      "bytes": 6660,
+      "budget": "prop"
+    },
+    {
+      "path": "dumpster.glb",
+      "sha256": "34922a8b741711ccd3edd59c67e4efe9fbe77e0596341c2acb04f02df0b5925d",
+      "bytes": 8224,
+      "budget": "prop"
+    },
+    {
+      "path": "light-square.glb",
+      "sha256": "af824ac8aacf9ae052fec084caa0b008b2497fb90a6ce31a495414eb00f2f141",
+      "bytes": 4852,
+      "budget": "prop"
+    },
+    {
+      "path": "preview-512.webp",
+      "sha256": "fb9f37c2dacd5590a7d37f245b45b7ca620d5d4016b1b2e422c83bb0e938ff08",
+      "bytes": 11778,
+      "variant": "512"
+    },
+    {
+      "path": "road-bend.glb",
+      "sha256": "670eb164ccfd90e2e340aaecaca6d6eb57f8c32a5b1c6bd2200021d2702101b2",
+      "bytes": 6860,
+      "budget": "prop"
+    },
+    {
+      "path": "road-crossing.glb",
+      "sha256": "cd26920f79840dfdbe0f2a7c1bf75f860e9308d62234f39f62fa07b18220c2b4",
+      "bytes": 4712,
+      "budget": "prop"
+    },
+    {
+      "path": "road-crossroad.glb",
+      "sha256": "3b0cbb2cc70da5da6a3744390d1d0b52dc81a6ba2a1cc54e0acefc9451eea40f",
+      "bytes": 5104,
+      "budget": "prop"
+    },
+    {
+      "path": "road-end.glb",
+      "sha256": "2cf8bc6e7cdaab283692f86009d08ca4647404be07fcda5feb617a25aa7a237a",
+      "bytes": 4328,
+      "budget": "prop"
+    },
+    {
+      "path": "road-intersection.glb",
+      "sha256": "ab7c423e196e0f0f39736122ab50c7ceedc7dff8202d93de76eef9850f96c5cc",
+      "bytes": 4856,
+      "budget": "prop"
+    },
+    {
+      "path": "road-roundabout.glb",
+      "sha256": "f2cb9de76fae882738fc2cf9230b9fd1093e8175452b65ac6c89acde2e52015d",
+      "bytes": 16884,
+      "budget": "prop"
+    },
+    {
+      "path": "road-sign-empty-hanging.glb",
+      "sha256": "89f8de23b98f6510792b706a360f2513ddfaf462f0236a5f243d55991bf38421",
+      "bytes": 5812,
+      "budget": "prop"
+    },
+    {
+      "path": "road-sign-empty.glb",
+      "sha256": "c73908fd190b3c6e84b384e07c61f0caa9fb6412780883ffc990275ebcaf66a7",
+      "bytes": 4524,
+      "budget": "prop"
+    },
+    {
+      "path": "road-sign-object-stop.glb",
+      "sha256": "b70ee9a9e05fa189e7864a4f44635310f78b2d3fed576fbd5256919c48d694ae",
+      "bytes": 5036,
+      "budget": "prop"
+    },
+    {
+      "path": "road-sign-object-street.glb",
+      "sha256": "96c27f8e5253c29df1a58f440db64b136199d6e551a596b00e212894320a4587",
+      "bytes": 4848,
+      "budget": "prop"
+    },
+    {
+      "path": "road-sign-object-warning.glb",
+      "sha256": "ec0a45667ea31b21b71b28160a564063e5e7b657acd53f5fe28e1d9a25aa6a82",
+      "bytes": 5304,
+      "budget": "prop"
+    },
+    {
+      "path": "road-sign-stop.glb",
+      "sha256": "4d4e34a0789454bb9ca95c9bdbb1f52ad489a3060e5c9cc90479f524ba61118f",
+      "bytes": 5684,
+      "budget": "prop"
+    },
+    {
+      "path": "road-sign-street.glb",
+      "sha256": "45eb518881a74a293b9627af7c958774158a15a25b3bb6682f8e30dec7c61d87",
+      "bytes": 6304,
+      "budget": "prop"
+    },
+    {
+      "path": "road-sign-warning.glb",
+      "sha256": "a858d8413e54e97963a0c861a473e6a0379c7853935b3485e543be554c802f95",
+      "bytes": 5980,
+      "budget": "prop"
+    },
+    {
+      "path": "road-straight.glb",
+      "sha256": "bb23676f5d54a3b4aa50598d947199de423cb7d84e3d69519f9e3d794f668124",
+      "bytes": 4352,
+      "budget": "prop"
+    }
+  ]
+}

@@ -19,6 +19,8 @@ Scope: customer web app, staff console, owner console, tenant website/builder. T
 | Charts | `recharts` (through shadcn `chart`) | 3.10.1 | MIT |
 | URL state / theme / i18n | `nuqs`, `next-themes`, `next-intl` | 2.10.1, 0.4.6, 4.14.7 | MIT |
 
+Other families (Tabler, Phosphor, Hugeicons free, Material Symbols; one per product) and the Remix Icon restriction: [`icon-families.md`](icon-families.md).
+
 No other UI framework. Add a package only when these can't do the job, and record why in `asset-catalog.md`.
 `date-fns-jalali` 4.4.0-0 is a pre-release tag, so pin it exactly.
 

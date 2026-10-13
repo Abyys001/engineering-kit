@@ -1,0 +1,157 @@
+{
+  "source": "Kenney",
+  "source_url": "https://kenney.nl/assets/city-kit-commercial",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "buildings",
+    "city",
+    "retail",
+    "office"
+  ],
+  "use_cases": [
+    "real-estate and storefront scenes"
+  ],
+  "files": [
+    {
+      "path": "building-a.glb",
+      "sha256": "ae7c12f032d2ed18602778727e20035f65088e7bce9c067023a836fe55e74bd9",
+      "bytes": 22428,
+      "budget": "prop"
+    },
+    {
+      "path": "building-b.glb",
+      "sha256": "00befdad0cd0e51f19562e672eaa5b12aa5d0cb79820d15612bf6452dc4b5095",
+      "bytes": 22668,
+      "budget": "prop"
+    },
+    {
+      "path": "building-c.glb",
+      "sha256": "875e592491f78a308462b61578760fd200c46895ab558f5792c018aa2d43c0b1",
+      "bytes": 22228,
+      "budget": "prop"
+    },
+    {
+      "path": "building-d.glb",
+      "sha256": "1aa80b52549a5b9086bea8106b3b27dcf3017820988d37e5fbf97620ab4bdf18",
+      "bytes": 21328,
+      "budget": "prop"
+    },
+    {
+      "path": "building-e.glb",
+      "sha256": "f20ce9cfa3734ccd74cad6b33c59fd8cc6139a2e4cf3b5003c3392dda1d5615c",
+      "bytes": 27076,
+      "budget": "prop"
+    },
+    {
+      "path": "building-f.glb",
+      "sha256": "549ec9c4eb69081ca71b67fb7a4082bbef854e141432433c5579f7f12ce5e297",
+      "bytes": 30840,
+      "budget": "prop"
+    },
+    {
+      "path": "building-g.glb",
+      "sha256": "d117c1a0c183bd0d4896c42a66f2126cd0dd1753e426995eb126a1bdd4dc711e",
+      "bytes": 32984,
+      "budget": "prop"
+    },
+    {
+      "path": "building-h.glb",
+      "sha256": "a6ff0dfa9f8a5df739970a8a17f09ebd7881b8223885f642860ef9a28d5b7a08",
+      "bytes": 26420,
+      "budget": "prop"
+    },
+    {
+      "path": "building-i.glb",
+      "sha256": "6f3da00054d64b1f8bab62f0ad78322ad4ee83ff7a23c02a98785fb25b0c3e19",
+      "bytes": 40904,
+      "budget": "prop"
+    },
+    {
+      "path": "building-j.glb",
+      "sha256": "35b7046245fb605f355ad1bbb2ec205a79dc9693b6846c4945c25377a92ddc34",
+      "bytes": 80844,
+      "budget": "prop"
+    },
+    {
+      "path": "building-k.glb",
+      "sha256": "20ba3ac281f4a5dd819d5d14506281c20f436e52b0d8b49d34996e48b606d4a5",
+      "bytes": 47388,
+      "budget": "prop"
+    },
+    {
+      "path": "building-l.glb",
+      "sha256": "8e5db38b6ad696dc362b86328b945a2af8fcb281c314989cafd2bbb6b3a271f6",
+      "bytes": 53112,
+      "budget": "prop"
+    },
+    {
+      "path": "building-m.glb",
+      "sha256": "1bb45b9c23f49d52e8f129d1c0ded62e3a687655291c52bf8116115b09388a0c",
+      "bytes": 54056,
+      "budget": "prop"
+    },
+    {
+      "path": "building-n.glb",
+      "sha256": "0b54c53f31a2f602ead0fd63277fbde9b2df15a594199d83d01b4885857b14d3",
+      "bytes": 61240,
+      "budget": "prop"
+    },
+    {
+      "path": "building-skyscraper-a.glb",
+      "sha256": "5c020fbaa2eb583b2158ad74ccec6d477553de56ef75d19d166d75f609febdd5",
+      "bytes": 22816,
+      "budget": "prop"
+    },
+    {
+      "path": "building-skyscraper-b.glb",
+      "sha256": "6564cf08144d69a7ff59d87ebafe05e6d9b2851428dcfcf5569d3302e363e345",
+      "bytes": 27000,
+      "budget": "prop"
+    },
+    {
+      "path": "building-skyscraper-c.glb",
+      "sha256": "818654c6e420b036d787d732b830a1c1382cb5efc762f1224ca9111976cb4f31",
+      "bytes": 29212,
+      "budget": "prop"
+    },
+    {
+      "path": "building-skyscraper-d.glb",
+      "sha256": "3c17409c57a71627acab30fc22ea72202caaaff44acb9d3fbca94415524d321f",
+      "bytes": 32240,
+      "budget": "prop"
+    },
+    {
+      "path": "building-skyscraper-e.glb",
+      "sha256": "8ed3fa2897fd5b92ae3b5e5bfb23a39784a07837fe4aab8907eed15d680d361c",
+      "bytes": 20340,
+      "budget": "prop"
+    },
+    {
+      "path": "low-detail-building-a.glb",
+      "sha256": "69fc6bc9ab1907cbb36a7c1b1b928dc7422ebc308f12f09d5b529993f96562b4",
+      "bytes": 6104,
+      "budget": "prop"
+    },
+    {
+      "path": "low-detail-building-b.glb",
+      "sha256": "0764a8acdc94e02cbbf892d480525ff4b206b823d0b46e947a1fd20bd5edd8e4",
+      "bytes": 6364,
+      "budget": "prop"
+    },
+    {
+      "path": "preview-512.webp",
+      "sha256": "24d12129b90642bf5c96f2a68c1958fc0815f98c263f0eb1b35cb01a3bb89054",
+      "bytes": 17342,
+      "variant": "512"
+    }
+  ]
+}

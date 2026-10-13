@@ -1,0 +1,888 @@
+{
+  "source": "Kenney",
+  "source_url": "https://kenney.nl/assets/factory-kit",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "factory",
+    "conveyor",
+    "manufacturing"
+  ],
+  "use_cases": [
+    "production line scenes"
+  ],
+  "files": [
+    {
+      "path": "arrow-basic-rounded.glb",
+      "sha256": "4d6c343058001e196913d5a5d61b64ee9ebd915006e42f6b8f4293aec841b1b8",
+      "bytes": 4628,
+      "budget": "prop"
+    },
+    {
+      "path": "arrow-basic.glb",
+      "sha256": "58900f26e407044edb62f1a13f1a08885b6e1d23e8baed9f7209d5f9aa6a6199",
+      "bytes": 4256,
+      "budget": "prop"
+    },
+    {
+      "path": "arrow-rounded.glb",
+      "sha256": "6c230f17f0237f5e0e700baaa35dbc2cc69dddccd0e7f828aa297998c0f97896",
+      "bytes": 4668,
+      "budget": "prop"
+    },
+    {
+      "path": "arrow.glb",
+      "sha256": "1b004f9a8b1cfb58e4aacbf33581ace518531fdb7aae0215abde1954a3117400",
+      "bytes": 4288,
+      "budget": "prop"
+    },
+    {
+      "path": "box-large.glb",
+      "sha256": "78b5e88a56557148d82aaff5d2ef2bae7f5490f472e0e59997f60180a9366c47",
+      "bytes": 4904,
+      "budget": "prop"
+    },
+    {
+      "path": "box-long.glb",
+      "sha256": "d584d24d353e09c5fd386e70aff28ed180ce850a7f804c2e2a3828fcebeea556",
+      "bytes": 4904,
+      "budget": "prop"
+    },
+    {
+      "path": "box-small.glb",
+      "sha256": "dc1d083fede7b9b6ee050780fea777b52ffdbfce473383001cbddbc4eb8bdfc8",
+      "bytes": 4936,
+      "budget": "prop"
+    },
+    {
+      "path": "box-wide.glb",
+      "sha256": "c42008835b45559f9ecb13804e444e58b9fafb3d96e8ac769ab0462217b87eda",
+      "bytes": 4852,
+      "budget": "prop"
+    },
+    {
+      "path": "button-floor-round-small.glb",
+      "sha256": "7e5c1cb74e250d98cd124988708b4c99f7f95f422d4578208b71b786788a6f5e",
+      "bytes": 9848,
+      "budget": "prop"
+    },
+    {
+      "path": "button-floor-round.glb",
+      "sha256": "aa14b52a37aab70e689433b0afb2640b0fcfb4163b183ec31adf2b63bab461e7",
+      "bytes": 9756,
+      "budget": "prop"
+    },
+    {
+      "path": "button-floor-square-small.glb",
+      "sha256": "be09b10d2b01ceb7d8d68004e1ff8036a2a95b6ed6b76efe4f458f0f6d972ca3",
+      "bytes": 10272,
+      "budget": "prop"
+    },
+    {
+      "path": "button-floor-square.glb",
+      "sha256": "cbb5d183f1a3c22a2faddfefa3efd254eebec94cebf6d0fcda3e1a8f62209700",
+      "bytes": 10196,
+      "budget": "prop"
+    },
+    {
+      "path": "catwalk-corner.glb",
+      "sha256": "0151e5a22b9e5507cea22060bf5cd9029d7039cd3c7d65c4a096316481caf91f",
+      "bytes": 15008,
+      "budget": "prop"
+    },
+    {
+      "path": "catwalk-cross.glb",
+      "sha256": "4e2cfcbc773db8dc7b1c71c802a816369026bcc5e57ab764ea90398db9efa0e8",
+      "bytes": 8112,
+      "budget": "prop"
+    },
+    {
+      "path": "catwalk-junction.glb",
+      "sha256": "b399b99f43643844f1e153c43dd44411d07c93c9fe8e60bd77e8dab97cc4763e",
+      "bytes": 10576,
+      "budget": "prop"
+    },
+    {
+      "path": "catwalk-stairs-loop.glb",
+      "sha256": "575286a2eb7a366f7f82270644f8d5cad56001445c21578c7a054745856ecd4d",
+      "bytes": 10672,
+      "budget": "prop"
+    },
+    {
+      "path": "catwalk-stairs.glb",
+      "sha256": "5026762406167c9605936e81076f062f43d1854386d97abd13ec6add35af93c4",
+      "bytes": 17988,
+      "budget": "prop"
+    },
+    {
+      "path": "catwalk-straight.glb",
+      "sha256": "19335f9fe4fcc8ba1cca785e39ad02162595083d3bfd8e1747c516649451de72",
+      "bytes": 10952,
+      "budget": "prop"
+    },
+    {
+      "path": "cog-a.glb",
+      "sha256": "dfaf9ca9b024a59ef9f2d6b0f481a49f32c1817368c9d336824a3e7fab1bc7d7",
+      "bytes": 5916,
+      "budget": "prop"
+    },
+    {
+      "path": "cog-b.glb",
+      "sha256": "a72686e0fcf4de72f5aefdd4f13ed0d2d2ba9d7d4028280b0da3be3d16146217",
+      "bytes": 6412,
+      "budget": "prop"
+    },
+    {
+      "path": "cog-c.glb",
+      "sha256": "be0a02a5c8dd161b5cf878f030df8c72d34d6a920b6e5cf0293c50de21110ee1",
+      "bytes": 5924,
+      "budget": "prop"
+    },
+    {
+      "path": "cog-d.glb",
+      "sha256": "331fd26cfa3192510fafd45cc91a04821b511b1bc149b1e118b7e5747c953121",
+      "bytes": 5976,
+      "budget": "prop"
+    },
+    {
+      "path": "cog-e.glb",
+      "sha256": "e57997011e12d9a26c6c477863a83f0d3c300f165a71de3011b7460bff08a4df",
+      "bytes": 6892,
+      "budget": "prop"
+    },
+    {
+      "path": "cone.glb",
+      "sha256": "f44fa45d7f48dd14d4bc2c972abe8e278100b31f762081958a5bfc916fa3ced3",
+      "bytes": 5132,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars-fence-slope.glb",
+      "sha256": "dd5cba01609b7c7c5ad35a1367ac0506bd6fb723a748bd59f1cabceeb83bd7a6",
+      "bytes": 9532,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars-fence.glb",
+      "sha256": "c6e10c0691bca158261fe081b91115950748dc98036b4f8a8142e21dbd0373a0",
+      "bytes": 8980,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars-high-slope.glb",
+      "sha256": "588e74098e09e036d916df80701be2a501a697176ceac51478cd25aa815e9d48",
+      "bytes": 7616,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars-high.glb",
+      "sha256": "c41b4f09d4be2dd90de9c3406c5daba193eee7d9d7d3766c6ba0723ad0802ed8",
+      "bytes": 7244,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars-sides.glb",
+      "sha256": "63792e175703b7997e9f0b99976183b510c7bf10044ba261b6c929bef512e181",
+      "bytes": 6732,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars-stripe-fence-slope.glb",
+      "sha256": "80a0e87f2eb6468f00a10fb1fed41a04eb9c7b7db5b1a425011a67195ea42ef3",
+      "bytes": 12060,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars-stripe-fence.glb",
+      "sha256": "1eb255cf587c132837070b39512f6dc75c4fd3448dfb09ac092c962859f5dfa0",
+      "bytes": 11468,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars-stripe-high-slope.glb",
+      "sha256": "a32805e52aad6a0f2e1e069226b1d8b795d538315e9817afafcc6385d9d57714",
+      "bytes": 10164,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars-stripe-high.glb",
+      "sha256": "450fdfc14e6d81cbcc9eec29fca4dbb763015fb2d83b75ab3e475ef7c133d291",
+      "bytes": 9620,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars-stripe-side.glb",
+      "sha256": "2b3bf60d7efe2fdc82aa232f60ac2824177310813cb8ae6a17a5ce8554ae68a6",
+      "bytes": 8656,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars-stripe.glb",
+      "sha256": "be5beb58f5dcba1eed3c5b10bb855704c087e72a07ec312525656482ac09a028",
+      "bytes": 8192,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-bars.glb",
+      "sha256": "38d50a542c76b9cd973ff5c1e7f92b6e061a9f4e778a3ec7bbe9cbcce912b972",
+      "bytes": 6132,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-corner.glb",
+      "sha256": "3092e61589700ef1c15d924de427d18426733381b27352aea3b4579ea43615c6",
+      "bytes": 8360,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-cross.glb",
+      "sha256": "fece090b11f535532597008904af1751505d060af87a3c39354da7c297860324",
+      "bytes": 5004,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-junction-t.glb",
+      "sha256": "40ad8d7189309a47fcb196d52f9fa77c289abcc656a277ac4c5d55c751c53f8a",
+      "bytes": 6232,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-long-part-end.glb",
+      "sha256": "322d5ee96cbfbdd4d35568b1e5bd2b29496b47f0e9d70f4138ad6c147ebd87a5",
+      "bytes": 6232,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-long-part-middle.glb",
+      "sha256": "a2c0887558f9ca837d88467aff7b78a4920cf8036daa80a7afbecd96954f9778",
+      "bytes": 4516,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-long-sides-part-end.glb",
+      "sha256": "c6a49ad28d9cad8d8f03ecc53d63e3828775a43980b8ea9deb1545e0f159cde9",
+      "bytes": 6800,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-long-sides-part-middle.glb",
+      "sha256": "e6b54af84b236a46c84f1be715b22332000b3d5f4952bb5f1dd46070b4d7c534",
+      "bytes": 5072,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-long-sides.glb",
+      "sha256": "001a2b35e6b55fcf5ea3785df88b4c63ba50bec4b08f57bb925654844372618d",
+      "bytes": 7868,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-long-stripe-sides-part-end.glb",
+      "sha256": "19ad49245888ca549b912427fb27e056ffa8de5bfea5ac68ed926d5deb2ac907",
+      "bytes": 7284,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-long-stripe-sides-part-middle.glb",
+      "sha256": "1ae84c6ac2dc1bbb4cddc89d4cf9bd2f2839f74b43a70f9ae3c8e82330185d24",
+      "bytes": 5372,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-long-stripe-sides.glb",
+      "sha256": "25a07695c8b3822f20076b734c523262c60e27660fba4bb19f13f059090c5380",
+      "bytes": 8444,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-long-stripe.glb",
+      "sha256": "a9e7a196e9a8d8dbf7f5bca7732f0f09a979430f0bc85beb21de2a6307f2c345",
+      "bytes": 7820,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-long.glb",
+      "sha256": "faa75074814c5531ecca0c371ec032a42596875c29b904b51b96eaea7c41df4b",
+      "bytes": 7160,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-sides-cross.glb",
+      "sha256": "7fe7c9f3ae1a039d6eedac190e2fd2820abcbbed45235275376e1c7ede4c8e74",
+      "bytes": 5024,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-sides-junction-t.glb",
+      "sha256": "c00e218a4c6d635f4d8b1313fde6f24fbb8aefa2c422e5d036bbafd1b975ff5c",
+      "bytes": 6568,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-sides.glb",
+      "sha256": "1a5cb0da87814a2a5c40ca501e0420ecf92ebf8d0ca926fc608af8a6e53e7733",
+      "bytes": 7968,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-stripe-corner.glb",
+      "sha256": "721e6c3bc4a187522054c24c9d661e0e6f55d324e4af2e5a242a473cccaebd1f",
+      "bytes": 8592,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-stripe-cross.glb",
+      "sha256": "7e4baf2ce1c26d0ea88b0aed335c6df2afd183686f46ca53985665139268a2d8",
+      "bytes": 7000,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-stripe-junction-t.glb",
+      "sha256": "1e371b00b2879aa5457d8469ae3d3c0a2562c295e6f0520e80cd6161a6e4d2e8",
+      "bytes": 7564,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-stripe-part-end.glb",
+      "sha256": "e8b14b8bb251b132497b39c2a3ddead864e504ea1a0c2d4501da1a71a10f12c8",
+      "bytes": 6764,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-stripe-part-middle.glb",
+      "sha256": "e0434917d4a41e4a2eb864dff8807aab03185733708cb60a4b9289dfb0970033",
+      "bytes": 4808,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-stripe-sides-cross.glb",
+      "sha256": "1366d1ee447e889a1bc943f4d363b107e4a4df476745460f0e43bbd2baee4ab7",
+      "bytes": 7016,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-stripe-sides-junction-t.glb",
+      "sha256": "dbefc76dd32f442516e8c2f8ec94a3e5cfd78f0c74a0860d72cfde32f1013872",
+      "bytes": 7752,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-stripe-sides.glb",
+      "sha256": "ab570a7a34e2726e7d58af5292f314ac857bfec07502b3d9959ce35a747b5103",
+      "bytes": 8540,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor-stripe.glb",
+      "sha256": "ec30009c0072d76b2b1b822aebbfb0d17a3fcb34e3dad8078bc224f1e27443a9",
+      "bytes": 7924,
+      "budget": "prop"
+    },
+    {
+      "path": "conveyor.glb",
+      "sha256": "d99a33fbe514ce1b9dbeaeda22254c7d16261f6312ebe9eebf8bcab378e22050",
+      "bytes": 7240,
+      "budget": "prop"
+    },
+    {
+      "path": "crane-lift.glb",
+      "sha256": "369f25f7ee270667dc0ec9b290068c2eaa4de636be321f6d81dc32ef98976e10",
+      "bytes": 9764,
+      "budget": "prop"
+    },
+    {
+      "path": "crane-magnet.glb",
+      "sha256": "47b63dd2d12079276dad61052094ef3a16024d9ffffa3151d6d437c584e3d613",
+      "bytes": 6892,
+      "budget": "prop"
+    },
+    {
+      "path": "crane.glb",
+      "sha256": "f67062892766a27c0dabee9c496d28f5fb31da612cc0d52853fd997acc78c75d",
+      "bytes": 13232,
+      "budget": "prop"
+    },
+    {
+      "path": "door-wide-closed.glb",
+      "sha256": "305771b267018ea494d5123c21a241d0a7866f82a43eef55af5c2bf9686c964e",
+      "bytes": 4152,
+      "budget": "prop"
+    },
+    {
+      "path": "door-wide-half.glb",
+      "sha256": "0a51c0eaeb79161ccbdb360c8becfbfb3237cd807c5d1fdbdd688276d015f42c",
+      "bytes": 4200,
+      "budget": "prop"
+    },
+    {
+      "path": "door-wide-open.glb",
+      "sha256": "a37175d011eb906cd050d679d2810df538b20ae91844318a4b8ea110ff737562",
+      "bytes": 4168,
+      "budget": "prop"
+    },
+    {
+      "path": "door.glb",
+      "sha256": "53f475396f0023821a268a51a657cf7df4fe5be3cfb6ddc70e6d2ce57fc0f6e2",
+      "bytes": 9716,
+      "budget": "prop"
+    },
+    {
+      "path": "floor-large.glb",
+      "sha256": "c370e5e02f3178811100296b1bf32943020134cc4f718ea43a7ea4100c6e7fce",
+      "bytes": 3796,
+      "budget": "prop"
+    },
+    {
+      "path": "floor.glb",
+      "sha256": "52e601afe4ccfca9943dd07be7194fcb80c4e56f07fa8958716e878bebd0f358",
+      "bytes": 3800,
+      "budget": "prop"
+    },
+    {
+      "path": "hopper-high-round.glb",
+      "sha256": "e28a87f1fe758892f21158cb46bd144ccc9d351633fca29c12b895bf8d7fdcb1",
+      "bytes": 7028,
+      "budget": "prop"
+    },
+    {
+      "path": "hopper-high-square.glb",
+      "sha256": "9a2bf49afb69e19f2b6815f62efc020dc3b2ffeb79eb51747a0aec4e8348c330",
+      "bytes": 5784,
+      "budget": "prop"
+    },
+    {
+      "path": "hopper-round.glb",
+      "sha256": "bb074fad47f479c245460f830046c0adc912f762bcc86a7a0aa987dd113dd18d",
+      "bytes": 6672,
+      "budget": "prop"
+    },
+    {
+      "path": "hopper-square.glb",
+      "sha256": "0cbe9777ae460b4cf38ab3abc80242298a95cc3543caa89936487b0c835ed6a0",
+      "bytes": 5592,
+      "budget": "prop"
+    },
+    {
+      "path": "indicator-special-area.glb",
+      "sha256": "c96046112311c7b2da0d60dcca309dcfeeb816b1d1fd23d80e2dedda8d204b5e",
+      "bytes": 3984,
+      "budget": "prop"
+    },
+    {
+      "path": "indicator-special-arrow.glb",
+      "sha256": "9923088d6b71279cf8b92f9bd5323e0ceb3a1f882637cf62efbd99b6269cbd24",
+      "bytes": 3940,
+      "budget": "prop"
+    },
+    {
+      "path": "indicator-special-cross.glb",
+      "sha256": "c5787e233fa801422924c9a943e57f6e9a61271d389edff6cb1c7649ff0aa565",
+      "bytes": 3972,
+      "budget": "prop"
+    },
+    {
+      "path": "indicator-special-lines.glb",
+      "sha256": "d43e6a8d2f7e2e2f7fd08564c7bd49a660ca9b7bd3a9fa01664369bfc73af199",
+      "bytes": 3992,
+      "budget": "prop"
+    },
+    {
+      "path": "lever-double.glb",
+      "sha256": "ad010487f5246d6d949c510faad54749c28a0925cf611a1b5f4e4609dd587ed6",
+      "bytes": 10584,
+      "budget": "prop"
+    },
+    {
+      "path": "lever-single.glb",
+      "sha256": "8e6a2efc68bf5ca2ffd744c4d3eaab1f301a6525c38872506c26c9b773192a58",
+      "bytes": 10712,
+      "budget": "prop"
+    },
+    {
+      "path": "machine-bed.glb",
+      "sha256": "e67b46ed315922d0143311c434f054ab7b3711986571bfdfc8c5c96020395f25",
+      "bytes": 15128,
+      "budget": "prop"
+    },
+    {
+      "path": "machine-connection-hole.glb",
+      "sha256": "0ccb9f0a13aed292c7a3f6cfa5ab1a3cbf5ed40184760a6c95bfc4df500c51c9",
+      "bytes": 8740,
+      "budget": "prop"
+    },
+    {
+      "path": "machine-connection-pipe.glb",
+      "sha256": "15db557df8d31fae1d2d381abfb79a28997a76d42d277a9cefa01429366d1fa7",
+      "bytes": 9376,
+      "budget": "prop"
+    },
+    {
+      "path": "machine-fortified.glb",
+      "sha256": "0c3816e5da47df660e52401f9ed05919a423b46d35d1a74c63307a508b24753d",
+      "bytes": 8656,
+      "budget": "prop"
+    },
+    {
+      "path": "machine-window-bar.glb",
+      "sha256": "4ba3dacaac524c550d7442eeae580a7dafaeab293c5c90f576eb23537e994dd0",
+      "bytes": 11504,
+      "budget": "prop"
+    },
+    {
+      "path": "machine-window.glb",
+      "sha256": "bbfeb778cd5e23591c8e9957ac7035590251e23e35b606ed031647d9ac9fd6d3",
+      "bytes": 11156,
+      "budget": "prop"
+    },
+    {
+      "path": "machine.glb",
+      "sha256": "2ab2b0a4f2ad02d560f134e864b675a4ac8067cd7c7fadf5e0eedd83a3fb5124",
+      "bytes": 8296,
+      "budget": "prop"
+    },
+    {
+      "path": "oopi.glb",
+      "sha256": "d44054423d0576b8d2347779099e9778ab1eddca451853327ac1974a58e9b57c",
+      "bytes": 24628,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-glass-large-bend.glb",
+      "sha256": "7ecd5344dfbc0abc93d8e9634faaad96ab44d8336dfa5d429a0a1adb06f7dcfc",
+      "bytes": 13292,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-glass-large-bump.glb",
+      "sha256": "a6842c0ce1db85fb583f163f736dd0518853e8e0fd3a5a0ad8001228bdc4820c",
+      "bytes": 9244,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-glass-large-cross.glb",
+      "sha256": "08d7f704a75b6c7061e65644228cb11119088cff357dad5ff3dab89d9857cea1",
+      "bytes": 9868,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-glass-large-curve.glb",
+      "sha256": "f68c602b03a01bedea154db34da75679b10abef74ace0d25f0349cf99c70aba7",
+      "bytes": 10156,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-glass-large-junction.glb",
+      "sha256": "e1bb6a2a3030c5aad3ad4e57b065828ca3248a4e52603e343ba8031f5b92acec",
+      "bytes": 8980,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-glass-large-long.glb",
+      "sha256": "6c589290a6b28eb359fc92c5e5d6d088a30a3bbe0e23bd99b1ebee24f9d8278e",
+      "bytes": 6844,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-glass-large-side.glb",
+      "sha256": "308d17948fe65a25fd003244e0fae00c00f090c462d0ee805bab2e86e6590658",
+      "bytes": 8464,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-glass-large-valve.glb",
+      "sha256": "70e83b4060f2f57342388838c3c085c7b210c920a981e5f62c4b5083e986c673",
+      "bytes": 12340,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-glass-large.glb",
+      "sha256": "98d85ea6a76a2e0db6b81feeb573d33532cdabfd6b136d148db7fd1215806e4f",
+      "bytes": 6900,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-large-bend.glb",
+      "sha256": "acf02f8d2be862fa7410b44d263b17cc2988ba7ab357d8c661007ad2d513477a",
+      "bytes": 13352,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-large-bump.glb",
+      "sha256": "b3ff5273d2146be6f3b02f95adcb215a1ab1919327cedb3fcc69aaa68ac95253",
+      "bytes": 9280,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-large-cross.glb",
+      "sha256": "f4b9b90900b609c245a2d22a99374299a58c4c3732063796e90923903523e07a",
+      "bytes": 11184,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-large-curve.glb",
+      "sha256": "35feb7d63e5fc01d999178d49aee5c8896d0bd5d058161ead66d237be101f74f",
+      "bytes": 10736,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-large-junction.glb",
+      "sha256": "e78cf1add481e5d573c3de2524daee75b76baab94f899e5cc7d5e024c3299f15",
+      "bytes": 10652,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-large-long.glb",
+      "sha256": "f8c282408fe2d0bb30fdc76412e5e0d2d120ae4fa541efc157796cb55f92ff47",
+      "bytes": 8936,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-large-side.glb",
+      "sha256": "d15962f987cc98d4cbec07b42c8ba421b14af2df41a4c38a5bc1bb4cea56fea9",
+      "bytes": 9676,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-large-valve.glb",
+      "sha256": "74dcc56e9b4354ef4c017340e1f12779e86dc1bfa7e358b50cf373753d183c10",
+      "bytes": 12356,
+      "budget": "prop"
+    },
+    {
+      "path": "pipe-large.glb",
+      "sha256": "3a461990af7edc0c7f23517313115741dd51557b4cae65fe46d7a6175becf5cf",
+      "bytes": 8080,
+      "budget": "prop"
+    },
+    {
+      "path": "piston-round.glb",
+      "sha256": "b451b0b92c73ce14b1425581992c1ffd97fd6f0f71b2d6af61676187fbd367bb",
+      "bytes": 17600,
+      "budget": "prop"
+    },
+    {
+      "path": "piston-square.glb",
+      "sha256": "a0e7c1dbcd7e2a18b388baab2a658c38113c6536e7ad0ff251549a1cdf23f4a4",
+      "bytes": 15456,
+      "budget": "prop"
+    },
+    {
+      "path": "piston-thin-round.glb",
+      "sha256": "50a44151bfc23f619c5a20f30d916b4a8b00286e9bb784818c92f130d2208a78",
+      "bytes": 17544,
+      "budget": "prop"
+    },
+    {
+      "path": "piston-thin-square.glb",
+      "sha256": "d71b20f9ecff469e27fc09c10445b1565c12169d286043b003ce3fc4d3fe2d33",
+      "bytes": 15544,
+      "budget": "prop"
+    },
+    {
+      "path": "preview-512.webp",
+      "sha256": "e806272f215a9bdaa0e7949852c3bca77e02abd8454202101d9a1b83486b4b4f",
+      "bytes": 16422,
+      "variant": "512"
+    },
+    {
+      "path": "robot-arm-a.glb",
+      "sha256": "de3cdb682fbcd01e11c0bc3bdcac4913d90c260455134c61cfc971de1ae37dd0",
+      "bytes": 10172,
+      "budget": "prop"
+    },
+    {
+      "path": "robot-arm-b.glb",
+      "sha256": "04d6f4070c9920e8ea4dfec76fa9d2bb926df2d6b281e46be62d633e575694ff",
+      "bytes": 10292,
+      "budget": "prop"
+    },
+    {
+      "path": "scanner-high.glb",
+      "sha256": "919bcf8f64b2ba51c2e88b2147ef92f2aaf54d66d5bf0f8e1c371c7e212fabc0",
+      "bytes": 7352,
+      "budget": "prop"
+    },
+    {
+      "path": "scanner-low.glb",
+      "sha256": "c28fe65d37584f6c459186a528334468913fa3762a91e13512dac527c1bdf586",
+      "bytes": 6724,
+      "budget": "prop"
+    },
+    {
+      "path": "screen-flat.glb",
+      "sha256": "a93105033a656bf64c3978442565845f14aee648c5225fb01b94e664c5a72600",
+      "bytes": 6064,
+      "budget": "prop"
+    },
+    {
+      "path": "screen-hanging-small.glb",
+      "sha256": "a0f8ce6802664fd4dc5b13aab3421f50e720a078dc522245d721cb337711c599",
+      "bytes": 5628,
+      "budget": "prop"
+    },
+    {
+      "path": "screen-hanging-wide.glb",
+      "sha256": "ad2da5a21ec9113c1d3fc93a3e484bbe24aaa873527469d52aa1bde1cb7bd252",
+      "bytes": 5772,
+      "budget": "prop"
+    },
+    {
+      "path": "screen-panel-flat.glb",
+      "sha256": "6df502d33bad266213d0206f0e9717bb7b9d15fd6907adbe61e1e7f2193550d2",
+      "bytes": 6512,
+      "budget": "prop"
+    },
+    {
+      "path": "screen-panel-small.glb",
+      "sha256": "f107db94e78db3aabef2fc887c2467a8e02b2a9ecaa305962827f5b903eb18db",
+      "bytes": 6860,
+      "budget": "prop"
+    },
+    {
+      "path": "screen-panel-wide.glb",
+      "sha256": "a814ac0fe464e5d3d29b93c37bd7ce382021fcab98f1b70cc0e54e586bf269a7",
+      "bytes": 6940,
+      "budget": "prop"
+    },
+    {
+      "path": "screen-small.glb",
+      "sha256": "bd18184f95d6c60e6a0a28673f7032e320ed50914a25834085a0a8d18baefbf6",
+      "bytes": 6460,
+      "budget": "prop"
+    },
+    {
+      "path": "screen-wide.glb",
+      "sha256": "999db3078ecf6f19ced2239bf33a377e18ecdbd05f153d1e32d4dde26ec684bb",
+      "bytes": 6476,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-corner-inner.glb",
+      "sha256": "8958ab0d4746800d5a9c3a5b2cc3b30f48042e55ccf758f394ddc93e13f631fc",
+      "bytes": 4928,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-corner-outer.glb",
+      "sha256": "32b655b5d61b08529eb6d29aa32379ed887b1a50fef388b89a028f38dcefefef",
+      "bytes": 4896,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-doorway-wide.glb",
+      "sha256": "fe203eaf0d9481524e39a216fd79c8ed159290b8a13d46e514a84f945e42b035",
+      "bytes": 4608,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-doorway.glb",
+      "sha256": "dc408eb8aa1fb2d0f26c56125f36ec34632ef1a6d83db08cb668c9a4b6e25e20",
+      "bytes": 4712,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-high.glb",
+      "sha256": "240c00f8fb716ff5f43d1d68698c58aafbc0adb76cfef78872416b91d99317a3",
+      "bytes": 8360,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-medium.glb",
+      "sha256": "7270f027ea9065686d1a9db7880455796fc0b6d63783957b03f25da20fafb69f",
+      "bytes": 8588,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-short.glb",
+      "sha256": "2b5b38b44e4ec749c8ff0bc33d0785bc050e569008079f966e4fc9c031126c07",
+      "bytes": 8584,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-tall.glb",
+      "sha256": "6319325d6e02f6f2591adfc7385d48cd8b1aa7ade321769c7012257da8a7c30c",
+      "bytes": 8380,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-wall.glb",
+      "sha256": "667f742d922e8b61144a005802f60c2b5f4c65d886127bdcc98310e8e07d05d8",
+      "bytes": 4324,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-window-wide.glb",
+      "sha256": "176ff0b4fb9c752262bf5c3565bd62459847a3468c44baa0862bc849f869d03d",
+      "bytes": 7632,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-window.glb",
+      "sha256": "41edd89f8356da6f14dd3cbcc38fbcb9f40c9a37edc53f9d1c21e2786da98383",
+      "bytes": 6728,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-yellow-high.glb",
+      "sha256": "7275e09b35197d00be101c065ae86f6185244dec8c8bbbc6ee20d1825b7d08ee",
+      "bytes": 10188,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-yellow-medium.glb",
+      "sha256": "bfbf553fb5f14f3add02969c983b307fde5591e8deac6ca93ecfbf04a1258852",
+      "bytes": 10364,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-yellow-short.glb",
+      "sha256": "b8583c8710b987ea6f86573b4d9d08a2e58a580ed683656ad329a79664a6af2e",
+      "bytes": 8604,
+      "budget": "prop"
+    },
+    {
+      "path": "structure-yellow-tall.glb",
+      "sha256": "ec7961c5a306cd84eb75e7ddd170666067dfe8a2c05e801596b22ef3f94dd592",
+      "bytes": 10216,
+      "budget": "prop"
+    },
+    {
+      "path": "top-large-checkerboard.glb",
+      "sha256": "d2097db2c7ac634c9b6489d14908b2059ee4946a7606675e477352e77d5fa372",
+      "bytes": 3876,
+      "budget": "prop"
+    },
+    {
+      "path": "top-large.glb",
+      "sha256": "e08bb24c29d4e358a2239f7de94eb4e661e63fd25de2b109674fbc1caa615f9d",
+      "bytes": 3792,
+      "budget": "prop"
+    },
+    {
+      "path": "top.glb",
+      "sha256": "444a2357150fcd9e2f4ab4fa33475d124514cf1f134e928925387f5d01b5bcb7",
+      "bytes": 3796,
+      "budget": "prop"
+    },
+    {
+      "path": "warning-orange.glb",
+      "sha256": "b1405aa99fc8a0da39c10b78f0a9df52d89a23e458ef80c82c5fd0d8fccc1b2b",
+      "bytes": 7204,
+      "budget": "prop"
+    },
+    {
+      "path": "warning-traffic.glb",
+      "sha256": "81d6c11f74411a9499910be87f299cd19119b9237c7103ffaa5c4175bc0bf845",
+      "bytes": 7104,
+      "budget": "prop"
+    }
+  ]
+}

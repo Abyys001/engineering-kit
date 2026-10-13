@@ -1,0 +1,562 @@
+{
+  "source": "Poly Haven + ambientCG",
+  "source_url": null,
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "pbr",
+    "material",
+    "texture",
+    "tiling"
+  ],
+  "use_cases": [
+    "product scene floors and walls",
+    "3D UI surfaces"
+  ],
+  "maps": "color = sRGB albedo; normal = OpenGL (+Y); arm = R ambient occlusion, G roughness, B metalness",
+  "files": [
+    {
+      "path": "asphalt/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/asphalt_01",
+      "license": "CC0-1.0",
+      "sha256": "7399b4727e3245744cbc272245f37bf379d65df420c3964c6cc8bbbae199072e",
+      "bytes": 306348
+    },
+    {
+      "path": "asphalt/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/asphalt_01",
+      "license": "CC0-1.0",
+      "sha256": "d72c651ade306551ded7b9b959a60202c7354b630df33766ee8b52231c83b3a1",
+      "bytes": 114628
+    },
+    {
+      "path": "asphalt/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/asphalt_01",
+      "license": "CC0-1.0",
+      "sha256": "f4171e6920da28e4c459f9b0e73ca664a7392927d45250c92481c38f91ae86b6",
+      "bytes": 502844
+    },
+    {
+      "path": "brick-red/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/red_brick",
+      "license": "CC0-1.0",
+      "sha256": "3b011463a4468e9e69d909ee6c3e14bc58843bb1960d676ed661173bdc59bc61",
+      "bytes": 91748
+    },
+    {
+      "path": "brick-red/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/red_brick",
+      "license": "CC0-1.0",
+      "sha256": "12856b62a102958e1265367f7721fe61ae8164c1d54d3bb96000775a121cdef3",
+      "bytes": 96560
+    },
+    {
+      "path": "brick-red/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/red_brick",
+      "license": "CC0-1.0",
+      "sha256": "040dfa0e54c0c45690481fe47944078f5de1734ad7fcc8b2775bb5eaaa91b75c",
+      "bytes": 381204
+    },
+    {
+      "path": "concrete-floor/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_floor_02",
+      "license": "CC0-1.0",
+      "sha256": "3c9192d807de652733dadaec9e4e780f1367c1a3334b25e261eac6a9b7256038",
+      "bytes": 74994
+    },
+    {
+      "path": "concrete-floor/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_floor_02",
+      "license": "CC0-1.0",
+      "sha256": "452364a5f7df8ed99f53194b8dc5f5da263390af623885c7689442bf8e1689f0",
+      "bytes": 367754
+    },
+    {
+      "path": "concrete-floor/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_floor_02",
+      "license": "CC0-1.0",
+      "sha256": "045117846a7821db142ca6604941b783f0bf17c57298e811f451b32b50e18075",
+      "bytes": 203820
+    },
+    {
+      "path": "concrete-wall/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_wall_003",
+      "license": "CC0-1.0",
+      "sha256": "6bb4cc1a40c3bfa32a5cc4dfc22a7ddf5cd6b977f01fb7adcd3a146a477aab8d",
+      "bytes": 146238
+    },
+    {
+      "path": "concrete-wall/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_wall_003",
+      "license": "CC0-1.0",
+      "sha256": "873384bacf19cd2abf480f6b5e6b8678bd22053787f687f128a8867ff5ddaccb",
+      "bytes": 182772
+    },
+    {
+      "path": "concrete-wall/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_wall_003",
+      "license": "CC0-1.0",
+      "sha256": "f8f251c08f84a0253cd4480b02f4c69b587024b27739a21e0665661bdd1c330e",
+      "bytes": 236946
+    },
+    {
+      "path": "cork/arm-1024.webp",
+      "sha256": "d986b73081f0da6e25c6392b97c8991b8ac3eae9064851ef926ededfddbe17f7",
+      "bytes": 233344,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Cork004",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "cork/color-1024.webp",
+      "sha256": "7265da56c69783fa2f15835cd78cd2288679f461f2320fff853bac68283fd37a",
+      "bytes": 260846,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Cork004",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "cork/normal-1024.webp",
+      "sha256": "58cfd6f844e96e086163d8ea321c7bf305d908e081495796d764cc0335dc7f36",
+      "bytes": 394146,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Cork004",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "fabric-denim/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/denmin_fabric_02",
+      "license": "CC0-1.0",
+      "sha256": "c3c61e65add0769cae9dcbc2a2fc0e7fe0d1cf8bf0b3a697cbbe04d2f3aebfa6",
+      "bytes": 374316
+    },
+    {
+      "path": "fabric-denim/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/denmin_fabric_02",
+      "license": "CC0-1.0",
+      "sha256": "597bd46cfc1193f6585838d6ad400d9b41a3c021b23947bb136cbdb17b1d7f44",
+      "bytes": 424482
+    },
+    {
+      "path": "fabric-denim/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/denmin_fabric_02",
+      "license": "CC0-1.0",
+      "sha256": "913e9e00c82fdb7ad66315312a8a107e19f82f4e97b69e6b891f5f3b82621807",
+      "bytes": 424694
+    },
+    {
+      "path": "fabric-pattern/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/fabric_pattern_07",
+      "license": "CC0-1.0",
+      "sha256": "5369213573004bceecb2c26df326f0e61aa3440ff413bb90f77c24369d53f5e1",
+      "bytes": 175664
+    },
+    {
+      "path": "fabric-pattern/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/fabric_pattern_07",
+      "license": "CC0-1.0",
+      "sha256": "7d3d5d7243a5dc1efd41b32daacee25de0b4a6c63fb7b3c6dd88b5a32da26028",
+      "bytes": 315150
+    },
+    {
+      "path": "fabric-pattern/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/fabric_pattern_07",
+      "license": "CC0-1.0",
+      "sha256": "b3a28c6ba087e819711e515af01f4866ea7a5024de060935d493d872b39d2de2",
+      "bytes": 343780
+    },
+    {
+      "path": "leather-brown/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/brown_leather",
+      "license": "CC0-1.0",
+      "sha256": "ac38ca789d6f6ff42bc6d027734423a2cb3c447cb38126b4bdd94740b86f7db3",
+      "bytes": 412838
+    },
+    {
+      "path": "leather-brown/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/brown_leather",
+      "license": "CC0-1.0",
+      "sha256": "7fee9520ea831081606765e5af1842719cfb7d370a48f23bf51c595b5c3aa8f8",
+      "bytes": 139010
+    },
+    {
+      "path": "leather-brown/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/brown_leather",
+      "license": "CC0-1.0",
+      "sha256": "3d319949a004a18cb6a377cafd6c5baf0effe8b97402d2d9fb1009566be96570",
+      "bytes": 324916
+    },
+    {
+      "path": "marble-grey/arm-1024.webp",
+      "sha256": "792d3d29774f0f14c6d640c5cbb26aa8e392ea7ccbcb2e18c8ffcf3cfba686ba",
+      "bytes": 55924,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Marble012",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "marble-grey/color-1024.webp",
+      "sha256": "46ff786dbb2bae8e6810ed468074cdee00acf85938e0c63365b8486fde0f89a0",
+      "bytes": 216086,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Marble012",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "marble-grey/normal-1024.webp",
+      "sha256": "fa4b9492eca41784806d37d96a1a7499873a51181a5225aba2cd57ebe95f97bc",
+      "bytes": 2798,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Marble012",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "metal-brushed/arm-1024.webp",
+      "sha256": "1a2fb223ed0c969ea7a77575c0e5de11a4added0089a72bbd6084c6225dd02e4",
+      "bytes": 71956,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Metal009",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "metal-brushed/color-1024.webp",
+      "variant": "1024",
+      "sha256": "3b11d62d99f10758ec20e59d8b527dbaa1947d99685617b7ac24004c194fe6ad",
+      "bytes": 33556,
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Metal009",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "metal-brushed/normal-1024.webp",
+      "variant": "1024",
+      "sha256": "fc36036484f3e576a69fb4ec8427fb5164ae038e79a68f6e633914e518bb9e85",
+      "bytes": 44914,
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Metal009",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "metal-plate/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/metal_plate",
+      "license": "CC0-1.0",
+      "sha256": "3fe44eae4ce4658116ee275f06789e7fc8876e368d213c366bb183aea403ccfa",
+      "bytes": 230286
+    },
+    {
+      "path": "metal-plate/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/metal_plate",
+      "license": "CC0-1.0",
+      "sha256": "cfe5e2e7c3019fe6ed87b1b343726075e2892742868f1b86b119b8c69298ce41",
+      "bytes": 81176
+    },
+    {
+      "path": "metal-plate/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/metal_plate",
+      "license": "CC0-1.0",
+      "sha256": "08e2c90a65b4458ddf0962bfcb97a7acef406ad7594aa60bea51213d25e24047",
+      "bytes": 187284
+    },
+    {
+      "path": "paper-kraft/arm-1024.webp",
+      "sha256": "d8883bee2b7bdaa58e47af831e193f927e697bca256e9446f9f08b45e0d563c4",
+      "bytes": 83910,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Paper006",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "paper-kraft/color-1024.webp",
+      "sha256": "7564d0f05b68759f01915cb844e420eb2d5f62721214a5d90d13bc4d76ada419",
+      "bytes": 65602,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Paper006",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "paper-kraft/normal-1024.webp",
+      "sha256": "f19cafa8b295a60d2723a750b0783900f12aad2fd9f874439a167995f69c2045",
+      "bytes": 2706,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Paper006",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "plaster-grey/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/grey_plaster",
+      "license": "CC0-1.0",
+      "sha256": "90aea13120dfa9744390dbe78cd0ebe551b1b5e877a18313d67435590192aaf7",
+      "bytes": 335550
+    },
+    {
+      "path": "plaster-grey/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/grey_plaster",
+      "license": "CC0-1.0",
+      "sha256": "ebb386da087f13adafd80e72465b50628e4acc0bd136372f4423c1d4418bb75f",
+      "bytes": 323952
+    },
+    {
+      "path": "plaster-grey/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/grey_plaster",
+      "license": "CC0-1.0",
+      "sha256": "8490bdc13c8962d21ff9655059f1a69fbfc950b8b0b4643f7acfc9b392c90bdb",
+      "bytes": 101832
+    },
+    {
+      "path": "plastic-white/arm-1024.webp",
+      "sha256": "4e6848f458e84a82436f74c461ee3e0deace66169f3b3b5225e40c05b61815f4",
+      "bytes": 41974,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Plastic010",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "plastic-white/color-1024.webp",
+      "sha256": "a7fef59d37c1d87ad9d11ea16352eed65ef5e95b5c072b68adf5a8ba6155d646",
+      "bytes": 2316,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Plastic010",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "plastic-white/normal-1024.webp",
+      "sha256": "2555724db7e6d3bb1e7113dc995c98707d483fee5bd41b7bb35fb8c7922193a9",
+      "bytes": 4060,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Plastic010",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "plywood/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/plywood",
+      "license": "CC0-1.0",
+      "sha256": "84ee39b9a9cb3969c724971d049d86ddbb3e5cffea283c38994a9dc7b5c83c1e",
+      "bytes": 212452
+    },
+    {
+      "path": "plywood/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/plywood",
+      "license": "CC0-1.0",
+      "sha256": "ff499f07fb265a408f353e4fc009b76269e7d6cb06dd088752314574d3a77860",
+      "bytes": 236700
+    },
+    {
+      "path": "plywood/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/plywood",
+      "license": "CC0-1.0",
+      "sha256": "35ed354c2669123d128526648c07af49dafbd082643dd6ba3769192854971016",
+      "bytes": 127000
+    },
+    {
+      "path": "rubber-black/arm-1024.webp",
+      "sha256": "57a3d7ab705fc9de39f9f13b5cec926382b92f4cf6d859a65f37a1ec2e07fae7",
+      "bytes": 255088,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Rubber004",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "rubber-black/color-1024.webp",
+      "sha256": "b6de21e5fb40800919f327fbea3bf1c1903487057effc58d0a7ddac1186a1798",
+      "bytes": 110572,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Rubber004",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "rubber-black/normal-1024.webp",
+      "sha256": "14910f3e966efddf897b2e4eb168d089be644705acdb19d1931bef81713667b3",
+      "bytes": 473538,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Rubber004",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "terrazzo/arm-1024.webp",
+      "sha256": "f5c3ea780738bf4305443fdb69eb7fa82a4235d79fc7b132b1360d95d3579186",
+      "bytes": 62144,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Terrazzo013",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "terrazzo/color-1024.webp",
+      "sha256": "e076cc074b13c8925f76932955b3e633eeab63b8ee7503177c00f1255d7ac13b",
+      "bytes": 118352,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Terrazzo013",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "terrazzo/normal-1024.webp",
+      "sha256": "4310ec98e75d27b5c038415e73a162ddc48d8615b3d5ced983b87ebf885cfdf8",
+      "bytes": 6262,
+      "variant": "1024",
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Terrazzo013",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "tiles-interior/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/interior_tiles",
+      "license": "CC0-1.0",
+      "sha256": "f491dc25956298d060a39d0bda864689ed5cd14e251d54818cd1f463a875d713",
+      "bytes": 33276
+    },
+    {
+      "path": "tiles-interior/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/interior_tiles",
+      "license": "CC0-1.0",
+      "sha256": "e5c366edef3d9d0998e456f2d7d2c2b954670916bcd2988cbead9f36dcb2c33f",
+      "bytes": 77692
+    },
+    {
+      "path": "tiles-interior/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/interior_tiles",
+      "license": "CC0-1.0",
+      "sha256": "4fc86a31acd8de13097389eb9774c606d92f441e511e082d324f0dccfe34da4a",
+      "bytes": 28032
+    },
+    {
+      "path": "wood-oak-veneer/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/oak_veneer_01",
+      "license": "CC0-1.0",
+      "sha256": "8c044da4c3955e16dcf796df3d2f07d417bf5b5bb165646fabb32d3c2085d7bc",
+      "bytes": 233600
+    },
+    {
+      "path": "wood-oak-veneer/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/oak_veneer_01",
+      "license": "CC0-1.0",
+      "sha256": "933fcd86e565f485a8f7134c451547a1dce8b3412d00d3298b04927e1931bf33",
+      "bytes": 82080
+    },
+    {
+      "path": "wood-oak-veneer/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/oak_veneer_01",
+      "license": "CC0-1.0",
+      "sha256": "92d81046c62d15c365e5f05a9bc636f44f58038f770c3cdd9b6302ee3db96843",
+      "bytes": 54372
+    },
+    {
+      "path": "wood-table/arm-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "sha256": "696672f0f3c2542c990b5610bbc31ae7c8c20c43632f6099f7dd85d022755201",
+      "bytes": 140236
+    },
+    {
+      "path": "wood-table/color-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "sha256": "2d11feb9755a29c677b39bb2f839069f4f196eb3ab95488f394b482576c2de4f",
+      "bytes": 115018
+    },
+    {
+      "path": "wood-table/normal-1024.webp",
+      "variant": "1024",
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "sha256": "1a8c06ac3934bc1b511f0517c0ebe8ba10c9496bd89275ea4ff193a6da3791f6",
+      "bytes": 25876
+    }
+  ]
+}

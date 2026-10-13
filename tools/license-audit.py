@@ -52,8 +52,11 @@ def units() -> list[Path]:
         return sorted(d for d in p.iterdir() if d.is_dir() and d.name not in SKIP_DIRS and not d.name.startswith("."))
     for area in (ROOT / "assets", ROOT / "fonts"):
         for top in dirs(area):
-            subs = dirs(top) if area.name == "assets" else []
-            out += subs or [top]
+            for unit in (dirs(top) if area.name == "assets" else []) or [top]:
+                # A grouping folder (assets/3d/models) is audited through the packs inside it.
+                nested = sorted(m.parent for m in unit.rglob("manifest.json")
+                                if "originals" not in m.relative_to(unit).parts)
+                out += nested if nested and not (unit / "manifest.json").exists() else [unit]
     web = ROOT / "components/web"
     out += dirs(web) if web.exists() else []
     if (ROOT / "components/flutter").exists():

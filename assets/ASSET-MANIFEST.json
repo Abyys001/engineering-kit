@@ -1,0 +1,3026 @@
+{
+  "schema": 1,
+  "note": "Git-ignored originals. Restore with: python3 -I tools/assets/fetch-assets.py --restore",
+  "files": [
+    {
+      "dest": "assets/3d/hdri/originals/dawn-warm-1k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/1k/kiara_1_dawn_1k.exr",
+      "sha256": "f111c387cfe4be12313357680cdca7cfade88b1066823d9ef8aecdfa4d006881",
+      "bytes": 1296516,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/kiara_1_dawn",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/dawn-warm-1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kiara_1_dawn_1k.hdr",
+      "sha256": "ee70fb8c8fb3e34566802191d83b299e179ecc392b97639e6c750f66e161c8e2",
+      "bytes": 1475077,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/kiara_1_dawn",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/dawn-warm-2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kiara_1_dawn_2k.hdr",
+      "sha256": "7261c613b35a9b760ed5c7846ec8182532b90d89f6a8385c42bb743883159a66",
+      "bytes": 6149550,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/kiara_1_dawn",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/daylight-partly-cloudy-1k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/1k/kloofendal_48d_partly_cloudy_puresky_1k.exr",
+      "sha256": "e56328a09baa9c2569e9ab5d91234fc39e91fb2c4b36d27e190c9c3c4f2b26ad",
+      "bytes": 5498182,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/daylight-partly-cloudy-1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+      "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798",
+      "bytes": 1435119,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/daylight-partly-cloudy-2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_48d_partly_cloudy_puresky_2k.hdr",
+      "sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198",
+      "bytes": 5451493,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/dusk-sunset-sky-1k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/1k/belfast_sunset_puresky_1k.exr",
+      "sha256": "5293b4abff1117c15d1d93b939f87ae7d4fa2ac31483c2241c38822bf7bb7399",
+      "bytes": 5310274,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/belfast_sunset_puresky",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/dusk-sunset-sky-1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/belfast_sunset_puresky_1k.hdr",
+      "sha256": "cec532d8dd382bcdca98d7010fa951a782f3295f98e8bd72ee453be8d0a64e98",
+      "bytes": 1190247,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/belfast_sunset_puresky",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/dusk-sunset-sky-2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/belfast_sunset_puresky_2k.hdr",
+      "sha256": "273003109ca1cfb798ce6b96e09ac8440f763d0ef0c376bbe77492613540b4a3",
+      "bytes": 4563204,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/belfast_sunset_puresky",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/interior-lounge-1k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/1k/lebombo_1k.exr",
+      "sha256": "f6fa4dce451bceba7848f815a1401527c5edf16f8e8bd2ff297bb700fb1bc695",
+      "bytes": 955051,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/lebombo",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/interior-lounge-1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/lebombo_1k.hdr",
+      "sha256": "a02c9615adeba91a753c3e4737c3ce7a719273df822eeaa85d24982bd43c9ecb",
+      "bytes": 1476953,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/lebombo",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/interior-lounge-2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/lebombo_2k.hdr",
+      "sha256": "d9581004963990b0e740e26f6468b87903bc2b79c1efd54adfbac985fbf7ec1b",
+      "bytes": 6010815,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/lebombo",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/interior-neutral-room-1k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/1k/cayley_interior_1k.exr",
+      "sha256": "35fa377d3f9c421ffaea6749c56595447079a211defe36d2e6b4b70f23b49ecf",
+      "bytes": 1620268,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/cayley_interior",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/interior-neutral-room-1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/cayley_interior_1k.hdr",
+      "sha256": "3567e630f4ee862596e2b044640258eee580597504a5ee4cb2fcfbcfbe52c271",
+      "bytes": 1709967,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/cayley_interior",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/interior-neutral-room-2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/cayley_interior_2k.hdr",
+      "sha256": "848a809b90358a52cb89fb2a327fb1c16eb1783a759c58e89c1e7b5fd5b49246",
+      "bytes": 6693660,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/cayley_interior",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/overcast-soft-1k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/1k/kloppenheim_07_puresky_1k.exr",
+      "sha256": "2df777d50cdc7bb0bc7faf5d3107094b7b06b0af93c3d3eefba6ade4248078cf",
+      "bytes": 5338321,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/kloppenheim_07_puresky",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/overcast-soft-1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloppenheim_07_puresky_1k.hdr",
+      "sha256": "c18aa40364d1b5aa788f309f1c64d891c386e6f8e7d958c329f7470489e04f8a",
+      "bytes": 1282823,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/kloppenheim_07_puresky",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/overcast-soft-2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloppenheim_07_puresky_2k.hdr",
+      "sha256": "e06e7f63d48dbe86a5f5a7f987920fa87fd1bfc9de017ce74ce91617b33161c1",
+      "bytes": 5003360,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/kloppenheim_07_puresky",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-loft-daylight-1k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/1k/photo_studio_loft_hall_1k.exr",
+      "sha256": "ae706a5f618ac2c19026760b9eb5d96c53953ba7d2badb5a70ee309877132168",
+      "bytes": 1515646,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/photo_studio_loft_hall",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-loft-daylight-1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/photo_studio_loft_hall_1k.hdr",
+      "sha256": "2243ac7b3418e0f4ade3a39ebf29856e6c581134ce8e557d9e6464ff15459513",
+      "bytes": 1640243,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/photo_studio_loft_hall",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-loft-daylight-2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/photo_studio_loft_hall_2k.hdr",
+      "sha256": "2eadabfce70a1f27d958aa18b2572d75883f9964f4656c10e706a44cafe129d0",
+      "bytes": 6432146,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/photo_studio_loft_hall",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-photo-bright-1k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/1k/photo_studio_01_1k.exr",
+      "sha256": "30434853f58e4929efd4a2b6e3aa1cd17d4e7eef2a71b601842b083dd78055df",
+      "bytes": 1196935,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/photo_studio_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-photo-bright-1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/photo_studio_01_1k.hdr",
+      "sha256": "95d36db188b90eabfd103c4cb4ca628c465befd14bb3544c992021e8a9acc9cd",
+      "bytes": 1597273,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/photo_studio_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-photo-bright-2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/photo_studio_01_2k.hdr",
+      "sha256": "b6178cf04ea2ac9390b8794d3088a04c0254905f335f5f30d2b582c57c40f387",
+      "bytes": 6375901,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/photo_studio_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-softbox-neutral-1k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/1k/studio_small_09_1k.exr",
+      "sha256": "44dcbed056512ecd8afd2a3d7ba73d2dd4c24694d0c72005fafcb2469bbc8fd4",
+      "bytes": 1319434,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/studio_small_09",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-softbox-neutral-1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_09_1k.hdr",
+      "sha256": "e7cfda5f4e98e623db12b8bfd0184e048488e4855d9c83e2751fb44a32e80c45",
+      "bytes": 1615248,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/studio_small_09",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-softbox-neutral-2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/studio_small_09_2k.hdr",
+      "sha256": "36724313c0fc66dab126ff90f081b85a0b1ef47be65eda1417bd20b033f0573f",
+      "bytes": 6312947,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/studio_small_09",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-warm-wood-1k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/1k/brown_photostudio_02_1k.exr",
+      "sha256": "9f09167a4d104c84045750451b0aee0c513372d3adee23c3b3fa2a2f40888196",
+      "bytes": 1352580,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/brown_photostudio_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-warm-wood-1k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/brown_photostudio_02_1k.hdr",
+      "sha256": "469abc5e6035b6c450bae8adbb448f8d1fa7c51d9e384e501516c28352c91b58",
+      "bytes": 1648130,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/brown_photostudio_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/hdri/originals/studio-warm-wood-2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/brown_photostudio_02_2k.hdr",
+      "sha256": "153ca0cb899575c00f5b23065958d250a0f73e8789c8cf5957ccea313baf2bb6",
+      "bytes": 6492863,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/brown_photostudio_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/asphalt/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_arm_1k.jpg",
+      "sha256": "932de16bf05f7c9058b333d57600fec8584d3129c04d42e39da2539eee749ae3",
+      "bytes": 1086945,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/asphalt_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/asphalt/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_diff_1k.jpg",
+      "sha256": "99b6f6bdfbd09279f3f550ac9593336df541aa2319537566eeb3e737d8512010",
+      "bytes": 739513,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/asphalt_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/asphalt/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_nor_gl_1k.jpg",
+      "sha256": "b745fd20cfb775ae907786ff0ffe200cedf73f3a6ef4e60c637b85b08e0a4f9a",
+      "bytes": 1237059,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/asphalt_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/brick-red/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_arm_1k.jpg",
+      "sha256": "803019d7d99ec30066189fae8517aa33f927a0fcaecf185204ce93d33e07e7ab",
+      "bytes": 701031,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/red_brick",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/brick-red/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_diff_1k.jpg",
+      "sha256": "6dea3a2b5a3185ff48d299d182c405a9f787129d79677792db6de4afd81c47f6",
+      "bytes": 766044,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/red_brick",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/brick-red/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_nor_gl_1k.jpg",
+      "sha256": "99bd2c60dfdb02b011cc3551bd9ab51d9b0be2807e3ba8f7a53c8a4c945b2f87",
+      "bytes": 1052038,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/red_brick",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/concrete-floor/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_arm_1k.jpg",
+      "sha256": "01d80e4cb4eb4605902d1c1362da1c309fdba5907039acddd9226d893bbd8946",
+      "bytes": 146483,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_floor_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/concrete-floor/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_diff_1k.jpg",
+      "sha256": "6db84a6d87dc50508b9d134d6fbd2b7e876b8081a5f43a118a249ca18de73af5",
+      "bytes": 776097,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_floor_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/concrete-floor/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_nor_gl_1k.jpg",
+      "sha256": "fcda391b57a816d646ae15544688be53790478da5cd48dbe514b3c6901415e61",
+      "bytes": 192757,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_floor_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/concrete-wall/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_003/concrete_wall_003_arm_1k.jpg",
+      "sha256": "55987cae8c5d6eb0bb09bf4cf65d45267a747294eb63b291757501e1664af51f",
+      "bytes": 204702,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_wall_003",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/concrete-wall/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_003/concrete_wall_003_diff_1k.jpg",
+      "sha256": "7d1d4b9f5ed1aa3e6385ef3232e26e123a3dac5f364e44f9f34784e39bf8d6bb",
+      "bytes": 264756,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_wall_003",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/concrete-wall/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_003/concrete_wall_003_nor_gl_1k.jpg",
+      "sha256": "9ab358a9d51aa2a361103cf6587ee0b598fa57ad8f38b40cccc8015b867938ac",
+      "bytes": 228062,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/concrete_wall_003",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/cork/Cork004_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Cork004_1K-JPG.zip",
+      "sha256": "62279978ffc33feab1f738141264710703aa87f06872ef2ca27a13467ea6c7c1",
+      "bytes": 8942288,
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Cork004",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/fabric-denim/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denmin_fabric_02/denmin_fabric_02_arm_1k.jpg",
+      "sha256": "26ee418b8d97e954969df656b9dbf17e338f4a4fc93ab0d26bd194cafe8c56ca",
+      "bytes": 1173720,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/denmin_fabric_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/fabric-denim/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denmin_fabric_02/denmin_fabric_02_diff_1k.jpg",
+      "sha256": "fba56bdb36b4a68cd5b01e8afa69c59f52970508e0042d4189562a08c77021cc",
+      "bytes": 1306211,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/denmin_fabric_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/fabric-denim/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denmin_fabric_02/denmin_fabric_02_nor_gl_1k.jpg",
+      "sha256": "665e0bc009f29c2fdeb5e72791e66f6955e2e7b90c317112a6c873f9492cb3c4",
+      "bytes": 1046367,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/denmin_fabric_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/fabric-pattern/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_pattern_07/fabric_pattern_07_arm_1k.jpg",
+      "sha256": "57520f1383a41ea9d69a3f9c1d2a2b0cdc6ba85c579935c44a1281845ec11030",
+      "bytes": 227059,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/fabric_pattern_07",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/fabric-pattern/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_pattern_07/fabric_pattern_07_col_03_1k.jpg",
+      "sha256": "0f8568df8535ec73a528235e773fd9931942dd6efabb6a50b473a5e78231ea5f",
+      "bytes": 764120,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/fabric_pattern_07",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/fabric-pattern/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_pattern_07/fabric_pattern_07_nor_gl_1k.jpg",
+      "sha256": "f6955bbdead9f023f2357f6f8808ed49627d10882cd2a3cb6b5a5ace155abc45",
+      "bytes": 828071,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/fabric_pattern_07",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/leather-brown/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_arm_1k.jpg",
+      "sha256": "8f40d242830b2c1310470abfaf2df15f52658d01c21d97dd96f0679589677de1",
+      "bytes": 436931,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/brown_leather",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/leather-brown/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_albedo_1k.jpg",
+      "sha256": "7e9e1d6566d1fd91d4ceb4966c4820361e85d53a7a828b6bab3b2a093a876cd1",
+      "bytes": 503348,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/brown_leather",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/leather-brown/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_nor_gl_1k.jpg",
+      "sha256": "506a0b7650c2dea285e247f26ed2d0d6ec38fc10dd584359f0d203e9c082236d",
+      "bytes": 863280,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/brown_leather",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/marble-grey/Marble012_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Marble012_1K-JPG.zip",
+      "sha256": "b04384c6d49ce73baeb70db7ea4abfe9948fc9b74b9fd92c3766970662bf2c43",
+      "bytes": 4672904,
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Marble012",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/metal-brushed/Metal009_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Metal009_1K-JPG.zip",
+      "sha256": "1b1970219b40fe707e7194b28702f1a65b0d227bbea56da69dfbc8d8b5cfcb5e",
+      "bytes": 4767000,
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Metal009",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/metal-plate/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_arm_1k.jpg",
+      "sha256": "fc4708b6700a2cc387654b693091dd0ac0cd1797ae803d75c894e62554fbef07",
+      "bytes": 1004043,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/metal_plate",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/metal-plate/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_diff_1k.jpg",
+      "sha256": "c6b6739eac2c75ccc898e753d7833df24eafbdb9aa92fb6eabfb92abd1a680a5",
+      "bytes": 692234,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/metal_plate",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/metal-plate/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_nor_gl_1k.jpg",
+      "sha256": "994f851a84d52b51e97906021a1b7070ee6eac9a789fef041132268de47d8e6b",
+      "bytes": 770307,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/metal_plate",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/paper-kraft/Paper006_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Paper006_1K-JPG.zip",
+      "sha256": "cd21850eb598b374f16c4ff2eaf2e22d8b56e0fe0b4b94d83db807a928bfce57",
+      "bytes": 4754836,
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Paper006",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/plaster-grey/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_plaster/grey_plaster_arm_1k.jpg",
+      "sha256": "89b687004c658b1a00fe95480115ef4d934d053821c17a04895d0aeb8ef9299f",
+      "bytes": 349854,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/grey_plaster",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/plaster-grey/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_plaster/grey_plaster_diff_1k.jpg",
+      "sha256": "dcf34c5f3801cc43189f0edae3c430b602c827956e9d6ce4b89a85e53e952da9",
+      "bytes": 704079,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/grey_plaster",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/plaster-grey/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_plaster/grey_plaster_nor_gl_1k.jpg",
+      "sha256": "85fe18209cb354b582003892898ee0cd6fe6b853644e01983718fc011140c0c2",
+      "bytes": 355288,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/grey_plaster",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/plastic-white/Plastic010_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Plastic010_1K-JPG.zip",
+      "sha256": "46a2504dbef278475b85c846713804a36823c7151cb79c90728d5c6eab283a19",
+      "bytes": 3535012,
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Plastic010",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/plywood/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_arm_1k.jpg",
+      "sha256": "62b7b6290005dc2d2fc8c207a7ae0abb06961f27c2525955638cea711d6d9d72",
+      "bytes": 901468,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/plywood",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/plywood/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_diff_1k.jpg",
+      "sha256": "800905650fc6cab2fe7c77c41851f8ea89669f1287ad5ce67c48f435654c0af8",
+      "bytes": 882059,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/plywood",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/plywood/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_nor_gl_1k.jpg",
+      "sha256": "a0d8459eb2586435790225440319586775c9b7dff8441062e077501fd0811e53",
+      "bytes": 648222,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/plywood",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/rubber-black/Rubber004_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Rubber004_1K-JPG.zip",
+      "sha256": "d8933e73c3b983892209bb143ca4bc13a48e4d55720ab12f6e6a303c96c84a31",
+      "bytes": 8419107,
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Rubber004",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/terrazzo/Terrazzo013_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Terrazzo013_1K-JPG.zip",
+      "sha256": "89c61bfc4bf2b1c938184e3fd4b46267e3ba0ca09770a126223be0194bccdd89",
+      "bytes": 5022480,
+      "source": "ambientCG",
+      "source_url": "https://ambientcg.com/view?id=Terrazzo013",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/tiles-interior/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/interior_tiles/interior_tiles_arm_1k.jpg",
+      "sha256": "e21a6758bb84ffce7baf0dd5937f77fa9e40c94d4d6b779097b1c5dd6189d81b",
+      "bytes": 564996,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/interior_tiles",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/tiles-interior/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/interior_tiles/interior_tiles_diff_1k.jpg",
+      "sha256": "f267c4357e629f5ca2ab86f30da4fb0ae8c655a566cec6d81278df8d78dcca4a",
+      "bytes": 694562,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/interior_tiles",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/tiles-interior/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/interior_tiles/interior_tiles_nor_gl_1k.jpg",
+      "sha256": "fdfb9fe192d438176508290fe873e181d88c5e6444a43bbab2ec156c9a78aa33",
+      "bytes": 414639,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/interior_tiles",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/wood-oak-veneer/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_arm_1k.jpg",
+      "sha256": "8bf4f36a9ba1d5377a2fa5273a2a0763775afe511b50293d71b159d15576cf1e",
+      "bytes": 982665,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/oak_veneer_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/wood-oak-veneer/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_diff_1k.jpg",
+      "sha256": "c14681f72f59f17bff568cae7a837641443b607b899f0c279cd64a5638f877a7",
+      "bytes": 641756,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/oak_veneer_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/wood-oak-veneer/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_nor_gl_1k.jpg",
+      "sha256": "1297acf7b4476d5ccd83cc8b27be96aa6110f7a9c3a40be0bd767bf81b17db01",
+      "bytes": 484844,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/oak_veneer_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/wood-table/arm-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_arm_1k.jpg",
+      "sha256": "29d3f34a7c2c213e21b320365495fad673d3c8a3ce885b879fc0a77a187dd828",
+      "bytes": 214520,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/wood-table/color-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_diff_1k.jpg",
+      "sha256": "460dd08d240f4a1f02982415048c3c5c200f385db212da18dc7e2df68bf4d0be",
+      "bytes": 215573,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/materials/originals/wood-table/normal-1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_nor_gl_1k.jpg",
+      "sha256": "9bf7ddf5721e225c20290f1772ae37f9bdfd49658f6d458259eb794e2149d3cf",
+      "bytes": 51927,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/armchair-modern/armchair-modern.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_arm_chair_01/modern_arm_chair_01_1k.gltf",
+      "sha256": "d31be520add2603447b43acedbdacf9516866f7c89e9ea9230c9edbac9cc6e6a",
+      "bytes": 5121,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/armchair-modern/modern_arm_chair_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_arm_chair_01/modern_arm_chair_01.bin",
+      "sha256": "8755f2f498c0bb165660379d1b045465751c16bbeaf553c8dd76bb14c16d1ff6",
+      "bytes": 240728,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/armchair-modern/textures/modern_arm_chair_01_legs_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_legs_arm_1k.jpg",
+      "sha256": "c76b65200a52cf649a865baf7f879dc34277b923edaac7ec8164eaf7c51c935d",
+      "bytes": 577931,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/armchair-modern/textures/modern_arm_chair_01_legs_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_legs_diff_1k.jpg",
+      "sha256": "6291421a8db6cd9bbbc8c141aa087465d698427249f813d24c6e5ccdbf0bf536",
+      "bytes": 460937,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/armchair-modern/textures/modern_arm_chair_01_legs_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_legs_nor_gl_1k.jpg",
+      "sha256": "af328e8530884907cf0d38a675338bb4e2b03c56ed2d21eb5abf505bb67c11de",
+      "bytes": 560864,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/armchair-modern/textures/modern_arm_chair_01_pillow_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_pillow_arm_1k.jpg",
+      "sha256": "fec333290ddfd70e78428251874d30d5410d6d0a956dd84922b0d3f3596e4b7a",
+      "bytes": 321223,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/armchair-modern/textures/modern_arm_chair_01_pillow_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_pillow_diff_1k.jpg",
+      "sha256": "f1935436b460ad5c03ac7ff9d1e1b4aaedcdc9a503d79c257beb8cdac2e9e1f7",
+      "bytes": 228851,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/armchair-modern/textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_pillow_nor_gl_1k.jpg",
+      "sha256": "2717b9d22e1d3533e3c7436a0230b00b1d25bf396246679825c8db08edaba0a8",
+      "bytes": 302377,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/camera/Camera_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/Camera_01/Camera_01.bin",
+      "sha256": "d3d2c78458a4823bc9821c2ba3994c95d15b044c7a1444ba089b163f74c3fcf2",
+      "bytes": 845028,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/camera/camera.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Camera_01/Camera_01_1k.gltf",
+      "sha256": "9c5ca3104579c84ffcebdee5c6e5e09821fe8d4a5cd9ce95ed32d81507450ee3",
+      "bytes": 9886,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/camera/textures/Camera_01_body_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_body_arm_1k.jpg",
+      "sha256": "a3b1928d258fdb23687fb005a3d764b008475abb13b47a2bb87ed81200274635",
+      "bytes": 228449,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/camera/textures/Camera_01_body_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_body_diff_1k.jpg",
+      "sha256": "89b77ec525e933f9f2702e2ccb0c8ba32ecef31dac241bc034e3eddc9481f4f7",
+      "bytes": 175778,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/camera/textures/Camera_01_body_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_body_nor_gl_1k.jpg",
+      "sha256": "c7ec0d96ae9b5f16559069f1a4c9a006f3ec1d49a7707269a280fe23786db144",
+      "bytes": 271892,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/camera/textures/Camera_01_lens_body_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_lens_body_arm_1k.jpg",
+      "sha256": "6fef8a44334428a8f095315fa8043678994abcc671473cf43f7ca63ec10eb98f",
+      "bytes": 163109,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/camera/textures/Camera_01_lens_body_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_lens_body_diff_1k.jpg",
+      "sha256": "aafa05c5b106b960b21547ef9d4662083dfc7138261cbab1f10e143afe046b68",
+      "bytes": 106198,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/camera/textures/Camera_01_lens_body_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_lens_body_nor_gl_1k.jpg",
+      "sha256": "3d5e695a57ce38f0e35558f43f30497fff2f8cc844c903c95462d105b58cb333",
+      "bytes": 147816,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/camera/textures/Camera_01_strap_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_strap_arm_1k.jpg",
+      "sha256": "17beca6e0542a1a28146b52cff06aad2e404541359e452deca83b74d01505c50",
+      "bytes": 159433,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/camera/textures/Camera_01_strap_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_strap_diff_1k.jpg",
+      "sha256": "3d4c9cb463b330b7ea4fc713f6dc90a0c5e6d9d3ba707b6921fe0a2d1f9ab146",
+      "bytes": 132449,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/camera/textures/Camera_01_strap_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Camera_01/Camera_01_strap_nor_gl_1k.jpg",
+      "sha256": "5d4d99d5b1640d5a4d3c2227c264c232279773b5c92e4a6c50d2f34217880202",
+      "bytes": 199844,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Camera_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/cardboard-box/cardboard-box.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cardboard_box_01/cardboard_box_01_1k.gltf",
+      "sha256": "6038bcc5bba5a08a5f6643a265977e37e3d14553e62981e144c33a89f10b78e1",
+      "bytes": 2903,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/cardboard_box_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/cardboard-box/cardboard_box_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cardboard_box_01/cardboard_box_01.bin",
+      "sha256": "7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b",
+      "bytes": 381936,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/cardboard_box_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/cardboard-box/textures/cardboard_box_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_arm_1k.jpg",
+      "sha256": "5db63828d0f904c6a8d9c83afc912260b2a27261c15a28d06360519384574d2b",
+      "bytes": 398433,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/cardboard_box_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/cardboard-box/textures/cardboard_box_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_diff_1k.jpg",
+      "sha256": "122c7ba8c5935e289804a730b480677a4bffdf74a45c91970cba682df92e171c",
+      "bytes": 567741,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/cardboard_box_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/cardboard-box/textures/cardboard_box_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_nor_gl_1k.jpg",
+      "sha256": "d2d1f529a851966b65411b5094510dd9eba03cd5c0a89921f79325c377a8e8eb",
+      "bytes": 817424,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/cardboard_box_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/ceiling-lamp/ceiling-lamp.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_1k.gltf",
+      "sha256": "f88b5d0a81fa813457a77474e7e4e812f97ad5fac2109ba03ddb183274be3f8c",
+      "bytes": 6177,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/ceiling-lamp/modern_ceiling_lamp_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_ceiling_lamp_01/modern_ceiling_lamp_01.bin",
+      "sha256": "ae5140a64e12e639554158901a5e92340bb37c706096ff255804e3220fb96367",
+      "bytes": 146828,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/ceiling-lamp/textures/modern_ceiling_lamp_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_arm_1k.jpg",
+      "sha256": "f4c6a8e7c86b1deaaf0f74099539ff635063b63f594b0fadfc3ec8fac805df4e",
+      "bytes": 124022,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/ceiling-lamp/textures/modern_ceiling_lamp_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_diff_1k.jpg",
+      "sha256": "c08bfbf7576a86a4a09d386ae9f0a92965fc652bf82f3a8dba1c796b1aa9e535",
+      "bytes": 79705,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/ceiling-lamp/textures/modern_ceiling_lamp_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_nor_gl_1k.jpg",
+      "sha256": "dd75bd21a901581325f5c363bd89b45430b8531cb27dead314cd087196a33c27",
+      "bytes": 79333,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-cart/CoffeeCart_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/CoffeeCart_01/CoffeeCart_01.bin",
+      "sha256": "0c0f9ed417ba85208c7f42b674ee3ce99a7e6fb63e67c7ea8d312304c470db50",
+      "bytes": 865700,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/CoffeeCart_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-cart/coffee-cart.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/CoffeeCart_01/CoffeeCart_01_1k.gltf",
+      "sha256": "3f4e7e79e751662a767c22b21c34dfb6f7d414d56dda60a236ad7d621d211934",
+      "bytes": 6637,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/CoffeeCart_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-cart/textures/CoffeeCart_01_cart_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CoffeeCart_01/CoffeeCart_01_cart_arm_1k.jpg",
+      "sha256": "7481660c7b4b0c676c9143a9ae497dfa6da2c509a0e1db8080c0dfb498279175",
+      "bytes": 159358,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/CoffeeCart_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-cart/textures/CoffeeCart_01_cart_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CoffeeCart_01/CoffeeCart_01_cart_diff_1k.jpg",
+      "sha256": "654ead6c2e651e6aa3a9166e9b94333f41b33e31fcd9c75b4058e40744108bcb",
+      "bytes": 118396,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/CoffeeCart_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-cart/textures/CoffeeCart_01_cart_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CoffeeCart_01/CoffeeCart_01_cart_nor_gl_1k.jpg",
+      "sha256": "160121cfeb3e9a6a029fd6b7be0e282c1f99abeb1b34d197dbc99d9fcaeea1f7",
+      "bytes": 171213,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/CoffeeCart_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-cart/textures/CoffeeCart_01_props_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CoffeeCart_01/CoffeeCart_01_props_arm_1k.jpg",
+      "sha256": "8bc6a844a23d1ccb441d40e912adf8c38c6a3f7daf468598ae990a90d73733e8",
+      "bytes": 198809,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/CoffeeCart_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-cart/textures/CoffeeCart_01_props_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CoffeeCart_01/CoffeeCart_01_props_diff_1k.jpg",
+      "sha256": "2583de82b450923b75eb62b9e24fca9c252969fd249e91e7bbbbf3cfbad5e703",
+      "bytes": 158758,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/CoffeeCart_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-cart/textures/CoffeeCart_01_props_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CoffeeCart_01/CoffeeCart_01_props_nor_gl_1k.jpg",
+      "sha256": "8546f2ba3cfb14e9aef8e24e695a30117b03076071f11d877c15007793b3ca9e",
+      "bytes": 156633,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/CoffeeCart_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-table/coffee-table.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/coffee_table_round_01/coffee_table_round_01_1k.gltf",
+      "sha256": "58fe785584f8999f760e590b04ce74f83962d42c9440ab9415910f63a31165dc",
+      "bytes": 2776,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/coffee_table_round_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-table/coffee_table_round_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/coffee_table_round_01/coffee_table_round_01.bin",
+      "sha256": "9605a0c156bff4ec87e8717a79978d85d4e750d21b3193a3d08bed16e8666035",
+      "bytes": 131112,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/coffee_table_round_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-table/textures/coffee_table_round_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/coffee_table_round_01/coffee_table_round_01_arm_1k.jpg",
+      "sha256": "7221b03af475555092abd650798facbb945bf4acf02e48f8697f012d8515bf52",
+      "bytes": 721708,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/coffee_table_round_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-table/textures/coffee_table_round_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/coffee_table_round_01/coffee_table_round_01_diff_1k.jpg",
+      "sha256": "422b4a24a4459e1fd6d121aae4f1097dd3e467c7a8036bb1d003f955302f1d28",
+      "bytes": 447037,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/coffee_table_round_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/coffee-table/textures/coffee_table_round_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/coffee_table_round_01/coffee_table_round_01_nor_gl_1k.jpg",
+      "sha256": "a5912db1918b1ec925efb19179675cafc8832b082f80b2ea35c3a58b45e1aec4",
+      "bytes": 260520,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/coffee_table_round_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/desk-lamp/desk-lamp.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/desk_lamp_arm_01/desk_lamp_arm_01_1k.gltf",
+      "sha256": "2ac8389afc1519449a9cfdf7efd9fa36780a2177bb47ab58f7a7dda7d247dc8c",
+      "bytes": 4453,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/desk_lamp_arm_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/desk-lamp/desk_lamp_arm_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/desk_lamp_arm_01/desk_lamp_arm_01.bin",
+      "sha256": "07f34e32abecbaa63d28b9d12d6a0eb82b775a0f50c92327655909d72ff8489b",
+      "bytes": 736804,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/desk_lamp_arm_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/desk-lamp/textures/desk_lamp_arm_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_arm_1k.jpg",
+      "sha256": "206404c79fb7dcf8e2c4558c13544342f87d2190526231a1750c3c9adc256fbc",
+      "bytes": 780379,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/desk_lamp_arm_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/desk-lamp/textures/desk_lamp_arm_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_diff_1k.jpg",
+      "sha256": "159eb178aba3271bd555cbe07ca36431d8af9a006f0b8e9d8c67030cbdc9e4d3",
+      "bytes": 702522,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/desk_lamp_arm_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/desk-lamp/textures/desk_lamp_arm_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/desk_lamp_arm_01/desk_lamp_arm_01_nor_gl_1k.jpg",
+      "sha256": "feefedc3835ecef3634e97a24977451671f8f57747a023f48cd14c84bc73513a",
+      "bytes": 651826,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/desk_lamp_arm_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/food-apple/food-apple.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/food_apple_01/food_apple_01_1k.gltf",
+      "sha256": "6a7dc1cda1271c8b08e36e2b9fd44371b7149cca6262c71bc36d971cdac4325f",
+      "bytes": 2705,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/food_apple_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/food-apple/food_apple_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/food_apple_01/food_apple_01.bin",
+      "sha256": "f14ff9647fdd9f5a59ef325f94154e91f1f14cc2563cd3fb572c4fe9ce5756ca",
+      "bytes": 170680,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/food_apple_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/food-apple/textures/food_apple_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/food_apple_01/food_apple_01_diff_1k.jpg",
+      "sha256": "b7fc17cfb5013958167bbc089ea4d1c193fb1c61ea4f3c974a9894ed9ba82e8a",
+      "bytes": 183791,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/food_apple_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/food-apple/textures/food_apple_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/food_apple_01/food_apple_01_nor_gl_1k.jpg",
+      "sha256": "c81b1e51ce7e789b65bfde2f046dcb5ba5773b5c6be3e572313be0600c51721b",
+      "bytes": 63513,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/food_apple_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/food-apple/textures/food_apple_01_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/food_apple_01/food_apple_01_rough_1k.jpg",
+      "sha256": "2e5a503af38df7b570b0e81cc9563125f0913b466e01140d4e24ea5ebdbec587",
+      "bytes": 53123,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/food_apple_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/food-croissant/croissant.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/croissant/croissant.bin",
+      "sha256": "d770a5ab7e3bcf3572343d74c7941e87eda87349fe414dd4ab206fa5e1e1524a",
+      "bytes": 44932,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/croissant",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/food-croissant/food-croissant.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/croissant/croissant_1k.gltf",
+      "sha256": "b6e1eb36f776e6b79500c51b57c0e29cd17598c2d8a20d0ec0513955a6cc3a2f",
+      "bytes": 2680,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/croissant",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/food-croissant/textures/croissant_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/croissant/croissant_arm_1k.jpg",
+      "sha256": "5184d5ac5874484b541b1f6249d400db83da129e7c72fe497f91d1dea2bd8708",
+      "bytes": 632316,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/croissant",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/food-croissant/textures/croissant_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/croissant/croissant_diff_1k.jpg",
+      "sha256": "0eb9b98058f96f3c4f08f78c0a0b3cd6951edd24f9ca8347ff167e2d740d9405",
+      "bytes": 573933,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/croissant",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/food-croissant/textures/croissant_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/croissant/croissant_nor_gl_1k.jpg",
+      "sha256": "9706598c6aa7ec3f2311f3ab20eba3a2c2ea7dd1099a27ec269c19c8bd0411cf",
+      "bytes": 844912,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/croissant",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/laptop/classic_laptop.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/classic_laptop/classic_laptop.bin",
+      "sha256": "0f1602f2fe856fd330e95df44af0fd9986aeac873343307c70e036041e789fb9",
+      "bytes": 508524,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/classic_laptop",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/laptop/laptop.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/classic_laptop/classic_laptop_1k.gltf",
+      "sha256": "c78867ed92356fe03fd90b56438f3b141b5f8654672da52c6df7868eb820cf78",
+      "bytes": 7496,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/classic_laptop",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/laptop/textures/classic_laptop_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/classic_laptop/classic_laptop_arm_1k.jpg",
+      "sha256": "e7d74932e0d40bf91fa9ef11f441cc94d9597b5c72721572b49b03109d0fe171",
+      "bytes": 697150,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/classic_laptop",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/laptop/textures/classic_laptop_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/classic_laptop/classic_laptop_diff_1k.jpg",
+      "sha256": "0b0d4a2a991f8ee45effdb0c038af7348c6c731bc9a251e09095abde6cd34974",
+      "bytes": 524918,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/classic_laptop",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/laptop/textures/classic_laptop_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/classic_laptop/classic_laptop_nor_gl_1k.jpg",
+      "sha256": "9e47604dc75d7ffe4f1e2265b76f9b5c4cb1c7e98d72e16e4656fecc44e5d1dd",
+      "bytes": 445971,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/classic_laptop",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/notepads/notepads.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/office_notepads/office_notepads_1k.gltf",
+      "sha256": "dec1bd1f656e21bbda8957bcd19a715b1d1fbc5f9f153ada7ccdaf8407d97411",
+      "bytes": 15568,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/office_notepads",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/notepads/office_notepads.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/office_notepads/office_notepads.bin",
+      "sha256": "4095356347a19a2e64ee2f5cee46d50d9bdf7c52f617573bca94cfe6e494842c",
+      "bytes": 17740,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/office_notepads",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/notepads/textures/office_notepads_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/office_notepads/office_notepads_arm_1k.jpg",
+      "sha256": "a4a1c7356075ab0de890ae7de0397a0b4c35f6dd7feacafe3a32e773b76c7e68",
+      "bytes": 445320,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/office_notepads",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/notepads/textures/office_notepads_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/office_notepads/office_notepads_diff_1k.jpg",
+      "sha256": "6cce5f76748a73954a9158904b6d26319f028f796166c140b3cbf0bbb7c62727",
+      "bytes": 460873,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/office_notepads",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/notepads/textures/office_notepads_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/office_notepads/office_notepads_nor_gl_1k.jpg",
+      "sha256": "d6be173e3c16755e3c163724b205114f0dc93ff2d6a746b819815f4100432018",
+      "bytes": 393394,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/office_notepads",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/office-desk/metal_office_desk.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_office_desk/metal_office_desk.bin",
+      "sha256": "65b558f41a75ad4822e31cc2a97eb34ed359199279a6bfbd650deb27cef78767",
+      "bytes": 229700,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/metal_office_desk",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/office-desk/office-desk.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_office_desk/metal_office_desk_1k.gltf",
+      "sha256": "f07032a5ee89aacceebf10fd9fa192c22775ae81861cfb0bdb1594497179373c",
+      "bytes": 13510,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/metal_office_desk",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/office-desk/textures/metal_office_desk_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_arm_1k.jpg",
+      "sha256": "752916dd9bf8a163dc7e0d3673900791ee6d558bbe23894263ac92b42387f51b",
+      "bytes": 721614,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/metal_office_desk",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/office-desk/textures/metal_office_desk_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_diff_1k.jpg",
+      "sha256": "1f02e3e77e8f82a3600664c991bd45c1c187452d61e9ede4336c6f90f7fa3139",
+      "bytes": 470831,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/metal_office_desk",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/office-desk/textures/metal_office_desk_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_nor_gl_1k.jpg",
+      "sha256": "f57eb004937e46392151b803e0cb1d88983958d01ad11d93df78a82cfcc6c407",
+      "bytes": 170875,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/metal_office_desk",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-a/plant-potted-a.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_02/potted_plant_02_1k.gltf",
+      "sha256": "c533dcce0d1aa4379eb7db04601a04983f8df2422b28578de922655a416e64a9",
+      "bytes": 6653,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-a/potted_plant_02.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_02/potted_plant_02.bin",
+      "sha256": "9c9812482c78a59789ed32fa842b4cbd9365e09c900c31ebb998e5efe627fe97",
+      "bytes": 1852244,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-a/textures/potted_plant_02_leaves_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_leaves_diff_1k.jpg",
+      "sha256": "3643dce6e6c0a9f40129bd837ec1a11802e8f43ea43cb29e58219d82e0ac632b",
+      "bytes": 167700,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-a/textures/potted_plant_02_leaves_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_leaves_nor_gl_1k.jpg",
+      "sha256": "e0fe090ff7a511729c9bbe59df7288b400430fdab178529443dec75e0f06007d",
+      "bytes": 127232,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-a/textures/potted_plant_02_leaves_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_leaves_rough_1k.jpg",
+      "sha256": "ac8959f70c0e91e77f3cd6fd3f73578b8aed64ac6c33fc34ac027a4e88276960",
+      "bytes": 102396,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-a/textures/potted_plant_02_pot_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_pot_diff_1k.jpg",
+      "sha256": "684949bf24821d7e951d46915366b5a388d2e4ccaaa9d5284e718c83604705e9",
+      "bytes": 155244,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-a/textures/potted_plant_02_pot_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_pot_nor_gl_1k.jpg",
+      "sha256": "981a68721c8b7b9ac26b96d0210334599d5e8f529362f505082c071a0a58e86c",
+      "bytes": 108343,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-a/textures/potted_plant_02_pot_rough_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_pot_rough_1k.jpg",
+      "sha256": "4e92ad8ee0f098050785d9a025e2c5a7d55bc7a7f7e1916cc7627fc7824a938f",
+      "bytes": 114886,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_02",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-b/plant-potted-b.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_04/potted_plant_04_1k.gltf",
+      "sha256": "b3a3bc3e97da75844999c4da07b7104b6c023f729a7c045979929b9504184339",
+      "bytes": 7081,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_04",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-b/potted_plant_04.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_04/potted_plant_04.bin",
+      "sha256": "158c1d27503d4845eb3573f00c01ae3f4f77f1d6ca8754c67bf1762745946f7f",
+      "bytes": 241800,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_04",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-b/textures/potted_plant_04_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_arm_1k.jpg",
+      "sha256": "7f3288345570ef700c851ea382ed267490ffc8c901ccc31f2ec5507e4d098e48",
+      "bytes": 478413,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_04",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-b/textures/potted_plant_04_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_diff_1k.jpg",
+      "sha256": "8693a971557fbafb12a24a2e23c1a04ab6b04ecdc4d26808c5ad3516a4971f24",
+      "bytes": 577545,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_04",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/plant-potted-b/textures/potted_plant_04_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_nor_gl_1k.jpg",
+      "sha256": "66e4627f6691a2d8104a6c53a39b41daddbd5bad8103e73f372c39166a3dcb07",
+      "bytes": 817786,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/potted_plant_04",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/stationery/stationery.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/stationery_supplies/stationery_supplies_1k.gltf",
+      "sha256": "9f5ef7799af1193e5d794cc02eb6add2d2eb7e80bc1974930fae76b3cd7ce9a9",
+      "bytes": 15220,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/stationery_supplies",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/stationery/stationery_supplies.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/stationery_supplies/stationery_supplies.bin",
+      "sha256": "475d839c3569551710607cfc71416aa50a3715cd02d56da8c86271982feacb6e",
+      "bytes": 128940,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/stationery_supplies",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/stationery/textures/stationery_supplies_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/stationery_supplies/stationery_supplies_arm_1k.jpg",
+      "sha256": "b7b00e07f043d9928aa4b6dc6a3feede9c870e6e810ae75b54692171cfba6052",
+      "bytes": 720443,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/stationery_supplies",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/stationery/textures/stationery_supplies_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/stationery_supplies/stationery_supplies_diff_1k.jpg",
+      "sha256": "a70e92052b2da3457a6059aec0fa83bc01bf0d376be814661cee0b49e4abb9ad",
+      "bytes": 646389,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/stationery_supplies",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/stationery/textures/stationery_supplies_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/stationery_supplies/stationery_supplies_nor_gl_1k.jpg",
+      "sha256": "23c332f95ca9cafc24f51a1ad54ca81548d3ab60559401e793fdec00cbe7952c",
+      "bytes": 475821,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/stationery_supplies",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/television/Television_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Television_01/Television_01.bin",
+      "sha256": "fc32dd3e6722cfa093910d8b5b4e6173b0c92a13d58b55b8e9c6007a9218b0a0",
+      "bytes": 90548,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Television_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/television/television.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Television_01/Television_01_1k.gltf",
+      "sha256": "ef4376366ea956519c1a1d06146a8e8cc2bb0fcbd5c6b9f919a54ce31d05d530",
+      "bytes": 2933,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Television_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/television/textures/Television_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Television_01/Television_01_arm_1k.jpg",
+      "sha256": "b55594884fec13e47e22d1fdc3c89a528728454f65a7c26b482d9f3ec9200015",
+      "bytes": 190774,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Television_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/television/textures/Television_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Television_01/Television_01_diff_1k.jpg",
+      "sha256": "38e45263d115ab2832a4a2e99f93f03ff5f49c0aa0d5256528677a77c3ca4568",
+      "bytes": 102231,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Television_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/photoreal/originals/television/textures/Television_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Television_01/Television_01_nor_gl_1k.jpg",
+      "sha256": "289519da9f2fa5aeca0246bbb6d42ea1b03e5f54865d8881d3b1e0b3116d300f",
+      "bytes": 144808,
+      "source": "Poly Haven",
+      "source_url": "https://polyhaven.com/a/Television_01",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/stylized/kenney/car-kit/originals/car-kit.zip",
+      "url": "https://kenney.nl/media/pages/assets/car-kit/1a312ec241-1775131960/kenney_car-kit.zip",
+      "sha256": "fac7dacac5c7874348cf19729af3ef205f3d366493edaf0a827d93f4fdf3d0c4",
+      "bytes": 4814237,
+      "source": "Kenney",
+      "source_url": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/stylized/kenney/city-kit-commercial/originals/city-kit-commercial.zip",
+      "url": "https://kenney.nl/media/pages/assets/city-kit-commercial/a742d900eb-1753115042/kenney_city-kit-commercial_2.1.zip",
+      "sha256": "f8b09b081c2bb88bcc126e2dec1cb40fd0dad7e7e591b6c26aaefe96fb35276b",
+      "bytes": 4096974,
+      "source": "Kenney",
+      "source_url": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/stylized/kenney/city-kit-industrial/originals/city-kit-industrial.zip",
+      "url": "https://kenney.nl/media/pages/assets/city-kit-industrial/0ec35b139d-1788171848/kenney_city-kit-industrial_2.0.zip",
+      "sha256": "5b381164e5760f3830a2dbee43b972deee38b2a695d091b56e238ab2910c96d2",
+      "bytes": 5045077,
+      "source": "Kenney",
+      "source_url": "https://kenney.nl/assets/city-kit-industrial",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/stylized/kenney/city-kit-roads/originals/city-kit-roads.zip",
+      "url": "https://kenney.nl/media/pages/assets/city-kit-roads/74288c9459-1791628607/kenney_city-kit-roads.zip",
+      "sha256": "374a4552115cbd11b4ec5c930ee31a533562dc78a09af249a655d03f7ea3b959",
+      "bytes": 2852289,
+      "source": "Kenney",
+      "source_url": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/stylized/kenney/factory-kit/originals/factory-kit.zip",
+      "url": "https://kenney.nl/media/pages/assets/factory-kit/edaac9d4f6-1777639602/kenney_factory-kit_3.0.zip",
+      "sha256": "7e31fb2308e90304672bd15cd18fa9d9f02c03731a8cbc57a8e3e1c181dfb0a7",
+      "bytes": 4511890,
+      "source": "Kenney",
+      "source_url": "https://kenney.nl/assets/factory-kit",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/stylized/kenney/food-kit/originals/food-kit.zip",
+      "url": "https://kenney.nl/media/pages/assets/food-kit/83086fa91c-1719418518/kenney_food-kit.zip",
+      "sha256": "cdad90853682499b94c9fda2f87678b24bfd8f3264e0ed323f6b6a27fd7c6f6f",
+      "bytes": 4606270,
+      "source": "Kenney",
+      "source_url": "https://kenney.nl/assets/food-kit",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/stylized/kenney/furniture-kit/originals/furniture-kit.zip",
+      "url": "https://kenney.nl/media/pages/assets/furniture-kit/440e0608a4-1677580847/kenney_furniture-kit.zip",
+      "sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+      "bytes": 5130729,
+      "source": "Kenney",
+      "source_url": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/stylized/kenney/mini-market/originals/mini-market.zip",
+      "url": "https://kenney.nl/media/pages/assets/mini-market/463f38da51-1729865423/kenney_mini-market.zip",
+      "sha256": "6f2e69090e359204ace43e4c98dc3fb8639b75e423109672b5c890d194c45203",
+      "bytes": 1135859,
+      "source": "Kenney",
+      "source_url": "https://kenney.nl/assets/mini-market",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/articulated-lorry.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Articulated%20lorry/3D/articulated_lorry_3d.png",
+      "sha256": "1a60ff8f1b602ae32fb07348217e4927d226c9d7e5ae927c61c48bd3ce29e588",
+      "bytes": 40455,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Articulated%20lorry",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/bank.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bank/3D/bank_3d.png",
+      "sha256": "0f2cede0a2ec7e6c4463341969fba70a46ab4647e1c4c1a8a9f4c7af28130067",
+      "bytes": 45657,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bank",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/bar-chart.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bar%20chart/3D/bar_chart_3d.png",
+      "sha256": "0d83833e992b128aa00b85220fc2f777516bbdeb92e9e1e019a7b715ecc6ef97",
+      "bytes": 38652,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bar%20chart",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/bell-with-slash.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bell%20with%20slash/3D/bell_with_slash_3d.png",
+      "sha256": "4063b651ea5e16432b9b9d21290ea8ed49de02aeae016acb585fd2827fc0f271",
+      "bytes": 31059,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bell%20with%20slash",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/bell.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bell/3D/bell_3d.png",
+      "sha256": "e1c9efed838326cb746462b824456ef382742237017871f4d0fe54c407a9d5bf",
+      "bytes": 25849,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bell",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/bellhop-bell.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bellhop%20bell/3D/bellhop_bell_3d.png",
+      "sha256": "c2212aaf6ae1b419268f37daa913bd194d376307867fc592cdedaad5822b8a73",
+      "bytes": 26248,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bellhop%20bell",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/books.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Books/3D/books_3d.png",
+      "sha256": "36f75eaa1e1a849fc950f43962b447c206d96244858468240a6a81beaa97f7be",
+      "bytes": 26332,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Books",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/brain.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Brain/3D/brain_3d.png",
+      "sha256": "37906c3f0b0495215df114d72565a389496dc4c5b2af02398abf9dc7dc5a2a43",
+      "bytes": 37483,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Brain",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/bullseye.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bullseye/3D/bullseye_3d.png",
+      "sha256": "2b2a2d9eec76c5649b8207b050f9135ce666c9d94694e5577aade50c53768437",
+      "bytes": 42883,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bullseye",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/calendar.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Calendar/3D/calendar_3d.png",
+      "sha256": "7c377466753d5c5062e60edec0258ac78c512df423add89b2dd359035592d8ef",
+      "bytes": 41180,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Calendar",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/card-index-dividers.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Card%20index%20dividers/3D/card_index_dividers_3d.png",
+      "sha256": "a995ccc3acb244234587675ffab838abc50fab89b5b2170922dc47e8eed91433",
+      "bytes": 24166,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Card%20index%20dividers",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/chart-decreasing.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Chart%20decreasing/3D/chart_decreasing_3d.png",
+      "sha256": "def4556976f4ea37549cdff95a9e677994acb2fe359a1b21dcd38ebc92b82925",
+      "bytes": 45753,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Chart%20decreasing",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/chart-increasing.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Chart%20increasing/3D/chart_increasing_3d.png",
+      "sha256": "dd5e6b29aa4067c5a4d9e152119497832d70e094b380998e5f5b0c51abbb3a64",
+      "bytes": 42157,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Chart%20increasing",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/check-mark-button.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Check%20mark%20button/3D/check_mark_button_3d.png",
+      "sha256": "256e3dd950cf1705ab72511ab242472b4bd7db519aa402a6182c1aaf8c58def9",
+      "bytes": 34052,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Check%20mark%20button",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/clapping-hands.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Clapping%20hands/Default/3D/clapping_hands_3d_default.png",
+      "sha256": "54075bd39fd3e1860ba39898d73e61096c0e0e633ac5e9840beefddaf1d75113",
+      "bytes": 34774,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Clapping%20hands/Default",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/clipboard.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Clipboard/3D/clipboard_3d.png",
+      "sha256": "cbe87f41d539362944c6a37aeb67387f118740eb1414377619dd8ed368a069a2",
+      "bytes": 30524,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Clipboard",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/coin.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Coin/3D/coin_3d.png",
+      "sha256": "17e2a0c226342fe2cdd2612c56f5dd188870d1435076f47600313c04876f843b",
+      "bytes": 35502,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Coin",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/compass.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Compass/3D/compass_3d.png",
+      "sha256": "146e39368bbeb95049ca200ba6fca3ded48f0883bc042230d9fa1939b6aec2e7",
+      "bytes": 58387,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Compass",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/confetti-ball.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Confetti%20ball/3D/confetti_ball_3d.png",
+      "sha256": "92dc91f0566a3e103c71bf8e96ef693aa7509cf810b239203ae2d8b66a11bf0b",
+      "bytes": 40564,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Confetti%20ball",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/construction.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Construction/3D/construction_3d.png",
+      "sha256": "935f7693f87b80f8aa62b4b5aa85639fef03b07a2c9b723c327aa27338f66531",
+      "bytes": 26040,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Construction",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/credit-card.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Credit%20card/3D/credit_card_3d.png",
+      "sha256": "8988e8c1f850752f517c28b46f7745c54621c79679cfa1b387e73741d2ba4935",
+      "bytes": 20311,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Credit%20card",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/cross-mark.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Cross%20mark/3D/cross_mark_3d.png",
+      "sha256": "2753b89dcd790c7f25fa3c5fd5641821860257364163abd87a2f57bb268466b9",
+      "bytes": 23713,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Cross%20mark",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/delivery-truck.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Delivery%20truck/3D/delivery_truck_3d.png",
+      "sha256": "98c0b6e596c7182890fe72bce725f3d9291040dd262b562a514307c5d1aec94e",
+      "bytes": 40135,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Delivery%20truck",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/exploding-head.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Exploding%20head/3D/exploding_head_3d.png",
+      "sha256": "a915d5b325dbe3130fed54ebaf793777ab88b54c130560f8f3c17ad1af2bcdaf",
+      "bytes": 47230,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Exploding%20head",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/face-with-monocle.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Face%20with%20monocle/3D/face_with_monocle_3d.png",
+      "sha256": "de447e866d16da68cf6c87e88a35b3312b76b20492056604259bd16e2148570e",
+      "bytes": 45911,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Face%20with%20monocle",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/factory.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Factory/3D/factory_3d.png",
+      "sha256": "4b2d8cb50ffd54b8958d33dc19c4a0164e0fba762384d108e3863bfa91633b22",
+      "bytes": 36341,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Factory",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/file-folder.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/File%20folder/3D/file_folder_3d.png",
+      "sha256": "d07ff91df2a4ad9f08e281e9b99ad66924b6db0c0afd2a938feca4dd6b7a9039",
+      "bytes": 19579,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/File%20folder",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/fire.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Fire/3D/fire_3d.png",
+      "sha256": "d56355132d73df1741edcf37cb4e21ad54f1c46eeb76fa17224607abf4128c3f",
+      "bytes": 26826,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Fire",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/fork-and-knife-with-plate.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Fork%20and%20knife%20with%20plate/3D/fork_and_knife_with_plate_3d.png",
+      "sha256": "fa0516ce35666517a49daf7a62183c053dc5e99e9232f1bf5f7fbfb08d6ef0af",
+      "bytes": 40374,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Fork%20and%20knife%20with%20plate",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/gear.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Gear/3D/gear_3d.png",
+      "sha256": "415296d4fadabc2e0f6593143ea632948fef20a1cd73fbbc3dbda571f0421988",
+      "bytes": 39892,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Gear",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/ghost.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Ghost/3D/ghost_3d.png",
+      "sha256": "2a07c00a4af13532717a201e201b7219f02ce91232ea86abd7e74cbf1b5fb42f",
+      "bytes": 33215,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Ghost",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/globe-with-meridians.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Globe%20with%20meridians/3D/globe_with_meridians_3d.png",
+      "sha256": "4a9f820aa69194995d91c6a23432814d67ea6740acc9939eadcc8d6ad1b90546",
+      "bytes": 50091,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Globe%20with%20meridians",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/graduation-cap.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Graduation%20cap/3D/graduation_cap_3d.png",
+      "sha256": "af7b4d07c067b9cdb4fa7b717c1c2bcb716a893e6b134c0f33ddeefd86f0be55",
+      "bytes": 28922,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Graduation%20cap",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/hammer-and-wrench.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hammer%20and%20wrench/3D/hammer_and_wrench_3d.png",
+      "sha256": "573a9abccd004b5ef5fbf513f720cc48e835c52e01563d2064b9480bb0e6ee90",
+      "bytes": 34618,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hammer%20and%20wrench",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/handshake.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Handshake/3D/handshake_3d.png",
+      "sha256": "fd0c3ae54cf208f371636263f4c972b54ac929fef0455b9d15ce72c04fee0f2b",
+      "bytes": 39374,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Handshake",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/hospital.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hospital/3D/hospital_3d.png",
+      "sha256": "efdd62ac17fe3d726f82c67fe22b08d14138402648409ef4fe48d3e89f80d837",
+      "bytes": 31935,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hospital",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/hot-beverage.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hot%20beverage/3D/hot_beverage_3d.png",
+      "sha256": "edeaa3fca5eace5f2546efcd3b3e42ef1fd389a0c51d374dbf7863731db8f314",
+      "bytes": 44337,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hot%20beverage",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/hotel.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hotel/3D/hotel_3d.png",
+      "sha256": "c96882c404d9ee6240eab2c3ddbf6189fc7c68f53224643a72283ac84015cd20",
+      "bytes": 48965,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hotel",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/hourglass-not-done.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hourglass%20not%20done/3D/hourglass_not_done_3d.png",
+      "sha256": "ab4183328a0ec7a0440a6fb48113fdb9145f51235e960c7f17097ebb9f13af97",
+      "bytes": 34124,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hourglass%20not%20done",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/house-with-garden.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/House%20with%20garden/3D/house_with_garden_3d.png",
+      "sha256": "57f676a85409d18348c069cebf35b4b4082498b0ddb783c54166eac15d402b81",
+      "bytes": 41641,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/House%20with%20garden",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/hugging-face.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hugging%20face/3D/hugging_face_3d.png",
+      "sha256": "2f70a465496f45c146253fc933202a38f4f8e1af8b2a0e2555832456c03f1b2e",
+      "bytes": 51316,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hugging%20face",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/hundred-points.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hundred%20points/3D/hundred_points_3d.png",
+      "sha256": "2c9411a425e60a538a7ee5125d21c9fa2610e827f8d38d0c953e5d8cda8562cf",
+      "bytes": 35871,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Hundred%20points",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/identification-card.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Identification%20card/3D/identification_card_3d.png",
+      "sha256": "5a8ce65f80e7072b64fa70d8dd07c730d9e99c3d004d0644b76729fd2601ca89",
+      "bytes": 24441,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Identification%20card",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/inbox-tray.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Inbox%20tray/3D/inbox_tray_3d.png",
+      "sha256": "a2b6a259ec8cc69aba97b26bbe1c82ee6e96f43ecec27811972b0e0a4215d55c",
+      "bytes": 26804,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Inbox%20tray",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/key.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Key/3D/key_3d.png",
+      "sha256": "ae59ce2b8dcfaa1afcdfe91bde7cc88cf06a8493686a6676706d1c891bb349eb",
+      "bytes": 22458,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Key",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/laptop.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Laptop/3D/laptop_3d.png",
+      "sha256": "3b8a267f6c3d2721af925782bdbc11c4e1bc9ae806c5c875557b100393665aab",
+      "bytes": 29028,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Laptop",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/light-bulb.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Light%20bulb/3D/light_bulb_3d.png",
+      "sha256": "df7b09aa18301507e6fb8c279df66d9afa465b6fed3e63d2efa84dacebdbbf79",
+      "bytes": 22450,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Light%20bulb",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/link.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Link/3D/link_3d.png",
+      "sha256": "5183597c8e1b092dadb3c88607c9b1405c1bea3b82219edc50caa4a8590fd8a8",
+      "bytes": 30987,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Link",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/locked-with-key.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Locked%20with%20key/3D/locked_with_key_3d.png",
+      "sha256": "abbbf211bc22973bd6697e18d130b1e050f615d9e346860cb5a5b77b4ad8256a",
+      "bytes": 43609,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Locked%20with%20key",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/magnifying-glass-tilted-left.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Magnifying%20glass%20tilted%20left/3D/magnifying_glass_tilted_left_3d.png",
+      "sha256": "e8fea91e4652a36486aa9392a67873c987a13389afdae06bbcdae78ab30b4f4f",
+      "bytes": 35247,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Magnifying%20glass%20tilted%20left",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/megaphone.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Megaphone/3D/megaphone_3d.png",
+      "sha256": "78fd3bd1d93600888d4b06e157672c2dfb8058aaeb0f924fc461ca6af6e44c29",
+      "bytes": 35931,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Megaphone",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/memo.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Memo/3D/memo_3d.png",
+      "sha256": "bddf602ea6a0988a77ef51187a3ac8b526791a614a8bb7123705359319a81dcd",
+      "bytes": 30659,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Memo",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/mobile-phone.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Mobile%20phone/3D/mobile_phone_3d.png",
+      "sha256": "c72cf9f888cb74cb8852679184e0dac945ed0340839c98a86c653f51e1e3504d",
+      "bytes": 26886,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Mobile%20phone",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/money-bag.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Money%20bag/3D/money_bag_3d.png",
+      "sha256": "cec19b9cf0beac5bbd27a07dcbe1e68c54b04112b4641165705ccb920f230292",
+      "bytes": 34132,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Money%20bag",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/no-entry.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/No%20entry/3D/no_entry_3d.png",
+      "sha256": "dc34988e83af66a6c9485d3bc64975908da6c857c73261e7bca125acc1e31198",
+      "bytes": 28168,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/No%20entry",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/office-building.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Office%20building/3D/office_building_3d.png",
+      "sha256": "a7bb5b154e6ea40eb22c2221333d51522c65ae0021320801383fe50ae32b0649",
+      "bytes": 46438,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Office%20building",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/open-mailbox-with-lowered-flag.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Open%20mailbox%20with%20lowered%20flag/3D/open_mailbox_with_lowered_flag_3d.png",
+      "sha256": "7c092045e53592394630db12b577385ad06960c5c34539cb48c881c3b5bf77bd",
+      "bytes": 26584,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Open%20mailbox%20with%20lowered%20flag",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/outbox-tray.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Outbox%20tray/3D/outbox_tray_3d.png",
+      "sha256": "db74a311c7059ddad64a9680ead1b69ac3a9a77ca00448cd0445b67470bd849d",
+      "bytes": 27498,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Outbox%20tray",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/package.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Package/3D/package_3d.png",
+      "sha256": "9c7c74bb551e7f0a3a088791ac715c4ece8c45b2d1910915bc34159f148dee0e",
+      "bytes": 31112,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Package",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/party-popper.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Party%20popper/3D/party_popper_3d.png",
+      "sha256": "70a8e2f9daf1646be9e773751b7f3b6b281a2415cf29c3c3aeebd9c923cdc3e0",
+      "bytes": 42512,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Party%20popper",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/partying-face.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Partying%20face/3D/partying_face_3d.png",
+      "sha256": "e01bd94de6b85468f6e59da55d380985c363f6bc300b412d18290f143f7e44a9",
+      "bytes": 50583,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Partying%20face",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/pill.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Pill/3D/pill_3d.png",
+      "sha256": "39fea3b43ec3fcd7f42cd014f69fb145b2f87540ad823ac99f6c64b3288a76b4",
+      "bytes": 25217,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Pill",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/potted-plant.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Potted%20plant/3D/potted_plant_3d.png",
+      "sha256": "c7356d6e738b2267ba1c6eb862ed4d46ddea9f5e786e07eb129b0cf9ad4e7516",
+      "bytes": 31501,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Potted%20plant",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/prohibited.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Prohibited/3D/prohibited_3d.png",
+      "sha256": "20d8e0eba08431ab2df0cf16b20780cf0edbfe54043890b0e4c5d5412af3af2e",
+      "bytes": 40839,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Prohibited",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/puzzle-piece.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Puzzle%20piece/3D/puzzle_piece_3d.png",
+      "sha256": "c0f47e02e87bd61118985d8ab7b5f40fe302c82e6bb7ae6a7b7add2eefc6de7a",
+      "bytes": 31517,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Puzzle%20piece",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/raising-hands.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Raising%20hands/Default/3D/raising_hands_3d_default.png",
+      "sha256": "e645fbc6c7e174cb74ce168e4ad7d360d3aecc56bbadabbcb51a6d80c9375992",
+      "bytes": 32215,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Raising%20hands/Default",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/receipt.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Receipt/3D/receipt_3d.png",
+      "sha256": "3a0d1b4ab48e5f181211f55d954de2e915db0a9749258c75cae8cff92f1983ba",
+      "bytes": 28844,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Receipt",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/red-heart.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Red%20heart/3D/red_heart_3d.png",
+      "sha256": "7218cb9f08ed1ef38fcd83fe699a1125d07f50725f4c87a68cb7c9f4efb3c32b",
+      "bytes": 29389,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Red%20heart",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/robot.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Robot/3D/robot_3d.png",
+      "sha256": "3f9b5a00b53c8bddda36b6a3f68d00718d9d7d8c04f986a3248e55ae93a7961b",
+      "bytes": 43362,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Robot",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/rocket.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Rocket/3D/rocket_3d.png",
+      "sha256": "4636925a1dfc76a45dc83c08b983699d39143a0978f794a4e2dfb6cbffdcd7ab",
+      "bytes": 36274,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Rocket",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/school.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/School/3D/school_3d.png",
+      "sha256": "fdbd89cc0e4e7a80b776fd12275bb1c7867e364b3017aee7e5a0b736e332ec24",
+      "bytes": 44388,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/School",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/seedling.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Seedling/3D/seedling_3d.png",
+      "sha256": "b16c51b1b36c68b87bc05b92841d3cbd25d93919911057bb0eb3648717615cc1",
+      "bytes": 25324,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Seedling",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/shield.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Shield/3D/shield_3d.png",
+      "sha256": "3c1cc1b14f8dd43e8532f9fb751769cd68382a9f25c012b0549e352a8d953a94",
+      "bytes": 30024,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Shield",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/shopping-bags.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+      "sha256": "b4c45c21e13eb6f3f2bbfba7a48f57db27a43bf0bb4734fdb7cb0b560f5d51bd",
+      "bytes": 28108,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Shopping%20bags",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/shopping-cart.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Shopping%20cart/3D/shopping_cart_3d.png",
+      "sha256": "d91cf9705bc1dd6de0bb975d20ca48322082c982f9473cf206cf99675bd416e1",
+      "bytes": 29839,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Shopping%20cart",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/sleeping-face.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Sleeping%20face/3D/sleeping_face_3d.png",
+      "sha256": "c7d1cd5d04ae7214b6ae92b9802b6c860729c755da0020ccec22c7c8171f18fa",
+      "bytes": 44597,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Sleeping%20face",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/sparkles.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Sparkles/3D/sparkles_3d.png",
+      "sha256": "e4490c9ff74a3fd73a8f99c760d65b6ed51b8a3e4ad28da137fec050b77e1058",
+      "bytes": 21948,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Sparkles",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/speech-balloon.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Speech%20balloon/3D/speech_balloon_3d.png",
+      "sha256": "b9bdb19ef2e550923bc4f541de049f1633883619564b2aa140a968eaf1d69a0d",
+      "bytes": 19211,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Speech%20balloon",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/spiral-notepad.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Spiral%20notepad/3D/spiral_notepad_3d.png",
+      "sha256": "647fd6d44d8596c0b76f1a65815fb9f6baa6b1ac0df5c19c3915c5e1d6919e8a",
+      "bytes": 32506,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Spiral%20notepad",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/star-struck.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Star-struck/3D/star-struck_3d.png",
+      "sha256": "89a14e242892cbe067095b75eb51cd55692841bceb384a45a90f8f3f8b9b2e9b",
+      "bytes": 45284,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Star-struck",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/star.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Star/3D/star_3d.png",
+      "sha256": "b935cdf502b69054bc2b08e7ba4e4eaba6499564a2041dd77d6291e21bf8cfe8",
+      "bytes": 24449,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Star",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/stethoscope.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Stethoscope/3D/stethoscope_3d.png",
+      "sha256": "5396b7ca1ffa1a040b260f2dc900fdfba087500ed2b51e8920ce45d745b5192e",
+      "bytes": 25772,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Stethoscope",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/stop-sign.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Stop%20sign/3D/stop_sign_3d.png",
+      "sha256": "0f4ee16d06621100accaf48b082137fffb481cb5ba435178cfe200fdc6f11f79",
+      "bytes": 40369,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Stop%20sign",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/thinking-face.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thinking%20face/3D/thinking_face_3d.png",
+      "sha256": "cd29da5c3886e1e25726d3cf6ff79faa2f0d631b1c0873b115be287d358fc4be",
+      "bytes": 45573,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thinking%20face",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/thought-balloon.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thought%20balloon/3D/thought_balloon_3d.png",
+      "sha256": "8b1fded1c65b158264ca52b1ceec39e3f903f0af5171d779763ab3dd00b6816a",
+      "bytes": 24491,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thought%20balloon",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/thumbs-down.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20down/Default/3D/thumbs_down_3d_default.png",
+      "sha256": "12020dc8a616138d0ab3daa94008b97d0ed35dbdb1f0d80d5f17657e8aee492f",
+      "bytes": 28132,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20down/Default",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/thumbs-up.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20up/Default/3D/thumbs_up_3d_default.png",
+      "sha256": "a48dbe89a1a16969593db76f5bec45e9e537e0f090e7609caa8d9a3ff598d1d2",
+      "bytes": 29710,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Thumbs%20up/Default",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/ticket.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Ticket/3D/ticket_3d.png",
+      "sha256": "028205d97187bcfedcb2001bd45eb816d33fb321c1bdea3d056856ba5e78c4cf",
+      "bytes": 21419,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Ticket",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/trophy.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Trophy/3D/trophy_3d.png",
+      "sha256": "7c4a9805f354eb2aec35063a95a4043306efc726324c0d128883f24497857bbc",
+      "bytes": 31910,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Trophy",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/warning.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Warning/3D/warning_3d.png",
+      "sha256": "318f534c5d93100443f6e48defc47d76140473d797087af5821587f0feb8003c",
+      "bytes": 22076,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Warning",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/waving-hand.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Waving%20hand/Default/3D/waving_hand_3d_default.png",
+      "sha256": "fd8d684a2dd4bca71b53eea530ffa226fdd9a17a50b9bebec2788447477f0d39",
+      "bytes": 34079,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Waving%20hand/Default",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/icons-3d/fluent-emoji/originals/wrapped-gift.png",
+      "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Wrapped%20gift/3D/wrapped_gift_3d.png",
+      "sha256": "fc9c446401c9fb347f4e9f47e6023247208126047d9ec32059d5e14e127fb562",
+      "bytes": 31757,
+      "source": "Microsoft Fluent Emoji",
+      "source_url": "https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Wrapped%20gift",
+      "license": "MIT",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/ballet.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/ballet.svg",
+      "sha256": "9e9446cdad7b39b76dff2111a9b7352c8cb432b96ef93e92798902bcf0091d2d",
+      "bytes": 57105,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/chilling.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/chilling.svg",
+      "sha256": "bd2d45ec903eb4ed3eb87109098a079ec63d021ed8ff8a3e9d057307e4ed5e04",
+      "bytes": 33432,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/clumsy.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/clumsy.svg",
+      "sha256": "75ce995657fdd723be79059e129e05093d2b4cb537f4a817da301b034a870c70",
+      "bytes": 209597,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/coffee.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/coffee.svg",
+      "sha256": "b3d514f21436095dcb0a82673f43d347b428515c141acbaf47f98d2142ad69d6",
+      "bytes": 43758,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/dancing.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/dancing.svg",
+      "sha256": "595e589dfd0927cb3cf71174543c05a940ca3743dd99a3dcdd1f3cb757168edf",
+      "bytes": 104088,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/dog-jump.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/dog-jump.svg",
+      "sha256": "e523b5af8328bc18e9ca6216ab0102b115bd955c3f46527da61428a0cdf6158d",
+      "bytes": 65226,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/doggie.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/Doggie.svg",
+      "sha256": "902bc544f1edb1131c9a56dcbdb07a6a8c30427c70e3243a49164adf592c3f7b",
+      "bytes": 75175,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/float.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/float.svg",
+      "sha256": "e4d4f06ffc6b2795a69f2e5b1e12cd9425f517705ba29c053999829b9897d587",
+      "bytes": 98410,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/groovy.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/groovy.svg",
+      "sha256": "12c591694ce270e464ebe99b61b5d0a638326b13c47876aba39eeb716258792d",
+      "bytes": 41345,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/ice-cream.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/ice-cream.svg",
+      "sha256": "3a0d637d9e17b8e7d212f6d0c4586d0b62da5cd90610f598bee39967866f2820",
+      "bytes": 43056,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/jumping.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/jumping.svg",
+      "sha256": "3e92d083e118f3ea00c852a0e718a0549708685da44dabf2472a9411013c9a39",
+      "bytes": 37037,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/laying.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/laying.svg",
+      "sha256": "1d6d130d58a185b55adbe6464fc926cf3ebe60375b3d0ff37059f8a14eae53fc",
+      "bytes": 30526,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/levitate.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/levitate.svg",
+      "sha256": "c5f7a30e08fa3bde8c8d346ef3e957cc0d7f9f2f9541cbfa5ff8011941fc78d6",
+      "bytes": 25476,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/loving.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/loving.svg",
+      "sha256": "ec2530045eace13aa9d9f10ffc091cab561233ec57564f04f045e6ec53bbd62a",
+      "bytes": 21041,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/meditating.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/meditating.svg",
+      "sha256": "fbd94062293864a062428c2d7ba1fb5eb4c6b01681c27ff5e27220368a1ea74d",
+      "bytes": 79925,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/moshing.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/moshing.svg",
+      "sha256": "d391bbe1c7499fa8a5b31d6d18f6b5d66ce8a9560c344bac9533ca76dac33179",
+      "bytes": 55555,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/petting.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/petting.svg",
+      "sha256": "39fa8760f02e5db4858d2daff5ee09ba2a39b4e6804b8c829c8cd3525b1ddb83",
+      "bytes": 100896,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/plant.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/plant.svg",
+      "sha256": "9ba5faae5233f4fac4e9dc120b68ee4855a49757180910729ccb5227961aa91b",
+      "bytes": 200522,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/reading-side.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/reading-side.svg",
+      "sha256": "bc98d93429c03fe206050649841d0cecab51c928fcb6f7e842ff4af6a5585593",
+      "bytes": 60495,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/reading.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/reading.svg",
+      "sha256": "902934889ec6599d4820d3ff7d47f7a6a1d0cbe01362f60f6548c2d1b1894550",
+      "bytes": 86780,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/roller-skating.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/roller-skating.svg",
+      "sha256": "0aa5aae7151041845d881e91770dfa677474749d10324f596b245f785919e8ed",
+      "bytes": 56374,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/rolling.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/rolling.svg",
+      "sha256": "b72df1f609039586c5c2490de3deae24d09533cc1cb53c222f38cb6f9d0156bd",
+      "bytes": 44154,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/running.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/running.svg",
+      "sha256": "316d030f281cfd434ddcf115bea04ec3a9f176298f6e8f488307d6c40d02c3e7",
+      "bytes": 35896,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/selfie.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/selfie.svg",
+      "sha256": "54865e02673b21f88e4ff1ad60d3eeb4e67c137ec586ee57d02bb7b0ce94ddc9",
+      "bytes": 51263,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/sitting-reading.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/sitting-reading.svg",
+      "sha256": "957f2c9047d12fed332378f307609990934403b4e2421f49d027d6793faa81d5",
+      "bytes": 80309,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/sitting.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/sitting.svg",
+      "sha256": "6245f1c3b2b2a9ce37ec7a6e58c8e3ccd0d2dc3445116a9329c3fdd47062d062",
+      "bytes": 54781,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/sleek.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/sleek.svg",
+      "sha256": "d0cf2e8b1319e1621ea10c68869cebc2db8b089355b72478ea7f8345b7f0dc5a",
+      "bytes": 55431,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/sprinting.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/sprinting.svg",
+      "sha256": "de4c130718c40ec50599361df3ba3db12e1d199dc8d26302f95c8b2cf03e5af0",
+      "bytes": 42228,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/strolling.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/strolling.svg",
+      "sha256": "b8e031d834dc3106969d8a6dbf74e47c487bab39e97c4ff600d270c98230909e",
+      "bytes": 49510,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/swinging.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/swinging.svg",
+      "sha256": "adf4d5a57b937d61ba7b31e16d8a88984abee2a8ba9e4b47613d34c879932303",
+      "bytes": 168397,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/doodles/originals/unboxing.svg",
+      "url": "https://opendoodles.s3-us-west-1.amazonaws.com/unboxing.svg",
+      "sha256": "2baafd8c17ef5046318397bb5f08f25f6e613e7e56553c5741362cca87d33586",
+      "bytes": 86742,
+      "source": "Open Doodles",
+      "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    }
+  ]
+}

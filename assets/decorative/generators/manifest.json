@@ -1,0 +1,26 @@
+{
+  "source": "kit-original",
+  "source_url": null,
+  "license": "kit-original",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "generator": "assets/decorative/generators/generate.mjs",
+  "tags": [
+    "decorative",
+    "svg",
+    "generated",
+    "background"
+  ],
+  "use_cases": [
+    "unique per-product backgrounds",
+    "hero and empty-state backdrops"
+  ],
+  "files": [
+    {
+      "path": "generate.mjs",
+      "sha256": "625913a6c74d70dbf168d4ef2de65226a9b48a24005778864e5ca1c1768c8316",
+      "bytes": 7713
+    }
+  ]
+}

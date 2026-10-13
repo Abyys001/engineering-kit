@@ -17,3 +17,7 @@ jobs:
         run: python3 tools/inventory.py --check
       - name: Licence audit
         run: python3 tools/license-audit.py
+      - name: Committed assets match their manifests
+        run: python3 -I tools/assets/fetch-assets.py --verify
+      - name: Asset size budgets
+        run: python3 -I tools/assets/check-budget.py

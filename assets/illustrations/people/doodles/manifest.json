@@ -1,0 +1,239 @@
+{
+  "source": "Open Doodles",
+  "source_url": "https://www.opendoodles.com/",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-13",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "illustration",
+    "people",
+    "svg",
+    "hand-drawn"
+  ],
+  "use_cases": [
+    "empty states",
+    "onboarding",
+    "friendly marketing sections"
+  ],
+  "files": [
+    {
+      "path": "ballet.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/ballet.svg",
+      "license": "CC0-1.0",
+      "sha256": "ade8b273c1ddca2e67573f5b29c472f46ba6ce0aa45be2d45a864b45be02aa7a",
+      "bytes": 21687
+    },
+    {
+      "path": "chilling.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/chilling.svg",
+      "license": "CC0-1.0",
+      "sha256": "a795348494e04a243196017fcc9272a731edba61eadf2c480ae336603e4ee357",
+      "bytes": 21055
+    },
+    {
+      "path": "clumsy.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/clumsy.svg",
+      "license": "CC0-1.0",
+      "sha256": "c0df3638a12c2d9d18bba51b7d54e6903661a084538d600d88ec3165e5f45730",
+      "bytes": 99575
+    },
+    {
+      "path": "coffee.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/coffee.svg",
+      "license": "CC0-1.0",
+      "sha256": "d811c04e325e0c9b904e460f65d1f4893b4730db35aad56efce2fc6801fa4ccf",
+      "bytes": 21100
+    },
+    {
+      "path": "dancing.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/dancing.svg",
+      "license": "CC0-1.0",
+      "sha256": "06422fe40336348391eb93bfef9d0de6fb04743c1ca8288268d22b44e3941964",
+      "bytes": 52036
+    },
+    {
+      "path": "dog-jump.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/dog-jump.svg",
+      "license": "CC0-1.0",
+      "sha256": "8e4d92719eb9d8616be9178dec79006a63dda4fc3cde92a1ce00fc4544602fe1",
+      "bytes": 31410
+    },
+    {
+      "path": "doggie.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/Doggie.svg",
+      "license": "CC0-1.0",
+      "sha256": "37ce135f25e733cbf644106449ce07651467215bf25d07f091b9ee52f50ca61f",
+      "bytes": 34322
+    },
+    {
+      "path": "float.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/float.svg",
+      "license": "CC0-1.0",
+      "sha256": "77a2446b886427e7dce93595468a2aa5cdbb6dcb2652bb8df8d340b747eb91cc",
+      "bytes": 49941
+    },
+    {
+      "path": "groovy.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/groovy.svg",
+      "license": "CC0-1.0",
+      "sha256": "acfff99fa3a5a5980200a6489679193a28927ce2a6fae973d5e72d1dbe2d6bae",
+      "bytes": 25064
+    },
+    {
+      "path": "ice-cream.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/ice-cream.svg",
+      "license": "CC0-1.0",
+      "sha256": "fac808b48fad634a166fdc3b4f3ccfbc316e5beb4785c63989a41ddb3994adc7",
+      "bytes": 22329
+    },
+    {
+      "path": "jumping.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/jumping.svg",
+      "license": "CC0-1.0",
+      "sha256": "e80b52785abe4492580b0a043cb1a38c567340c7e96f6b9ccebab00332491e17",
+      "bytes": 23171
+    },
+    {
+      "path": "laying.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/laying.svg",
+      "license": "CC0-1.0",
+      "sha256": "daab44f5b6b794bdf5109d88cb8be415158f13f1c851410fe18ebd44d8b0238c",
+      "bytes": 16411
+    },
+    {
+      "path": "levitate.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/levitate.svg",
+      "license": "CC0-1.0",
+      "sha256": "174571e5120374108418ae1627df1168611eaec74b70ce7318aa551a12338ce3",
+      "bytes": 12803
+    },
+    {
+      "path": "loving.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/loving.svg",
+      "license": "CC0-1.0",
+      "sha256": "747fe0df98ee15160c899db02706beddcf46c468a09f17577d8ea4c1d54163d8",
+      "bytes": 11447
+    },
+    {
+      "path": "meditating.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/meditating.svg",
+      "license": "CC0-1.0",
+      "sha256": "bb33e2d81027b411ed7e923c0f5221afe8f252435c329417f096cc2fbeeb0505",
+      "bytes": 38273
+    },
+    {
+      "path": "moshing.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/moshing.svg",
+      "license": "CC0-1.0",
+      "sha256": "7ad57215a0ddf1c9f76db12d65bcd81b9f9c47b2c2b2d6dbe1ecd02efd0b4bd2",
+      "bytes": 28270
+    },
+    {
+      "path": "petting.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/petting.svg",
+      "license": "CC0-1.0",
+      "sha256": "8c7d3b8904466ed34737bc046a819f5bcdbf80acbefff0b59d0dcf606b0b4358",
+      "bytes": 47094
+    },
+    {
+      "path": "plant.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/plant.svg",
+      "license": "CC0-1.0",
+      "sha256": "7576c580cdf4e47ce24dad8f70d0faed15e0b7ae900bcb9f6c395e53ceda932c",
+      "bytes": 98231
+    },
+    {
+      "path": "reading-side.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/reading-side.svg",
+      "license": "CC0-1.0",
+      "sha256": "0bffe2dab9904816d0aefbe70bedee7806c46bbcd6064d552bb004061b4ca30b",
+      "bytes": 27492
+    },
+    {
+      "path": "reading.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/reading.svg",
+      "license": "CC0-1.0",
+      "sha256": "e6f4cc37058b38f1da1cb8d9e33d3b62c99f679774f30dfba8080ffe331a7aa7",
+      "bytes": 44027
+    },
+    {
+      "path": "roller-skating.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/roller-skating.svg",
+      "license": "CC0-1.0",
+      "sha256": "cb454807e3364c65bba408512d9b0525ae87ef3e876116e24206f0e97eaae92e",
+      "bytes": 28203
+    },
+    {
+      "path": "rolling.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/rolling.svg",
+      "license": "CC0-1.0",
+      "sha256": "4962c0e53b4bff0bcd629e48c2fd92ff38bf147dd42f4dc4224e743ce6581104",
+      "bytes": 22783
+    },
+    {
+      "path": "running.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/running.svg",
+      "license": "CC0-1.0",
+      "sha256": "0d95cfa32e641e3fe4fc6293e6d3e59c1913e72406870684a251e070b8bbf951",
+      "bytes": 22237
+    },
+    {
+      "path": "selfie.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/selfie.svg",
+      "license": "CC0-1.0",
+      "sha256": "6c3616dfcc132b81fdfb44997835a9ffc2647fde163dcf9d1584dbb1a7b8b5d1",
+      "bytes": 26030
+    },
+    {
+      "path": "sitting-reading.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/sitting-reading.svg",
+      "license": "CC0-1.0",
+      "sha256": "99ab5deeda100877d88632b65657b38a7ffa25666079f808211cb1016f3cb0a5",
+      "bytes": 30787
+    },
+    {
+      "path": "sitting.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/sitting.svg",
+      "license": "CC0-1.0",
+      "sha256": "3b51263d824d782f872909efd0d7b91e240e833f893de1ffd08a8905af3ac1f9",
+      "bytes": 27211
+    },
+    {
+      "path": "sleek.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/sleek.svg",
+      "license": "CC0-1.0",
+      "sha256": "cdda561dd6ed24bbc80c5c0292fa1184bc196ab973f2ed0b1b21ea92f422e8b8",
+      "bytes": 25936
+    },
+    {
+      "path": "sprinting.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/sprinting.svg",
+      "license": "CC0-1.0",
+      "sha256": "ba2a5f018913b2da8d1a660ec8deed996b2111207ced3fd6e99f2a2baef91f31",
+      "bytes": 22758
+    },
+    {
+      "path": "strolling.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/strolling.svg",
+      "license": "CC0-1.0",
+      "sha256": "bf2dd31d78fc0ebd95986936e4cf17c1deef912160acd7f293e9ad86111cef49",
+      "bytes": 25768
+    },
+    {
+      "path": "swinging.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/swinging.svg",
+      "license": "CC0-1.0",
+      "sha256": "6a8a7d0ee2d2b554d304c43495e5268ed0eb9ebb2a84056c49fcb6698a888320",
+      "bytes": 83566
+    },
+    {
+      "path": "unboxing.svg",
+      "source_url": "https://opendoodles.s3-us-west-1.amazonaws.com/unboxing.svg",
+      "license": "CC0-1.0",
+      "sha256": "7a73b3d11f76fda66243434776b39ed4f834f61a3d8bcbfab1fdb47637aad085",
+      "bytes": 40978
+    }
+  ]
+}

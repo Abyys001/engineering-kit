@@ -17,9 +17,19 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "INVENTORY.md"
 NON_COMPONENTS = {"index", "types"}  # barrel/type-only modules
-SKIP_DIRS = {"node_modules", ".dart_tool", "build", "dist", "source", ".git"}
-# Scaffold areas: listed as "planned" while empty so gaps stay visible.
-SCAFFOLD_AREAS = ["features", "backend", "mobile", "ai", "patterns", "starters"]
+SKIP_DIRS = {"node_modules", ".dart_tool", "build", "dist", "source", ".git", "originals", "__pycache__"}  # originals: git-ignored, restored by tools/assets
+# Kit layout. Declared here because git doesn't track empty folders, so the planned slots
+# must not depend on what happens to exist on this machine. Listed "planned" until filled.
+SCAFFOLD_AREAS = {
+    "features": ["auth", "billing", "dashboard", "file-upload", "filtering", "notifications", "pagination",
+                 "search", "settings", "users"],
+    "backend": ["audit-log", "authentication", "authorization", "file-storage", "jobs", "logging",
+                "notifications", "permissions"],
+    "mobile": ["common", "networking", "routing", "storage", "theme"],
+    "ai": ["agents", "embeddings", "evaluation", "providers", "rag"],
+    "patterns": ["api", "architecture", "database", "infrastructure"],
+    "starters": ["ai-service", "backend-api", "flutter-app", "web-saas"],
+}
 
 
 def load(rel: str) -> dict:
@@ -151,10 +161,10 @@ def section_sources(cat: dict) -> list[str]:
 def section_scaffold() -> list[str]:
     out = ["## Scaffold areas", "", "Folders reserved by the kit layout. Empty = planned, nothing promoted yet.", "",
            "| Area | Filled | Planned (empty) |", "|---|---|---|"]
-    for area in SCAFFOLD_AREAS:
-        filled, empty = [], []
-        for d in subdirs(ROOT / area):
-            (filled if files(d) else empty).append(d.name)
+    for area, slots in SCAFFOLD_AREAS.items():
+        names = sorted(set(slots) | {d.name for d in subdirs(ROOT / area) if files(d)})
+        filled = [n for n in names if files(ROOT / area / n)]
+        empty = [n for n in names if n not in filled]
         out.append(f"| {code(area + '/')} | {', '.join(filled) or '—'} | {', '.join(empty) or '—'} |")
     out += ["", "## Tools (`tools/`)", ""]
     out += [f"- {code(p.relative_to(ROOT).as_posix())}" for p in files(ROOT / "tools")]

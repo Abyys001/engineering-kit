@@ -25,6 +25,8 @@ wire them with Riverpod, go_router, and Dio. Don't copy UI between the two apps;
 | Secure storage / biometrics | `flutter_secure_storage`, `local_auth` | 11.2.0, 3.0.2 | BSD-3-Clause | steenbakker.dev, flutter.dev |
 | Motion (optional) | `lottie` | 3.6.1 | MIT | xaha.dev |
 
+Alternative icon families per product: [`icon-families.md`](icon-families.md).
+
 Fonts are bundled `.ttf` from `fonts/`. Never `google_fonts` or runtime download.
 
 ## Layout

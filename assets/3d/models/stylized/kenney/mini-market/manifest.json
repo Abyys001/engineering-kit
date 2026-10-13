@@ -1,0 +1,150 @@
+{
+  "source": "Kenney",
+  "source_url": "https://kenney.nl/assets/mini-market",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "retail",
+    "shop",
+    "ecommerce"
+  ],
+  "use_cases": [
+    "storefront and checkout scenes"
+  ],
+  "files": [
+    {
+      "path": "bottle-return.glb",
+      "sha256": "a93510cae879ac8988419c79c436ee549a7dd1e6df0b6d783f9ac941d3c18bf7",
+      "bytes": 10352,
+      "budget": "prop"
+    },
+    {
+      "path": "cash-register.glb",
+      "sha256": "e4d40996137408133ce126b8c06dd2eb264306dea2a8e19d0989f304369cf8d5",
+      "bytes": 7312,
+      "budget": "prop"
+    },
+    {
+      "path": "character-employee.glb",
+      "sha256": "012381fbdbd721c89632490fc7d1839c58167b1913b5db0f42a9d2a57c5a5366",
+      "bytes": 70360,
+      "budget": "prop"
+    },
+    {
+      "path": "column.glb",
+      "sha256": "97953896512f7393482f89bc5f47db3a47b2d70ac557286b386af0158f581f28",
+      "bytes": 6912,
+      "budget": "prop"
+    },
+    {
+      "path": "display-bread.glb",
+      "sha256": "306ce0a8b4c7abb703b3b016aa2517c3cc8ab275bf9f00da6b4322a2b043fd76",
+      "bytes": 10904,
+      "budget": "prop"
+    },
+    {
+      "path": "display-fruit.glb",
+      "sha256": "a1dc6ce2f853de0d20e1cbc7a09d133749ca4b4873e3887ad5c8cfafa451e4c6",
+      "bytes": 20148,
+      "budget": "prop"
+    },
+    {
+      "path": "fence-door-rotate.glb",
+      "sha256": "2f97e04b145f197984e048d4bb525504d63f09f2e692db6f1413a97698916dd2",
+      "bytes": 14920,
+      "budget": "prop"
+    },
+    {
+      "path": "fence.glb",
+      "sha256": "b57916781a8ff59cd769158822dee73ed80bfd8ecb05225763804e147ed3d000",
+      "bytes": 4920,
+      "budget": "prop"
+    },
+    {
+      "path": "floor.glb",
+      "sha256": "986b3e27939a66dfa51aa06a8624668005fbc9668acd4f2ff90ee4f7471dc99e",
+      "bytes": 3864,
+      "budget": "prop"
+    },
+    {
+      "path": "freezer.glb",
+      "sha256": "971323894bda68843809724e0f8503543962fdd2eec7e55ddc580cfcc640cf2e",
+      "bytes": 6232,
+      "budget": "prop"
+    },
+    {
+      "path": "freezers-standing.glb",
+      "sha256": "2a300d6ceb03e8ff763acc9248df4cfec6e410325ac2fa0fbe6744c17e8eedab",
+      "bytes": 5844,
+      "budget": "prop"
+    },
+    {
+      "path": "preview-512.webp",
+      "sha256": "37693d921db9a694365b0c1ee2b7e6df3c0b7416799186654c22a116e58b0df7",
+      "bytes": 6404,
+      "variant": "512"
+    },
+    {
+      "path": "shelf-bags.glb",
+      "sha256": "66734efc9af4966c3290bc18f154399f72a44310883a16a5db7b3e2be6fcf7bb",
+      "bytes": 18664,
+      "budget": "prop"
+    },
+    {
+      "path": "shelf-boxes.glb",
+      "sha256": "92cc15c2d57260e80599bf2ff44049b224d5180cac890d361b474f467f00cd18",
+      "bytes": 11976,
+      "budget": "prop"
+    },
+    {
+      "path": "shelf-end.glb",
+      "sha256": "2c28def2be6786f49eef4766a97a2e3a73c46352bd87d6bf4c983515058efcfa",
+      "bytes": 11136,
+      "budget": "prop"
+    },
+    {
+      "path": "shopping-basket.glb",
+      "sha256": "cb9f359c1b947dbf24a9bce34d5b130d75cb53c8abd0a6e6c017c4c839861766",
+      "bytes": 7824,
+      "budget": "prop"
+    },
+    {
+      "path": "shopping-cart.glb",
+      "sha256": "98f047e00bba17fe5b8c3f42d0aa3a883769bbde2c4a137dacb610548ea79bc8",
+      "bytes": 9240,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-corner.glb",
+      "sha256": "316e2145b63b77b722e66813d8680fd36e82e7310f6343a732524dd1d8cbaecf",
+      "bytes": 4924,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-door-rotate.glb",
+      "sha256": "7e723d9a0bf1510ecdeeb457f654a6783d18d3434b486d86016de40a8cd65e1f",
+      "bytes": 15176,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-window.glb",
+      "sha256": "bec8e3a5a1cfd24d552804138c0494090882ee772e57e57a4ad65bc1740fd781",
+      "bytes": 7212,
+      "budget": "prop"
+    },
+    {
+      "path": "wall.glb",
+      "sha256": "a71ee9135b5e1b221e4ba54c15965a12e56fb0d80f3490ab0703e9e158025b52",
+      "bytes": 3992,
+      "budget": "prop"
+    }
+  ]
+}

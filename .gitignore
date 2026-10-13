@@ -1,2 +1,13 @@
 # Upstream clones are re-fetchable from each SOURCE.md (URL + revision); only their metadata is versioned.
 sources/*/*/source/
+
+# Asset pipeline: tooling deps and large originals. Originals are pinned in
+# assets/ASSET-MANIFEST.json and restored with tools/assets/fetch-assets.py.
+node_modules/
+assets/**/originals/
+*.part
+*.blend
+*.blend1
+*.fbx
+__pycache__/
+*.pyc

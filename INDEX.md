@@ -141,6 +141,48 @@ Visual asset library: [`assets/README.md`](assets/README.md) for layout and lice
 - **Depends on:** none · **Related:** Icon library
 - **Use when:** listing which stacks/services a product works with · **Avoid when:** the use implies endorsement/sponsorship by the brand — check that brand's guidelines first; `openai`/`amazonwebservices`/`microsoftazure`/`salesforce`/`slack`/`twilio` are not available in this set (removed upstream) and must be sourced from the brand directly if needed
 
+#### HDRI library
+- **Purpose:** 10 environment maps (studio ×4, daylight, overcast, dusk, dawn, interior ×2): 1K `.exr`/`.hdr` + 512 px AVIF previews; 2K restorable · **Platform:** web | mobile
+- **Path:** `assets/3d/hdri/` · **Source:** Poly Haven (CC0-1.0)
+- **Depends on:** three `EXRLoader` / `HDRLoader` · **Related:** PBR materials, photoreal models, asset pipeline
+- **Use when:** lighting a 3D hero, model viewer or 3D-icon render · **Avoid when:** the design direction has no 3D
+
+#### PBR materials
+- **Purpose:** 20 tiling materials (concrete, plaster, woods, metals, fabrics, leather, marble, terrazzo, tiles, brick, asphalt, plastic, rubber, cork, paper) as colour + normal (GL) + ARM, 1K WebP · **Platform:** web | mobile
+- **Path:** `assets/3d/materials/<name>/` · **Source:** Poly Haven + ambientCG (CC0-1.0)
+- **Use when:** floors, walls and surfaces in 3D scenes · **Avoid when:** UI backgrounds — use decorative generators
+
+#### 3D models (photoreal + stylised)
+- **Purpose:** 16 photoreal props (laptop, desk, lamps, plants, camera, TV, food…) and 525 low-poly GLBs in 8 Kenney packs (vehicles, roads, commercial, industrial, factory, furniture, food, mini-market), all meshopt + WebP, ≤ 300 kB each (one 628 kB hero plant) · **Platform:** web | mobile
+- **Path:** `assets/3d/models/{photoreal,stylized/kenney/<pack>}/` · **Source:** Poly Haven, Kenney (CC0-1.0)
+- **Depends on:** three `GLTFLoader` + `MeshoptDecoder` · **Related:** HDRI library
+- **Use when:** isometric domain scenes, 3D heroes, pre-rendered illustrations · **Avoid when:** runtime 3D on low-end mobile — ship pre-rendered images
+
+#### 3D icons (Fluent Emoji)
+- **Purpose:** 92 Fluent Emoji 3D renders grouped by use (feedback, empty-states, onboarding, domain) at 128/256 px AVIF + WebP with thumbhash · **Platform:** web | mobile
+- **Path:** `assets/icons-3d/fluent-emoji/` · **Source:** Microsoft Fluent Emoji @`1ffb34c` (MIT, keep `LICENSE.txt`)
+- **Use when:** success/error feedback, empty states, onboarding, reactions · **Avoid when:** inline in buttons or tables (the flat family owns those)
+
+#### People illustrations (Open Doodles)
+- **Purpose:** 31 hand-drawn people SVGs; colours exposed as `--illustration-ink` / `--illustration-accent` / `--illustration-accent-shade` with original fallbacks · **Platform:** web | mobile
+- **Path:** `assets/illustrations/people/doodles/` · **Source:** Open Doodles, Pablo Stanley (CC0-1.0)
+- **Use when:** empty states, onboarding, friendly marketing · **Avoid when:** formal finance/healthcare surfaces
+
+#### Decorative generators
+- **Purpose:** seeded offline SVG backgrounds — mesh gradient, grain, topographic contours, isometric grid, blobs — from a token palette; same seed → identical file · **Platform:** web | mobile
+- **Path:** `assets/decorative/generators/generate.mjs` (+ samples in `generated-samples/`) · **Source:** kit-original
+- **Use when:** a product needs unique, reproducible backgrounds · **Avoid when:** data-dense screens (UI policy §7)
+
+#### Link-only sources
+Unsplash, Pexels, Pixabay, unDraw, LottieFiles, Remix Icon, illlustrations.co premium, CC-BY 3D models: usable per file inside one project, never vendored. Reasons and rules: [`assets/LINK-ONLY.md`](assets/LINK-ONLY.md). Icon families: [`docs/design-system/icon-families.md`](docs/design-system/icon-families.md).
+
+### Tools
+
+#### Asset pipeline
+- **Purpose:** ingest, optimise (glTF meshopt/WebP, AVIF/WebP ladders, svgo, HDR previews, ARM packing), pin and restore assets; budget and GLB validity checks · **Platform:** dev
+- **Path:** `tools/assets/` (see its README) · **Source:** kit-original
+- **Depends on:** `@gltf-transform/*` 4.5.1, `sharp` 0.35.5, `svgo` 4.1.0, `meshoptimizer` 1.3.0, `thumbhash` 0.1.1, `gltf-validator` (devDependencies) · **Use when:** adding any asset to the kit · **Avoid when:** runtime use
+
 ## Sources
 
 Status: **extraction-safe** — copy and adapt, keep the notice · **reference-only** — learn from it, don't copy · **REVIEW_REQUIRED** — licensing issue, don't extract. Details in each `SOURCE.md`.

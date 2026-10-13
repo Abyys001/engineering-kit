@@ -1,0 +1,1231 @@
+{
+  "source": "Kenney",
+  "source_url": "https://kenney.nl/assets/food-kit",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-12",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "food",
+    "restaurant",
+    "kitchen"
+  ],
+  "use_cases": [
+    "restaurant menus and empty states",
+    "ordering flows"
+  ],
+  "files": [
+    {
+      "path": "advocado-half.glb",
+      "sha256": "e436aff65f6e5ab7d65f44289be103cead21752ea863529177244a7d03bcb386",
+      "bytes": 5796,
+      "budget": "prop"
+    },
+    {
+      "path": "apple-half.glb",
+      "sha256": "3be21844b9c8f872f85422b29940f6b4afb7eeb0ea02901cb711547b932caca7",
+      "bytes": 5928,
+      "budget": "prop"
+    },
+    {
+      "path": "apple.glb",
+      "sha256": "aab93618c068042ff6ac0ca675ef8b1650678f35599b9845111aae1e5ff6699f",
+      "bytes": 7108,
+      "budget": "prop"
+    },
+    {
+      "path": "avocado.glb",
+      "sha256": "7b8dd3ca1761508b5a34d5421086987eb98d3d3cc80f524da2d9dcde91051bfc",
+      "bytes": 4764,
+      "budget": "prop"
+    },
+    {
+      "path": "bacon-raw.glb",
+      "sha256": "034ae7ae4dd1a25f662e52ce96dad0d1966b64fc0f965746e2bb410d14a1a8c5",
+      "bytes": 4400,
+      "budget": "prop"
+    },
+    {
+      "path": "bacon.glb",
+      "sha256": "109c43a9ddc1af0a3f61ea229ccdfeda28086c0ce7ecd8a94c8673a4d54b1f19",
+      "bytes": 4380,
+      "budget": "prop"
+    },
+    {
+      "path": "bag-flat.glb",
+      "sha256": "b8a65136c243064f36b55c41dcc077131a9afc3c6585c03209a3ad62c9d234a7",
+      "bytes": 5836,
+      "budget": "prop"
+    },
+    {
+      "path": "bag.glb",
+      "sha256": "4540fc6bcdeaabc12bcae8312e5466bc2468497293a02b13a76658daf3137af8",
+      "bytes": 4580,
+      "budget": "prop"
+    },
+    {
+      "path": "banana.glb",
+      "sha256": "747ffd397e5854aae30361fa9790baaf69230b07b4642f85495c98e3c4a3a903",
+      "bytes": 6772,
+      "budget": "prop"
+    },
+    {
+      "path": "barrel.glb",
+      "sha256": "d834e84a4b743a6e6fd5bf9db806b187653e4ac36d41f8c5258d3d4859a18621",
+      "bytes": 8076,
+      "budget": "prop"
+    },
+    {
+      "path": "beet.glb",
+      "sha256": "b9e2c1e1c6b5390aa6d5bff3f1e96ac61eb754e0adc02b5bbc0fd43d6670ebcb",
+      "bytes": 5728,
+      "budget": "prop"
+    },
+    {
+      "path": "bottle-ketchup.glb",
+      "sha256": "a74bc0eb9dbf2c527344f555c69da196241134b6a80dad1b438c4dd540545134",
+      "bytes": 5148,
+      "budget": "prop"
+    },
+    {
+      "path": "bottle-musterd.glb",
+      "sha256": "99d25661db1bc27b6fc4f9af367788b0796104074cae3244c7ef57e84903d034",
+      "bytes": 5144,
+      "budget": "prop"
+    },
+    {
+      "path": "bottle-oil.glb",
+      "sha256": "fb28ca429b46e06fe27acf97af60fa67ca9e387262305612e0f4cb05afe1534b",
+      "bytes": 5304,
+      "budget": "prop"
+    },
+    {
+      "path": "bowl-broth.glb",
+      "sha256": "9758b16a2efea260011a8e03bf1ac6efb80ec5917e56243857674dbeb37485db",
+      "bytes": 6724,
+      "budget": "prop"
+    },
+    {
+      "path": "bowl-cereal.glb",
+      "sha256": "b6b93a8a0aefe05352c3c403733b6c0d8faa617ab8a043e3702abe60ce7f8496",
+      "bytes": 6124,
+      "budget": "prop"
+    },
+    {
+      "path": "bowl-soup.glb",
+      "sha256": "59f5d119b0f0bea75fa49b74902a16dc393647477fddc1690ea609e8afc7c443",
+      "bytes": 5824,
+      "budget": "prop"
+    },
+    {
+      "path": "bowl.glb",
+      "sha256": "01a887f496ee9846e74c453fe6579e498610ecc71ab4d3c40359b9e49b8c7d97",
+      "bytes": 4632,
+      "budget": "prop"
+    },
+    {
+      "path": "bread.glb",
+      "sha256": "9a24596013297e94db22eae70fa77ff0a7f031c99ed060f86ec8837d66aec1fb",
+      "bytes": 4868,
+      "budget": "prop"
+    },
+    {
+      "path": "broccoli.glb",
+      "sha256": "cd65d6ff2aaa8887c4217bef53113a4f6f03ae9af6b540d199d5a620789f8b88",
+      "bytes": 8404,
+      "budget": "prop"
+    },
+    {
+      "path": "burger-cheese-double.glb",
+      "sha256": "08b4a267e56d7d34e3ed0602dd3b8e2b9a1a7c56c1c63729c4248596f14a62bc",
+      "bytes": 11128,
+      "budget": "prop"
+    },
+    {
+      "path": "burger-cheese.glb",
+      "sha256": "ae2e2bcfb0bc4f29326e4f7add4bb20066aec944a062e216d135d78e4e885f81",
+      "bytes": 8108,
+      "budget": "prop"
+    },
+    {
+      "path": "burger-double.glb",
+      "sha256": "b4cccd7360257b33208870141038bf1097f08924b78a9856e51c9ed52320e46a",
+      "bytes": 12652,
+      "budget": "prop"
+    },
+    {
+      "path": "burger.glb",
+      "sha256": "22d8be9d3561bc7ed7b87f955468466c29d20adbb3b5e7e5989024e64ab6209e",
+      "bytes": 9300,
+      "budget": "prop"
+    },
+    {
+      "path": "cabbage.glb",
+      "sha256": "34436c6c7a7d457ce2f52c3f2ee04f5aa9014ca09926fc9ca8fc7ab38e4af636",
+      "bytes": 6856,
+      "budget": "prop"
+    },
+    {
+      "path": "cake-birthday.glb",
+      "sha256": "7decb558d28ec8029dcc865d72198a4dc888fada7a8cbd8c57904647aef480ac",
+      "bytes": 24832,
+      "budget": "prop"
+    },
+    {
+      "path": "cake-slicer.glb",
+      "sha256": "81eec32a8479d573ef4cce7e68e71e79f00465e77b576f80e8d7b1c8986754cc",
+      "bytes": 4280,
+      "budget": "prop"
+    },
+    {
+      "path": "cake.glb",
+      "sha256": "9f8dd7648214d3e87a688a1b961673ad2485a41e43b1df1bdf6e81ed796a991d",
+      "bytes": 20908,
+      "budget": "prop"
+    },
+    {
+      "path": "can-open.glb",
+      "sha256": "c205a9d9c91d2bcf6e14523fb0e5a908bdc4d8a80e617b82e1feed3175d3fad7",
+      "bytes": 6864,
+      "budget": "prop"
+    },
+    {
+      "path": "can-small.glb",
+      "sha256": "e848506307b7f6c3d2d406de903d59a562c971fe86a40c484f4405722effb1bf",
+      "bytes": 6284,
+      "budget": "prop"
+    },
+    {
+      "path": "can.glb",
+      "sha256": "b5c1d3f576df789247eaef3f84f58c8ba1d79e7f0f3bb5349e0f743fcc3c4704",
+      "bytes": 5624,
+      "budget": "prop"
+    },
+    {
+      "path": "candy-bar-wrapper.glb",
+      "sha256": "153af3607534be3f4e3e22b2e1452e849c795683add870d84dc837493308e136",
+      "bytes": 4512,
+      "budget": "prop"
+    },
+    {
+      "path": "candy-bar.glb",
+      "sha256": "66133f51fbeca9a6fc73ee90799e5366a708fd496df6b9081dcb4d69752573d6",
+      "bytes": 4632,
+      "budget": "prop"
+    },
+    {
+      "path": "carrot.glb",
+      "sha256": "78bfe5534a0e0121e660e747723530a12f7cc99101257b029bb2812dfd3deeb4",
+      "bytes": 6556,
+      "budget": "prop"
+    },
+    {
+      "path": "carton-small.glb",
+      "sha256": "d7d5de659b0a4b15b2d7144ab03c7a1d51297ffbdb633cf9e4d739a02621b9f2",
+      "bytes": 5136,
+      "budget": "prop"
+    },
+    {
+      "path": "carton.glb",
+      "sha256": "09598beeb8f9ccf455ec63a2492f295a7f4c72116cf16637e0bdf238a4bcff8d",
+      "bytes": 5284,
+      "budget": "prop"
+    },
+    {
+      "path": "cauliflower.glb",
+      "sha256": "03ddd9911b22d0f88982a999ca944b0fce28381b6a55208e895c39d21fcd5587",
+      "bytes": 7256,
+      "budget": "prop"
+    },
+    {
+      "path": "celery-stick.glb",
+      "sha256": "f2264752304ddf5cce890fb8902f78406df44ad256b93a637d739c8ce1aa52af",
+      "bytes": 4484,
+      "budget": "prop"
+    },
+    {
+      "path": "cheese-cut.glb",
+      "sha256": "520850eccd35a534b986ac783cb353e2b1521795bb0208f26a7e31ed3b2e3af2",
+      "bytes": 5692,
+      "budget": "prop"
+    },
+    {
+      "path": "cheese-slicer.glb",
+      "sha256": "b7778e3243af295814fbe8346c56a442a2a84710854ac583e031c89607208907",
+      "bytes": 4488,
+      "budget": "prop"
+    },
+    {
+      "path": "cheese.glb",
+      "sha256": "e29e1c064bfbe8e3f605f97e24af45053ef99200d7b4a2b548326a8d8695c115",
+      "bytes": 13992,
+      "budget": "prop"
+    },
+    {
+      "path": "cherries.glb",
+      "sha256": "9e7bbcc979a26c72618306a080d08b18f150afb0ece32201c81e1266780bf715",
+      "bytes": 6236,
+      "budget": "prop"
+    },
+    {
+      "path": "chinese.glb",
+      "sha256": "b82922947e8b33372609aba913c415e11fe1d6edbf97d45a17db0326ddc27953",
+      "bytes": 7164,
+      "budget": "prop"
+    },
+    {
+      "path": "chocolate-wrapper.glb",
+      "sha256": "341fb0351faaeef9865f2a0f39e92c6e7e182cd8596207f3079bbcce1583f02f",
+      "bytes": 5856,
+      "budget": "prop"
+    },
+    {
+      "path": "chocolate.glb",
+      "sha256": "8c9b350889ce3348005c19b81a3d9a6d1c3206ae476564f620f57123f1d96833",
+      "bytes": 5944,
+      "budget": "prop"
+    },
+    {
+      "path": "chopstic-decorative.glb",
+      "sha256": "6e6586abe3177c1ec40ff4709555750a214e9a73f808b93dc861fbf499879658",
+      "bytes": 4432,
+      "budget": "prop"
+    },
+    {
+      "path": "chopstick.glb",
+      "sha256": "cb4ed9ba2080f4a33468f07b361b4b58a295b4ca2d40dc0863a872dc14b55588",
+      "bytes": 3908,
+      "budget": "prop"
+    },
+    {
+      "path": "cocktail.glb",
+      "sha256": "4f05bba04c380aea3454025f8cc37f6349ba5a9672f78b026c6cb862365af0fe",
+      "bytes": 5668,
+      "budget": "prop"
+    },
+    {
+      "path": "coconut-half.glb",
+      "sha256": "5e4828e30965548a2d1e2e59fff2a37917292101b30081ffa0719f7c62ccaad2",
+      "bytes": 5204,
+      "budget": "prop"
+    },
+    {
+      "path": "coconut.glb",
+      "sha256": "3a1e46d7a20a96212ac52ecbf4692fee4ca217a0662a9ea470027515edb24d6b",
+      "bytes": 5376,
+      "budget": "prop"
+    },
+    {
+      "path": "cookie-chocolate.glb",
+      "sha256": "7f3546d4982d03c2a7bafd0e07c88dda3a4700e87eeebcf14c96986c0564dddb",
+      "bytes": 6372,
+      "budget": "prop"
+    },
+    {
+      "path": "cookie.glb",
+      "sha256": "c97d2955730d2f4117242d09a85a477771aa561dee3e696730fbf1456f3168d8",
+      "bytes": 5148,
+      "budget": "prop"
+    },
+    {
+      "path": "cooking-fork.glb",
+      "sha256": "1155cc831708107e40e03da3aed4385bd8478bc35cd39701626040ade7294eab",
+      "bytes": 4268,
+      "budget": "prop"
+    },
+    {
+      "path": "cooking-knife-chopping.glb",
+      "sha256": "72c50a41c768f109c175211c03df4d75f9b5cf7784cf9487e7ae761ede992c7b",
+      "bytes": 4984,
+      "budget": "prop"
+    },
+    {
+      "path": "cooking-knife.glb",
+      "sha256": "ebb77708a1d2bcffa7bebc05b0083dba2b8328c8449325c2cd0817261eee63d7",
+      "bytes": 4492,
+      "budget": "prop"
+    },
+    {
+      "path": "cooking-spatula.glb",
+      "sha256": "995920fc945f667f96be484707b81cd5dfaaabca5db2e305bbb79a3dd365b284",
+      "bytes": 4528,
+      "budget": "prop"
+    },
+    {
+      "path": "cooking-spoon.glb",
+      "sha256": "4380a90f6ba6974d1d133a8d6e93ffe8c3bfed61bd531ace61a69a6d52e09bb9",
+      "bytes": 4864,
+      "budget": "prop"
+    },
+    {
+      "path": "corn-dog.glb",
+      "sha256": "62c085e30b48e92120023b0754c6cc319138a3dbc239d34d44ef2e6125e15295",
+      "bytes": 4796,
+      "budget": "prop"
+    },
+    {
+      "path": "corn.glb",
+      "sha256": "b1345b7902849bb4c3d1f9f9aae321f9c3290203ed1524963f9796d182089d8d",
+      "bytes": 6460,
+      "budget": "prop"
+    },
+    {
+      "path": "croissant.glb",
+      "sha256": "0a5b30a2689b302087e3d9f46df9216dbad8f1eec1abfb06a770898244a0a2fb",
+      "bytes": 6992,
+      "budget": "prop"
+    },
+    {
+      "path": "cup-coffee.glb",
+      "sha256": "ab673b6c011b2424d78f1797c8726502d40348063c8f3105a54321f3523d61d9",
+      "bytes": 5004,
+      "budget": "prop"
+    },
+    {
+      "path": "cup-saucer.glb",
+      "sha256": "7ed90900fa94efa7a25847ce18c6952b3a51c06b2a90d6c88df425cef859736a",
+      "bytes": 4928,
+      "budget": "prop"
+    },
+    {
+      "path": "cup-tea.glb",
+      "sha256": "aefb73f46afa1e53d5105e901175cda9b997ef26732b8f83f42f840e3851fe49",
+      "bytes": 5420,
+      "budget": "prop"
+    },
+    {
+      "path": "cup.glb",
+      "sha256": "ab81ec374667a8238b9f0d947b74bd50660aefe67d20f50a9043278f434087e1",
+      "bytes": 4956,
+      "budget": "prop"
+    },
+    {
+      "path": "cupcake.glb",
+      "sha256": "1cc03d8cfd8326570757043934a8a1e9398bbad446d6270957f12859b56a4c58",
+      "bytes": 8276,
+      "budget": "prop"
+    },
+    {
+      "path": "cutting-board-japanese.glb",
+      "sha256": "f49ff594ee50de5d8f65cc0ed079f680e3df0e8112585b3082fb40e6bac00758",
+      "bytes": 5152,
+      "budget": "prop"
+    },
+    {
+      "path": "cutting-board-round.glb",
+      "sha256": "3e08b3ed99ab2cdb2e9303ac6d9f02d65037caa5d908b0d41941ff9c0f0f3577",
+      "bytes": 5672,
+      "budget": "prop"
+    },
+    {
+      "path": "cutting-board.glb",
+      "sha256": "72dd5c6f793cb8b59530b46f371c075c543e85aa555e9c7a8423f1e7f39197fb",
+      "bytes": 5256,
+      "budget": "prop"
+    },
+    {
+      "path": "dim-sum.glb",
+      "sha256": "9cc55534896090aec4660db5f64a18fd58fa6a125a0bff0afc4654f928b43e77",
+      "bytes": 4944,
+      "budget": "prop"
+    },
+    {
+      "path": "donut-chocolate.glb",
+      "sha256": "9f4f4d45fa8335919684ba40cf44e7bcd429878501352c79e223d5dc12b9da17",
+      "bytes": 6600,
+      "budget": "prop"
+    },
+    {
+      "path": "donut-sprinkles.glb",
+      "sha256": "69d4be30bef59f05bc401129409d349f4d099a0d75351488dd2b0e154f34eb72",
+      "bytes": 8420,
+      "budget": "prop"
+    },
+    {
+      "path": "donut.glb",
+      "sha256": "f8a9bc83e820ba9e1761cfe2a43e9ba9d914cd4c131abb995d239adb37e8d0e3",
+      "bytes": 6156,
+      "budget": "prop"
+    },
+    {
+      "path": "egg-cooked.glb",
+      "sha256": "d726d847236103904590890eb0d757a9a01b8331a0156efff814b79e08b8000d",
+      "bytes": 4904,
+      "budget": "prop"
+    },
+    {
+      "path": "egg-cup.glb",
+      "sha256": "589905757ee3be15a9661f6f545286f0465f75d7dc04c5e3ce236c40d2d62409",
+      "bytes": 4888,
+      "budget": "prop"
+    },
+    {
+      "path": "egg-half.glb",
+      "sha256": "e11ece3536b02884bc3805a15511a73e39b5feb0107b870ab1137c82d027777e",
+      "bytes": 5140,
+      "budget": "prop"
+    },
+    {
+      "path": "egg.glb",
+      "sha256": "b3fd5da9dac6f28486cf51e80d61840ef22aac04d5365db9cd3c59dc72160b15",
+      "bytes": 4764,
+      "budget": "prop"
+    },
+    {
+      "path": "eggplant.glb",
+      "sha256": "dc088c1f6ff563102016082a58b9c912bb2a7f4c1240b79afd4e4ba22a395bc8",
+      "bytes": 7024,
+      "budget": "prop"
+    },
+    {
+      "path": "fish-bones.glb",
+      "sha256": "065a69680f343c2bf1f9accd98ab5d048ac98bed04d905b858968791e6cd9c3f",
+      "bytes": 11136,
+      "budget": "prop"
+    },
+    {
+      "path": "fish.glb",
+      "sha256": "2a37f9483b3700e17ab7f5f43782ae34d2c8da6b266155fe6975bb822943d8d4",
+      "bytes": 11688,
+      "budget": "prop"
+    },
+    {
+      "path": "frappe.glb",
+      "sha256": "39a4d6bee69795550daebc2494796e3a570d5aa7e1d612df5304b0ddfa452347",
+      "bytes": 8232,
+      "budget": "prop"
+    },
+    {
+      "path": "fries-empty.glb",
+      "sha256": "f2c1067def9270e04a6b892194e4f0d8f46256f867766b8229043627efdd1c37",
+      "bytes": 5864,
+      "budget": "prop"
+    },
+    {
+      "path": "fries.glb",
+      "sha256": "b919b0bdeccac12ef2c9d97493af244d1d9e744048b354180d06599386f749a2",
+      "bytes": 15548,
+      "budget": "prop"
+    },
+    {
+      "path": "frikandel-speciaal.glb",
+      "sha256": "f25189a41b09a48a89e054a7357bfa14edee6e1eddc62641c884df36d4b593ac",
+      "bytes": 8020,
+      "budget": "prop"
+    },
+    {
+      "path": "frying-pan-lid.glb",
+      "sha256": "1ce2150244f3b18cd5b4d29a00c030fbad56e8f492a91490bbf86cce18921cdc",
+      "bytes": 7060,
+      "budget": "prop"
+    },
+    {
+      "path": "frying-pan.glb",
+      "sha256": "d4e3ad8f467971200c68d7db5bab6805637fbf01e643a0d2cc82d372a3ae9ec8",
+      "bytes": 7648,
+      "budget": "prop"
+    },
+    {
+      "path": "ginger-bread-cutter.glb",
+      "sha256": "c3f4466e0d8a6e10233a838adade7dfc25794974b55dd5db54f3094860ec098f",
+      "bytes": 5500,
+      "budget": "prop"
+    },
+    {
+      "path": "ginger-bread.glb",
+      "sha256": "8f383d3290da63929ae3290e12bf674951da9140abdfc12768a79c01a23fee1e",
+      "bytes": 5044,
+      "budget": "prop"
+    },
+    {
+      "path": "glass-wine.glb",
+      "sha256": "e3ba70f8b96bc3f3c8ab354e3de11bb14ee0e8e44846fef17ab2ac85c2fe0826",
+      "bytes": 8464,
+      "budget": "prop"
+    },
+    {
+      "path": "glass.glb",
+      "sha256": "63b1e1231462467b3a91e19b12a7582bbddf941cf3407e4d11928c75a48f227c",
+      "bytes": 4128,
+      "budget": "prop"
+    },
+    {
+      "path": "grapes.glb",
+      "sha256": "b44d60e7861f477293076713ce49b682e3756b8a4c524265a3b031e4aa5cb14f",
+      "bytes": 16360,
+      "budget": "prop"
+    },
+    {
+      "path": "honey.glb",
+      "sha256": "0379154f2f3cf79c19b653d132bcfb1be659abeaa6f2c1a7d5f6ae459ab73c32",
+      "bytes": 6712,
+      "budget": "prop"
+    },
+    {
+      "path": "hot-dog-raw.glb",
+      "sha256": "24a1ba3737d39473729572953abc88dfae5ef1cc92d7003bd5e63e0acd99ff0f",
+      "bytes": 5420,
+      "budget": "prop"
+    },
+    {
+      "path": "hot-dog.glb",
+      "sha256": "7dedc3f8f41c814f57b6a406e2e62e782e48e927fb2fea16106f66c5d0054cb0",
+      "bytes": 9184,
+      "budget": "prop"
+    },
+    {
+      "path": "ice-cream-cne.glb",
+      "sha256": "05e13c8fa1bec43fd113382d54a3f5c31cc3a1560f7f32551cce464b8baefcb5",
+      "bytes": 4488,
+      "budget": "prop"
+    },
+    {
+      "path": "ice-cream-cup.glb",
+      "sha256": "bddfe63f49db4ed79afeaf623b0b6d2f0b9505c66e5995f9e038695f56c0602b",
+      "bytes": 4820,
+      "budget": "prop"
+    },
+    {
+      "path": "ice-cream-scoop-chocolate.glb",
+      "sha256": "8cd23b9747ec9888aa1fde4a11194d4781d997970e7311f622cbdc8232cdef4a",
+      "bytes": 5564,
+      "budget": "prop"
+    },
+    {
+      "path": "ice-cream-scoop-mint.glb",
+      "sha256": "06735d6a5b80a3430f20fe747bb0ed3cfd60c5daf005c8cbcb4f5926c2e14bfe",
+      "bytes": 4912,
+      "budget": "prop"
+    },
+    {
+      "path": "ice-cream.glb",
+      "sha256": "2f8697d2bafd57c8c1572670c538020abf61f97567d756719695de0b9e1d3494",
+      "bytes": 5480,
+      "budget": "prop"
+    },
+    {
+      "path": "knife-block.glb",
+      "sha256": "5a6c897817928ab6ca94bb3802b95b3a70bc9f19596bf97d3e3ff3339153084a",
+      "bytes": 6908,
+      "budget": "prop"
+    },
+    {
+      "path": "leek.glb",
+      "sha256": "727a189ffd6a6b580143fae514fb8f4f13fad1445c9c4cf756b8cf344008b2ac",
+      "bytes": 6284,
+      "budget": "prop"
+    },
+    {
+      "path": "lemon-half.glb",
+      "sha256": "05e0ad7df9f47a01585fde8da8d448321e362a2ee292818685e826e76c5759b4",
+      "bytes": 5520,
+      "budget": "prop"
+    },
+    {
+      "path": "lemon.glb",
+      "sha256": "8608521543b7f23f92c4a078a4075b3052f96564feb60f09bed3ac1eb9277cb4",
+      "bytes": 6244,
+      "budget": "prop"
+    },
+    {
+      "path": "loaf-baguette.glb",
+      "sha256": "67a10aa1489f7284e5e97ba7732b20117d5d8edc112b11e13c74df75656e0f9a",
+      "bytes": 6368,
+      "budget": "prop"
+    },
+    {
+      "path": "loaf-round.glb",
+      "sha256": "67aedc1ad52ea3517e555b9a623e59e095879aab242f21b9eaa070e6a03f2465",
+      "bytes": 6136,
+      "budget": "prop"
+    },
+    {
+      "path": "loaf.glb",
+      "sha256": "c288407a71d007a043e1ad7022249665d1f735f43ea4e991ded236b1c42dd8e5",
+      "bytes": 4892,
+      "budget": "prop"
+    },
+    {
+      "path": "lollypop.glb",
+      "sha256": "9e322957fc82aad26e588310b7e4f99f8aed5c1f3523ddb8c859e7e5c5a7c132",
+      "bytes": 4840,
+      "budget": "prop"
+    },
+    {
+      "path": "maki-roe.glb",
+      "sha256": "ec69a7e9a9dbbf682958d98b72ea8352d31b101b6a733f23640101ac8b2799ff",
+      "bytes": 4772,
+      "budget": "prop"
+    },
+    {
+      "path": "maki-salmon.glb",
+      "sha256": "d37e04e724d53381ad9989aa72125f2b19377b0fc44f29ca3473d17f494bfecd",
+      "bytes": 4440,
+      "budget": "prop"
+    },
+    {
+      "path": "maki-vegetable.glb",
+      "sha256": "d38fc7962075fa6c9330a1ee5f92a16e63fed4241784fd226bd07fd87bfb02ef",
+      "bytes": 4428,
+      "budget": "prop"
+    },
+    {
+      "path": "meat-cooked.glb",
+      "sha256": "2eee0e709ed9c7de3038c9058bee8400dc1a41df22fe26792301960d16250e11",
+      "bytes": 5572,
+      "budget": "prop"
+    },
+    {
+      "path": "meat-patty.glb",
+      "sha256": "cb02fd8a6c6b4eb3500f87baa628870f66ff8e759f4b95d8ab7b48d59da7d4c0",
+      "bytes": 5224,
+      "budget": "prop"
+    },
+    {
+      "path": "meat-raw.glb",
+      "sha256": "eeb924e5173b4739af99ca1a09bd1381ca31817d3829a8a38df1ffd12738f78f",
+      "bytes": 5528,
+      "budget": "prop"
+    },
+    {
+      "path": "meat-ribs.glb",
+      "sha256": "01540252042a8888425a47de50b9b9a966c7dbdb34dc47dbcfaabd5c27cde637",
+      "bytes": 6564,
+      "budget": "prop"
+    },
+    {
+      "path": "meat-sausage.glb",
+      "sha256": "1b0a334bc5ab84d7684cb5255e12d482d6256c31dc9369becae141e3c085fe74",
+      "bytes": 14048,
+      "budget": "prop"
+    },
+    {
+      "path": "meat-tenderizer.glb",
+      "sha256": "60e5f008e34f3b3ded3e75dd746c85bdef31cacbcb16ed8c859c7dade4a4bd24",
+      "bytes": 10020,
+      "budget": "prop"
+    },
+    {
+      "path": "mincemeat-pie.glb",
+      "sha256": "9246f9dba8807f8ef7c394a16f7b6317a356d770ff4a13f593115fb0c11c85e6",
+      "bytes": 6068,
+      "budget": "prop"
+    },
+    {
+      "path": "mortar-pestle.glb",
+      "sha256": "97e1cc1ba7c6fb68e40232cce47ccf4c0afbefe9c2f9c90a023a117dfbedbc18",
+      "bytes": 5060,
+      "budget": "prop"
+    },
+    {
+      "path": "mortar.glb",
+      "sha256": "5df7160416ac1d88ef6d73d6bdcde84bcc6938ccb6c7a3e9d03df5ed2dee39da",
+      "bytes": 5816,
+      "budget": "prop"
+    },
+    {
+      "path": "muffin.glb",
+      "sha256": "fcbe62d4284303e3d4048237479b133c93208890634f6537eec7f96d6fac9ccb",
+      "bytes": 5972,
+      "budget": "prop"
+    },
+    {
+      "path": "mug.glb",
+      "sha256": "e2fba1cc53d9f65d3617090319d1b73b96a6b314284e627c68b71b17dd353124",
+      "bytes": 6956,
+      "budget": "prop"
+    },
+    {
+      "path": "mushroom-half.glb",
+      "sha256": "dc07b02b9c2b43b473b2a26142336e4764bb171e9425580b06f75d0c8552711e",
+      "bytes": 4864,
+      "budget": "prop"
+    },
+    {
+      "path": "mushroom.glb",
+      "sha256": "54d25da77f2a54af979802f6e40c0c2451719faa2fed4728ecfa52176216ea87",
+      "bytes": 5324,
+      "budget": "prop"
+    },
+    {
+      "path": "mussel-open.glb",
+      "sha256": "5a26298a07c7e92f4d85606737237dfe3004add88a04edad7de610944c3df669",
+      "bytes": 6036,
+      "budget": "prop"
+    },
+    {
+      "path": "mussel.glb",
+      "sha256": "3a9439892dae71368c6c7a3f8abb4d132ea6ec175fd175c8a5c3b4f5ebf865d6",
+      "bytes": 4668,
+      "budget": "prop"
+    },
+    {
+      "path": "onion-half.glb",
+      "sha256": "99ba8214a5fe61aab9ad86630b4a835d8c3a958236870c91fbf645a149fe6a3f",
+      "bytes": 5080,
+      "budget": "prop"
+    },
+    {
+      "path": "onion.glb",
+      "sha256": "df822ff6dff157877f79cad531e32dfe2c5a88590619be9928693440422e6b10",
+      "bytes": 5280,
+      "budget": "prop"
+    },
+    {
+      "path": "orange.glb",
+      "sha256": "b00f08bf12892105f989e1d6bf23b654312db9b85211b294f8a1daae2319f1d9",
+      "bytes": 6276,
+      "budget": "prop"
+    },
+    {
+      "path": "pan-stew.glb",
+      "sha256": "81634ce59431da2cdc29cafa21ea2b1f001e9420fa7361399ee1c57019858008",
+      "bytes": 9052,
+      "budget": "prop"
+    },
+    {
+      "path": "pan.glb",
+      "sha256": "aa0f10a9b38950445311f0d945f803844e152b8865743d02f92076961607151d",
+      "bytes": 7624,
+      "budget": "prop"
+    },
+    {
+      "path": "pancakes.glb",
+      "sha256": "0f6ab4e664353cbc96aaa7156da8061021720ba0ffee425baf1ab8ec0312272d",
+      "bytes": 11132,
+      "budget": "prop"
+    },
+    {
+      "path": "paprika-slice.glb",
+      "sha256": "56786bef68889fb8138a9754e87f56a24d36068cb576589e6383eea48d44fe1f",
+      "bytes": 5136,
+      "budget": "prop"
+    },
+    {
+      "path": "paprika.glb",
+      "sha256": "654a3c87bc5e83d57d690e63fcf37c85cf1a9f48b8083be02bc56c43166cbe3a",
+      "bytes": 7252,
+      "budget": "prop"
+    },
+    {
+      "path": "peanut-butter.glb",
+      "sha256": "83f797dc197f0e2dc5a070e41141fe640031058700eed20250fc9ee4129dc6a2",
+      "bytes": 7000,
+      "budget": "prop"
+    },
+    {
+      "path": "pear-half.glb",
+      "sha256": "9ba129b904e647a1289d40d697720e1a14ba1b848d7b1b987927065c42b6ed01",
+      "bytes": 6024,
+      "budget": "prop"
+    },
+    {
+      "path": "pear.glb",
+      "sha256": "40076735fe0504045b1facb573ccc14fe19981d1c8e0ddc05d5d4a699abf6a91",
+      "bytes": 7364,
+      "budget": "prop"
+    },
+    {
+      "path": "pepper-mill.glb",
+      "sha256": "e197d9c302bec2005dc50df1cb392a79cfbced08d783ae10ae624ca54d6bc404",
+      "bytes": 9740,
+      "budget": "prop"
+    },
+    {
+      "path": "pepper.glb",
+      "sha256": "43037110916a4dbb8a2f9d23eb91dcb254d9b11002438efcc875230702cdc6fc",
+      "bytes": 6396,
+      "budget": "prop"
+    },
+    {
+      "path": "pie.glb",
+      "sha256": "3791024dd86ad406b35f97f58938457cc43fb7203731e6d630b1135d15e18333",
+      "bytes": 7964,
+      "budget": "prop"
+    },
+    {
+      "path": "pineapple.glb",
+      "sha256": "2651a2d48fc155ceeb750da4f1f7a98dace68a44007e9cca3c93fce24558f59f",
+      "bytes": 7216,
+      "budget": "prop"
+    },
+    {
+      "path": "pizza-box.glb",
+      "sha256": "d52b6fd3c15863cd62b17724b6160cd472220edb2d3ffad8ccf8d6c3c28cb521",
+      "bytes": 4860,
+      "budget": "prop"
+    },
+    {
+      "path": "pizza-cutter.glb",
+      "sha256": "765a432703ae60738d9738e5a7bd116514adca4195c8f4ce6375619a1c193d37",
+      "bytes": 5008,
+      "budget": "prop"
+    },
+    {
+      "path": "pizza.glb",
+      "sha256": "3a68bc3da5aec2be4fa2413617be46561c7ec238e8631d5000736a1e1dce5332",
+      "bytes": 24724,
+      "budget": "prop"
+    },
+    {
+      "path": "plate-broken.glb",
+      "sha256": "aa97e98a3d522275909ce92615cb36b3f4a4c9aac65068f83cb950a3d79ddec1",
+      "bytes": 8840,
+      "budget": "prop"
+    },
+    {
+      "path": "plate-deep.glb",
+      "sha256": "f0d20c25e6534522ad630546781495b6484a50bce93a981442b2defa60016b01",
+      "bytes": 5140,
+      "budget": "prop"
+    },
+    {
+      "path": "plate-dinner.glb",
+      "sha256": "624fbc252a2f3cc4c82a19f7615af33f124700de0dd45ad185346db1e1a0ed9a",
+      "bytes": 9584,
+      "budget": "prop"
+    },
+    {
+      "path": "plate-rectangle.glb",
+      "sha256": "9f2c55fea13d6998db7279f70b4fc59397ecaca069d49cb614a813cb8bd46b29",
+      "bytes": 4764,
+      "budget": "prop"
+    },
+    {
+      "path": "plate-sauerkraut.glb",
+      "sha256": "aaecbf0d67f103c8d9115d0e56b1e7de3a2063efe2562993c27ab44f2e04f79e",
+      "bytes": 17492,
+      "budget": "prop"
+    },
+    {
+      "path": "plate.glb",
+      "sha256": "2c4eff8907fb742c5535203154741b505f22f5be62d532c4df608a3ce4b9a162",
+      "bytes": 5252,
+      "budget": "prop"
+    },
+    {
+      "path": "popsicle-chocolate.glb",
+      "sha256": "7544e2232be83211e313946aa5bc71443bc17e2c50bda3f0082587884e038076",
+      "bytes": 5508,
+      "budget": "prop"
+    },
+    {
+      "path": "popsicle-stick.glb",
+      "sha256": "e0541a1f2b223e6b57f6f128d9b65938dd5594fc98a77d3f872360a0b9207a95",
+      "bytes": 4136,
+      "budget": "prop"
+    },
+    {
+      "path": "popsicle.glb",
+      "sha256": "eca6d16f3da9fe97be2c4317bbd2129202d12d881a652d0948cc444f4374f107",
+      "bytes": 4636,
+      "budget": "prop"
+    },
+    {
+      "path": "pot-lid.glb",
+      "sha256": "9b86df5e132ba98fa1b1ede28732538f3761d2aeb99267edffc3bfdc59209655",
+      "bytes": 5468,
+      "budget": "prop"
+    },
+    {
+      "path": "pot-stew-lid.glb",
+      "sha256": "07402a1c659dcd4208d2c18cfebe3519c35d2a12acb1f48eaea2e3e1d153fa76",
+      "bytes": 7332,
+      "budget": "prop"
+    },
+    {
+      "path": "pot-stew.glb",
+      "sha256": "019937b4deadefc0bd49b66a030a9eed8e053d9cfa70eb50fce90ee46cef6431",
+      "bytes": 9172,
+      "budget": "prop"
+    },
+    {
+      "path": "pot.glb",
+      "sha256": "b6e32925c762d12a39a0b7c96512e35ef3da2672344332428062554a07ab741f",
+      "bytes": 7124,
+      "budget": "prop"
+    },
+    {
+      "path": "preview-512.webp",
+      "sha256": "2a0486c1ab42c5589d701cc1a2e1c61001c698909ed14200d0374bf29542b462",
+      "bytes": 18008,
+      "variant": "512"
+    },
+    {
+      "path": "pudding.glb",
+      "sha256": "f497fc2049619036f8f4cb2780a5d6e0acc860e0628a118ff8885044a8940bf5",
+      "bytes": 4920,
+      "budget": "prop"
+    },
+    {
+      "path": "pumpkin-basic.glb",
+      "sha256": "a5e77d27eb5ae29d279c1ed546908176aaaf4d81e45a8a77df31b93b0646be88",
+      "bytes": 5364,
+      "budget": "prop"
+    },
+    {
+      "path": "pumpkin.glb",
+      "sha256": "adab1f70ca5c2a216801f4d25a2d6c0925d216ef5d312cb279134eaccc45bbfc",
+      "bytes": 8744,
+      "budget": "prop"
+    },
+    {
+      "path": "radish.glb",
+      "sha256": "3a67e88862ccbcb5a222f9f5f872be15a742f625789fdfbf83a961f4343ffbca",
+      "bytes": 6464,
+      "budget": "prop"
+    },
+    {
+      "path": "rice-ball.glb",
+      "sha256": "edfafc61982a82db1ee0a3b9985509f90753c4c5d2f86cf3c56a99758b66da03",
+      "bytes": 4756,
+      "budget": "prop"
+    },
+    {
+      "path": "rolling-pin.glb",
+      "sha256": "888282a9b85637d31ad7832286009197446bc4a9422f17afeb175dfb0432fb01",
+      "bytes": 6440,
+      "budget": "prop"
+    },
+    {
+      "path": "salad.glb",
+      "sha256": "0575f0c7386206557a067ece60aa2e6752a2cd3b8201f13e7cff64140c1e52b1",
+      "bytes": 7012,
+      "budget": "prop"
+    },
+    {
+      "path": "sandwich.glb",
+      "sha256": "2e02ae0c25c358bff6e1fc72ecc078ff7ccaca854c2b91062019718b5bc614ec",
+      "bytes": 5856,
+      "budget": "prop"
+    },
+    {
+      "path": "sausage-half.glb",
+      "sha256": "e946c5b8b5934e7fe5444293ede15d7e2606d6264500c000d29cc881de8ef640",
+      "bytes": 5164,
+      "budget": "prop"
+    },
+    {
+      "path": "sausage.glb",
+      "sha256": "f477e0ba99fb01be72f8235de6febf0e31423bd875d1c3379411e5c955cd6e19",
+      "bytes": 5472,
+      "budget": "prop"
+    },
+    {
+      "path": "shaker-pepper.glb",
+      "sha256": "7695eb7482e244ec771ed5eab486f58325c96e763a2db5f48c76f6049ed3752f",
+      "bytes": 5480,
+      "budget": "prop"
+    },
+    {
+      "path": "shaker-salt.glb",
+      "sha256": "9e67cfb6b320e82e45494eb2ce59723c5ad78d46a6d8a47c7daeca77e96f6c3d",
+      "bytes": 6228,
+      "budget": "prop"
+    },
+    {
+      "path": "skewer-vegetables.glb",
+      "sha256": "0a00a7e4673cb9ffbc19df3ac9da5b9aa2259233c4a19eece6ac965cfd11ade1",
+      "bytes": 6544,
+      "budget": "prop"
+    },
+    {
+      "path": "skewer.glb",
+      "sha256": "57ca5b87998c00e1ec9294ecb1be667ad3e04fb8e6c0a10f2388d3885532aee0",
+      "bytes": 5936,
+      "budget": "prop"
+    },
+    {
+      "path": "soda-bottle.glb",
+      "sha256": "44ebcd196841591a7bbc4983e6b1518b1a44ce0cdf28c826bf7a44420e825d15",
+      "bytes": 6016,
+      "budget": "prop"
+    },
+    {
+      "path": "soda-can-crushed.glb",
+      "sha256": "8ee6a9548e5517b33bf5256feb92e6229fc7692f38009da6ce184561ee421872",
+      "bytes": 8304,
+      "budget": "prop"
+    },
+    {
+      "path": "soda-can.glb",
+      "sha256": "c9cc74cb90175eee95a40bf61e0ae71ce32475f634046503f7b3cd85fbc736e4",
+      "bytes": 6824,
+      "budget": "prop"
+    },
+    {
+      "path": "soda-glass.glb",
+      "sha256": "bdf62ad640dbe0d274a0defe4c47c8ef645e8725ee050e5da0b99c726086f06a",
+      "bytes": 5432,
+      "budget": "prop"
+    },
+    {
+      "path": "soda.glb",
+      "sha256": "ca79af51902c0992d5ce34d8c23763574576efb142988518265781ce6f4636ef",
+      "bytes": 5968,
+      "budget": "prop"
+    },
+    {
+      "path": "soy.glb",
+      "sha256": "dca5c7851164320e627047f46b829b80ac215d345fbba5cfb4c9d4704fe598cb",
+      "bytes": 4436,
+      "budget": "prop"
+    },
+    {
+      "path": "steamer.glb",
+      "sha256": "30808754ccbc47d1f48bd7c0b9de141ad5071146c4837ceb71226ebb30edca53",
+      "bytes": 11248,
+      "budget": "prop"
+    },
+    {
+      "path": "strawberry.glb",
+      "sha256": "44e132836ca031adac172e5a09e16692c8808938658ed87c3cbccaec16a02731",
+      "bytes": 7488,
+      "budget": "prop"
+    },
+    {
+      "path": "styrofoam-dinner.glb",
+      "sha256": "7c77b600ac3c5752741fe28154d3bd3dadf40fdd7294145f0573e034969bbf04",
+      "bytes": 7860,
+      "budget": "prop"
+    },
+    {
+      "path": "styrofoam.glb",
+      "sha256": "31ffe1fdebc22d68ef408ed24fd687d048d936d0d9714da3a00eea57cafa7ebd",
+      "bytes": 5608,
+      "budget": "prop"
+    },
+    {
+      "path": "sub.glb",
+      "sha256": "b10575658c23f1c57e05cd7ab72e823a1169e3970ee67496d155658f4ad690e9",
+      "bytes": 14700,
+      "budget": "prop"
+    },
+    {
+      "path": "sundae.glb",
+      "sha256": "91e766f7295438f20b240c81126a03ef16083e5be8a64544652b14c3e44becfe",
+      "bytes": 9160,
+      "budget": "prop"
+    },
+    {
+      "path": "sushi-egg.glb",
+      "sha256": "4d6bc0eb300d82bb3474a428b15c965a3c0969849d8aa4392838d5278aaa1c88",
+      "bytes": 4840,
+      "budget": "prop"
+    },
+    {
+      "path": "sushi-salmon.glb",
+      "sha256": "9381bd017ee8c90ff28920f1697f6a22d48379a82fa4f6c0b62a0fb86e3410fc",
+      "bytes": 5304,
+      "budget": "prop"
+    },
+    {
+      "path": "taco.glb",
+      "sha256": "a496840b9d642ef4d2500e63a9525924a366310181b056835aa37d29f940883b",
+      "bytes": 6684,
+      "budget": "prop"
+    },
+    {
+      "path": "tajine-lid.glb",
+      "sha256": "4d136c560b5ee682bd31346520cdd113ae61d131a866fd17616b7e37773f88af",
+      "bytes": 6632,
+      "budget": "prop"
+    },
+    {
+      "path": "tajine.glb",
+      "sha256": "af8a5b492abf961da19c4e1ade72b1603e10f3b72b9f22c9fbf278c6a85ae75f",
+      "bytes": 6880,
+      "budget": "prop"
+    },
+    {
+      "path": "tomato-slice.glb",
+      "sha256": "506fa501aa1040734bb2c3cbe9ed84fb1af943ddb5b4e022e14a95d07c45df86",
+      "bytes": 5520,
+      "budget": "prop"
+    },
+    {
+      "path": "tomato.glb",
+      "sha256": "a673d76ccbe8c3fb683d20f390090710a092399030f87f1b89d74ffc052a76b0",
+      "bytes": 6412,
+      "budget": "prop"
+    },
+    {
+      "path": "turkey.glb",
+      "sha256": "94e740dbd1ba4f7c67557c61a5520801c4b13f8d7c2c3c14394c18f6bbe168fe",
+      "bytes": 12188,
+      "budget": "prop"
+    },
+    {
+      "path": "utensil-fork.glb",
+      "sha256": "09598daab16b7238d56150f07625892ab51000129c0571b701dca78c5b52c6da",
+      "bytes": 4152,
+      "budget": "prop"
+    },
+    {
+      "path": "utensil-knife.glb",
+      "sha256": "93e3e9247fa3f4eb8fa2484a2b16d5b1c6b0dc00dc8c29a65a5ad78707056b6c",
+      "bytes": 4012,
+      "budget": "prop"
+    },
+    {
+      "path": "utensil-spoon.glb",
+      "sha256": "6525a6b9e6be6e61a71826aa236bbe617a192f675104907ae33f3dc8fb18f133",
+      "bytes": 4788,
+      "budget": "prop"
+    },
+    {
+      "path": "waffle.glb",
+      "sha256": "8da72118719bcb1565fffd5248c07d62a30e505655820f390094f5d9cb24c341",
+      "bytes": 12936,
+      "budget": "prop"
+    },
+    {
+      "path": "watermelon.glb",
+      "sha256": "f9035182339a30d03d6b1fb5cd898710cad9f57288c17e06769548b186936ce3",
+      "bytes": 19948,
+      "budget": "prop"
+    },
+    {
+      "path": "whipped-cream.glb",
+      "sha256": "66d76f500f54a7de72c75ac03e381637801d48370c41a2333ff743aa07cca7c9",
+      "bytes": 4496,
+      "budget": "prop"
+    },
+    {
+      "path": "whisk.glb",
+      "sha256": "0e5018713e1789e856c02bb22ff0a275bfc65438545d334df4471c098a67880c",
+      "bytes": 5096,
+      "budget": "prop"
+    },
+    {
+      "path": "whole-ham.glb",
+      "sha256": "3f72236159614c4e2488bf5adeef6798204cd76c244a15ac649053631a974d7c",
+      "bytes": 6196,
+      "budget": "prop"
+    },
+    {
+      "path": "wholer-ham.glb",
+      "sha256": "dd7fd9dafe78dd8f48452050f11165c96e12f387ca574d726d009cb43acebd3b",
+      "bytes": 6644,
+      "budget": "prop"
+    },
+    {
+      "path": "wine-red.glb",
+      "sha256": "e57e0a221978369571264a604a4f805e2e42539c148ee37c1957174ff8534c2e",
+      "bytes": 6716,
+      "budget": "prop"
+    },
+    {
+      "path": "wine-white.glb",
+      "sha256": "3f58fc86d4838a3c2f24d5315ce0b641bd0937152e4c0fc4e217dc8c3c9f5686",
+      "bytes": 6328,
+      "budget": "prop"
+    }
+  ]
+}
