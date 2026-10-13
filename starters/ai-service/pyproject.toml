@@ -1,0 +1,29 @@
+[project]
+name = "ai-service"
+version = "0.1.0"
+description = "Tenant-scoped RAG service: FastAPI + PydanticAI + pgvector"
+requires-python = ">=3.13"
+license = "MIT"
+dependencies = [
+  "fastapi==0.143.0",
+  "uvicorn==0.54.0",
+  "pydantic==2.14.1",
+  "pydantic-settings==2.15.0",
+  "pydantic-ai-slim[anthropic,openai]==2.55.0",
+  "asyncpg==0.32.0",
+  "pgvector==0.5.1",
+  "redis==8.1.0",
+  "httpx==0.28.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1", "pytest-asyncio==1.4.0"]
+
+[tool.setuptools]
+packages = ["app", "app.routes"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+asyncio_default_test_loop_scope = "function"
+testpaths = ["tests"]

@@ -1,0 +1,11 @@
+# Generated-client config. Run via tool/gen_api.sh (it prepares the spec first).
+swagger_parser:
+  schema_path: tool/.build/openapi.json
+  output_directory: lib/api/generated
+  language: dart
+  json_serializer: json_serializable
+  put_in_folder: true
+  client_postfix: Api
+  root_client: false
+  export_file: true
+  enums_to_json: true

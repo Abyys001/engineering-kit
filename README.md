@@ -12,7 +12,7 @@ Local source library for code reused across `~/Project`: starters, UI components
 
 | Path | Contents |
 |---|---|
-| `starters/` | Project starters: `web-saas`, `backend-api`, `flutter-app`, `ai-service` |
+| `starters/` | Runnable project starters: `backend-api` (NestJS), `web-saas` (Next.js), `flutter-app`, `ai-service` (FastAPI). Shared infra: `starters/docker-compose.yml`. They use kit code in place via symlinks; after copying one into a project, run its `scripts/vendor-kit.sh` (or `tool/vendor-kit.sh`) |
 | `components/` | UI components: `web` (shadcn/ui Base UI primitives in `ui/` + finance, workflow, data-display, feedback, forms, navigation, charts, editor), `flutter` (`kit_ui` package) |
 | `tokens/` | Design tokens (DTCG) + `build.mjs` generating CSS, Tailwind v4, TypeScript and Dart outputs |
 | `fonts/`, `assets/` | Licensed fonts (one folder per family) and visual assets (icons, flags, illustrations, animations) — registries in `fonts/README.md`, `assets/README.md` |

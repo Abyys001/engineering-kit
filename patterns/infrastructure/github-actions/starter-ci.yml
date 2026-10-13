@@ -1,0 +1,50 @@
+# Copy to .github/workflows/ci.yml in a product created from starters/backend-api (after vendor-kit.sh).
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:0.8.1-pg18
+        env: { POSTGRES_USER: app, POSTGRES_PASSWORD: app, POSTGRES_DB: app }
+        ports: ["5442:5432"]
+        options: --health-cmd "pg_isready -U app" --health-interval 3s --health-retries 20
+      valkey:
+        image: valkey/valkey:8.1-alpine
+        ports: ["6380:6379"]
+      storage:
+        image: rustfs/rustfs:1.0.1
+        env: { RUSTFS_ACCESS_KEY: kitdev, RUSTFS_SECRET_KEY: kitdev-secret }
+        ports: ["9000:9000"]
+      mailpit:
+        image: axllent/mailpit:v1.27
+        ports: ["1025:1025", "8025:8025"]
+    env:
+      DATABASE_URL: postgres://app:app@localhost:5442/app
+      DATABASE_APP_URL: postgres://app_user:app_user@localhost:5442/app
+      REDIS_URL: redis://localhost:6380
+      S3_ENDPOINT: http://localhost:9000
+      S3_ACCESS_KEY: kitdev
+      S3_SECRET_KEY: kitdev-secret
+      S3_BUCKET: app-files
+      SMTP_URL: smtp://localhost:1025
+      MAIL_FROM: "App <no-reply@app.local>"
+      BETTER_AUTH_SECRET: ci-only-secret-ci-only-secret-0000000
+      BETTER_AUTH_URL: http://localhost:3000
+      WEB_ORIGIN: http://localhost:3001
+      WEBHOOK_SIGNING_SECRET: ci-only-webhook-secret
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci && npm approve-scripts esbuild @swc/core sharp && npm rebuild esbuild @swc/core sharp
+      - run: npm run check
+      - run: npm run db:migrate && npm run db:seed
+      - run: npm run test:e2e
+      - run: npm run openapi && git diff --exit-code openapi.json
+      - run: docker build -t api:ci .

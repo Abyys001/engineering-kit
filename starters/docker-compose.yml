@@ -1,0 +1,75 @@
+# Ports default off the common ones (5442, 6380) to avoid clashing with other local stacks.
+# Shared local infrastructure for every starter (backend-api, web-saas, flutter-app, ai-service).
+#   cp .env.example .env && docker compose up -d
+# All images are permissively licensed and pinned. Valkey (BSD-3) replaces Redis 8 (AGPL/SSPL);
+# RustFS (Apache-2.0) replaces MinIO, whose community images are no longer published.
+name: kit-starters
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.1-pg18
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-app}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-app}
+      POSTGRES_DB: ${POSTGRES_DB:-app}
+    ports: ["${POSTGRES_PORT:-5442}:5432"]
+    volumes: [postgres:/var/lib/postgresql]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-app} -d ${POSTGRES_DB:-app}"]
+      interval: 3s
+      retries: 20
+
+  valkey:
+    image: valkey/valkey:8.1-alpine
+    command: ["valkey-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
+    ports: ["${VALKEY_PORT:-6380}:6379"]
+    volumes: [valkey:/data]
+    healthcheck:
+      test: ["CMD", "valkey-cli", "ping"]
+      interval: 3s
+      retries: 20
+
+  storage:
+    image: rustfs/rustfs:1.0.1
+    environment:
+      RUSTFS_ACCESS_KEY: ${S3_ACCESS_KEY:-kitdev}
+      RUSTFS_SECRET_KEY: ${S3_SECRET_KEY:-kitdev-secret}
+      RUSTFS_CONSOLE_ENABLE: "true"
+    command: ["/data"]
+    ports: ["${S3_PORT:-9000}:9000", "${S3_CONSOLE_PORT:-9001}:9001"]
+    volumes: [storage:/data]
+
+  mailpit:
+    image: axllent/mailpit:v1.27
+    ports: ["${SMTP_PORT:-1025}:1025", "${MAILPIT_UI_PORT:-8025}:8025"]
+
+  # Opt-in: docker compose --profile ai up -d --build  (runs migrations, then the service on :8000).
+  ai-migrate:
+    profiles: [ai]
+    build: { context: ./ai-service, network: host }
+    command: ["python", "-m", "app.migrate"]
+    env_file: .env
+    environment: &ai-env
+      DATABASE_URL: postgres://${POSTGRES_USER:-app}:${POSTGRES_PASSWORD:-app}@postgres:5432/${POSTGRES_DB:-app}
+      AI_DATABASE_APP_URL: postgres://ai_user:ai_user@postgres:5432/${POSTGRES_DB:-app}
+      REDIS_URL: redis://valkey:6379
+      # backend-api runs on the host in development.
+      AUTH_BASE_URL: http://host.docker.internal:3000/api/auth
+      AI_MOCK_MODE: ${AI_MOCK_MODE:-true}
+    depends_on: { postgres: { condition: service_healthy } }
+
+  ai-service:
+    profiles: [ai]
+    build: { context: ./ai-service, network: host }
+    env_file: .env
+    environment: *ai-env
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    ports: ["${AI_PORT:-8000}:8000"]
+    depends_on:
+      ai-migrate: { condition: service_completed_successfully }
+      valkey: { condition: service_healthy }
+
+volumes:
+  postgres:
+  valkey:
+  storage:

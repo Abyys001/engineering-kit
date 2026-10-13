@@ -65,3 +65,106 @@ jobs:
           git diff --exit-code -- tokens/dist components/web/lib components/flutter/lib/src/tokens
       - run: flutter analyze
       - run: flutter test
+
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: starters/backend-api
+    services:
+      postgres:
+        image: pgvector/pgvector:0.8.1-pg18
+        env: { POSTGRES_USER: app, POSTGRES_PASSWORD: app, POSTGRES_DB: app }
+        ports: ["5442:5432"]
+        options: --health-cmd "pg_isready -U app" --health-interval 3s --health-retries 20
+      valkey:
+        image: valkey/valkey:8.1-alpine
+        ports: ["6380:6379"]
+      storage:
+        image: rustfs/rustfs:1.0.1
+        env: { RUSTFS_ACCESS_KEY: kitdev, RUSTFS_SECRET_KEY: kitdev-secret }
+        ports: ["9000:9000"]
+      mailpit:
+        image: axllent/mailpit:v1.27
+        ports: ["1025:1025", "8025:8025"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: starters/backend-api/package-lock.json
+      - run: cp ../.env.example ../.env
+      - run: npm ci && npm approve-scripts esbuild @swc/core sharp && npm rebuild esbuild @swc/core sharp
+      - name: Typecheck + unit tests (all backend/* modules)
+        run: npm run check
+      - run: npm run db:migrate && npm run db:seed
+      - name: E2E (auth, RLS isolation, idempotency, audit chain, outbox→jobs→mail, S3 uploads)
+        run: npm run test:e2e
+      - name: OpenAPI contract is current
+        run: npm run openapi && git diff --exit-code openapi.json
+
+  ai-service:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: starters/ai-service
+    services:
+      postgres:
+        image: pgvector/pgvector:0.8.1-pg18
+        env: { POSTGRES_USER: app, POSTGRES_PASSWORD: app, POSTGRES_DB: app }
+        ports: ["5442:5432"]
+        options: --health-cmd "pg_isready -U app" --health-interval 3s --health-retries 20
+      valkey:
+        image: valkey/valkey:8.1-alpine
+        ports: ["6380:6379"]
+    env:
+      DATABASE_URL: postgres://app:app@localhost:5442/app
+      AI_DATABASE_APP_URL: postgres://ai_user:ai_user@localhost:5442/app
+      REDIS_URL: redis://localhost:6380
+      AUTH_BASE_URL: http://localhost:3000/api/auth
+      AI_MOCK_MODE: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m venv .venv && .venv/bin/pip install -r requirements-dev.lock
+      - run: .venv/bin/python -m app.migrate
+      - name: Tests (offline, AI_MOCK_MODE)
+        run: .venv/bin/python -m pytest -q
+      - run: docker build -t ai-service:ci .
+
+  web-saas:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: starters/web-saas
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: starters/web-saas/package-lock.json
+      - run: npm ci
+      - name: Generated API client matches the backend contract
+        run: npm run gen:api && git diff --exit-code src/api
+      - name: Typecheck, unit tests (MSW), next build
+        run: npm run check
+
+  flutter-app:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: starters/flutter-app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - name: Generated API client and l10n are current
+        run: bash tool/gen_api.sh && flutter gen-l10n && git diff --exit-code lib/api/generated lib/l10n
+      - run: flutter analyze
+      - run: flutter test

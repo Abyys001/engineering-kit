@@ -15,3 +15,8 @@ docs/design-system/showcase/dist/
 docs/design-system/showcase/test-results/
 docs/design-system/showcase/playwright-report/
 .playwright-mcp/
+
+# Local env files (examples are committed)
+.env
+.env.*
+!.env.example

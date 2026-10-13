@@ -1379,6 +1379,544 @@
         "models-stylized",
         "icons-3d"
       ]
+    },
+    {
+      "name": "backend-database",
+      "category": "backend",
+      "path": "backend/database",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "drizzle",
+        "postgres",
+        "rls",
+        "tenant",
+        "uuidv7",
+        "outbox",
+        "money"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "drizzle-orm 0.45.4",
+        "pg 8.23.1",
+        "PostgreSQL 18"
+      ],
+      "use_cases": [
+        "tenant-isolated data access",
+        "column conventions",
+        "transactional outbox"
+      ],
+      "avoid_when": [
+        "non-Postgres stores"
+      ],
+      "related": [
+        "backend-jobs",
+        "patterns-database"
+      ]
+    },
+    {
+      "name": "backend-logging",
+      "category": "backend",
+      "path": "backend/logging",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "pino",
+        "logging",
+        "correlation-id",
+        "redaction",
+        "opentelemetry"
+      ],
+      "source": "kit-original (pattern from nestjs-starter, MIT)",
+      "license": "kit-original",
+      "dependencies": [
+        "nestjs-pino 5.3.1",
+        "pino 10.4.0",
+        "@opentelemetry/api 1.9.1"
+      ],
+      "use_cases": [
+        "structured JSON logs with request ids and secret redaction"
+      ],
+      "avoid_when": [
+        "—"
+      ],
+      "related": [
+        "backend-http"
+      ]
+    },
+    {
+      "name": "backend-http",
+      "category": "backend",
+      "path": "backend/http",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "problem+json",
+        "rfc9457",
+        "zod",
+        "openapi",
+        "idempotency",
+        "rate-limit",
+        "webhooks",
+        "valkey"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "zod 4.6.7",
+        "@nestjs/swagger 12.0.2",
+        "@nestjs/throttler 6.7.1",
+        "ioredis 6.0.0"
+      ],
+      "use_cases": [
+        "uniform API errors and validation",
+        "retry-safe POSTs",
+        "shared rate limits",
+        "signed webhooks"
+      ],
+      "avoid_when": [
+        "—"
+      ],
+      "related": [
+        "patterns-api",
+        "backend-logging"
+      ]
+    },
+    {
+      "name": "backend-authentication",
+      "category": "backend",
+      "path": "backend/authentication",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "better-auth",
+        "passkey",
+        "2fa",
+        "magic-link",
+        "organization",
+        "oauth",
+        "sessions"
+      ],
+      "source": "kit-original on Better Auth 1.7.7 (MIT)",
+      "license": "kit-original",
+      "dependencies": [
+        "better-auth 1.7.7",
+        "@better-auth/passkey 1.7.7",
+        "@thallesp/nestjs-better-auth 2.8.0"
+      ],
+      "use_cases": [
+        "sign-up/in, passkeys, 2FA, magic link, organizations as tenants"
+      ],
+      "avoid_when": [
+        "machine-to-machine auth — use API keys/service tokens"
+      ],
+      "related": [
+        "backend-permissions",
+        "backend-authorization"
+      ]
+    },
+    {
+      "name": "backend-permissions",
+      "category": "backend",
+      "path": "backend/permissions",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "rbac",
+        "roles",
+        "permissions",
+        "tenant"
+      ],
+      "source": "kit-original (model after BoxyHQ, Apache-2.0)",
+      "license": "kit-original",
+      "dependencies": [
+        "drizzle-orm"
+      ],
+      "use_cases": [
+        "role → resource:action permissions per tenant"
+      ],
+      "avoid_when": [
+        "ABAC needs — extend can() with attributes"
+      ],
+      "related": [
+        "backend-authorization"
+      ]
+    },
+    {
+      "name": "backend-authorization",
+      "category": "backend",
+      "path": "backend/authorization",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "guard",
+        "decorator",
+        "can",
+        "refine",
+        "access-control"
+      ],
+      "source": "kit-original (contract after Refine, MIT)",
+      "license": "kit-original",
+      "dependencies": [
+        "@nestjs/common 12"
+      ],
+      "use_cases": [
+        "@RequirePermission on every mutation, /access/can for UIs"
+      ],
+      "avoid_when": [
+        "—"
+      ],
+      "related": [
+        "backend-permissions",
+        "backend-database"
+      ]
+    },
+    {
+      "name": "backend-jobs",
+      "category": "backend",
+      "path": "backend/jobs",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "bullmq",
+        "valkey",
+        "queue",
+        "retries",
+        "dlq",
+        "outbox"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "bullmq 6.3.14",
+        "@nestjs/bullmq 12.0.0"
+      ],
+      "use_cases": [
+        "background work with retries, dead letters and outbox delivery"
+      ],
+      "avoid_when": [
+        "sub-second scheduling at huge scale — evaluate a stream processor"
+      ],
+      "related": [
+        "backend-database",
+        "backend-notifications"
+      ]
+    },
+    {
+      "name": "backend-file-storage",
+      "category": "backend",
+      "path": "backend/file-storage",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "s3",
+        "presigned",
+        "upload",
+        "virus-scan",
+        "sharp",
+        "variants"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "@aws-sdk/client-s3 3.1150.0",
+        "sharp 0.35.5"
+      ],
+      "use_cases": [
+        "direct-to-S3 uploads with scanning and image variants"
+      ],
+      "avoid_when": [
+        "files needing server-side streaming transforms beyond images"
+      ],
+      "related": [
+        "backend-jobs"
+      ]
+    },
+    {
+      "name": "backend-notifications",
+      "category": "backend",
+      "path": "backend/notifications",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "notifications",
+        "inbox",
+        "email",
+        "react-email",
+        "push",
+        "preferences",
+        "novu"
+      ],
+      "source": "kit-original (model after Novu, MIT outside enterprise/)",
+      "license": "kit-original",
+      "dependencies": [
+        "@react-email/components 1.0.12",
+        "@react-email/render 2.1.0",
+        "nodemailer 10.1.0 (MIT-0)"
+      ],
+      "use_cases": [
+        "in-app inbox, transactional email, per-channel preferences"
+      ],
+      "avoid_when": [
+        "marketing campaigns — use a dedicated tool"
+      ],
+      "related": [
+        "backend-jobs",
+        "backend-authentication"
+      ]
+    },
+    {
+      "name": "backend-audit-log",
+      "category": "backend",
+      "path": "backend/audit-log",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "audit",
+        "hash-chain",
+        "tamper-evident",
+        "compliance"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "drizzle-orm"
+      ],
+      "use_cases": [
+        "tamper-evident business event history per tenant"
+      ],
+      "avoid_when": [
+        "high-volume telemetry — use logs/analytics"
+      ],
+      "related": [
+        "backend-database"
+      ]
+    },
+    {
+      "name": "patterns-api",
+      "category": "patterns",
+      "path": "patterns/api",
+      "platform": [
+        "web",
+        "mobile",
+        "backend"
+      ],
+      "tags": [
+        "openapi",
+        "orval",
+        "contract",
+        "cors",
+        "csrf",
+        "idempotency",
+        "problem+json"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [],
+      "use_cases": [
+        "one OpenAPI 3.1 contract → generated clients; API conventions"
+      ],
+      "avoid_when": [
+        "—"
+      ],
+      "related": [
+        "backend-http"
+      ]
+    },
+    {
+      "name": "patterns-database",
+      "category": "patterns",
+      "path": "patterns/database",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "postgres",
+        "rls",
+        "migrations",
+        "seeds",
+        "pgvector",
+        "full-text",
+        "outbox",
+        "audit",
+        "replica"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [],
+      "use_cases": [
+        "schema conventions and verified SQL recipes"
+      ],
+      "avoid_when": [
+        "—"
+      ],
+      "related": [
+        "backend-database"
+      ]
+    },
+    {
+      "name": "starter-backend-api",
+      "category": "starters",
+      "path": "starters/backend-api",
+      "platform": [
+        "backend"
+      ],
+      "tags": [
+        "nestjs",
+        "starter",
+        "docker",
+        "e2e",
+        "openapi"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "NestJS 12.1.3",
+        "Node >= 22"
+      ],
+      "use_cases": [
+        "new API for a product — copy, vendor-kit.sh, adapt"
+      ],
+      "avoid_when": [
+        "—"
+      ],
+      "related": [
+        "backend-database",
+        "backend-http",
+        "patterns-api"
+      ]
+    },
+    {
+      "name": "starter-ai-service",
+      "category": "starters",
+      "path": "starters/ai-service",
+      "platform": [
+        "backend",
+        "ai"
+      ],
+      "tags": [
+        "fastapi",
+        "pydantic-ai",
+        "pgvector",
+        "rag",
+        "hybrid-search",
+        "sse",
+        "rls",
+        "ai-mock-mode"
+      ],
+      "source": "kit-original (patterns from full-stack-ai-agent-template, MIT)",
+      "license": "kit-original",
+      "dependencies": [
+        "fastapi 0.143.0",
+        "pydantic-ai-slim 2.55.0",
+        "asyncpg 0.32.0",
+        "pgvector 0.5.1",
+        "redis 8.1.0"
+      ],
+      "use_cases": [
+        "tenant-scoped RAG: ingest, hybrid search, cited chat with streaming",
+        "offline tests via AI_MOCK_MODE"
+      ],
+      "avoid_when": [
+        "no AI features in scope"
+      ],
+      "related": [
+        "starter-backend-api",
+        "patterns-database"
+      ]
+    },
+    {
+      "name": "starter-web-saas",
+      "category": "starters",
+      "path": "starters/web-saas",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "nextjs",
+        "react",
+        "tailwind",
+        "orval",
+        "tanstack-query",
+        "msw",
+        "better-auth",
+        "presets",
+        "playwright"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "next 16.4.0",
+        "react 19.3.0",
+        "better-auth 1.7.7",
+        "@tanstack/react-query 5.104.2",
+        "orval 8.41.0 (dev)",
+        "msw 3.0.3 (dev)"
+      ],
+      "use_cases": [
+        "product web app: auth, organisations, permission-aware UI, CRUD, uploads, notifications on the kit backend"
+      ],
+      "avoid_when": [
+        "static marketing-only sites"
+      ],
+      "related": [
+        "starter-backend-api",
+        "web-ui-primitives",
+        "design-presets",
+        "patterns-api"
+      ]
+    },
+    {
+      "name": "starter-flutter-app",
+      "category": "starters",
+      "path": "starters/flutter-app",
+      "platform": [
+        "mobile"
+      ],
+      "tags": [
+        "flutter",
+        "riverpod",
+        "go_router",
+        "dio",
+        "retrofit",
+        "swagger_parser",
+        "kit_ui",
+        "rtl",
+        "l10n"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "Flutter 3.47 / Dart 3.13",
+        "flutter_riverpod 3.4.3",
+        "go_router 18.0.2",
+        "dio 5.11.1",
+        "retrofit 4.10.0",
+        "swagger_parser 1.45.0 (dev)"
+      ],
+      "use_cases": [
+        "mobile app on the kit backend: cookie sessions, organisations, projects, uploads, inbox; fa/en RTL"
+      ],
+      "avoid_when": [
+        "—"
+      ],
+      "related": [
+        "starter-backend-api",
+        "kit-ui-flutter",
+        "flutter-visual-widgets",
+        "design-presets"
+      ]
     }
   ],
   "sources": [

@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+/* Kit tokens and one preset. Re-palette by swapping the preset file (README, "Re-palette"). */
+@import "../../../../tokens/dist/xfam.css";
+@import "../../../../tokens/dist/xfam.tailwind.css";
+@import "../../../../components/web/motion/motion.css";
+@import "../../../../tokens/dist/themes/customer-portal.css";
+
+/* Tailwind scans the kit components (reached through the src/kit symlink). */
+@source "../kit";
+
+/* next/font self-hosts the faces and exposes them as variables; the preset names the family. */
+html[data-preset] {
+  --xf-font-sans-latin: var(--font-dm-sans), "DM Sans", system-ui, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--xf-font-sans-latin);
+}
+
+.tabular {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}

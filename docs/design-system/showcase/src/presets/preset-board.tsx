@@ -63,7 +63,7 @@ export function PresetBoard({ meta }: { meta: PresetMeta }) {
                   <Button size="lg" variant="outline">Book a demo</Button>
                 </div>
               </div>
-              <img src="/3d/renders/scenes/retail-store-1200.webp" alt="Isometric retail store" className="w-full" />
+              <img src="/3d/renders/scenes/retail-store-1200.webp" alt="Isometric retail store" className="w-full" width={1200} height={900} fetchPriority="high" decoding="async" />
             </div>
           </section>
         )}

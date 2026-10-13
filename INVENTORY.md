@@ -6,7 +6,7 @@ Everything the kit contains. Rules: [`README.md`](README.md) · curated detail: 
 
 | Area | Count |
 |---|---|
-| Promoted items | 42 |
+| Promoted items | 58 |
 | Web component modules | 106 |
 | Flutter widget modules | 39 |
 | Domains / domain features / shared features | 15 / 369 / 25 |
@@ -36,6 +36,16 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | models-stylized | assets | web, mobile | `assets/3d/models/stylized` | Kenney (8 packs), Quaternius (6 packs incl. rigged animated characters), KayKit (3 packs) · CC0-1.0 |
 | nexora-brand-icons | assets | web | `assets/icons/nexora` | kit-original (Nexora Labs) · kit-original |
 | pbr-materials | assets | web, mobile | `assets/3d/materials` | Poly Haven + ambientCG · CC0-1.0 |
+| backend-audit-log | backend | backend | `backend/audit-log` | kit-original · kit-original |
+| backend-authentication | backend | backend | `backend/authentication` | kit-original on Better Auth 1.7.7 (MIT) · kit-original |
+| backend-authorization | backend | backend | `backend/authorization` | kit-original (contract after Refine, MIT) · kit-original |
+| backend-database | backend | backend | `backend/database` | kit-original · kit-original |
+| backend-file-storage | backend | backend | `backend/file-storage` | kit-original · kit-original |
+| backend-http | backend | backend | `backend/http` | kit-original · kit-original |
+| backend-jobs | backend | backend | `backend/jobs` | kit-original · kit-original |
+| backend-logging | backend | backend | `backend/logging` | kit-original (pattern from nestjs-starter, MIT) · kit-original |
+| backend-notifications | backend | backend | `backend/notifications` | kit-original (model after Novu, MIT outside enterprise/) · kit-original |
+| backend-permissions | backend | backend | `backend/permissions` | kit-original (model after BoxyHQ, Apache-2.0) · kit-original |
 | flutter-visual-widgets | components | mobile | `components/flutter/lib/src/visual` | kit-original · kit-original |
 | motion-primitives | components | web | `components/web/motion` | kit-original (promoted from SoftwareService) · kit-original |
 | web-3d-components | components | web | `components/web/3d` | kit-original · kit-original |
@@ -58,6 +68,12 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | font-silkscreen | fonts | web, mobile | `fonts/silkscreen` | Google Fonts Silkscreen (single weight; version not recorded) · OFL-1.1 |
 | font-vazirmatn | fonts | web, mobile | `fonts/vazirmatn` | rastikerdar/vazirmatn v33.003 · OFL-1.1 |
 | kit-ui-flutter | mobile | mobile | `components/flutter` | kit-original (analysis_options after flutter-structure, MIT) · kit-original |
+| patterns-api | patterns | web, mobile, backend | `patterns/api` | kit-original · kit-original |
+| patterns-database | patterns | backend | `patterns/database` | kit-original · kit-original |
+| starter-ai-service | starters | backend, ai | `starters/ai-service` | kit-original (patterns from full-stack-ai-agent-template, MIT) · kit-original |
+| starter-backend-api | starters | backend | `starters/backend-api` | kit-original · kit-original |
+| starter-flutter-app | starters | mobile | `starters/flutter-app` | kit-original · kit-original |
+| starter-web-saas | starters | web | `starters/web-saas` | kit-original · kit-original |
 | design-presets | tokens | web, mobile | `tokens/themes` | kit-original · kit-original |
 | xfam-design-tokens | tokens | web, mobile | `tokens` | kit-original · kit-original |
 | asset-pipeline | tools | web, mobile | `tools/assets` | kit-original · kit-original |
@@ -169,7 +185,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 
 - `docs/design-system`: [README](docs/design-system/README.md), [acquisition-report](docs/design-system/acquisition-report.md), [asset-catalog](docs/design-system/asset-catalog.md), [component-catalog](docs/design-system/component-catalog.md), [icon-families](docs/design-system/icon-families.md), [licensing](docs/design-system/licensing.md), [mobile-ui](docs/design-system/mobile-ui.md), [presets](docs/design-system/presets.md), [rtl](docs/design-system/rtl.md), [typography](docs/design-system/typography.md), [web-ui](docs/design-system/web-ui.md)
 - `docs/conventions`: [curation-and-builder-policy](docs/conventions/curation-and-builder-policy.md), [domain-intelligence-policy](docs/conventions/domain-intelligence-policy.md), [engineering-policy](docs/conventions/engineering-policy.md), [ui-design-policy](docs/conventions/ui-design-policy.md)
-- `docs/decisions`: [0001-catalog-reconciliation](docs/decisions/0001-catalog-reconciliation.md), [0002-3d-and-motion-runtime](docs/decisions/0002-3d-and-motion-runtime.md)
+- `docs/decisions`: [0001-catalog-reconciliation](docs/decisions/0001-catalog-reconciliation.md), [0002-3d-and-motion-runtime](docs/decisions/0002-3d-and-motion-runtime.md), [0003-backend-stack](docs/decisions/0003-backend-stack.md), [0004-upgrade-verification](docs/decisions/0004-upgrade-verification.md)
 - `product-builder`: [PRODUCT-BUILDER](product-builder/PRODUCT-BUILDER.md), [README](product-builder/README.md), [BLUEPRINT](product-builder/examples/restaurant-saas/BLUEPRINT.md), [blueprint](product-builder/templates/blueprint.md)
 
 ## Domains & features (`domains/`)
@@ -284,11 +300,11 @@ Folders reserved by the kit layout. Empty = planned, nothing promoted yet.
 | Area | Filled | Planned (empty) |
 |---|---|---|
 | `features/` | — | auth, billing, dashboard, file-upload, filtering, notifications, pagination, search, settings, users |
-| `backend/` | — | audit-log, authentication, authorization, file-storage, jobs, logging, notifications, permissions |
+| `backend/` | audit-log, authentication, authorization, database, file-storage, http, jobs, logging, notifications, permissions | — |
 | `mobile/` | — | common, networking, routing, storage, theme |
 | `ai/` | — | agents, embeddings, evaluation, providers, rag |
-| `patterns/` | — | api, architecture, database, infrastructure |
-| `starters/` | — | ai-service, backend-api, flutter-app, web-saas |
+| `patterns/` | api, architecture, database, infrastructure | — |
+| `starters/` | ai-service, backend-api, flutter-app, web-saas | — |
 
 ## Tools (`tools/`)
 

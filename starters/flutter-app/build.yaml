@@ -1,0 +1,10 @@
+# Applies to the generated DTOs: never send `null` for omitted optionals (the
+# backend's Zod schemas reject `"description": null`), and serialise nested DTOs
+# to plain maps.
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          include_if_null: false
+          explicit_to_json: true

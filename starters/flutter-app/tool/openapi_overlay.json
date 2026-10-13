@@ -1,0 +1,152 @@
+{
+  "_comment": "The backend spec types only some payloads inline (projects) and leaves the rest as untyped 2xx responses. This overlay names the shared shapes and fills the gaps, derived from backend/*/ controllers + services. Delete entries as the backend documents them (@ApiResponse) - prepare_spec.dart then leaves the spec's own schema alone.",
+  "schemas": {
+    "Money": {
+      "type": "object",
+      "required": ["minor", "currency"],
+      "properties": {
+        "minor": { "type": "string", "pattern": "^-?\\d{1,18}$", "description": "Integer minor units as a string" },
+        "currency": { "type": "string", "pattern": "^[A-Z]{3}$" }
+      }
+    },
+    "Project": {
+      "type": "object",
+      "required": ["id", "name", "description", "budget", "createdAt", "updatedAt"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": ["string", "null"] },
+        "budget": { "$ref": "#/components/schemas/Money" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      }
+    },
+    "ProjectPage": {
+      "type": "object",
+      "required": ["items", "nextCursor"],
+      "properties": {
+        "items": { "type": "array", "items": { "$ref": "#/components/schemas/Project" } },
+        "nextCursor": { "type": ["string", "null"] }
+      }
+    },
+    "CreateProjectRequest": {
+      "type": "object",
+      "required": ["name", "budget"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "budget": { "$ref": "#/components/schemas/Money" }
+      }
+    },
+    "UpdateProjectRequest": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "budget": { "$ref": "#/components/schemas/Money" }
+      }
+    },
+    "NotificationItem": {
+      "type": "object",
+      "required": ["id", "workflow", "title", "body", "actionUrl", "readAt", "createdAt"],
+      "properties": {
+        "id": { "type": "string" },
+        "workflow": { "type": "string" },
+        "title": { "type": "string" },
+        "body": { "type": "string" },
+        "actionUrl": { "type": ["string", "null"] },
+        "readAt": { "type": ["string", "null"] },
+        "createdAt": { "type": "string" }
+      }
+    },
+    "NotificationInbox": {
+      "type": "object",
+      "required": ["items", "unread", "nextCursor"],
+      "properties": {
+        "items": { "type": "array", "items": { "$ref": "#/components/schemas/NotificationItem" } },
+        "unread": { "type": "integer" },
+        "nextCursor": { "type": ["string", "null"] }
+      }
+    },
+    "MarkReadResult": {
+      "type": "object",
+      "required": ["updated"],
+      "properties": { "updated": { "type": "integer" } }
+    },
+    "NotificationPreference": {
+      "type": "object",
+      "required": ["workflow", "channel", "enabled"],
+      "properties": {
+        "workflow": { "type": "string" },
+        "channel": { "type": "string" },
+        "enabled": { "type": "boolean" }
+      }
+    },
+    "CreateUploadRequest": {
+      "type": "object",
+      "required": ["filename", "contentType", "size"],
+      "properties": {
+        "filename": { "type": "string", "minLength": 1, "maxLength": 255 },
+        "contentType": { "type": "string", "minLength": 3 },
+        "size": { "type": "integer" }
+      }
+    },
+    "UploadTicket": {
+      "type": "object",
+      "required": ["fileId", "uploadUrl", "method", "headers", "expiresIn"],
+      "properties": {
+        "fileId": { "type": "string" },
+        "uploadUrl": { "type": "string" },
+        "method": { "type": "string" },
+        "headers": { "type": "object", "additionalProperties": { "type": "string" } },
+        "expiresIn": { "type": "integer" }
+      }
+    },
+    "CompleteUploadResult": {
+      "type": "object",
+      "required": ["fileId", "status"],
+      "properties": { "fileId": { "type": "string" }, "status": { "type": "string" } }
+    },
+    "FileInfo": {
+      "type": "object",
+      "required": ["id", "filename", "contentType", "sizeBytes", "status", "variants"],
+      "properties": {
+        "id": { "type": "string" },
+        "filename": { "type": "string" },
+        "contentType": { "type": "string" },
+        "sizeBytes": { "type": "integer" },
+        "status": { "type": "string", "description": "pending | scanning | clean | infected | failed" },
+        "variants": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "DownloadUrl": {
+      "type": "object",
+      "required": ["url", "expiresIn"],
+      "properties": { "url": { "type": "string" }, "expiresIn": { "type": "integer" } }
+    },
+    "PermissionsResponse": {
+      "type": "object",
+      "required": ["tenantId", "permissions"],
+      "properties": {
+        "tenantId": { "type": ["string", "null"] },
+        "permissions": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  },
+  "operations": {
+    "AccessController_list": { "200": "PermissionsResponse" },
+    "NotificationsController_inbox": { "200": "NotificationInbox" },
+    "NotificationsController_readAll": { "201": "MarkReadResult" },
+    "NotificationsController_read": { "201": "MarkReadResult" },
+    "NotificationsController_preferences": { "200": { "array": "NotificationPreference" } },
+    "NotificationsController_setPreference": { "200": { "array": "NotificationPreference" } },
+    "FilesController_createUpload": { "request": "CreateUploadRequest", "201": "UploadTicket" },
+    "FilesController_complete": { "201": "CompleteUploadResult" },
+    "FilesController_get": { "200": "FileInfo" },
+    "FilesController_download": { "200": "DownloadUrl" },
+    "ProjectsController_list": { "200": "ProjectPage" },
+    "ProjectsController_create": { "request": "CreateProjectRequest", "201": "Project" },
+    "ProjectsController_get": { "200": "Project" },
+    "ProjectsController_update": { "request": "UpdateProjectRequest", "200": "Project" }
+  }
+}
