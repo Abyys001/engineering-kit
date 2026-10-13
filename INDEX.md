@@ -55,7 +55,19 @@ Catalog with every component, example, RTL and dark support: [`docs/design-syste
 - **Path:** `components/web/editor/` · **Source:** kit-original · **License:** kit
 - **Use when:** starting a canvas/layout editor · **Avoid when:** —
 
+### 3D and motion (web)
+
+#### 3D components
+- **Purpose:** `ModelViewer`, `ProductTurntable`, `FloatingObjects`, `IsoScene` (+ `ISO_LAYOUTS`: logistics yard, hotel lobby, retail store), `HdriStage`, `KitModel`, `Orbit`, `Icon3D` (CSS tilt, no WebGL), `LottiePlayer` · **Platform:** web
+- **Path:** `components/web/3d/` · **Source:** kit-original · **Decision:** `docs/decisions/0002-3d-and-motion-runtime.md`
+- **Depends on:** `three` 0.186.1, `@react-three/fiber` 9.8.1 (React `>=19 <19.4`), `lottie-web` 5.13.0; motion primitives · **Related:** 3D assets, pre-rendered 3D
+- **Use when:** product, marketing and customer surfaces with a 3D direction · **Avoid when:** dense consoles; three.js (~275 kB gz) is lazy and gated, but one canvas per viewport on mobile
+
 ### Mobile
+
+#### kit_ui visual widgets
+- **Purpose:** `Icon3D` (tilt on hover/press), `HeroArtwork` (gentle float), `AnimatedIllustration` (pre-rendered frame sequences); all honour `MediaQuery.disableAnimations` · **Platform:** mobile
+- **Path:** `components/flutter/lib/src/visual/` · **Source:** kit-original · **Depends on:** none beyond `kit_ui`
 
 #### kit_ui (Flutter)
 - **Purpose:** Material 3 theme from XFAM tokens (`buildXfamTheme`, `XfamBrand.fromSeed`), Lucide icon map with RTL mirroring, finance (MoneyText, AmountField, CurrencyPicker, RateCard, ExchangeCalculatorCard, IdentifierText…), workflow (StatusBadge, RequestProgress, WizardStepper, TimelineList, SlaIndicator, ApprovalActionBar, ConfirmSheet), forms (OtpField, DocumentPickerTile, IbanField), feedback (EmptyState, ErrorState, OfflineBanner, Skeleton), AdaptiveScaffold, bottom sheet · **Platform:** mobile
@@ -153,19 +165,19 @@ Visual asset library: [`assets/README.md`](assets/README.md) for layout and lice
 - **Use when:** floors, walls and surfaces in 3D scenes · **Avoid when:** UI backgrounds — use decorative generators
 
 #### 3D models (photoreal + stylised)
-- **Purpose:** 16 photoreal props (laptop, desk, lamps, plants, camera, TV, food…) and 525 low-poly GLBs in 8 Kenney packs (vehicles, roads, commercial, industrial, factory, furniture, food, mini-market), all meshopt + WebP, ≤ 300 kB each (one 628 kB hero plant) · **Platform:** web | mobile
-- **Path:** `assets/3d/models/{photoreal,stylized/kenney/<pack>}/` · **Source:** Poly Haven, Kenney (CC0-1.0)
+- **Purpose:** 16 photoreal props (laptop, desk, lamps, plants, camera, TV, food…) and low-poly packs: 8 Kenney (vehicles, roads, commercial, industrial, factory, furniture, food, mini-market), 6 Quaternius (sushi restaurant, rigged animated men/women with idle/run/sit clips, simple buildings, stylized nature), 3 KayKit (restaurant, city builder, furniture). All meshopt + WebP, props ≤ 300 kB (characters marked hero ≤ 1.5 MB) · **Platform:** web | mobile
+- **Path:** `assets/3d/models/{photoreal,stylized/<vendor>/<pack>}/` · **Source:** Poly Haven, Kenney, Quaternius, KayKit (CC0-1.0, licence read from each pack or its official page)
 - **Depends on:** three `GLTFLoader` + `MeshoptDecoder` · **Related:** HDRI library
 - **Use when:** isometric domain scenes, 3D heroes, pre-rendered illustrations · **Avoid when:** runtime 3D on low-end mobile — ship pre-rendered images
 
-#### 3D icons (Fluent Emoji)
-- **Purpose:** 92 Fluent Emoji 3D renders grouped by use (feedback, empty-states, onboarding, domain) at 128/256 px AVIF + WebP with thumbhash · **Platform:** web | mobile
-- **Path:** `assets/icons-3d/fluent-emoji/` · **Source:** Microsoft Fluent Emoji @`1ffb34c` (MIT, keep `LICENSE.txt`)
+#### 3D icons (3dicons + Fluent Emoji)
+- **Purpose:** 116 3dicons × clay/colour and 92 Fluent Emoji 3D renders (grouped by use: feedback, empty-states, onboarding, domain), all `<name>-{128,256}.{avif,webp}` with thumbhash; render with `Icon3D` (web/Flutter) · **Platform:** web | mobile
+- **Path:** `assets/icons-3d/{3dicons,fluent-emoji}/` · **Source:** 3dicons (CC0); Microsoft Fluent Emoji @`1ffb34c` (MIT, keep `LICENSE.txt`)
 - **Use when:** success/error feedback, empty states, onboarding, reactions · **Avoid when:** inline in buttons or tables (the flat family owns those)
 
-#### People illustrations (Open Doodles)
-- **Purpose:** 31 hand-drawn people SVGs; colours exposed as `--illustration-ink` / `--illustration-accent` / `--illustration-accent-shade` with original fallbacks · **Platform:** web | mobile
-- **Path:** `assets/illustrations/people/doodles/` · **Source:** Open Doodles, Pablo Stanley (CC0-1.0)
+#### People illustrations (Open Doodles, Open Peeps, Humaaans scenes)
+- **Purpose:** 31 doodles + 93 peeps + 5 Humaaans scenes (SVG); colours exposed as `--illustration-ink` / `--illustration-paper` / `--illustration-accent(-shade)` with original fallbacks · **Platform:** web | mobile
+- **Path:** `assets/illustrations/people/{doodles,peeps,humaaans-scenes}/` · **Source:** Pablo Stanley (CC0-1.0)
 - **Use when:** empty states, onboarding, friendly marketing · **Avoid when:** formal finance/healthcare surfaces
 
 #### Decorative generators
@@ -173,10 +185,19 @@ Visual asset library: [`assets/README.md`](assets/README.md) for layout and lice
 - **Path:** `assets/decorative/generators/generate.mjs` (+ samples in `generated-samples/`) · **Source:** kit-original
 - **Use when:** a product needs unique, reproducible backgrounds · **Avoid when:** data-dense screens (UI policy §7)
 
+#### Pre-rendered 3D
+- **Purpose:** posters (21 models, 320/640 AVIF+WebP), isometric scene renders (3 layouts) and 24-frame turntable sequences (laptop, plant, coffee cart) · **Platform:** web | mobile
+- **Path:** `assets/3d/renders/{posters,scenes,sequences}/` · **Source:** kit-original, rendered from CC0 kit models by `docs/design-system/showcase/scripts/render-posters.mjs`
+- **Use when:** posters for web 3D components; Flutter turntables; static 3D art · **Avoid when:** —
+
 #### Link-only sources
 Unsplash, Pexels, Pixabay, unDraw, LottieFiles, Remix Icon, illlustrations.co premium, CC-BY 3D models: usable per file inside one project, never vendored. Reasons and rules: [`assets/LINK-ONLY.md`](assets/LINK-ONLY.md). Icon families: [`docs/design-system/icon-families.md`](docs/design-system/icon-families.md).
 
 ### Tools
+
+#### Showcase harness
+- **Purpose:** Vite + React 19 app that typechecks (strict), tests (Vitest), builds and e2e-tests (Playwright, WebGL via SwiftShader) all of `components/web` through `src/kit`; renders 3D posters; hosts the design-preset showcase · **Platform:** dev
+- **Path:** `docs/design-system/showcase/` · **Use when:** any change to `components/web` (`npm run check`, `npm run e2e`)
 
 #### Asset pipeline
 - **Purpose:** ingest, optimise (glTF meshopt/WebP, AVIF/WebP ladders, svgo, HDR previews, ARM packing), pin and restore assets; budget and GLB validity checks · **Platform:** dev

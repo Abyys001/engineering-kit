@@ -1,0 +1,276 @@
+{
+  "source": "Quaternius",
+  "source_url": "https://quaternius.itch.io/stylized-nature-megakit",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-13",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "nature",
+    "trees",
+    "plants",
+    "rocks"
+  ],
+  "use_cases": [
+    "outdoor scenes, gardens, booking/hospitality heroes"
+  ],
+  "files": [
+    {
+      "path": "bush-common-flowers.glb",
+      "sha256": "a13ac548510cccec91777aecbd65c6398052ae0b6abeaddb4f77ffc9e50c0c7a",
+      "bytes": 78956,
+      "budget": "prop"
+    },
+    {
+      "path": "bush-common.glb",
+      "sha256": "a2067a1b2e23cf7302ffdace8079568242409dc29c8f5d3edd0aaca057e24bf2",
+      "bytes": 46712,
+      "budget": "prop"
+    },
+    {
+      "path": "common-tree-1.glb",
+      "sha256": "92a765e89c87e0a4a006861380a8c821cfbfb1ade523c7045d0c2afad2c65c87",
+      "bytes": 189048,
+      "variant": "1",
+      "budget": "prop"
+    },
+    {
+      "path": "common-tree-2.glb",
+      "sha256": "fcf72cdb064bba031b5fc75a58e925a6c16164b8a793ae4c05bbf6b832c395cc",
+      "bytes": 168192,
+      "variant": "2",
+      "budget": "prop"
+    },
+    {
+      "path": "common-tree-3.glb",
+      "sha256": "5a2bd0e218a04ab6e9c354d8371b0a09222da259981208a1ecf0cb2cd285fe10",
+      "bytes": 124396,
+      "variant": "3",
+      "budget": "prop"
+    },
+    {
+      "path": "common-tree-4.glb",
+      "sha256": "aaaa9b36330094af36382041bd34a666c6e3618e75e8026e24efd62f967112ca",
+      "bytes": 129244,
+      "variant": "4",
+      "budget": "prop"
+    },
+    {
+      "path": "common-tree-5.glb",
+      "sha256": "1d29731e1a56c6c981655b437cceba95a4682aaddee686240640f3b8f2866b48",
+      "bytes": 119604,
+      "variant": "5",
+      "budget": "prop"
+    },
+    {
+      "path": "dead-tree-1.glb",
+      "sha256": "0f290e23a974372766d4702376b611e371b469e5a85425ab2cbe3b2fa54ba6a7",
+      "bytes": 158456,
+      "variant": "1",
+      "budget": "prop"
+    },
+    {
+      "path": "fern-1.glb",
+      "sha256": "be75b121281f673e8bc522466f6296f8ac270817183279018a3ccfa586cff3c4",
+      "bytes": 31584,
+      "variant": "1",
+      "budget": "prop"
+    },
+    {
+      "path": "flower-3-group.glb",
+      "sha256": "3ee1dec4059fbd5122af6ae766e52e3d1fbd838dcee01d002d97e11ca80ae0e8",
+      "bytes": 57848,
+      "variant": "3",
+      "budget": "prop"
+    },
+    {
+      "path": "flower-3-single.glb",
+      "sha256": "178d9e94415338e98c1f71f39a87b16e726edf73565d3ea85d4c5ccc1c6ca7ac",
+      "bytes": 51492,
+      "variant": "3",
+      "budget": "prop"
+    },
+    {
+      "path": "flower-4-group.glb",
+      "sha256": "bafc5266671fa7eee0f379a2a20117e3fba591be7899dbb65d382adb355e1d4c",
+      "bytes": 71460,
+      "variant": "4",
+      "budget": "prop"
+    },
+    {
+      "path": "flower-4-single.glb",
+      "sha256": "bba7c788502747265e0240760eb5e4ddea420b169677715e4843ec53399f2f5f",
+      "bytes": 56956,
+      "variant": "4",
+      "budget": "prop"
+    },
+    {
+      "path": "mushroom-common.glb",
+      "sha256": "e5dc15753767d59613cdc3ccf109acb1668f1340deff8693980c24af27e428c5",
+      "bytes": 20956,
+      "budget": "prop"
+    },
+    {
+      "path": "mushroom-laetiporus.glb",
+      "sha256": "144fbba5b492d1fe858923fe4519d60d9914cb07453f04821f39f8a1f5697373",
+      "bytes": 41568,
+      "budget": "prop"
+    },
+    {
+      "path": "pine-1.glb",
+      "sha256": "4deff09d2a553390c983133c232230585f5cd5f648d91707da47710fc35b9bdb",
+      "bytes": 111592,
+      "variant": "1",
+      "budget": "prop"
+    },
+    {
+      "path": "pine-2.glb",
+      "sha256": "60d0ebfa8aef3878437e9c7351372493698fba6fe6b2a485b4176a44310cf5f9",
+      "bytes": 105688,
+      "variant": "2",
+      "budget": "prop"
+    },
+    {
+      "path": "pine-3.glb",
+      "sha256": "511abc41adf8026dfab39cf5f1e5ee0bd61afcbc6e9733b4a0107dd8e28a390c",
+      "bytes": 135376,
+      "variant": "3",
+      "budget": "prop"
+    },
+    {
+      "path": "pine-4.glb",
+      "sha256": "cea07e19b2848b0ed228ec9e65fac36a0bbbb891d79923f1b1ea8259131af403",
+      "bytes": 104992,
+      "variant": "4",
+      "budget": "prop"
+    },
+    {
+      "path": "pine-5.glb",
+      "sha256": "2876de0a627be67a3b5bea77e4a509a8e784c4392db41df857cf953dbeb3a38b",
+      "bytes": 59088,
+      "variant": "5",
+      "budget": "prop"
+    },
+    {
+      "path": "plant-1-big.glb",
+      "sha256": "9d18b2146597f7cb10df5f524cfbd6a70b4c929c2e325544efb8e2f445cea4d9",
+      "bytes": 33800,
+      "variant": "1",
+      "budget": "prop"
+    },
+    {
+      "path": "plant-1.glb",
+      "sha256": "571ba82f7af913923da0bd8be4c0a1dc0f4b94ea5cdcd83eb505818b4964bfab",
+      "bytes": 29000,
+      "variant": "1",
+      "budget": "prop"
+    },
+    {
+      "path": "plant-7-big.glb",
+      "sha256": "1592e7d618100afd73845438026bf89fc261dee243c5a01d8ceb285f7eff3b4e",
+      "bytes": 28480,
+      "variant": "7",
+      "budget": "prop"
+    },
+    {
+      "path": "plant-7.glb",
+      "sha256": "68eb10383954b474b2f635a764c7e3c2b8c53293772ed7d51ce757dbc76f16d0",
+      "bytes": 27284,
+      "variant": "7",
+      "budget": "prop"
+    },
+    {
+      "path": "rock-medium-1.glb",
+      "sha256": "4e8d9c6372af284793cc254909075dbc9f3cb263895b7a7792faca9554691f2f",
+      "bytes": 16116,
+      "variant": "1",
+      "budget": "prop"
+    },
+    {
+      "path": "rock-medium-2.glb",
+      "sha256": "70c08db97b5d5f7e0bf3bce82154edb0022ede16d1a4e12df65e18b8146259b9",
+      "bytes": 14520,
+      "variant": "2",
+      "budget": "prop"
+    },
+    {
+      "path": "rock-medium-3.glb",
+      "sha256": "940786f67fcab3398ec52a7b22aac0e2002a3e210fc456a188397db4e9349f21",
+      "bytes": 19096,
+      "variant": "3",
+      "budget": "prop"
+    },
+    {
+      "path": "rock-path-round-small-1.glb",
+      "sha256": "ff0c599dcf8a66c3608ba657e5672042584d1a79c4663d5f10e3b375e1214113",
+      "bytes": 35748,
+      "variant": "1",
+      "budget": "prop"
+    },
+    {
+      "path": "rock-path-round-small-2.glb",
+      "sha256": "4efd98d0b7a9d6f1d6b39c1011004166cb4cf2ed05bf2f7248dcad8e0869eede",
+      "bytes": 37764,
+      "variant": "2",
+      "budget": "prop"
+    },
+    {
+      "path": "rock-path-round-small-3.glb",
+      "sha256": "e0761cc22f1596007f023789db6a2e9927f46b205f5a4e1f0b1e6e85a153c384",
+      "bytes": 35032,
+      "variant": "3",
+      "budget": "prop"
+    },
+    {
+      "path": "rock-path-round-thin.glb",
+      "sha256": "a47ae63e674548912c46105150802113cb35611a0107fcb8a83b568143a43b51",
+      "bytes": 64896,
+      "budget": "prop"
+    },
+    {
+      "path": "rock-path-round-wide.glb",
+      "sha256": "ed586c6a461080581900220a06d3602b23cddd20d210cfac55c56d1a1b3e7eb7",
+      "bytes": 95384,
+      "budget": "prop"
+    },
+    {
+      "path": "rock-path-square-small-1.glb",
+      "sha256": "7c3c46fd069607eab75d35079187fb3516c2cef64e78bc23ca1fa74a1611eaeb",
+      "bytes": 30900,
+      "variant": "1",
+      "budget": "prop"
+    },
+    {
+      "path": "rock-path-square-small-2.glb",
+      "sha256": "b852b286772418122da6e141fd24a8227f00c4c410b795c9f4009c9b7f35aea8",
+      "bytes": 24980,
+      "variant": "2",
+      "budget": "prop"
+    },
+    {
+      "path": "rock-path-square-small-3.glb",
+      "sha256": "df045f17fe99a8e1c0ea735963d750df83263f82538dc5d2c8b38fa6a1ea7708",
+      "bytes": 25060,
+      "variant": "3",
+      "budget": "prop"
+    },
+    {
+      "path": "rock-path-square-thin.glb",
+      "sha256": "66161c7dbe7c99ba7eaeeedf76e8367ada2bdac7ae6fc8a878fd637a27cda30d",
+      "bytes": 56844,
+      "budget": "prop"
+    },
+    {
+      "path": "rock-path-square-wide.glb",
+      "sha256": "91ef509d0179c5ddf2f07d0c1e65dbe55cfc0abb78c175f76dad97fe1ce14dc7",
+      "bytes": 69348,
+      "budget": "prop"
+    }
+  ]
+}

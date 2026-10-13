@@ -16,16 +16,19 @@ from __future__ import annotations
 
 import argparse
 import fnmatch
+import json
 import re
 import shutil
+import subprocess
 import sys
 import tempfile
+import urllib.request
 import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from assetlib import (ASSETS, KIT, ORIGINALS, TODAY, download, load_global, node,  # noqa: E402
-                      record_original, sha256, write_folder_manifest)
+from assetlib import (ASSETS, CC0_LEGALCODE_URL, KIT, ORIGINALS, TODAY, TOOLS, USER_AGENT, download, gdrive_folder_zip, load_global,  # noqa: E402
+                      node, record_original, sha256, write_folder_manifest)
 
 PROP_BUDGET = 300_000
 HERO_BUDGET = 1_572_864
@@ -68,7 +71,8 @@ PACKS: dict[str, dict[str, dict]] = {
         "furniture-kit": {
             "url": "https://kenney.nl/media/pages/assets/furniture-kit/440e0608a4-1677580847/kenney_furniture-kit.zip",
             "page": "https://kenney.nl/assets/furniture-kit",
-            "select": ["bed*", "bench*", "bookcase*", "chair*", "desk*", "kitchen*", "lamp*", "loungeSofa*",
+            "select": ["bed*", "bench*", "bookcase*", "chair*", "desk*", "kitchen*", "lamp*", "loungeSofa*", "loungeChair*",
+                       "loungeDesign*", "pottedPlant", "sideTable*",
                        "plant*", "table*", "computer*", "television*", "bathroom*", "rug*", "coatRack*"],
             "tags": ["furniture", "hotel", "office", "home"], "use_cases": ["hotel room and lobby", "office and real-estate interiors"],
         },
@@ -85,33 +89,115 @@ PACKS: dict[str, dict[str, dict]] = {
             "tags": ["retail", "shop", "ecommerce"], "use_cases": ["storefront and checkout scenes"],
         },
     },
-    "quaternius": {},  # filled in when the manual zips are chosen; see README.md
-    "kaykit": {},
+    "quaternius": {
+        "sushi-restaurant": {
+            "gdrive": "1srOaThdSqYBtmrqq9couZShM5r0cw_bH", "include": ["*/glTF/*", "*.png", "*.jpg"],
+            "page": "https://quaternius.com/packs/sushirestaurantkit.html",
+            "licence_page": "https://quaternius.com/packs/sushirestaurantkit.html",
+            "select": ["*"],
+            "tags": ["restaurant", "food", "japanese", "characters"], "use_cases": ["restaurant ordering and menu scenes"],
+        },
+        "animated-men": {
+            "gdrive": "17LibivOaUidsQhSkcxP3YYvDr0n7wIwu", "include": ["FBX/*", "License.txt", "Preview.jpg"],
+            "page": "https://quaternius.com/packs/animatedmen.html",
+            "select": ["Male_*"],
+            "tags": ["characters", "people", "rigged", "animated"], "use_cases": ["staff and customer figures in scenes"],
+        },
+        "animated-women": {
+            "gdrive": "1c13R--fMqdR6r2MRlcKKsbPky0__T-yJ", "include": ["FBX/*", "License.txt", "Preview.png"],
+            "page": "https://quaternius.com/packs/animatedwomen.html",
+            "select": ["Female_*"],  # the Smooth_* duplicates are heavier and add nothing
+            "tags": ["characters", "people", "rigged", "animated"], "use_cases": ["staff and customer figures in scenes"],
+        },
+        "stylized-nature": {
+            "url": None, "page": "https://quaternius.itch.io/stylized-nature-megakit",
+            "select": ["CommonTree_*", "Pine_*", "Bush_*", "Flower_*", "Plant_*", "Fern_*", "Mushroom_*", "Rock*", "DeadTree_1"],
+            "tags": ["nature", "trees", "plants", "rocks"], "use_cases": ["outdoor scenes, gardens, booking/hospitality heroes"],
+        },
+        "simple-buildings": {
+            "gdrive": "1r-FcNFxC6ziN0oI3GqZJdEkdzglFQHQH", "include": ["OBJ/*", "Textures/*", "License*", "Preview.jpg"],
+            "page": "https://quaternius.com/packs/simplebuildings.html",
+            "licence_page": "https://quaternius.com/packs/simplebuildings.html",
+            "select": ["*"],
+            "tags": ["buildings", "city", "bank", "hospital", "shop"], "use_cases": ["real-estate, banking, healthcare map scenes"],
+        },
+    },
+    "kaykit": {  # itch.io: downloaded through the site's own flow, then --from <zip>
+        "restaurant-bits": {
+            "url": None, "page": "https://kaylousberg.itch.io/restaurant-bits",
+            "select": ["*"],
+            "tags": ["restaurant", "kitchen", "food"], "use_cases": ["restaurant kitchen and ordering scenes"],
+        },
+        "city-builder-bits": {
+            "url": None, "page": "https://kaylousberg.itch.io/city-builder-bits",
+            "select": ["building_?", "base", "bench", "box_*", "bush", "car_*", "dumpster", "firehydrant", "road_*",
+                       "streetlight", "trafficlight_*", "trash_*", "watertower"],
+            "tags": ["city", "roads", "vehicles", "buildings"], "use_cases": ["real-estate and delivery map scenes"],
+        },
+        "furniture-bits": {
+            "url": None, "page": "https://kaylousberg.itch.io/furniture-bits",
+            "select": ["*"],
+            "tags": ["furniture", "home", "hotel", "office"], "use_cases": ["home, hotel and office interiors"],
+        },
+    },
 }
 LICENCE_NAMES = re.compile(r"(^|/)(licen[cs]e[^/]*|readme[^/]*)\.(txt|md)$", re.I)
-IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp"}
+MODEL_EXT = [".glb", ".gltf", ".fbx", ".obj"]
 CC0 = re.compile(r"CC0|Creative Commons Zero|publicdomain/zero", re.I)
 
 
-def pick_glbs(zf: zipfile.ZipFile, select: list[str]) -> dict[str, str]:
-    """member name → output file stem, for GLBs whose stem matches any select pattern."""
-    out: dict[str, str] = {}
+def pick_models(zf: zipfile.ZipFile, select: list[str]) -> dict[str, str]:
+    """member name → output stem for model files whose stem matches a select pattern.
+
+    One file per stem, preferring GLB > glTF > FBX > OBJ (packs often ship every format).
+    """
+    best: dict[str, tuple[int, str]] = {}
     for name in zf.namelist():
-        if not name.lower().endswith(".glb") or "__MACOSX" in name:
+        ext = Path(name).suffix.lower()
+        if ext not in MODEL_EXT or "__MACOSX" in name:
             continue
         stem = Path(name).stem
         if any(fnmatch.fnmatch(stem, pat) for pat in select):
             kebab = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", "-", stem).replace("_", "-").replace(" ", "-").lower()
-            out.setdefault(name, kebab)
+            rank = MODEL_EXT.index(ext)
+            if kebab not in best or rank < best[kebab][0]:
+                best[kebab] = (rank, name)
+    return {name: kebab for kebab, (_, name) in best.items()}
+
+
+def to_glb(src: Path, tmp: Path) -> Path:
+    """Convert FBX/OBJ to GLB with the pinned devDependency converters; GLB/glTF pass through."""
+    ext = src.suffix.lower()
+    if ext in {".glb", ".gltf"}:
+        return src
+    out = tmp / "converted" / f"{src.stem}.glb"
+    out.parent.mkdir(exist_ok=True)
+    if ext == ".fbx":
+        binary = TOOLS / "node_modules/fbx2gltf/bin" / {"linux": "Linux", "darwin": "Darwin"}[sys.platform] / "FBX2glTF"
+        subprocess.run([str(binary), "--binary", "--input", str(src), "--output", str(out.with_suffix(""))],
+                       check=True, capture_output=True)
+    else:
+        subprocess.run([str(TOOLS / "node_modules/.bin/obj2gltf"), "-i", str(src), "-o", str(out)],
+                       check=True, capture_output=True)
     return out
 
 
-def licence_text(zf: zipfile.ZipFile) -> str:
+def licence_text(zf: zipfile.ZipFile, spec: dict) -> str:
+    """The pack's own CC0 licence file, else (only if spec names one) its official page's CC0 statement."""
     for name in zf.namelist():
         if LICENCE_NAMES.search(name):
             text = zf.read(name).decode("utf-8", "replace")
             if CC0.search(text):
                 return text
+    page = spec.get("licence_page")
+    if page:
+        req = urllib.request.Request(page, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            if CC0.search(r.read().decode("utf-8", "replace")):
+                with urllib.request.urlopen(urllib.request.Request(CC0_LEGALCODE_URL, headers={"User-Agent": USER_AGENT}),
+                                            timeout=60) as legal:
+                    return (f"No licence file ships in this pack. CC0 1.0 is stated on the official pack page\n"
+                            f"{page} (checked {TODAY}).\n\n" + "-" * 72 + "\n\n" + legal.read().decode())
     raise RuntimeError("no licence file stating CC0 in the pack — refusing to vendor")
 
 
@@ -126,36 +212,46 @@ def ingest(vendor: str, pack: str, spec: dict, from_zip: Path | None, list_only:
     elif spec.get("url"):
         download(spec["url"], archive)
         record_original(archive, spec["url"], source=vendor.title(), source_url=spec["page"], license="CC0-1.0")
+    elif spec.get("gdrive"):
+        # Public Google Drive folder: rebuilt into a zip of the selected sub-paths, so it is pinned by
+        # sha256 like any other pack. Restore re-runs this script rather than fetch-assets.py.
+        if not archive.exists():
+            gdrive_folder_zip(spec["gdrive"], spec.get("include", ["**"]), archive)
+        record_original(archive, f"https://drive.google.com/drive/folders/{spec['gdrive']}",
+                        source=vendor.title(), source_url=spec["page"], license="CC0-1.0")
+        _mark_manual(archive)
     elif not archive.exists():
         raise SystemExit(f"{vendor}/{pack}: no stable URL; download it from {spec['page']} and pass --from <zip>")
 
     with zipfile.ZipFile(archive) as zf:
         if list_only:
-            print("\n".join(sorted(Path(n).stem for n in zf.namelist() if n.lower().endswith(".glb"))))
+            print("\n".join(sorted(n for n in zf.namelist() if Path(n).suffix.lower() in MODEL_EXT)))
             return
-        text = licence_text(zf)
-        chosen = pick_glbs(zf, spec["select"])
+        text = licence_text(zf, spec)
+        chosen = pick_models(zf, spec["select"])
         if not chosen:
-            raise RuntimeError(f"{vendor}/{pack}: select patterns matched no GLB")
+            raise RuntimeError(f"{vendor}/{pack}: select patterns matched no model")
         previews = [n for n in zf.namelist() if Path(n).name.lower() in {"preview.png", "preview.jpg"}]
         with tempfile.TemporaryDirectory() as tmp:
-            # GLBs may reference sibling images (Kenney: Textures/colormap.png); copy every image
-            # under each GLB's directory so the optimiser can embed it.
+            # Models reference sibling files (Kenney: Textures/colormap.png; glTF: .bin; OBJ: .mtl), so
+            # extract each chosen model's whole directory subtree at its original relative paths.
+            root = Path(tmp) / "pack"
             for d in {str(Path(m).parent) for m in chosen}:
                 prefix = "" if d == "." else d + "/"
                 for name in zf.namelist():
-                    rel = name[len(prefix):]
-                    if name.startswith(prefix) and Path(rel).suffix.lower() in IMAGE_EXT and ".." not in Path(rel).parts:
-                        dest = Path(tmp) / rel
+                    rel = Path(name[len(prefix):])
+                    if name.startswith(prefix) and not name.endswith("/") and ".." not in rel.parts:
+                        dest = root / d / rel
                         dest.parent.mkdir(parents=True, exist_ok=True)
                         dest.write_bytes(zf.read(name))
             per_file: dict[str, dict] = {}
+            for stale in folder.glob("*.glb"):  # outputs are regenerated; drop models no longer selected
+                stale.unlink()
             for member, stem in sorted(chosen.items(), key=lambda kv: kv[1]):
-                src = Path(tmp) / f"{stem}.glb"
-                src.write_bytes(zf.read(member))
+                src = to_glb(root / member, Path(tmp))
                 out = folder / f"{stem}.glb"
-                result = __import__("json").loads(node("optimize-gltf.mjs", str(src), str(out),
-                                                       "--texture", "256", "--budget", str(PROP_BUDGET)))
+                result = json.loads(node("optimize-gltf.mjs", str(src), str(out),
+                                         "--texture", "256", "--budget", str(PROP_BUDGET)))
                 per_file[out.name] = {"budget": "prop" if result["ok"] else
                                       "hero" if result["bytes"] <= HERO_BUDGET else "over-budget"}
             if previews:
@@ -179,7 +275,6 @@ def ingest(vendor: str, pack: str, spec: dict, from_zip: Path | None, list_only:
 
 
 def _mark_manual(archive: Path) -> None:
-    import json
     from assetlib import GLOBAL_MANIFEST
     data = load_global()
     rel = archive.relative_to(KIT).as_posix()
@@ -203,7 +298,7 @@ def main() -> int:
         if name not in packs:
             raise SystemExit(f"unknown pack {args.vendor}/{name}; known: {', '.join(packs) or 'none yet'}")
         spec = packs[name]
-        if not args.pack and not spec.get("url"):
+        if not args.pack and not (spec.get("url") or spec.get("gdrive")):
             print(f"skip {args.vendor}/{name}: manual zip needed (--from)")
             continue
         ingest(args.vendor, name, spec, args.from_zip, args.list)

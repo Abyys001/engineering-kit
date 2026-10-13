@@ -149,3 +149,48 @@ def write_licence(folder: Path, url: str, preface: str) -> None:
     with urllib.request.urlopen(req, timeout=60) as r:
         text = r.read().decode("utf-8")
     (folder / "LICENSE.txt").write_text(preface.rstrip() + "\n\n" + "-" * 72 + "\n\n" + text, encoding="utf-8")
+
+
+def _gdrive_list(folder_id: str) -> list[tuple[str, str, str]]:
+    """(kind, id, title) entries of a public Drive folder, kind in {"folder", "file"}."""
+    import html
+    import re
+    req = urllib.request.Request(f"https://drive.google.com/embeddedfolderview?id={folder_id}",
+                                 headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        page = r.read().decode("utf-8", "replace")
+    entries = re.findall(r'href="https://drive\.google\.com/(drive/folders|file/d)/([A-Za-z0-9_-]+)[^"]*"'
+                         r'.*?flip-entry-title">([^<]+)<', page, re.S)
+    return [("folder" if kind == "drive/folders" else "file", fid, html.unescape(title)) for kind, fid, title in entries]
+
+
+def gdrive_folder_zip(folder_id: str, include: list[str], dest: Path) -> Path:
+    """Download the files of a public Google Drive folder tree that match `include` (fnmatch on the
+    relative path) into a zip at dest. Titles become archive paths, so unsafe names are rejected."""
+    import fnmatch
+    import tempfile
+    import zipfile
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    tmp_zip = dest.with_suffix(".zip.part")
+    count = 0
+    with tempfile.TemporaryDirectory() as tmp, zipfile.ZipFile(tmp_zip, "w", zipfile.ZIP_DEFLATED) as zf:
+        stack = [(folder_id, "")]
+        while stack:
+            fid, prefix = stack.pop()
+            for kind, cid, title in _gdrive_list(fid):
+                if "/" in title or title in {".", ".."}:
+                    raise ValueError(f"unsafe Drive entry name {title!r}")
+                rel = f"{prefix}{title}"
+                if kind == "folder":
+                    stack.append((cid, rel + "/"))
+                elif any(fnmatch.fnmatch(rel, pat) for pat in include):
+                    local = Path(tmp) / f"{count}.bin"
+                    download(f"https://drive.usercontent.google.com/download?id={cid}&export=download&confirm=t", local)
+                    zf.write(local, rel)
+                    local.unlink()
+                    count += 1
+    if not count:
+        tmp_zip.unlink()
+        raise RuntimeError(f"Drive folder {folder_id}: nothing matched {include}")
+    tmp_zip.replace(dest)
+    return dest

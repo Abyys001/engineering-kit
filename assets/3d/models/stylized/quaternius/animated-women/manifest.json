@@ -1,0 +1,55 @@
+{
+  "source": "Quaternius",
+  "source_url": "https://quaternius.com/packs/animatedwomen.html",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-13",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "characters",
+    "people",
+    "rigged",
+    "animated"
+  ],
+  "use_cases": [
+    "staff and customer figures in scenes"
+  ],
+  "files": [
+    {
+      "path": "female-alternative.glb",
+      "budget": "prop",
+      "sha256": "80352e3fa62a1245f6f1474c57b9c9f982546fd97831a9f50ec4de4fc34688e1",
+      "bytes": 200212
+    },
+    {
+      "path": "female-casual.glb",
+      "budget": "prop",
+      "sha256": "a1aa873c60995bfd707f2631f8dfc8143d41643e8fc0624b3a8f49a74d4b767a",
+      "bytes": 208296
+    },
+    {
+      "path": "female-dress.glb",
+      "budget": "prop",
+      "sha256": "8a4f4b5c4a1b4682a06c030d1443534118fa066b3d8eb861c152933667c29791",
+      "bytes": 187240
+    },
+    {
+      "path": "female-tank-top.glb",
+      "budget": "prop",
+      "sha256": "deac4a7558ed9d94b26fed15d34a43eadb6d87fbba7f342bea563c3fc8c76756",
+      "bytes": 193172
+    },
+    {
+      "path": "preview-512.webp",
+      "variant": "512",
+      "sha256": "56dbda28e902f54f73357f6b405e32eba322e3cb7f0d8353058b799af4cfec7d",
+      "bytes": 8368
+    }
+  ]
+}

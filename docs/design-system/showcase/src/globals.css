@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "../../../../tokens/dist/xfam.css";
+@import "../../../../tokens/dist/xfam.tailwind.css";
+@import "../../../../components/web/motion/motion.css";
+
+/* Scan the kit components for class names (they live outside this package). */
+@source "../../../../components/web";
+
+body {
+  background: var(--background, #fff);
+  color: var(--foreground, #0f172a);
+  font-family: var(--xf-font-sans-latin);
+}

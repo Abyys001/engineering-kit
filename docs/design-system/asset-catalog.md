@@ -27,6 +27,11 @@ Provenance for every design asset and package the XFAM design library uses. Lice
 | Fluent Emoji 3D (92 × 128/256 AVIF + WebP) | 3d icon | `1ffb34c` | Microsoft | MIT | `assets/icons-3d/fluent-emoji/` | Empty/success states |
 | Open Doodles (31 SVG, CSS-variable colours) | illustration | 2026-10-13 | Pablo Stanley | CC0-1.0 | `assets/illustrations/people/doodles/` | Empty states, onboarding |
 | Decorative generators (5 kinds, seeded) + 15 samples | generator | kit 2026-10-12 | kit-original | MIT (kit) | `assets/decorative/generators/` | Per-product backgrounds |
+| 3dicons (116 × clay/colour, 128/256 AVIF + WebP) | 3d icon | 2026-10-13 | 3dicons.co | CC0-1.0 | `assets/icons-3d/3dicons/` | Icon3D |
+| Quaternius packs (6: sushi restaurant 109, animated men 4, animated women 4, simple buildings 10, stylized nature 37) | 3d model | 2026-10-13 | Quaternius | CC0-1.0 | `assets/3d/models/stylized/quaternius/` | IsoScene, heroes |
+| KayKit packs (restaurant 150, city builder 53, furniture 53) | 3d model | 1.0 FREE | Kay Lousberg | CC0-1.0 | `assets/3d/models/stylized/kaykit/` | IsoScene, heroes |
+| Open Peeps (93) + Humaaans scenes (5) | illustration | 2026-10-13 | Pablo Stanley | CC0-1.0 | `assets/illustrations/people/` | Portals, onboarding |
+| Pre-rendered 3D (21 posters, 3 scenes, 3 × 24-frame sequences) | render | kit 2026-10-13 | kit-original (from CC0 models) | MIT (kit) | `assets/3d/renders/` | Posters, Flutter turntables |
 
 Downloaded 2026-09-28. Upstream archives were unpacked in a scratch directory. Only the files listed above were
 copied into the kit.
@@ -50,6 +55,9 @@ Web (`components/web/`; validated together with TS strict + Vite 8 + Tailwind 4.
 | npm | `@tanstack/react-table` | ^8.21.3 | MIT | `data-display/data-table` — v8 on purpose: v9.2.4's v8-style API is only under `/legacy` and marked deprecated (see acquisition report) |
 | npm | `@tanstack/react-form` + `zod` | 1.33.5 + 4.6.5 | MIT | `forms/use-multi-step-form` pattern (peer) |
 | npm | `tw-animate-css` | 1.4.0 | MIT | Enter/exit animation utilities used by overlay classes |
+| npm | `three` | 0.186.1 | MIT | `3d/` scenes, loaders (lazy chunk only) |
+| npm | `@react-three/fiber` | 9.8.1 | MIT | `3d/` React renderer (needs React `>=19 <19.4`) |
+| npm | `lottie-web` | 5.13.0 | MIT | `3d/lottie-player` (light SVG build, lazy) |
 
 Flutter (`components/flutter`, package `kit_ui` 0.1.0; SDK ≥ 3.9, Flutter ≥ 3.35):
 

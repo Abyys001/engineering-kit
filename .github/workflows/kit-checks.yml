@@ -21,3 +21,36 @@ jobs:
         run: python3 -I tools/assets/fetch-assets.py --verify
       - name: Asset size budgets
         run: python3 -I tools/assets/check-budget.py
+
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: docs/design-system/showcase
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: docs/design-system/showcase/package-lock.json
+      - run: npm ci
+      - name: Typecheck, unit tests, build (all of components/web)
+        run: npm run check
+      - run: npx playwright install --with-deps chromium
+      - name: E2E (WebGL via SwiftShader) + visual snapshots
+        run: npm run e2e
+
+  flutter:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: components/flutter
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test

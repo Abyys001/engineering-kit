@@ -17,6 +17,11 @@
     "onboarding",
     "friendly marketing sections"
   ],
+  "css_variables": [
+    "--illustration-accent",
+    "--illustration-accent-shade",
+    "--illustration-ink"
+  ],
   "files": [
     {
       "path": "ballet.svg",

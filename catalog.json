@@ -997,9 +997,15 @@
         "food",
         "factory",
         "city",
-        "retail"
+        "retail",
+        "characters",
+        "animated",
+        "restaurant",
+        "nature",
+        "kaykit",
+        "quaternius"
       ],
-      "source": "Kenney (8 packs)",
+      "source": "Kenney (8 packs), Quaternius (6 packs incl. rigged animated characters), KayKit (3 packs)",
       "license": "CC0-1.0",
       "dependencies": [
         "three GLTFLoader + MeshoptDecoder"
@@ -1019,7 +1025,7 @@
     {
       "name": "icons-3d",
       "category": "assets",
-      "path": "assets/icons-3d/fluent-emoji",
+      "path": "assets/icons-3d",
       "platform": [
         "web",
         "mobile"
@@ -1030,10 +1036,11 @@
         "icons",
         "feedback",
         "empty-state",
-        "onboarding"
+        "onboarding",
+        "3dicons"
       ],
-      "source": "Microsoft Fluent Emoji @1ffb34c",
-      "license": "MIT",
+      "source": "3dicons (CC0, 116 icons × clay/color) + Microsoft Fluent Emoji @1ffb34c (MIT, 92)",
+      "license": "CC0-1.0 / MIT",
       "dependencies": [],
       "use_cases": [
         "success/error feedback",
@@ -1052,7 +1059,7 @@
     {
       "name": "illustrations-people",
       "category": "assets",
-      "path": "assets/illustrations/people/doodles",
+      "path": "assets/illustrations/people",
       "platform": [
         "web",
         "mobile"
@@ -1062,9 +1069,10 @@
         "people",
         "svg",
         "hand-drawn",
-        "themeable"
+        "themeable",
+        "open-peeps"
       ],
-      "source": "Open Doodles (Pablo Stanley)",
+      "source": "Open Doodles, Open Peeps, Humaaans scenes (Pablo Stanley)",
       "license": "CC0-1.0",
       "dependencies": [],
       "use_cases": [
@@ -1153,6 +1161,155 @@
         "hdri-library",
         "models-stylized",
         "icons-3d"
+      ]
+    },
+    {
+      "name": "web-3d-components",
+      "category": "components",
+      "path": "components/web/3d",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "3d",
+        "three",
+        "r3f",
+        "model-viewer",
+        "isometric",
+        "lottie",
+        "icon-3d",
+        "lazy",
+        "a11y"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "three 0.186.1",
+        "@react-three/fiber 9.8.1",
+        "lottie-web 5.13.0",
+        "react >=19 <19.4"
+      ],
+      "use_cases": [
+        "product viewers and turntables",
+        "isometric domain scenes",
+        "3D marketing heroes",
+        "3D icon accents",
+        "Lottie micro-animations"
+      ],
+      "avoid_when": [
+        "dense ops/admin screens (UI policy §7)",
+        "when no poster exists — render one first"
+      ],
+      "related": [
+        "hdri-library",
+        "models-photoreal",
+        "models-stylized",
+        "3d-renders",
+        "icons-3d",
+        "motion-primitives"
+      ]
+    },
+    {
+      "name": "flutter-visual-widgets",
+      "category": "components",
+      "path": "components/flutter/lib/src/visual",
+      "platform": [
+        "mobile"
+      ],
+      "tags": [
+        "flutter",
+        "3d",
+        "pre-rendered",
+        "frame-sequence",
+        "icon-3d"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "kit_ui (no new dependency)"
+      ],
+      "use_cases": [
+        "3D icon accents",
+        "hero artwork",
+        "product turntables from frame sequences"
+      ],
+      "avoid_when": [
+        "interactive 3D — out of scope; see decision 0002"
+      ],
+      "related": [
+        "kit-ui-flutter",
+        "3d-renders",
+        "icons-3d"
+      ]
+    },
+    {
+      "name": "3d-renders",
+      "category": "assets",
+      "path": "assets/3d/renders",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "3d",
+        "render",
+        "poster",
+        "sequence",
+        "isometric"
+      ],
+      "source": "kit-original (rendered from CC0 kit models)",
+      "license": "kit-original",
+      "dependencies": [],
+      "use_cases": [
+        "posters for web 3D components",
+        "Flutter turntable sequences",
+        "static 3D art"
+      ],
+      "avoid_when": [
+        "—"
+      ],
+      "related": [
+        "web-3d-components",
+        "flutter-visual-widgets",
+        "models-photoreal"
+      ]
+    },
+    {
+      "name": "showcase-harness",
+      "category": "tools",
+      "path": "docs/design-system/showcase",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "vite",
+        "vitest",
+        "playwright",
+        "typecheck",
+        "harness",
+        "showcase",
+        "render"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "react 19.3.0",
+        "vite 8.3.4",
+        "typescript 7.0.2",
+        "vitest 5.0.4",
+        "@playwright/test 1.64.0"
+      ],
+      "use_cases": [
+        "validating every components/web change (tsc strict, tests, build, e2e)",
+        "rendering 3D posters and sequences",
+        "design preset showcase (Phase 3)"
+      ],
+      "avoid_when": [
+        "shipping — dev only"
+      ],
+      "related": [
+        "web-3d-components",
+        "asset-pipeline"
       ]
     }
   ],

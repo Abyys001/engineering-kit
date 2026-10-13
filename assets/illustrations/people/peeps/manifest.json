@@ -1,0 +1,770 @@
+{
+  "source": "Open Peeps",
+  "source_url": "https://www.openpeeps.com/",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-13",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "illustration",
+    "people",
+    "svg",
+    "hand-drawn"
+  ],
+  "use_cases": [
+    "team and testimonial sections",
+    "customer-portal empty states",
+    "onboarding"
+  ],
+  "css_variables": [
+    "--illustration-ink",
+    "--illustration-paper"
+  ],
+  "files": [
+    {
+      "path": "peep-105.svg",
+      "sha256": "0253aa83ab1e0e6816834721ca318c1c31b76d74e32cc426832be1514947eb23",
+      "bytes": 11266,
+      "variant": "105",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535dd92b568a729c1c42f5_peep-105.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-11.svg",
+      "sha256": "8fb1dbf359bdd01666e19d45dab61b1441c79848742108287c99a3f56989276b",
+      "bytes": 13306,
+      "variant": "11",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53517d8becbf5fe24ff444_peep-11.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-13.svg",
+      "sha256": "96adc7c121f685361381e0477f167991ca5ce97b656407a3aa7fdee7274538b7",
+      "bytes": 13357,
+      "variant": "13",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5351b17371bb6c489ad0cc_peep-13.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-14.svg",
+      "sha256": "520e1f5ea478a65fabf3c0cea9257d53fcaf8f4afea19a0c02aef183cc5cc800",
+      "bytes": 23222,
+      "variant": "14",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5351d6550b7663a1f206ad_peep-14.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-18.svg",
+      "sha256": "38797ea11d709be5c671a65b8bdb4f23df0f8d619ed4e1c434e75f1f9289ac53",
+      "bytes": 17375,
+      "variant": "18",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535256550b761288f23a7b_peep-18.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-2.svg",
+      "sha256": "f07e362219dca5993b5192b7bb699c9f86e8cfa475b439abd542470fd0decfa1",
+      "bytes": 17247,
+      "variant": "2",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e532a4c258ffe237b8ef2c1_peep-2.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-20.svg",
+      "sha256": "352989d044d7b17237d703c7a883e96b1771997389e60d44432c32b1b6344b67",
+      "bytes": 31075,
+      "variant": "20",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5352b1c99250785ac5ab18_peep-20.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-22.svg",
+      "sha256": "c3496cf9fab2fe7ec30bde87e0421cf744db835a1cc144760578e9e7b2a89e98",
+      "bytes": 10395,
+      "variant": "22",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53534d67293a6fe95a9616_peep-22.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-24.svg",
+      "sha256": "401b1ad78577a45446a35561461a99e5d38a954560317c4280cf33823aaa6a35",
+      "bytes": 27138,
+      "variant": "24",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53537dd39923575a522de0_peep-24.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-26.svg",
+      "sha256": "f15d60f58e9cb4c6e7a83a3b65f0c7661ce520a6796fede5488af6cc6d9311b5",
+      "bytes": 13494,
+      "variant": "26",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5353e82b568af2d916cbbd_peep-26.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-28.svg",
+      "sha256": "eae628ded64b1f27633e205e6ad56beaadd4e48dfca5aa08e0da06c757a57639",
+      "bytes": 16600,
+      "variant": "28",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535421d399233b9b529696_peep-28.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-29.svg",
+      "sha256": "5d4989eed1d9f4ce05cd5a76431080782b4d84975a90f58c2e5e87302665f044",
+      "bytes": 10545,
+      "variant": "29",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53543d8e2493ff6d04cae9_peep-29.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-32.svg",
+      "sha256": "ccbc542421ba3a00834fcf9379ca3edf2b2ba6320bd8c59513f2a40e8ad1c2e3",
+      "bytes": 23978,
+      "variant": "32",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5354c88e249320e005285e_peep-32.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-34.svg",
+      "sha256": "1340bcbc6c092820282caaa313d6725cb73aa7fa56ff348459b9fa85c54a3169",
+      "bytes": 17358,
+      "variant": "34",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5355117488c21dec47cfba_peep-34.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-36.svg",
+      "sha256": "cf4d30ee9bd561f3bfc2f12c5f30e45335669f5b9a5fa8f151388c685366c535",
+      "bytes": 15282,
+      "variant": "36",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53554e46008016518d52e4_peep-36.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-39.svg",
+      "sha256": "ec7c3e5ce541dceb288907ee54f197c4a67d3430562559410ff7eb67f3fea78e",
+      "bytes": 27200,
+      "variant": "39",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535637d87131637b0e4379_peep-39.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-40.svg",
+      "sha256": "ae078ae636c26a07f015b2922ab6123cdb1baea159b51e85a75eecee1d0d30d8",
+      "bytes": 17298,
+      "variant": "40",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535652f5fa1ac5ecf7d744_peep-40.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-42.svg",
+      "sha256": "048a84390c0fdd0e8f6791f73396b963fb1e0a25f4de5db9910c9a07f2646bc0",
+      "bytes": 14537,
+      "variant": "42",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535686f5fa1a3aa6f812cb_peep-42.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-44.svg",
+      "sha256": "6064e105cf50f4e88a070ddf3285de513d70b84718902bb80bac77579e4fbec8",
+      "bytes": 16683,
+      "variant": "44",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5356be67293a8a335c71b0_peep-44.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-45.svg",
+      "sha256": "c60541529f991771ebd6551ff8538d51b25037db7edf111d6ab118dac2d3aebd",
+      "bytes": 22940,
+      "variant": "45",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5356df7371bb368f9e42af_peep-45.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-46.svg",
+      "sha256": "2adeb409f9c1714a3f621a93ef62cf96eda0ab42984b1a4138865703daa25d2b",
+      "bytes": 19410,
+      "variant": "46",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53570264109d16a7014c37_peep-46.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-47.svg",
+      "sha256": "4bb3dbe1eaff93ec45c68c8879a01156250176e974dbdfe84f896b695f39d0a4",
+      "bytes": 12938,
+      "variant": "47",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535720d39923630d5487d7_peep-47.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-48.svg",
+      "sha256": "d1fcb4243b964ac688b5174b46e6a6424777890a5e38c3a5320f36005beb8f92",
+      "bytes": 15292,
+      "variant": "48",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53573df5fa1a2163f8ed70_peep-48.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-49.svg",
+      "sha256": "fd7984828a4f226dcfc554d1ff8ea421cdc36a48e7121fb487f38750da70e988",
+      "bytes": 18680,
+      "variant": "49",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53575a550b769098f5249d_peep-49.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-51.svg",
+      "sha256": "89436370752599c0b907bbecafb54fa2f1d6023b1bff1407fce2245aff022003",
+      "bytes": 12677,
+      "variant": "51",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53578d550b76b873f53c46_peep-51.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-52.svg",
+      "sha256": "534186ab776a4471b5229e2539c2d60a425b990bd49592f4b084aff3f8c67d6c",
+      "bytes": 23263,
+      "variant": "52",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5357a8c992500f5fc84f40_peep-52.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-55.svg",
+      "sha256": "3fd6d0307d2a3354c3824b3349308574018076f87db6433836d1e5bf528c53ec",
+      "bytes": 12707,
+      "variant": "55",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535822c99250c79ec8c2e3_peep-55.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-58.svg",
+      "sha256": "d4dfccd5b839f9d807074ee3c7fc5de9068ba5c64892167c12d2df9725b16edc",
+      "bytes": 12390,
+      "variant": "58",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5358707371bb635d9f3338_peep-58.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-59.svg",
+      "sha256": "bf629bc03d0e622dc005135e2bbda2f2e3287512ee2e7ffafedadc14d0ba34e3",
+      "bytes": 20515,
+      "variant": "59",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5358878e2493fbea064dd9_peep-59.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-62.svg",
+      "sha256": "15802e71edc08353943c038c026a110cd43b480b9a99b7c6507e5a15b82ab2db",
+      "bytes": 20080,
+      "variant": "62",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5358df64109d4cdc019647_peep-62.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-65.svg",
+      "sha256": "f036b2481ca89a55aec6da5648eb2fa4cabf557e300c6237223fdb5415da1065",
+      "bytes": 12390,
+      "variant": "65",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535935f5fa1a5daffaf786_peep-65.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-67.svg",
+      "sha256": "c444058ed3e0b11c4d38855573cd7ae783ce4517591744d56ad6aac0ca4b25b5",
+      "bytes": 17351,
+      "variant": "67",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53596f8e24933d7a06b0c7_peep-67.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-7.svg",
+      "sha256": "38813299586cb3740a0d503e3152a252162b55c56a6cf55fe722f8d0a052f979",
+      "bytes": 17260,
+      "variant": "7",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5350f9d399238698511b2f_peep-7.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-75.svg",
+      "sha256": "3cce7dd0d55a487b1e8a35332aa43a81278efba1196dffaa9f06bfa8439e7ebb",
+      "bytes": 11527,
+      "variant": "75",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535a648e249323fd077d2b_peep-75.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-78.svg",
+      "sha256": "b0cd8d07923472b95976101474fd5a022e4d7002e11c07c66df0057f3f2e4975",
+      "bytes": 22199,
+      "variant": "78",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535ac39b55b0379854a1d8_peep-78.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-80.svg",
+      "sha256": "63d441c899f5110b47572198e38417c0fa3f86eea1465ca117949ee99bc7cc17",
+      "bytes": 13784,
+      "variant": "80",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535b00550b76252bf719e6_peep-80.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-81.svg",
+      "sha256": "795357c4002d9dab270874ea552926aa209d16084fde567890f6a112c2e75b45",
+      "bytes": 18123,
+      "variant": "81",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535b1d67293aaf6b5e7a33_peep-81.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-83.svg",
+      "sha256": "bb22d84538b24a49ae98739b78af1258c4f898b15a2827115cd913bafacd4721",
+      "bytes": 21195,
+      "variant": "83",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535b57f5fa1ab5dbfc2764_peep-83.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-84.svg",
+      "sha256": "1f6deaaab08e5eb585bc404a52152fef822af98c2c5454653816fe7a1b22b9da",
+      "bytes": 9992,
+      "variant": "84",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535b7a8becbf1fc35460c4_peep-84.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-87.svg",
+      "sha256": "26ce78111dda177e9ce3142fc5e2857092b6d8d5f28b3f1aa7dcef750332418c",
+      "bytes": 11933,
+      "variant": "87",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535bcfc9925003b4cb6660_peep-87.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-88.svg",
+      "sha256": "0f8cb0d5b56b4c651b46c4ccafbcf5c135641a7a5a4bb6e5d8818a1c5bdbe052",
+      "bytes": 14322,
+      "variant": "88",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535be8d871310468110f17_peep-88.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-89.svg",
+      "sha256": "5ab4a1168db92f97bd7f51e77080be45c9b32953e0b9ce8fc01969394d4d7588",
+      "bytes": 14719,
+      "variant": "89",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535c03c6b24912b82c061d_peep-89.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-90.svg",
+      "sha256": "016a92578b60b981545fc1f9b6c5521551cd7349fd0483a6214e74854bf8f12a",
+      "bytes": 22205,
+      "variant": "90",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535c225197058c80a6eabc_peep-90.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-91.svg",
+      "sha256": "8f85ae56f41ed8ef86b455c15cf3e57491e00f7dbfd8b6a963fc607c32359397",
+      "bytes": 12901,
+      "variant": "91",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535c42c67e79a7a6962d19_peep-91.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-93.svg",
+      "sha256": "10712247eb0103d52257f167a9ea21cf9daab279fa99d49c9341acbe2908585f",
+      "bytes": 14405,
+      "variant": "93",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535c7a550b76084df7d544_peep-93.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-96.svg",
+      "sha256": "4df919f3e23d712811fb3c3d81088069f1ae51c1bdadeef4bac0d607249007a9",
+      "bytes": 19814,
+      "variant": "96",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535cd6c67e798b229699d1_peep-96.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-97.svg",
+      "sha256": "1cc933ff06c3ba63d8295d4bc3db8c7531b1cc2da0dbcda2c5794b1dd35cde75",
+      "bytes": 17192,
+      "variant": "97",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535cf47488c27eb04a70d1_peep-97.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-98.svg",
+      "sha256": "fe52423c7452686ad22d59eab79300d55bc23319eaf1ee8fa99e2f26430d0868",
+      "bytes": 13978,
+      "variant": "98",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535d14550b766b43f85cf9_peep-98.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-99.svg",
+      "sha256": "a2c96c22e78d556daf50c4aba07431c396cbbe7e7609885169d2f56c854dd411",
+      "bytes": 15907,
+      "variant": "99",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535d314600800f758ffa34_peep-99.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-1.svg",
+      "sha256": "6f61ce1a5b5fc41ebdf085add31a37b8060908f51d5eb271afcff00d22afee61",
+      "bytes": 17317,
+      "variant": "1",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e532c65d871315ee7fcae9e_peep-sitting-1.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-10.svg",
+      "sha256": "ba4c21775e9373fd9de90ae17db92ca9a0e5b41ead5f311e9e25206b76756c1a",
+      "bytes": 24074,
+      "variant": "10",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535f0d9b55b01d2056cf00_peep-sitting-10.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-11.svg",
+      "sha256": "634a309e1b59fa7d01b64d711f131ff41f0b241c2ae15d6085f147aa4d73efd1",
+      "bytes": 17456,
+      "variant": "11",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535f2ad39923f7d558435b_peep-sitting-11.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-12.svg",
+      "sha256": "065adcc6603552f4f986abfb8fd0a06beb37bdc871e36a2e66b70be8d7420868",
+      "bytes": 17872,
+      "variant": "12",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535f438becbf2fab5619bb_peep-sitting-12.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-14.svg",
+      "sha256": "876b5d4450dff0dd90259780f772eb046d3e30f8169599208ef519b131f2889e",
+      "bytes": 36913,
+      "variant": "14",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535f7d9b55b097be57089f_peep-sitting-14.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-15.svg",
+      "sha256": "7ad2c091c0b62005df114d178fd376bd96d5f8628d32bc0adf79c31949674f4a",
+      "bytes": 36610,
+      "variant": "15",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535f96c67e7961f5994532_peep-sitting-15.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-17.svg",
+      "sha256": "abad4e73f20921d996aced0d70e5a3846910850d5311e705fa0b32a92bcf11e7",
+      "bytes": 15903,
+      "variant": "17",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535fd95197054606a88bd2_peep-sitting-17.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-18.svg",
+      "sha256": "b3889a26ee2188438e2a174821fd5a75f57660b927ad54ae1f90d4ba56252b7c",
+      "bytes": 16101,
+      "variant": "18",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536006c67e7976719986dc_peep-sitting-18.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-2.svg",
+      "sha256": "d17f486f84ff0149bf51edc0b9f98bd05d4a784195fed5e9b75ec2c02124d16b",
+      "bytes": 19754,
+      "variant": "2",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535e2ce35d38156a694f11_peep-sitting-2.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-4.svg",
+      "sha256": "ec765636914e106182e336f0e120b3fca66e96799ef1d7ee126a5ee2d92f905f",
+      "bytes": 19028,
+      "variant": "4",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535e658e24935b1b096148_peep-sitting-4.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-5.svg",
+      "sha256": "22416e90375e17f594634b807fba24789e8d4f535b7aba89014afd5db4374f23",
+      "bytes": 20603,
+      "variant": "5",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535e838e249316920983c3_peep-sitting-5.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-6.svg",
+      "sha256": "81a7f28822aeb73c10359ea48238bf94bce90533c43600d9d24555247cacee2b",
+      "bytes": 19109,
+      "variant": "6",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535e9fc992502f35cd7902_peep-sitting-6.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-7.svg",
+      "sha256": "b307414e7d5e2524109d5e5650d4be976d7b849851776dc9a3470ae9fb763c18",
+      "bytes": 18703,
+      "variant": "7",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535eb7550b76782df9e820_peep-sitting-7.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-sitting-9.svg",
+      "sha256": "d74ce369496eb6e6c5b72146ecd29806cd2855096696aa8c782d80e946a816ec",
+      "bytes": 17182,
+      "variant": "9",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535ef19b55b0b01256c383_peep-sitting-9.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-1.svg",
+      "sha256": "15c0cc6182a8d80c2ac570c97f3a31df8d4d637b1616d2201ca98488733ed660",
+      "bytes": 30090,
+      "variant": "1",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536061519705b96fa8d804_peep-standing-1.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-10.svg",
+      "sha256": "2ef0d173d6472786d2c33ba3de11b171dddf40019c19f3843bbe0099158f52e9",
+      "bytes": 21830,
+      "variant": "10",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53613f9b55b0a5a457c452_peep-standing-10.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-11.svg",
+      "sha256": "b20eb51038403b4154a399210bced92c0fbe6bbf8f6ddd08e509c2acb6bcb758",
+      "bytes": 16137,
+      "variant": "11",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5361909b55b0502657e357_peep-standing-11.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-12.svg",
+      "sha256": "87038f86177817a155385d529d58c4d740d95fe8519875fd307c5db063e68eee",
+      "bytes": 29386,
+      "variant": "12",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5361abc992503993ce737e_peep-standing-12.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-13.svg",
+      "sha256": "41af1ac39797eb35f6d7928f0fb71cc5a63b9586a3e511b9b67aa3a0f343d791",
+      "bytes": 21782,
+      "variant": "13",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5361ccd3992383f7595afc_peep-standing-13.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-14.svg",
+      "sha256": "9ea83a2d67f7fd1ec837a6ebbc0d8bcd788779efacc44db4f246ada6d1fb6518",
+      "bytes": 26801,
+      "variant": "14",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5361e9f3aa4be48230418f_peep-standing-14.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-15.svg",
+      "sha256": "f0d1c55bb1f270a9feee6c97e603fcaae844864c0c6c2122dca3a78928360250",
+      "bytes": 25189,
+      "variant": "15",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536210c67e798fb29b1e94_peep-standing-15.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-16.svg",
+      "sha256": "c34a11a7c5228283fb4f10803d4ac990b9f4d574b0245eb190cf61c519d86f10",
+      "bytes": 23207,
+      "variant": "16",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53622ec67e7957fc9b32e0_peep-standing-16.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-17.svg",
+      "sha256": "12b64d94b4569e63585b6c2a6f27eebd38d5567a71db9910abb606e5b7b46d52",
+      "bytes": 23238,
+      "variant": "17",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53624b9b55b0127f5851cf_peep-standing-17.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-18.svg",
+      "sha256": "80c68afe14e48599a8b5598427c87c54f6f9c071f91b343f36106e6dd1df9fd1",
+      "bytes": 21444,
+      "variant": "18",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536266c99250fe47cebfc0_peep-standing-18.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-19.svg",
+      "sha256": "d67a768ec47a4eb827094f13a199772d8a20e1a1577c6b348c8aaf38f58bb900",
+      "bytes": 20445,
+      "variant": "19",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536281c992503d98cecdc1_peep-standing-19.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-2.svg",
+      "sha256": "0a29862da48bbbc6ea39fc12538152f68d007c0d414b40ee1d28045e513c92fd",
+      "bytes": 27657,
+      "variant": "2",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53607bc67e7906ad99cf5a_peep-standing-2.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-20.svg",
+      "sha256": "51e705e2531bb161e59e499889d9dcf72038a327730687a8f82ae44ff30bef98",
+      "bytes": 15006,
+      "variant": "20",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5362a27488c217864c784d_peep-standing-20.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-21.svg",
+      "sha256": "c8d46469c745c50a3aa3afc1c819b8c8fdeee574385e64f4c70f2c900e8e387d",
+      "bytes": 17856,
+      "variant": "21",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5362c164109d10570651c3_peep-standing-21.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-22.svg",
+      "sha256": "2dfa4594cecbe82f58310875f8d54a772419a43b9fbd9ac511ef32c9a37936b3",
+      "bytes": 22451,
+      "variant": "22",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5362e2f5fa1aefa7ffe47c_peep-standing-22.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-23.svg",
+      "sha256": "96bfe813cb3471f3b42c937dd645ff067533903c46cb7303ce8b4fe9dd58c5ab",
+      "bytes": 24565,
+      "variant": "23",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5362fa8becbf1d50570b23_peep-standing-23.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-24.svg",
+      "sha256": "d1b62dad15ca8f092c5615fb22e0e2d65e4e094b0d2a7bc39e43d14964085d34",
+      "bytes": 21144,
+      "variant": "24",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5363188becbffe8c57172c_peep-standing-24.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-25.svg",
+      "sha256": "d56693575ec190eef608bbd6f5f2e5b36671f59e9b40e2c6eacf65007c675817",
+      "bytes": 18573,
+      "variant": "25",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53633a7371bbe22da4c986_peep-standing-25.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-26.svg",
+      "sha256": "2a6f79ed5e1f071ace32c60ea97c808ffac476d9ba6c0107b7e3229de31c3515",
+      "bytes": 14552,
+      "variant": "26",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5365e367293a5eb7630824_peep-standing-26.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-27.svg",
+      "sha256": "3a5ed052cafc7d99ed82d2512b1c4636a38e321cc2feeaa89f4ead2553c8f2f8",
+      "bytes": 18903,
+      "variant": "27",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536601c67e7916da9d1aa5_peep-standing-27.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-28.svg",
+      "sha256": "8106c0e5e35e2bbe4953cf302ee480efe164ce6344ea2c8a0f8331b4faf4f762",
+      "bytes": 27066,
+      "variant": "28",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536624f5fa1ac60201cc6b_peep-standing-28.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-29.svg",
+      "sha256": "6a72251a0cef60d47c63b510db77085efe5566e241d8a2a4796e2601ab6c1533",
+      "bytes": 23413,
+      "variant": "29",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53663e7488c27c5e4d068c_peep-standing-29.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-3.svg",
+      "sha256": "8ea1645e8e7606b3744758b830f1c33a74ecba13db0b0966eec4206d8dc5692d",
+      "bytes": 17929,
+      "variant": "3",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536097c6b24990d02eef77_peep-standing-3.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-30.svg",
+      "sha256": "b571c6396337e625cd516a35d25bcdb269d5ca6db26d0c3a26c006581d2a6d40",
+      "bytes": 21798,
+      "variant": "30",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53665cc67e79756a9d2d1a_peep-standing-30.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-4.svg",
+      "sha256": "625c19cbecc5527b71b51d684cc89258a3b9e9607704b84840c9f28c08b57b98",
+      "bytes": 17916,
+      "variant": "4",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5360ba550b761a0bfabd32_peep-standing-4.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-5.svg",
+      "sha256": "94a0cccdec83452da4d6c76c293753a5b47957b241c76fe5f1694a293c3d8719",
+      "bytes": 16052,
+      "variant": "5",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5360d39b55b049be5795a1_peep-standing-5.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-6.svg",
+      "sha256": "b939d06331a42b67eb70dfacdeb28fee0756309e433bf2db0c9cf70a40a3b428",
+      "bytes": 19536,
+      "variant": "6",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5360ee67293aa268617c67_peep-standing-6.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-7.svg",
+      "sha256": "4fbc69c0baf56b18c43f82d5dd64d3ce47738e834be971686b55d0be8a787a8b",
+      "bytes": 27835,
+      "variant": "7",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53610ed3992333c259150c_peep-standing-7.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-8.svg",
+      "sha256": "fe64eb8c99e7ceb1d7483762c35ebb639b86e4b035f546d082cc27b61c1a7393",
+      "bytes": 21563,
+      "variant": "8",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53612767293a6c4f619687_peep-standing-8.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "peep-standing-9.svg",
+      "sha256": "488bc3f7755d22913bfdc2d3212b9b1cc7f75d1e44ab67b384409f7e3ccb03a7",
+      "bytes": 17315,
+      "variant": "9",
+      "source_url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5361568e2493c0fa0ae191_peep-standing-9.svg",
+      "license": "CC0-1.0"
+    }
+  ]
+}

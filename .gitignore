@@ -11,3 +11,7 @@ assets/**/originals/
 *.fbx
 __pycache__/
 *.pyc
+docs/design-system/showcase/dist/
+docs/design-system/showcase/test-results/
+docs/design-system/showcase/playwright-report/
+.playwright-mcp/

@@ -1,0 +1,55 @@
+{
+  "source": "Quaternius",
+  "source_url": "https://quaternius.com/packs/animatedmen.html",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-13",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "characters",
+    "people",
+    "rigged",
+    "animated"
+  ],
+  "use_cases": [
+    "staff and customer figures in scenes"
+  ],
+  "files": [
+    {
+      "path": "male-casual.glb",
+      "sha256": "6f79ce904acaa5e9eaab866a6018334d7594d919ae4efb294c49564f0c57461f",
+      "bytes": 188580,
+      "budget": "prop"
+    },
+    {
+      "path": "male-long-sleeve.glb",
+      "sha256": "62f6812b1c7c2ceb93566b68b4c1153696b59e2b43aea4502e3c546efde51d09",
+      "bytes": 190172,
+      "budget": "prop"
+    },
+    {
+      "path": "male-shirt.glb",
+      "sha256": "1ee7832a6c06cda8e96e7bb3e0588d7833225ddfe48b00676f8e6fadcbc9eaf3",
+      "bytes": 194240,
+      "budget": "prop"
+    },
+    {
+      "path": "male-suit.glb",
+      "sha256": "8585b5b533819bb54b9af0d5b423ac629b0c681dabe336b1b429387fe0609c8e",
+      "bytes": 203312,
+      "budget": "prop"
+    },
+    {
+      "path": "preview-512.webp",
+      "sha256": "aa52e37c7a3fc9eff9fde6be23ea8406c66bb3458732ff1fbb048f26cebe55c1",
+      "bytes": 7484,
+      "variant": "512"
+    }
+  ]
+}

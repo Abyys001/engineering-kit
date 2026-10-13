@@ -5,9 +5,9 @@ Status: **promoted** = in the kit, typechecked/analyzed and built (2026-09-28) �
 Web paths are under `components/web/` and Flutter paths under `components/flutter/lib/src/`. Flutter widgets are
 exported from `package:kit_ui/kit_ui.dart`.
 
-Validation run: web — all `ui/` and group files typecheck together (`tsc --noEmit`, TS strict, 0 errors),
-`vite build` succeeds, Vitest 44/44. Flutter — `flutter analyze` 0 issues (generated tokens included),
-`dart format` clean, `flutter test` 30/30.
+Validation run (2026-10-13, reproducible in `docs/design-system/showcase`): web — every `components/web` file
+typechecks together (`tsc`, strict + `noUncheckedIndexedAccess`, 0 errors), `vite build` succeeds, Vitest 88/88,
+Playwright 3/3. Flutter — `flutter analyze` 0 issues, `flutter test` 34/34.
 
 Web deps come from `components/web/ui/README.md` (primitives) and each group's README. Flutter deps: `intl`,
 `flutter_svg`, `lucide_icons_flutter` only. "RTL ✓" means logical properties plus mirrored directional icons.
@@ -133,6 +133,22 @@ Overlays rely on `tw-animate-css` 1.4.0 (imported in the app's global CSS).
 | Evaluation and recommendation | web | `editor/README.md` | promoted (doc) | dnd-kit vs React Flow vs react-grid-layout, with kit source paths |
 | useHistory (undo/redo reducer) | web | `editor/use-history.ts` | promoted | Tested; library-agnostic |
 | Canvas, layers, property panel, guides | web | `sources/web/workflowbuilder` (React Flow, Apache-2.0), `sources/dashboards/openterminal` (react-grid-layout), `sources/web/dnd-kanban` | source | Build in XFAM first, promote once a second product needs it |
+
+## 3D and motion
+
+Lazy three.js behind an IntersectionObserver gate. A poster shows until the first frame, under reduced motion
+and without WebGL. Decision: `docs/decisions/0002-3d-and-motion-runtime.md`.
+
+| Component | Platform | Path | Purpose | Status | Example | RTL | Dark |
+|---|---|---|---|---|---|---|---|
+| ModelViewer | web | `3d/model-viewer.tsx` | GLB + HDRI viewer, optional orbit and auto-rotate | promoted | `<ModelViewer src poster alt controls />` | ✓ | ✓ (transparent canvas) |
+| ProductTurntable | web | `3d/product-turntable.tsx` | Slow turn on a contact shadow | promoted | `<ProductTurntable src poster alt />` | ✓ | ✓ |
+| FloatingObjects | web | `3d/floating-objects.tsx` | Hero with bobbing models + pointer parallax | promoted | `<FloatingObjects objects={[…]} poster alt />` | ✓ | ✓ |
+| IsoScene + ISO_LAYOUTS | web | `3d/iso-scene.tsx`, `3d/iso-layouts.ts` | Isometric domain scenes (logistics yard, hotel lobby, retail store) | promoted | `<IsoScene {...ISO_LAYOUTS["hotel-lobby"]} poster alt />` | ✓ | ✓ |
+| HdriStage, KitModel, Orbit, IsoFit | web | `3d/*.tsx` | Building blocks for custom `<Canvas>` scenes | promoted | `<HdriStage environment="dusk" />` | — | — |
+| Icon3D | web | `3d/icon-3d.tsx` | Pre-rendered 3D icon, AVIF/WebP, CSS pointer tilt | promoted | `<Icon3D name="icons-3d/3dicons/rocket-color" />` | ✓ | ✓ |
+| LottiePlayer | web | `3d/lottie-player.tsx` | Kit-original Lottie, light renderer, static frame under reduced motion | promoted | `<LottiePlayer src="/anim/ok.json" label="Saved" />` | ✓ | ✓ |
+| Icon3D, HeroArtwork, AnimatedIllustration | flutter | `visual/*.dart` | Pre-rendered 3D (no runtime): tilt icon, floating hero, frame-sequence turntable | promoted | `AnimatedIllustration(frames: frames)` | ✓ | ✓ |
 
 ## Mobile-only foundations (Flutter)
 

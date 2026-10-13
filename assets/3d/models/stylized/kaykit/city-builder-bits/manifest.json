@@ -1,0 +1,343 @@
+{
+  "source": "Kaykit",
+  "source_url": "https://kaylousberg.itch.io/city-builder-bits",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-13",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "city",
+    "roads",
+    "vehicles",
+    "buildings"
+  ],
+  "use_cases": [
+    "real-estate and delivery map scenes"
+  ],
+  "files": [
+    {
+      "path": "base.glb",
+      "sha256": "eb61178e4b07255e8c8ca698f1d21ca5de5ee2148b095be8c7b03b66a4882dec",
+      "bytes": 5592,
+      "budget": "prop"
+    },
+    {
+      "path": "bench.glb",
+      "sha256": "db709d6c17d275b66bdc6404b434a2ce4ea14e15a9e87f72c4fa3a3b077bd7ae",
+      "bytes": 5620,
+      "budget": "prop"
+    },
+    {
+      "path": "box-a.glb",
+      "sha256": "b815e81952fe2e0f6405e3b6a7009ca5ab359abedb7d7175b4f4eae7d5e80bb3",
+      "bytes": 5472,
+      "budget": "prop"
+    },
+    {
+      "path": "box-b.glb",
+      "sha256": "fd89a8ca626ae074578a3ef43832e7035da905eea1d9fd765cc022fa37e5a9a8",
+      "bytes": 5300,
+      "budget": "prop"
+    },
+    {
+      "path": "building-a.glb",
+      "sha256": "1c1f2074bb39b244ea24cc6cc855d62d41ae030db6054940b8ecb7f97390984a",
+      "bytes": 19304,
+      "budget": "prop"
+    },
+    {
+      "path": "building-b.glb",
+      "sha256": "73b95c41f9b1c1930509ecc0deb16e78dd288e8135d3cf39822a6fd73a120ba5",
+      "bytes": 23744,
+      "budget": "prop"
+    },
+    {
+      "path": "building-c.glb",
+      "sha256": "b6a4a971ea92461acaf1aa72e961f4c864627a762b39abd249192913964b3add",
+      "bytes": 21992,
+      "budget": "prop"
+    },
+    {
+      "path": "building-d.glb",
+      "sha256": "fe6382b118e067559018d8218ac2aae4432e6057ac8d79a3090a6bdb19db402a",
+      "bytes": 24052,
+      "budget": "prop"
+    },
+    {
+      "path": "building-e.glb",
+      "sha256": "41bc42658c0eefee964c1253aac6fd478f495a1ed3ab485710f11f6488954d9a",
+      "bytes": 28644,
+      "budget": "prop"
+    },
+    {
+      "path": "building-f.glb",
+      "sha256": "e76eb338a4f71c979b75fc10d1f977cec57c773bea7387f85637995b1f11651d",
+      "bytes": 27668,
+      "budget": "prop"
+    },
+    {
+      "path": "building-g.glb",
+      "sha256": "9512bea1c5064278f1eda4558cd0272b97450dd152c781e4b910d3face72f044",
+      "bytes": 34452,
+      "budget": "prop"
+    },
+    {
+      "path": "building-h.glb",
+      "sha256": "583bb81c796717311fc388eef44fd0ae31bdcb2c858b2f1075bfe82fd4bef78b",
+      "bytes": 37740,
+      "budget": "prop"
+    },
+    {
+      "path": "bush.glb",
+      "sha256": "3933fd03c38bc59f8cff3917c310d82d392f097dd476ea0d8aed50b20573895f",
+      "bytes": 6040,
+      "budget": "prop"
+    },
+    {
+      "path": "car-hatchback-wheel-front-left.glb",
+      "sha256": "ed749b54bade6b43941d00ff508f4716def857cf54f6f3f01f0be940bdcfade9",
+      "bytes": 7112,
+      "budget": "prop"
+    },
+    {
+      "path": "car-hatchback-wheel-front-right.glb",
+      "sha256": "c314c73f3bc649c5e849df99d00a0e6ede2aaf8ac77c314b1953c9fe196c589d",
+      "bytes": 7116,
+      "budget": "prop"
+    },
+    {
+      "path": "car-hatchback-wheel-rear-left.glb",
+      "sha256": "424a3ccb9dceda985d057e63654d75012f9b3eb883379730b2cad6d965bbd9eb",
+      "bytes": 7108,
+      "budget": "prop"
+    },
+    {
+      "path": "car-hatchback-wheel-rear-right.glb",
+      "sha256": "bc38adda9dc9736d895525891af45928cba6153bac02e903a0dc198807d4c6e2",
+      "bytes": 7112,
+      "budget": "prop"
+    },
+    {
+      "path": "car-hatchback.glb",
+      "sha256": "a28634a658d0a48ce2da14c6b547b1372624eca8fc5f520953f79e3a32a752a8",
+      "bytes": 23544,
+      "budget": "prop"
+    },
+    {
+      "path": "car-police-wheel-front-left.glb",
+      "sha256": "f83fab6d92bff585289094cd79bcb0118a5635b8bff601d9cc05f0f33191d4d0",
+      "bytes": 7096,
+      "budget": "prop"
+    },
+    {
+      "path": "car-police-wheel-front-right.glb",
+      "sha256": "06e97c0b5f3332f563490e5840fd04dde69c59a9e82ab38a04a35ed5b1173ce9",
+      "bytes": 7100,
+      "budget": "prop"
+    },
+    {
+      "path": "car-police-wheel-rear-left.glb",
+      "sha256": "9b29e45c33d920c104080915c306d4cf72e6c7eb32f3d8cdd0352c096817765f",
+      "bytes": 7092,
+      "budget": "prop"
+    },
+    {
+      "path": "car-police-wheel-rear-right.glb",
+      "sha256": "6dbf1e977c423506151aa3d12d4baf50edb7dd76e56884320d2ab90610725a68",
+      "bytes": 7092,
+      "budget": "prop"
+    },
+    {
+      "path": "car-police.glb",
+      "sha256": "349764a753488e1017bcd3869393d23ffd77877feaa320c68334c83ae9b0e820",
+      "bytes": 25588,
+      "budget": "prop"
+    },
+    {
+      "path": "car-sedan-wheel-front-left.glb",
+      "sha256": "8939590be74747091f821fb3393d63c901a70dad45118a493975b3913f09b34d",
+      "bytes": 7088,
+      "budget": "prop"
+    },
+    {
+      "path": "car-sedan-wheel-front-right.glb",
+      "sha256": "104f6981b027ec59ccd6d4bd727bf544593801b273cdd2585236f42d666e7f4f",
+      "bytes": 7092,
+      "budget": "prop"
+    },
+    {
+      "path": "car-sedan-wheel-rear-left.glb",
+      "sha256": "1d0d71308309a947745788ea697752e74a600bcaec9c76cc30de045ba2cce467",
+      "bytes": 7084,
+      "budget": "prop"
+    },
+    {
+      "path": "car-sedan-wheel-rear-right.glb",
+      "sha256": "21b0361615a0c039dc4dd55ab045fcc5b36f9dc3c127a1eaafeff6cf36f7441c",
+      "bytes": 7088,
+      "budget": "prop"
+    },
+    {
+      "path": "car-sedan.glb",
+      "sha256": "e2a738557fb714ca20f964dce4fe03fc4ade9061064bbe7d31c34c53c00f0cdb",
+      "bytes": 23968,
+      "budget": "prop"
+    },
+    {
+      "path": "car-stationwagon-wheel-front-left.glb",
+      "sha256": "76e5263d008e76b517c775cdaab0d8c615aee152a5fb400d291bb1378e61127e",
+      "bytes": 7132,
+      "budget": "prop"
+    },
+    {
+      "path": "car-stationwagon-wheel-front-right.glb",
+      "sha256": "082dbfe195458426ba89c1fe0afc7da064a7fdd5bf46e13331df88c9238f4ab2",
+      "bytes": 7136,
+      "budget": "prop"
+    },
+    {
+      "path": "car-stationwagon-wheel-rear-left.glb",
+      "sha256": "d598d8732fda79c8c1d3146fb2ad474401b70d9afae5efb82bc7c57bb81dd267",
+      "bytes": 7128,
+      "budget": "prop"
+    },
+    {
+      "path": "car-stationwagon-wheel-rear-right.glb",
+      "sha256": "4e4d82d3052509c0a12273d32e04fb517e8199f23212967a2da7ae644feb6ad9",
+      "bytes": 7128,
+      "budget": "prop"
+    },
+    {
+      "path": "car-stationwagon.glb",
+      "sha256": "f13fce2f56d12f776ff519ac34e47bfa2bf7bc61881a26877b33ae5915fa6b0a",
+      "bytes": 24472,
+      "budget": "prop"
+    },
+    {
+      "path": "car-taxi-wheel-front-left.glb",
+      "sha256": "4f9fb647e429eb8ce5695aad0407d12b621589bc67190c9a73d807cd01dcfd5f",
+      "bytes": 7088,
+      "budget": "prop"
+    },
+    {
+      "path": "car-taxi-wheel-front-right.glb",
+      "sha256": "7dd16d88fbdf367ea0d481bdd6e7914fe192754b0cdf6ffaa8f96235c8e0d622",
+      "bytes": 7088,
+      "budget": "prop"
+    },
+    {
+      "path": "car-taxi-wheel-rear-left.glb",
+      "sha256": "5bc314d4854f8bc65fc49bf7d97d696dd3bfe57fd1a5b3cd02ca04e4623fac3c",
+      "bytes": 7084,
+      "budget": "prop"
+    },
+    {
+      "path": "car-taxi-wheel-rear-right.glb",
+      "sha256": "695888dffe0c0cfcabf40903cda8219b4cfb070edfb4e6366e606f446222c35f",
+      "bytes": 7080,
+      "budget": "prop"
+    },
+    {
+      "path": "car-taxi.glb",
+      "sha256": "163508080f9a96dbca26f7364e5bbb75e48b7edfd8804138c718d7ad5dd0639b",
+      "bytes": 24768,
+      "budget": "prop"
+    },
+    {
+      "path": "dumpster.glb",
+      "sha256": "9024298494443dd6a9d0a9cbbac6c8845ef2a63e26a3106c41f829dcd3a516e7",
+      "bytes": 7796,
+      "budget": "prop"
+    },
+    {
+      "path": "firehydrant.glb",
+      "sha256": "790435e0676c52a26e0531ae94bf96de824983bd450430c655d89150b7c08c43",
+      "bytes": 7712,
+      "budget": "prop"
+    },
+    {
+      "path": "road-corner-curved.glb",
+      "sha256": "2e6019fe251a863aa9c308cf13d2e640f0dc9813f97b5cf1a2aa7e7d51e5f05c",
+      "bytes": 6708,
+      "budget": "prop"
+    },
+    {
+      "path": "road-corner.glb",
+      "sha256": "a7209403f355a11d029552e8b3b39b49a8206e46c3bc5e3941de9350ee22fdb8",
+      "bytes": 6620,
+      "budget": "prop"
+    },
+    {
+      "path": "road-junction.glb",
+      "sha256": "bf7c067406e5f64543ca29fffdd942e3bb548b89a6f5252bfc52b5e877916ed4",
+      "bytes": 7016,
+      "budget": "prop"
+    },
+    {
+      "path": "road-straight-crossing.glb",
+      "sha256": "c25fc607e8840565ea30a952682f7837b90177c82d937a7bfbb54a0b0c1b5778",
+      "bytes": 5748,
+      "budget": "prop"
+    },
+    {
+      "path": "road-straight.glb",
+      "sha256": "0b74daa1ac4285e7b5e9eb2fc21122a00718c34ee8f4d31e619618b278c30c6b",
+      "bytes": 5660,
+      "budget": "prop"
+    },
+    {
+      "path": "road-tsplit.glb",
+      "sha256": "588ab6642ba40dc4a4c2e632e4bdd37d6a570fe9acaac8c147a3158cb6efb6a9",
+      "bytes": 6576,
+      "budget": "prop"
+    },
+    {
+      "path": "streetlight.glb",
+      "sha256": "3cea7035f089a82ffd005004e9bd3b91f8ed0df6e42aeb3486d3267b44dd9a23",
+      "bytes": 7652,
+      "budget": "prop"
+    },
+    {
+      "path": "trafficlight-a.glb",
+      "sha256": "0f9c5eb3fc674a1b176a6972d73a9c636664afaaa2df5326b74d714548eec7f4",
+      "bytes": 15716,
+      "budget": "prop"
+    },
+    {
+      "path": "trafficlight-b.glb",
+      "sha256": "f95ae5fa202b65063cd3da52ece7b39f5ad733b87b1a5353bb747c298f6c7535",
+      "bytes": 17556,
+      "budget": "prop"
+    },
+    {
+      "path": "trafficlight-c.glb",
+      "sha256": "893072b362538aca776a675d5b3f8b164c6f55a8d0e208f99cc2a675d0c281dd",
+      "bytes": 13308,
+      "budget": "prop"
+    },
+    {
+      "path": "trash-a.glb",
+      "sha256": "6fcf4fc4be9d9a1afadc399365c4016de5d14319497d6c7397bee3bee9c1e184",
+      "bytes": 5164,
+      "budget": "prop"
+    },
+    {
+      "path": "trash-b.glb",
+      "sha256": "d851a3f52db805c26aa54e3e9bd133338c858bbee57b854fb39e2bc86d74649c",
+      "bytes": 5172,
+      "budget": "prop"
+    },
+    {
+      "path": "watertower.glb",
+      "sha256": "03a66748307280c40fcdee92c6d65437319bc3bd1fef669898a5fa6b7db4d45d",
+      "bytes": 7648,
+      "budget": "prop"
+    }
+  ]
+}

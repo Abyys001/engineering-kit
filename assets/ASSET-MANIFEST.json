@@ -1713,6 +1713,39 @@
       "retrieved": "2026-10-12"
     },
     {
+      "dest": "assets/3d/models/stylized/kaykit/city-builder-bits/originals/city-builder-bits.zip",
+      "url": "",
+      "sha256": "aff444e1d083ddac331be94ea4a7590e5604ef49715ae23df71cd2e9659bd33f",
+      "bytes": 4881740,
+      "source": "Kaykit",
+      "source_url": "https://kaylousberg.itch.io/city-builder-bits",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13",
+      "manual": true
+    },
+    {
+      "dest": "assets/3d/models/stylized/kaykit/furniture-bits/originals/furniture-bits.zip",
+      "url": "",
+      "sha256": "e6d75f34c5545486b5a8f45f86209dbd49092f3e77ae23011bdb87edab89e7e4",
+      "bytes": 3780559,
+      "source": "Kaykit",
+      "source_url": "https://kaylousberg.itch.io/furniture-bits",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13",
+      "manual": true
+    },
+    {
+      "dest": "assets/3d/models/stylized/kaykit/restaurant-bits/originals/restaurant-bits.zip",
+      "url": "",
+      "sha256": "75f75f0a1ae569f3f2348fa7a04ccd45d2f010d419045755c70ae43289b68e4b",
+      "bytes": 11298866,
+      "source": "Kaykit",
+      "source_url": "https://kaylousberg.itch.io/restaurant-bits",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13",
+      "manual": true
+    },
+    {
       "dest": "assets/3d/models/stylized/kenney/car-kit/originals/car-kit.zip",
       "url": "https://kenney.nl/media/pages/assets/car-kit/1a312ec241-1775131960/kenney_car-kit.zip",
       "sha256": "fac7dacac5c7874348cf19729af3ef205f3d366493edaf0a827d93f4fdf3d0c4",
@@ -1780,7 +1813,7 @@
       "source": "Kenney",
       "source_url": "https://kenney.nl/assets/furniture-kit",
       "license": "CC0-1.0",
-      "retrieved": "2026-10-12"
+      "retrieved": "2026-10-13"
     },
     {
       "dest": "assets/3d/models/stylized/kenney/mini-market/originals/mini-market.zip",
@@ -1791,6 +1824,2381 @@
       "source_url": "https://kenney.nl/assets/mini-market",
       "license": "CC0-1.0",
       "retrieved": "2026-10-12"
+    },
+    {
+      "dest": "assets/3d/models/stylized/quaternius/animated-men/originals/animated-men.zip",
+      "url": "https://drive.google.com/drive/folders/17LibivOaUidsQhSkcxP3YYvDr0n7wIwu",
+      "sha256": "60ff192f816d3b626663292db61e80deb7be76f4f3d4e4df05597131700d2f1c",
+      "bytes": 3999945,
+      "source": "Quaternius",
+      "source_url": "https://quaternius.com/packs/animatedmen.html",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13",
+      "manual": true
+    },
+    {
+      "dest": "assets/3d/models/stylized/quaternius/animated-women/originals/animated-women.zip",
+      "url": "https://drive.google.com/drive/folders/1c13R--fMqdR6r2MRlcKKsbPky0__T-yJ",
+      "sha256": "14fdf8d5c678e1ba31645bf9fab64d0fbe0a1d59ed61aa1146ea51b14b4ccab0",
+      "bytes": 4455874,
+      "source": "Quaternius",
+      "source_url": "https://quaternius.com/packs/animatedwomen.html",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13",
+      "manual": true
+    },
+    {
+      "dest": "assets/3d/models/stylized/quaternius/simple-buildings/originals/simple-buildings.zip",
+      "url": "https://drive.google.com/drive/folders/1r-FcNFxC6ziN0oI3GqZJdEkdzglFQHQH",
+      "sha256": "307600c63a8cd79c0d47c6313803bd16e5f628ccd9af0e5a45e529b2f3952b71",
+      "bytes": 576575,
+      "source": "Quaternius",
+      "source_url": "https://quaternius.com/packs/simplebuildings.html",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13",
+      "manual": true
+    },
+    {
+      "dest": "assets/3d/models/stylized/quaternius/stylized-nature/originals/stylized-nature.zip",
+      "url": "",
+      "sha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9",
+      "bytes": 104088529,
+      "source": "Quaternius",
+      "source_url": "https://quaternius.itch.io/stylized-nature-megakit",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13",
+      "manual": true
+    },
+    {
+      "dest": "assets/3d/models/stylized/quaternius/sushi-restaurant/originals/sushi-restaurant.zip",
+      "url": "https://drive.google.com/drive/folders/1srOaThdSqYBtmrqq9couZShM5r0cw_bH",
+      "sha256": "229b7f59908c20e7e47d21fb8b4760a57632f0ade9967019d139f10f5c9398bb",
+      "bytes": 8460493,
+      "source": "Quaternius",
+      "source_url": "https://quaternius.com/packs/sushirestaurantkit.html",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13",
+      "manual": true
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/3d-coin-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b801dc-3d-coin/dynamic/400/clay.webp",
+      "sha256": "1dcb820154cd3ad9d823fba73d19daa8d027f909dffc5195b880d2a499c77d35",
+      "bytes": 6524,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b801dc-3d-coin",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/3d-coin-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b801dc-3d-coin/dynamic/400/color.webp",
+      "sha256": "1be10cae65c19e80dfc7914e33e08f8981b59e78a496b333cca03bdff39b3d48",
+      "bytes": 15996,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b801dc-3d-coin",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/at-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/a0f7a1-at/dynamic/400/clay.webp",
+      "sha256": "108f51f77616dd4983e2cfc713501fe4d4c4681351252becb3c7a786532aa6b3",
+      "bytes": 7748,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/a0f7a1-at",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/at-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/a0f7a1-at/dynamic/400/color.webp",
+      "sha256": "07a1ab93543b6340d3bd69e497c5e13a711094fc0d05b8073885febf0b1c6b36",
+      "bytes": 20482,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/a0f7a1-at",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/back-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/14180b-back/dynamic/400/clay.webp",
+      "sha256": "cc19408fe1c7279ce6e7603da2b467e2b3984aab0e55449b55e1e9c562246c20",
+      "bytes": 4402,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/14180b-back",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/back-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/14180b-back/dynamic/400/color.webp",
+      "sha256": "5b4b29d587154a7437316a358a0911f5a67ddb9d922bb770b5f546c5a84abb95",
+      "bytes": 12982,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/14180b-back",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/backward-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8c4e01-backward/dynamic/400/clay.webp",
+      "sha256": "97dc766a6d875f8809ae224894a9e4b47389aaee4578d7da512b8bafca09a61b",
+      "bytes": 4436,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8c4e01-backward",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/backward-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8c4e01-backward/dynamic/400/color.webp",
+      "sha256": "7139f5fe9c9ca347e4e97dc75274f12b84d073bc9e9b911f562e755a7cc25dfd",
+      "bytes": 11368,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8c4e01-backward",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/bag-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f71a3e-bag/dynamic/400/clay.webp",
+      "sha256": "e95cff10a2be5a92bdca8a0167b9e67d1287ff22b4c696f5a2aca592c8b4bc72",
+      "bytes": 6218,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/f71a3e-bag",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/bag-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f71a3e-bag/dynamic/400/color.webp",
+      "sha256": "c3b1a4c54e583024735fe52818a36e6ff572eff0ffa03100755f7a2c4fc79bc4",
+      "bytes": 17394,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/f71a3e-bag",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/ball-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/7db5bc-ball/dynamic/400/clay.webp",
+      "sha256": "c0cfabaaabc7adddb05e1817e06924879ca44afb8f21291fab7404a215eed2e9",
+      "bytes": 5778,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/7db5bc-ball",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/ball-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/7db5bc-ball/dynamic/400/color.webp",
+      "sha256": "ce3039fa2ebc9759b3cbbd405821961527dc4bde46518bf20c68d7c24107a32b",
+      "bytes": 21858,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/7db5bc-ball",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/battery-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8510e2-battery/dynamic/400/clay.webp",
+      "sha256": "851e61f1c4f740b4d04e0634192aa90b69bcf48bf9068d745c47913c8ce17f8b",
+      "bytes": 5462,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8510e2-battery",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/battery-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8510e2-battery/dynamic/400/color.webp",
+      "sha256": "848f4152a8f7958067af52c1ec1f365423295f49ff619736d520f08050c7f040",
+      "bytes": 12904,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8510e2-battery",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/bell-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ef4a90-bell/dynamic/400/clay.webp",
+      "sha256": "a1107f2b9b76d1d85179700aa334d7478232ed2e077452ab37fd4f7948b651db",
+      "bytes": 6886,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ef4a90-bell",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/bell-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ef4a90-bell/dynamic/400/color.webp",
+      "sha256": "93528522919022147182f5570861019b7f71c2e12851f83f9f4914089af139a1",
+      "bytes": 14614,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ef4a90-bell",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/bookmark-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8c0c80-bookmark/dynamic/400/clay.webp",
+      "sha256": "55c11e66bc9efbde93e76e55809e5cf6adedcb25c8b998fc2fc4bf04e1204c1a",
+      "bytes": 4176,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8c0c80-bookmark",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/bookmark-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8c0c80-bookmark/dynamic/400/color.webp",
+      "sha256": "0a3615aa045fef7ef5b4a9bdabcd33ce51f337c9538c44f80cbf6d203c5a9d2f",
+      "bytes": 12302,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8c0c80-bookmark",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/boy-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/a14880-boy/dynamic/400/clay.webp",
+      "sha256": "455341186620bb0f1f320ab328327195e91deed54408093dff5bcb24b82aa57c",
+      "bytes": 4758,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/a14880-boy",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/boy-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/a14880-boy/dynamic/400/color.webp",
+      "sha256": "1a06423498cf3707b936e0a68cdccf94ab3fc2f5680ba5875e751838ee66fcb3",
+      "bytes": 11848,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/a14880-boy",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/brush-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/62a0b1-brush/dynamic/400/clay.webp",
+      "sha256": "5b6cb8b79edfab817dabe60ed8652006b57f19f9ca451c58c376a00d01727d29",
+      "bytes": 6242,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/62a0b1-brush",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/brush-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/62a0b1-brush/dynamic/400/color.webp",
+      "sha256": "37fe962cce8fca666688b1001881fdb0b5784378b9fb7b2780ac27a052122863",
+      "bytes": 17138,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/62a0b1-brush",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/bucket-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ecf873-bucket/dynamic/400/clay.webp",
+      "sha256": "dbd1c45a666c5685c0fa1ea490b91d1caabc7b9cd72bea694103ea50f2944b32",
+      "bytes": 7188,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ecf873-bucket",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/bucket-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ecf873-bucket/dynamic/400/color.webp",
+      "sha256": "0852a8206c2840cc56ac26a6ac6c61f6d4496c20afdae2195c5f9b0050f17e57",
+      "bytes": 18944,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ecf873-bucket",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/bulb-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ddbd61-bulb/dynamic/400/clay.webp",
+      "sha256": "5b8cacd44222adf66d6218bcc21712bd636fe03ccbd9afa94d0f472c9a5d203e",
+      "bytes": 6360,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ddbd61-bulb",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/bulb-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ddbd61-bulb/dynamic/400/color.webp",
+      "sha256": "b24cda98a12390cff248de89a0dcade7e107cd0f019ca78c35fafb74834c893d",
+      "bytes": 16630,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ddbd61-bulb",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/calculator-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/dd7474-calculator/dynamic/400/clay.webp",
+      "sha256": "2cffa4f631b2b22b016804ab003ff7724113b169354f2646077f6e2af81a6992",
+      "bytes": 5868,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/dd7474-calculator",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/calculator-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/dd7474-calculator/dynamic/400/color.webp",
+      "sha256": "5e7c0c4bc19b4e7dd02b96ac34a386d50a21eec87cf6aec0760711f32a80398a",
+      "bytes": 19786,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/dd7474-calculator",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/calendar-alt-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/0ef25b-calender/dynamic/400/clay.webp",
+      "sha256": "57d30f46a5615b89d5f3ff8287f1486f20baafacac736704a3a5e16d8a5f7b4c",
+      "bytes": 7568,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/0ef25b-calender",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/calendar-alt-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/0ef25b-calender/dynamic/400/color.webp",
+      "sha256": "7707929fa0e655659c164fea5495e1f7ffb9f3c7de3d0a67871baf3676366449",
+      "bytes": 21992,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/0ef25b-calender",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/calendar-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f32794-calendar/dynamic/400/clay.webp",
+      "sha256": "244df28b24739fa76e16e9bc0f1ff64f66357a8aaeec795b694cf25a2d3c611f",
+      "bytes": 10164,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/f32794-calendar",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/calendar-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f32794-calendar/dynamic/400/color.webp",
+      "sha256": "46ef06952f8d42882829ed28221e564f56432e6e5962099e742bb86b6c6f2561",
+      "bytes": 22854,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/f32794-calendar",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-end-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/d4ee0e-call-end/dynamic/400/clay.webp",
+      "sha256": "37c2cdbb7aa4f8c8275a222ddc6bca4212c81a1fc691e24c1afe27d936f2ff29",
+      "bytes": 7316,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/d4ee0e-call-end",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-end-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/d4ee0e-call-end/dynamic/400/color.webp",
+      "sha256": "077a20894ae754372ea7c67f1986df1dd611ca6e514f97a6d6bb672b68b56f06",
+      "bytes": 17582,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/d4ee0e-call-end",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-in-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/883904-call-in/dynamic/400/clay.webp",
+      "sha256": "eed95c4934e2947aa5113ccef467dc1fd9cb4b82a7345e0a5ef21c6ec6615c9c",
+      "bytes": 6838,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/883904-call-in",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-in-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/883904-call-in/dynamic/400/color.webp",
+      "sha256": "d5d4a6aba719d4868a83a3c65a1463e1e354dff660374ceadf1eb24efc4a3565",
+      "bytes": 16674,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/883904-call-in",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-missed-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/e4ef20-call-missed/dynamic/400/clay.webp",
+      "sha256": "d1a109d351211af98ea6b13adab83009f1ffe79ebd4d6b424a0e0cca078c7f30",
+      "bytes": 8136,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/e4ef20-call-missed",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-missed-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/e4ef20-call-missed/dynamic/400/color.webp",
+      "sha256": "6eb637419d9d31a9e0e9892d1192368278d30796f3149176c978966bcb5a6e3f",
+      "bytes": 18944,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/e4ef20-call-missed",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-only-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1b19dc-call-only/dynamic/400/clay.webp",
+      "sha256": "2c598a98be22bb70ecca0e849ec1e91ff0ecbdb82f7cf2fd19674ba3d3b9d7e5",
+      "bytes": 5364,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1b19dc-call-only",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-only-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1b19dc-call-only/dynamic/400/color.webp",
+      "sha256": "c5c1d05d533c08998ca0097120f896e46ec2cbfa5c64ec688988e4fe03f7be98",
+      "bytes": 13624,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1b19dc-call-only",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-out-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/87c2c5-call-out/dynamic/400/clay.webp",
+      "sha256": "d60e74491bb288a8a4db01db0bd5b5bee366d206cff9cf5dca9ae6e888a7084d",
+      "bytes": 6676,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/87c2c5-call-out",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-out-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/87c2c5-call-out/dynamic/400/color.webp",
+      "sha256": "b0182f047f996d068d8066425dc4960c52d69b8ad89f3eff09c2a9e5e2b67d30",
+      "bytes": 16482,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/87c2c5-call-out",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-ringing-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/c90331-call-ringing/dynamic/400/clay.webp",
+      "sha256": "65d9a3d927154c2cda54df3cdcdcb4bf2cb2fc4f33481d5859054875b8bed540",
+      "bytes": 9400,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/c90331-call-ringing",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/call-ringing-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/c90331-call-ringing/dynamic/400/color.webp",
+      "sha256": "51a4d0be62eae91783bea75d37027e8662543edf1d1a2c364b687bf5d559dacc",
+      "bytes": 21428,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/c90331-call-ringing",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/camera-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/5656e5-camera/dynamic/400/clay.webp",
+      "sha256": "85f628d9b2499a2ff3a29d03bf0a4b6e6318bba54a3b3ffad72c107882cfd0f9",
+      "bytes": 7546,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/5656e5-camera",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/camera-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/5656e5-camera/dynamic/400/color.webp",
+      "sha256": "6738df3519477292d0f5e67ec6d692ee2c7f70597b4424206e4bf4684c1028b1",
+      "bytes": 24252,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/5656e5-camera",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/chart-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/4a4275-chart/dynamic/400/clay.webp",
+      "sha256": "5d384c23d4c4ffd16fcbf47609c10fe9343fef08329205e692bc9732373970f6",
+      "bytes": 7658,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/4a4275-chart",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/chart-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/4a4275-chart/dynamic/400/color.webp",
+      "sha256": "6d515fa338623804739896231e402d97e0ba088648f12ec9a5a80dbdcabbcb27",
+      "bytes": 18458,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/4a4275-chart",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/chat-bubble-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/eec43d-chat-bubble/dynamic/400/clay.webp",
+      "sha256": "0354386a407bcfa3f3bab3f3c9139e2400c461725f16d4e1591e22caa7534ec9",
+      "bytes": 5842,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/eec43d-chat-bubble",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/chat-bubble-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/eec43d-chat-bubble/dynamic/400/color.webp",
+      "sha256": "03fbc6f742ff85f2e5d5a764d4f79ae4d5431a55256402215b899231a9ba23ab",
+      "bytes": 11532,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/eec43d-chat-bubble",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/chat-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/6afbc7-chat/dynamic/400/clay.webp",
+      "sha256": "8a0e6327e854b04cef4fa4265e52925f03853e741fac467a8c984a8ebd518987",
+      "bytes": 5060,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/6afbc7-chat",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/chat-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/6afbc7-chat/dynamic/400/color.webp",
+      "sha256": "de7a62311628de249c6d381e5a0bb6fd5575247768671d49a8dc5abc3ce6438d",
+      "bytes": 10786,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/6afbc7-chat",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/chat-text-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f0f795-chat-text/dynamic/400/clay.webp",
+      "sha256": "7402009bcf740fda77147f7b5971e8e2b42ebf9f7e17fdb942dc5357e3c66c8c",
+      "bytes": 7344,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/f0f795-chat-text",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/chat-text-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f0f795-chat-text/dynamic/400/color.webp",
+      "sha256": "5f35f9b31d4dfd0cb1003fe96121bdd7c25293a580f4efe795fe8618008a248f",
+      "bytes": 15410,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/f0f795-chat-text",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/chess-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/616eaf-chess/dynamic/400/clay.webp",
+      "sha256": "ca629e8c0728a74b16878f3224206b131c3b894d9631310ae4019b0ea48baa0b",
+      "bytes": 5900,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/616eaf-chess",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/chess-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/616eaf-chess/dynamic/400/color.webp",
+      "sha256": "c98b69297bcfcd88fd9ba476afeb6ad56cbe23a05c79b5180d0c5a56ac83f4e1",
+      "bytes": 17778,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/616eaf-chess",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/circle-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/0fa56a-circle/dynamic/400/clay.webp",
+      "sha256": "149c054b2a5094781c692267350fc012c926dcc772193843431a22a1ad83a323",
+      "bytes": 3712,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/0fa56a-circle",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/circle-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/0fa56a-circle/dynamic/400/color.webp",
+      "sha256": "34a75b206f865aa18c267cabcfdf03e4732deff2b9480adbd0855ffef5cfc418",
+      "bytes": 11946,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/0fa56a-circle",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/clock-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8ef1fa-clock/dynamic/400/clay.webp",
+      "sha256": "da6b6315cc1702bf0a5719466319526037567b21d9137265e4fe02902e419756",
+      "bytes": 8530,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8ef1fa-clock",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/clock-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8ef1fa-clock/dynamic/400/color.webp",
+      "sha256": "2d1047683c7b046d0ac3d9d6066ef44e364d0079742f902f45847321680e12da",
+      "bytes": 24582,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8ef1fa-clock",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/color-palette-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/82db59-color-palette/dynamic/400/clay.webp",
+      "sha256": "b99571fa3f3e1e9a12afa5a2cba1a566a80ca49d4841d5ea5e7b619c4e1d86cd",
+      "bytes": 5568,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/82db59-color-palette",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/color-palette-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/82db59-color-palette/dynamic/400/color.webp",
+      "sha256": "034b3952f75c4904c9d8e90c4142dbfacd2db14260331a6a079702ae3d39eb51",
+      "bytes": 21366,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/82db59-color-palette",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/computer-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/5f20be-computer/dynamic/400/clay.webp",
+      "sha256": "1019e26395114e0d1f56396e7ef9a20ef0a508525c376edffc605f8f343ae997",
+      "bytes": 3842,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/5f20be-computer",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/computer-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/5f20be-computer/dynamic/400/color.webp",
+      "sha256": "d86fd0c104b8b26ac2756174150d682d2218cbb95e0d73182a13b8ef7cdded28",
+      "bytes": 12130,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/5f20be-computer",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/copy-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/d3d0c8-copy/dynamic/400/clay.webp",
+      "sha256": "daff2f2e1f8e75a1f2a171bf1e8fa511733fbed1977ecbac7001331643aff60f",
+      "bytes": 7150,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/d3d0c8-copy",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/copy-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/d3d0c8-copy/dynamic/400/color.webp",
+      "sha256": "cabba710158685031de276313ef1d6aababbeff50110a881f99f452779e678c7",
+      "bytes": 17422,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/d3d0c8-copy",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/credit-card-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/11463e-credit-card/dynamic/400/clay.webp",
+      "sha256": "dd027298978ad9d20228101e83a7b7e0ab83c5d156e03fba3df698a2126162b1",
+      "bytes": 4834,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/11463e-credit-card",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/credit-card-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/11463e-credit-card/dynamic/400/color.webp",
+      "sha256": "034089d60b9ac789a486b4818ef94493a106e0b34e584f4da533925f4a629619",
+      "bytes": 33056,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/11463e-credit-card",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/crown-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/634b4b-crown/dynamic/400/clay.webp",
+      "sha256": "397e64ff632bba963fa5dd1ad6904f49cad3cd1900dbafc202a5cbf84b93d1dc",
+      "bytes": 7354,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/634b4b-crown",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/crown-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/634b4b-crown/dynamic/400/color.webp",
+      "sha256": "ef0bd5f101378cf42b3c6c7e4bea0c68d64bb00c6aaee79bf9e97f56835a53d1",
+      "bytes": 30618,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/634b4b-crown",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/cube-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/4f52f8-cube/dynamic/400/clay.webp",
+      "sha256": "2a8ad9ef5671e3c882bca37da5976089bd52715cf1eeaac3aa85736266c65fa6",
+      "bytes": 4188,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/4f52f8-cube",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/cube-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/4f52f8-cube/dynamic/400/color.webp",
+      "sha256": "5aa73853a5e4b7f6c1519c2e37ecb0eaa96ff871fc5ffd52806c1f0d68aee466",
+      "bytes": 12412,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/4f52f8-cube",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/cup-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/7fb19c-cup/dynamic/400/clay.webp",
+      "sha256": "5907e82f12b90281d9056b9efeb7de3bdc9b6e87dfe4972ac79acf59c12b7cac",
+      "bytes": 7306,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/7fb19c-cup",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/cup-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/7fb19c-cup/dynamic/400/color.webp",
+      "sha256": "cc99e8a577c59c662e15afcad40733b4c914d1b19a6cb37e986b89a2e6edbdd4",
+      "bytes": 20698,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/7fb19c-cup",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/dollar-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/421bcd-dollar/dynamic/400/clay.webp",
+      "sha256": "d14281c5fdfef61447d5bae6b8a3a5491af2f3b2d69ea7930520bf4659ce52ea",
+      "bytes": 6970,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/421bcd-dollar",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/dollar-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/421bcd-dollar/dynamic/400/color.webp",
+      "sha256": "ba194e20d8a25b219295e0e482972ea13a28e0b3915db26217dbda1be4823a53",
+      "bytes": 17288,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/421bcd-dollar",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/euro-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/d40073-euro/dynamic/400/clay.webp",
+      "sha256": "c886984c37babecd7f5430eb47a6ebc68e3ef7a1bf374c2fe4f248303f7209c9",
+      "bytes": 6686,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/d40073-euro",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/euro-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/d40073-euro/dynamic/400/color.webp",
+      "sha256": "d0de00961a564e29d0cbb032cad40109f1ac8743a91cba41da7ddd471c8c4980",
+      "bytes": 16212,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/d40073-euro",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/eyedropper-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/520d02-eyedropper/dynamic/400/clay.webp",
+      "sha256": "fc8dea464947138e671f7d3391e217d2bc6ec41e9dda40004a302a88cea27312",
+      "bytes": 5544,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/520d02-eyedropper",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/eyedropper-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/520d02-eyedropper/dynamic/400/color.webp",
+      "sha256": "2741cf019a966e9f78afb954e5641c845e3d5be8cfb18ae23c627f15e6533822",
+      "bytes": 16596,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/520d02-eyedropper",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/file-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ac021e-file/dynamic/400/clay.webp",
+      "sha256": "274678ab64ba2635a07c75e6f1b57cd8f43dc5011a2515c7018a3cfd7f2a93f8",
+      "bytes": 5256,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ac021e-file",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/file-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ac021e-file/dynamic/400/color.webp",
+      "sha256": "e814e4e578e6c4a725b4b0a1e38b0e93432d9f1de11b58bdf1f6540815a88a2c",
+      "bytes": 12598,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ac021e-file",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/file-fav-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/135b84-file-fav/dynamic/400/clay.webp",
+      "sha256": "19003feab0092fe06ec49eced471001e0e44c30971ec5789f2451c22f3b8fbe8",
+      "bytes": 5968,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/135b84-file-fav",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/file-fav-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/135b84-file-fav/dynamic/400/color.webp",
+      "sha256": "9648d140ea14adc03ff09c0b467150b0b5f024b38b5d5d2cd1ed381b7ccb4b2d",
+      "bytes": 14760,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/135b84-file-fav",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/file-new-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/7bbb2b-file-new/dynamic/400/clay.webp",
+      "sha256": "d6643d7a7fda5154f4c7f539d81e9fef2828cd403ba7516751d2e4de70ca880d",
+      "bytes": 5810,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/7bbb2b-file-new",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/file-new-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/7bbb2b-file-new/dynamic/400/color.webp",
+      "sha256": "b1dc288a104795bfec7c29cfa5e7bc6e1c4fd071796e9cd498a67c9859913fb3",
+      "bytes": 14492,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/7bbb2b-file-new",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/file-text-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/65d841-file-text/dynamic/400/clay.webp",
+      "sha256": "92b32cd0873682b73b56794a98fe667f4d7e59fc2f62c1f50aae44c58ca838f8",
+      "bytes": 6932,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/65d841-file-text",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/file-text-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/65d841-file-text/dynamic/400/color.webp",
+      "sha256": "35da8bc2ae8a6121507d509abd0f1fd75353d6228eab207b07d1cd30f49e917a",
+      "bytes": 17794,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/65d841-file-text",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/fire-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/6bfe8c-fire/dynamic/400/clay.webp",
+      "sha256": "4c0afa78cba90cf5f732ae82580208ff3ced3c1117600680456653f97a4a0c77",
+      "bytes": 7648,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/6bfe8c-fire",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/fire-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/6bfe8c-fire/dynamic/400/color.webp",
+      "sha256": "e45ea6b025ddd96bf7cc4117bc0008a98366913e4ba79e38a0d89ed5568edd15",
+      "bytes": 16220,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/6bfe8c-fire",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/flag-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/e9828b-flag/dynamic/400/clay.webp",
+      "sha256": "89a9ff5bf8452b376bb0d72af11c1e93ba6e7b21779171d220524915ad888c30",
+      "bytes": 5404,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/e9828b-flag",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/flag-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/e9828b-flag/dynamic/400/color.webp",
+      "sha256": "b60676594d8336ef7498e1bfc6d4f131693f8b8be14ae5f711469557e23119ea",
+      "bytes": 12064,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/e9828b-flag",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/flash-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/637858-flash/dynamic/400/clay.webp",
+      "sha256": "0a30abbb0f4270841cd8cb57d5b1c0b6a6bc5fb9804e20db27c0062c7c521c5c",
+      "bytes": 2936,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/637858-flash",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/flash-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/637858-flash/dynamic/400/color.webp",
+      "sha256": "48f567115e3746c1675ef3c44ac12d44d033c9059e73fbd134f54637bc50bf72",
+      "bytes": 7324,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/637858-flash",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/folder-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/176980-folder/dynamic/400/clay.webp",
+      "sha256": "750d5f9ac434fa590b2c8715acbd61b3db0eb0a4d9c8c2bc75fa935b79973f31",
+      "bytes": 6562,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/176980-folder",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/folder-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/176980-folder/dynamic/400/color.webp",
+      "sha256": "1688e3266c915300ce9fb3cf01ad31e4a9efcecf69efc07b65c27d67f413db08",
+      "bytes": 12800,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/176980-folder",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/folder-fav-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b7c633-folder-fav/dynamic/400/clay.webp",
+      "sha256": "ba3f73bd5cfd8bf8c4f64be5aab826a5f7500095f9838d76a0f64c78554b67b2",
+      "bytes": 7562,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b7c633-folder-fav",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/folder-fav-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b7c633-folder-fav/dynamic/400/color.webp",
+      "sha256": "3b5c4ec9990e33f093c5bba275f393ab91542cb5164abf3d4a794a3e4e31d657",
+      "bytes": 15414,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b7c633-folder-fav",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/folder-new-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/34bc6f-folder-new/dynamic/400/clay.webp",
+      "sha256": "26862c9aea75d41e78b160c325506b3ff63a8cc7b7b1e59c1f0eebbcef14cdf6",
+      "bytes": 5690,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/34bc6f-folder-new",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/folder-new-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/34bc6f-folder-new/dynamic/400/color.webp",
+      "sha256": "c658d2a3f73dfdd29ecbde15144c6bd32e1adad9ef10d88c6c6a5a2220330a18",
+      "bytes": 11832,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/34bc6f-folder-new",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/forward-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/923d52-forward/dynamic/400/clay.webp",
+      "sha256": "e2ce57b5d324e7b7aff56f1821883c2b056ae7da476ca18bb34af5fc5d3a2c0a",
+      "bytes": 3950,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/923d52-forward",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/forward-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/923d52-forward/dynamic/400/color.webp",
+      "sha256": "f9e36f7f534cb0ac8e6ae4107109b486f4596a81e00ceceac829d7f3e38440fe",
+      "bytes": 11446,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/923d52-forward",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/gift-box-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/269bcd-gift-box/dynamic/400/clay.webp",
+      "sha256": "54869ff9a1a905ce5cee92b79b3c5bb07107da230a33576e5cd508a4c5c187ce",
+      "bytes": 12442,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/269bcd-gift-box",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/gift-box-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/269bcd-gift-box/dynamic/400/color.webp",
+      "sha256": "aa6e744a1d91732234ca59c122395ad1ba65156e5dc039f774851c2efbae0a84",
+      "bytes": 25994,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/269bcd-gift-box",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/gift-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/3f0398-gift/dynamic/400/clay.webp",
+      "sha256": "af13a160041d924e1047d58f76bb2c63df5bd04ceb76914d681c52d64b1369e8",
+      "bytes": 8262,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/3f0398-gift",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/gift-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/3f0398-gift/dynamic/400/color.webp",
+      "sha256": "0a07a81a313e121cc67cf812205d0f1895d5569388d9d6253953cfca56e64375",
+      "bytes": 40492,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/3f0398-gift",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/girl-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/2dfe27-girl/dynamic/400/clay.webp",
+      "sha256": "34d8ad20db6e6e19cab42c3da6fe9d821c4a488b6aad904514183344c26dd523",
+      "bytes": 5230,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/2dfe27-girl",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/girl-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/2dfe27-girl/dynamic/400/color.webp",
+      "sha256": "e620b2fe0196d9baa5d69fbaa7917ed859cd76e3652cb8b086f5d1e226d0d6f8",
+      "bytes": 12436,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/2dfe27-girl",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/glass-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f1cab8-glass/dynamic/400/clay.webp",
+      "sha256": "2f2887a38c3bb18282c300197fa9ad04cf6929f7162b22dcfa1b19e09d2133d6",
+      "bytes": 5784,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/f1cab8-glass",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/glass-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f1cab8-glass/dynamic/400/color.webp",
+      "sha256": "8ce967cffb9d0dfff9e501435d48e62a69d4337806673d46a2bc6d24ed6daf7a",
+      "bytes": 18012,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/f1cab8-glass",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/gym-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/10c35a-gym/dynamic/400/clay.webp",
+      "sha256": "efedc1baab7f7fafd61cf867f7f25f25fcf1e27e34036a39c28f3dcb7e7d947c",
+      "bytes": 7324,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/10c35a-gym",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/gym-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/10c35a-gym/dynamic/400/color.webp",
+      "sha256": "5b1a36612da78c10233a559403db2f1f8a93273194f3b372e8b6ea26acb17229",
+      "bytes": 17260,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/10c35a-gym",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/hash-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/908239-hash/dynamic/400/clay.webp",
+      "sha256": "23322187c7452cdd65029d6b825fed0aef877fbdad54aa262f3ab4eb9dcb0ac3",
+      "bytes": 6968,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/908239-hash",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/hash-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/908239-hash/dynamic/400/color.webp",
+      "sha256": "f888c1b1d528bc6106970c320da247687e51e43a9311984ab8c93792937bc895",
+      "bytes": 15462,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/908239-hash",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/headphone-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b81ead-headphone/dynamic/400/clay.webp",
+      "sha256": "a142f6708bbaffad6128661320ab026b795ca14c8764aa437f5c9eb4712cebd7",
+      "bytes": 9000,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b81ead-headphone",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/headphone-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b81ead-headphone/dynamic/400/color.webp",
+      "sha256": "f2606fd816e74b193c1a21f9bcde52ca62ceb071f11e310badf095dab60e0402",
+      "bytes": 18600,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b81ead-headphone",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/heart-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1acc3d-heart/dynamic/400/clay.webp",
+      "sha256": "f53de1000407f80ccf0baa4c7375e5a243d6b1b38ad763538a0b01264347f4dc",
+      "bytes": 5092,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1acc3d-heart",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/heart-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1acc3d-heart/dynamic/400/color.webp",
+      "sha256": "62900da2433507d23639509fea0297ead91b152797fdd32fcb23b2cb37999e2b",
+      "bytes": 10362,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1acc3d-heart",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/key-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/778c78-key/dynamic/400/clay.webp",
+      "sha256": "6f7058a5669b00385a676e0ff5ddd7d424e1a3f942322c7bc9344273e53da82f",
+      "bytes": 4672,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/778c78-key",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/key-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/778c78-key/dynamic/400/color.webp",
+      "sha256": "822a592ae40aa1831411411d59dafe86b011d81e626ffcf7f26d574a7710a9da",
+      "bytes": 12324,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/778c78-key",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/lab-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/56180e-lab/dynamic/400/clay.webp",
+      "sha256": "ceb2f4289f4f2ea44fd7b5ad1124f294d753a93ad0aa90e0896b8222705331ed",
+      "bytes": 4660,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/56180e-lab",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/lab-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/56180e-lab/dynamic/400/color.webp",
+      "sha256": "032c3c98c4f72b785b4c866ef3c3af3b012cc20691ca7d9b88724e187ed44da4",
+      "bytes": 17408,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/56180e-lab",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/leaf-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/2c84d9-leaf/dynamic/400/clay.webp",
+      "sha256": "f0b4dc53e86f4a39990730b518c1009b3aa219609022471322eac583fce9a67f",
+      "bytes": 6692,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/2c84d9-leaf",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/leaf-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/2c84d9-leaf/dynamic/400/color.webp",
+      "sha256": "3d6f65ecb0d4c09415145efc6d05e8e5ca08a3cc45a5acd385f2e607dfed06cc",
+      "bytes": 18476,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/2c84d9-leaf",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/link-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/2d9fa2-link/dynamic/400/clay.webp",
+      "sha256": "da463157e76123067a1f3315d2f5f16c88e988f111d0556b81cc774c6a1627a2",
+      "bytes": 6554,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/2d9fa2-link",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/link-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/2d9fa2-link/dynamic/400/color.webp",
+      "sha256": "fd930ab0e80287b42b047827861219555030f6a61eac604096d51628012db812",
+      "bytes": 16566,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/2d9fa2-link",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/location-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8bbd16-location/dynamic/400/clay.webp",
+      "sha256": "bf8495d6e6f260000350015c3e0ae0b97296ef175de3735f0a43cca53321ba62",
+      "bytes": 4168,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8bbd16-location",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/location-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8bbd16-location/dynamic/400/color.webp",
+      "sha256": "2b5893f563bbbf41a67cbfe08af6472c68e20a2d771e431b236a24c6543932d8",
+      "bytes": 11392,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8bbd16-location",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/lock-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/457612-lock/dynamic/400/clay.webp",
+      "sha256": "8ed39132aed78affc1f9fd57b6cf5d0e43202a6f470bf8a18bfc494e296e095d",
+      "bytes": 5438,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/457612-lock",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/lock-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/457612-lock/dynamic/400/color.webp",
+      "sha256": "fa7a491c1458540dc3aa09927307c9f9447c010afc50b2dfb8241d5d8eebd608",
+      "bytes": 14994,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/457612-lock",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/locker-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/e67951-locker/dynamic/400/clay.webp",
+      "sha256": "6b2d7b61d89d3f7c2e4be7ccce4c95f61bfbafb5362a9783b8042028aa438d49",
+      "bytes": 8164,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/e67951-locker",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/locker-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/e67951-locker/dynamic/400/color.webp",
+      "sha256": "585581c16c10c3543715fc354051312d8579d5c64971e686848a7290c5432831",
+      "bytes": 35332,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/e67951-locker",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/mail-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8924a0-mail/dynamic/400/clay.webp",
+      "sha256": "b910fa640d75de2d0abb6fa1c050e32ece3e4d81cb5589335ecee8fa82e6a0a5",
+      "bytes": 5970,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8924a0-mail",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/mail-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8924a0-mail/dynamic/400/color.webp",
+      "sha256": "6d586d4612604af24495e4f62343eed6540405e12aa8d0a8125422eb31933b57",
+      "bytes": 14806,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8924a0-mail",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/map-pin-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1858b9-map-pin/dynamic/400/clay.webp",
+      "sha256": "c6f2ba5b4b1ebae474b843055854d23e85af08090b66df45626b99d8d9fef536",
+      "bytes": 7306,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1858b9-map-pin",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/map-pin-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1858b9-map-pin/dynamic/400/color.webp",
+      "sha256": "6ae3a5035774a274f87afbb77ed248466c54e0c1bd436c4dc854e7f5ba384208",
+      "bytes": 20150,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1858b9-map-pin",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/medal-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/39121b-medal/dynamic/400/clay.webp",
+      "sha256": "456f699658ee4698104faa1979096062a84c5f4b231e21777f3c5789435f9368",
+      "bytes": 5662,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/39121b-medal",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/medal-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/39121b-medal/dynamic/400/color.webp",
+      "sha256": "6c9a79813bc01c32a8d9bea342ba8200875a23e14d845e87896333acfa605340",
+      "bytes": 27186,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/39121b-medal",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/megaphone-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/313578-megaphone/dynamic/400/clay.webp",
+      "sha256": "b6b73bc1105b0bf45ea4180ee71966b7663a4f8fef8c41ac55cf2b4f576122e7",
+      "bytes": 7402,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/313578-megaphone",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/megaphone-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/313578-megaphone/dynamic/400/color.webp",
+      "sha256": "b8b0a504bbba069dd3c898b1b6a0305d68dbbbdec30debed9b56ea5fe4c6ff69",
+      "bytes": 20200,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/313578-megaphone",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/mic-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/fddbbc-mic/dynamic/400/clay.webp",
+      "sha256": "7600e59187e4fb77601c648b798edc091a2c39206064316c29dbbb3a4bf31512",
+      "bytes": 14072,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/fddbbc-mic",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/mic-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/fddbbc-mic/dynamic/400/color.webp",
+      "sha256": "5937eacbb10fc91c46a3d08de7c3c224c77c53bffabcdb9e4d2913cb6c5df1ad",
+      "bytes": 29440,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/fddbbc-mic",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/mobile-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1fded0-mobile/dynamic/400/clay.webp",
+      "sha256": "9f280851166015bde1a144e7588300d652f29b5ae49cb2eca33ca89a7db05db8",
+      "bytes": 5102,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1fded0-mobile",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/mobile-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1fded0-mobile/dynamic/400/color.webp",
+      "sha256": "3167e9d0dfe0c42174167ed908b61c4d1ddd4b1fcdc48606f7d8e248e07b57e1",
+      "bytes": 12636,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1fded0-mobile",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/money-bag-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/36f0c6-money-bag/dynamic/400/clay.webp",
+      "sha256": "cd22638256183f1f69fb4b4313d356e01532bd34a489f95c592a9cfb1db87c64",
+      "bytes": 8904,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/36f0c6-money-bag",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/money-bag-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/36f0c6-money-bag/dynamic/400/color.webp",
+      "sha256": "5a0ff3da51d31ce9fdb8dc95bdc339d28c1b4ca83a29987d9459b03f095355fc",
+      "bytes": 43206,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/36f0c6-money-bag",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/money-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/634add-money/dynamic/400/clay.webp",
+      "sha256": "9e840fb862dea822ed32cba38cebe1c5f5ad370266aab14140fe87899c46b7c6",
+      "bytes": 7082,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/634add-money",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/money-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/634add-money/dynamic/400/color.webp",
+      "sha256": "8a0003dedd5f626b96fe6045efbeb4bfe08fa24ebdb4635cf98021b0ebf87189",
+      "bytes": 15234,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/634add-money",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/moon-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/a63030-moon/dynamic/400/clay.webp",
+      "sha256": "5407c4910e7a27f02a314443f452255010425e684c404bfc1af7014803522f15",
+      "bytes": 5170,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/a63030-moon",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/moon-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/a63030-moon/dynamic/400/color.webp",
+      "sha256": "ec4b356c318b2f401986683d5ee1545f95c7060532919f4842718a468d9511a0",
+      "bytes": 10336,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/a63030-moon",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/music-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/331e9c-music/dynamic/400/clay.webp",
+      "sha256": "e03c2b66ebe087528bc2a799715da37e5104b4f126cd50e64a6dedaa47633649",
+      "bytes": 4378,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/331e9c-music",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/music-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/331e9c-music/dynamic/400/color.webp",
+      "sha256": "bd17dd5c92ec79128400c6ce9e68e5d51ed157bd0235721d3f18b19ad96bf320",
+      "bytes": 10672,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/331e9c-music",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/next-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/cdb20a-next/dynamic/400/clay.webp",
+      "sha256": "eeaead18780ef4ea2515c297562dd683c0c4c547fbd79e387809036a5f259786",
+      "bytes": 4774,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/cdb20a-next",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/next-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/cdb20a-next/dynamic/400/color.webp",
+      "sha256": "ef3b3d7863f1a2942a7b5a6f9e930b20c8920711464ed1970cde83c4cfef2554",
+      "bytes": 14216,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/cdb20a-next",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/notebook-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/628100-notebook/dynamic/400/clay.webp",
+      "sha256": "7e9b2a19497c42ab8955ec4cf025fca72afa3a25bdfa6dfe154ccb75b72eb4df",
+      "bytes": 8402,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/628100-notebook",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/notebook-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/628100-notebook/dynamic/400/color.webp",
+      "sha256": "601a2d841e5e2b1c9b9ff0347b568974c8b8c8b496a46b3655e606d7503deb20",
+      "bytes": 21868,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/628100-notebook",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/notify-heart-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/196608-notify-heart/dynamic/400/clay.webp",
+      "sha256": "a7dc6e7ceba6d544bc330e3c5f56a6da17ceedf40a7c195ed414bc923273a24a",
+      "bytes": 7630,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/196608-notify-heart",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/notify-heart-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/196608-notify-heart/dynamic/400/color.webp",
+      "sha256": "88271a4d8bb86a30ec0a48c9f04f3ca5b129e42f123cda5f542d48b9384008f3",
+      "bytes": 19200,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/196608-notify-heart",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/painting-brush-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/c2395b-painting-brush/dynamic/400/clay.webp",
+      "sha256": "4bbbd2c14d65f06dbdd749912b6f2113d59b12dfbfd5ed48be5ef58f0496252e",
+      "bytes": 4008,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/c2395b-painting-brush",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/painting-brush-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/c2395b-painting-brush/dynamic/400/color.webp",
+      "sha256": "1e7996bef9c833326559579cdfd341b42d0532da9a604a36af40e43b6dc45e31",
+      "bytes": 13844,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/c2395b-painting-brush",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/painting-kit-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/fcbbf1-painting-kit/dynamic/400/clay.webp",
+      "sha256": "43c31bd011e035e5787a9669e4b323bde0aa580efd0d39f2f2145bcadd07a1ff",
+      "bytes": 7456,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/fcbbf1-painting-kit",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/painting-kit-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/fcbbf1-painting-kit/dynamic/400/color.webp",
+      "sha256": "94b11b29554a701eed4ba2fb6f7b970cb7b3d2d07011587e1cb5ccacca821b0f",
+      "bytes": 23112,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/fcbbf1-painting-kit",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/pause-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/fd6d80-pause/dynamic/400/clay.webp",
+      "sha256": "a2ddb9dff14691ccd29d4137045ed69b8784905020f750013b91b7d6a04f3615",
+      "bytes": 3914,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/fd6d80-pause",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/pause-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/fd6d80-pause/dynamic/400/color.webp",
+      "sha256": "260f9de2f0feac5b09e5f67fe30caa03c3187adbb0108b2264970e76617dbc25",
+      "bytes": 11944,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/fd6d80-pause",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/pencil-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/66b0f8-pencil/dynamic/400/clay.webp",
+      "sha256": "ce2c0772eac1da5d9a39ac0ea346ae76223e5f5ae2b92a0e8079867806c32d21",
+      "bytes": 3482,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/66b0f8-pencil",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/pencil-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/66b0f8-pencil/dynamic/400/color.webp",
+      "sha256": "f66bf1de4764d52598bc8d70fdf7d5e6f262fc9808a6fc3ebfe763fd8b28ab9e",
+      "bytes": 10628,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/66b0f8-pencil",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/picture-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/19312f-picture/dynamic/400/clay.webp",
+      "sha256": "04fb3167f00b295c33168d9624caf996318af0b97db68d1306d52a195b4a7e03",
+      "bytes": 7182,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/19312f-picture",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/picture-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/19312f-picture/dynamic/400/color.webp",
+      "sha256": "bd7166ef07669ff934d47ca8e263280ba55bc2c08a363885813995bbe10f6276",
+      "bytes": 19518,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/19312f-picture",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/pin-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ae1a5e-pin/dynamic/400/clay.webp",
+      "sha256": "fc7666f3478eba48d360f6ed76207c1700c36690638a9a2bb8fb1743bce2b251",
+      "bytes": 4894,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ae1a5e-pin",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/pin-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ae1a5e-pin/dynamic/400/color.webp",
+      "sha256": "8830d1b1b664832b0949d757e133716adcbb0b37dfb3a0056eacf841897bfd70",
+      "bytes": 12362,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ae1a5e-pin",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/play-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/866e45-play/dynamic/400/clay.webp",
+      "sha256": "1960cddf82aabffb0392d3ad591743d442fb7b3936287ccd4d621736eddc3e23",
+      "bytes": 2902,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/866e45-play",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/play-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/866e45-play/dynamic/400/color.webp",
+      "sha256": "472a4b94648debf4319abe3bda3764b1cfb98d6a07360c89fda4e6e92c083c1e",
+      "bytes": 8970,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/866e45-play",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/plus-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/33bdc6-plus/dynamic/400/clay.webp",
+      "sha256": "a27c5ce581cdfe21b4f285654e4cbba9e1f51a8fafb37448cd22ef6c1cddcac0",
+      "bytes": 3638,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/33bdc6-plus",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/plus-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/33bdc6-plus/dynamic/400/color.webp",
+      "sha256": "35461282b633317f0fa8b577aa9bc280b48c1e92348e9e6ed18c28870acbc74c",
+      "bytes": 9832,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/33bdc6-plus",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/pound-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1358b6-pound/dynamic/400/clay.webp",
+      "sha256": "6e2c81385adff2abc839b770ace5f01f6c17dabfc488fc0aa849d0b72de5591f",
+      "bytes": 6578,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1358b6-pound",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/pound-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1358b6-pound/dynamic/400/color.webp",
+      "sha256": "0fa605674bceed6da7c497ff01b912c433ac45fa9088b7a3bce8fb2edeafb037",
+      "bytes": 16280,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1358b6-pound",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/puzzle-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/a68576-puzzle/dynamic/400/clay.webp",
+      "sha256": "d920f44450d85dcea54e9b3adb119f80610ccf4751f9973724c0819beecaec0c",
+      "bytes": 7024,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/a68576-puzzle",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/puzzle-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/a68576-puzzle/dynamic/400/color.webp",
+      "sha256": "faf0d02c27e46a5b93ab8d0483c56b82403c4bcaa2900928815bb3b3ce06e688",
+      "bytes": 16728,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/a68576-puzzle",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/ribbon-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b0b258-ribbon/dynamic/400/clay.webp",
+      "sha256": "48c9a93f1210825dcc760dde704bc85354ecc4219bc341b58bd0b803330dde58",
+      "bytes": 7794,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b0b258-ribbon",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/ribbon-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b0b258-ribbon/dynamic/400/color.webp",
+      "sha256": "7db37f4981c223a3728a528bd32df40d9f77ccb510a22062e8707ac086f0049e",
+      "bytes": 19682,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b0b258-ribbon",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/rocket-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/744cc0-rocket/dynamic/400/clay.webp",
+      "sha256": "17e6d8d3a6f91923a11bc9bf21c23d94d71c8629a88a67591df29495b85c40eb",
+      "bytes": 6088,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/744cc0-rocket",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/rocket-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/744cc0-rocket/dynamic/400/color.webp",
+      "sha256": "f36e5a2f193d361c888510ced3817b02ef7eca5cbbc9bcc75da3cf5ace14b130",
+      "bytes": 19174,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/744cc0-rocket",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/roll-brush-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/fc0a5a-roll-brush/dynamic/400/clay.webp",
+      "sha256": "16cb38a3bfec0102dbba363942fba777d8062a41780a8a670c56ed5e68810e75",
+      "bytes": 5958,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/fc0a5a-roll-brush",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/roll-brush-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/fc0a5a-roll-brush/dynamic/400/color.webp",
+      "sha256": "82d7ac606f5d3cc07ac2657eaa4563326da3feb8b1d5757840b29ed1b7bfd850",
+      "bytes": 18380,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/fc0a5a-roll-brush",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/rupee-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/879a83-rupee/dynamic/400/clay.webp",
+      "sha256": "bf4d703116d82ca2431e096253282fb774e2ab8d51dcc3fdfeee5b43f2c66b1f",
+      "bytes": 7176,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/879a83-rupee",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/rupee-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/879a83-rupee/dynamic/400/color.webp",
+      "sha256": "52e8940cbdb403fab75b822cea1ef8db46a2883a67047ba86c2ac18dcca1ee42",
+      "bytes": 16208,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/879a83-rupee",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/scissor-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/e94351-scissor/dynamic/400/clay.webp",
+      "sha256": "9de0f0a4dd41cf429d7d4fb7f6a8cd622f3841a227271991f9028fbadac11000",
+      "bytes": 7002,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/e94351-scissor",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/scissor-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/e94351-scissor/dynamic/400/color.webp",
+      "sha256": "6fd202a2a933837f77a9248b9a77f4dede33b777994b33d98e26ca56842cb4d9",
+      "bytes": 19244,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/e94351-scissor",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/setting-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/7e47be-setting/dynamic/400/clay.webp",
+      "sha256": "be0a6c0a68f766ac986b0d4cfdefc9f9c261d97661d8d5837ef9eed559b05847",
+      "bytes": 7124,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/7e47be-setting",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/setting-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/7e47be-setting/dynamic/400/color.webp",
+      "sha256": "708da7ac9b7e0be43da8409e5dd6fb01dd08e880ef014e6241655b2a15c791a3",
+      "bytes": 19514,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/7e47be-setting",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/shield-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b91186-shield/dynamic/400/clay.webp",
+      "sha256": "6be6ff54e6ff19f8a9d7c9fa7888c2395ad15542b4a278d6e1c8450a9b85cff3",
+      "bytes": 5674,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b91186-shield",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/shield-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b91186-shield/dynamic/400/color.webp",
+      "sha256": "68d37969a1ca080e2e8f7eb61fff54bfcb15230a1f571007c96a0fbe4f07fdbe",
+      "bytes": 27284,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b91186-shield",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/sphere-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8034f3-sphere/dynamic/400/clay.webp",
+      "sha256": "24db606652d014972cb83c750f0974d918c24627a8ad3dabb4f4b1e197efd9b5",
+      "bytes": 5328,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8034f3-sphere",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/sphere-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8034f3-sphere/dynamic/400/color.webp",
+      "sha256": "031c4605f4c029c600bc03ab40de58cd14365c6f23c760a33a265d5f67083968",
+      "bytes": 13722,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/8034f3-sphere",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/star-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/17125d-star/dynamic/400/clay.webp",
+      "sha256": "5632e83d4d00820c25303d0c7f914ace3e10becf4f009700546694b8c18df8ab",
+      "bytes": 5202,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/17125d-star",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/star-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/17125d-star/dynamic/400/color.webp",
+      "sha256": "38d12841afa7be506bfa044da1b22da4e2a26a60f86856cfd7f71d4c53d12c5c",
+      "bytes": 11206,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/17125d-star",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/sun-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/801da3-sun/dynamic/400/clay.webp",
+      "sha256": "44fc709cf0e8a78e7b4cfc27e8bbb55de47f19860f7e18ca672221435252d0f9",
+      "bytes": 5872,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/801da3-sun",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/sun-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/801da3-sun/dynamic/400/color.webp",
+      "sha256": "d1fa5b2e7db631947e89efcdf7812d402fa854d24023272e88787221776a5d72",
+      "bytes": 13556,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/801da3-sun",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/takeaway-cup-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/abab3a-takeway-cup/dynamic/400/clay.webp",
+      "sha256": "1043f24aeb25757b687894df44e2230f78fc6549ac56c30bf1ce0dca8fddadb5",
+      "bytes": 6848,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/abab3a-takeway-cup",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/takeaway-cup-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/abab3a-takeway-cup/dynamic/400/color.webp",
+      "sha256": "44f8a513accff78236ce6547815fe0282fa4b1ac8f268918a99b47575a824666",
+      "bytes": 20712,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/abab3a-takeway-cup",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/target-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/49b6f4-target/dynamic/400/clay.webp",
+      "sha256": "70fd5443f1c058ba40b97411cb08224d92a7f7ac1d392ebd3f316b08df736a2c",
+      "bytes": 7630,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/49b6f4-target",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/target-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/49b6f4-target/dynamic/400/color.webp",
+      "sha256": "2ea37dec24eeb0ff0a9c33cedea6aea67b5c2dda76fee5b504af3ce4c92c91bd",
+      "bytes": 21000,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/49b6f4-target",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/tea-cup-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/845bf0-tea-cup/dynamic/400/clay.webp",
+      "sha256": "b7f8ba567f8f142bed78800c408ce3ad5c64c434f52a31d6f6f508fd79cd19ad",
+      "bytes": 7034,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/845bf0-tea-cup",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/tea-cup-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/845bf0-tea-cup/dynamic/400/color.webp",
+      "sha256": "ed6e9bed66ee6d45e09b936a6da6a90b25c69e2081e39d45cec94f090cc70d54",
+      "bytes": 18434,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/845bf0-tea-cup",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/text-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f33986-text/dynamic/400/clay.webp",
+      "sha256": "a93b73eb40fde86bcb720d3a533710408bf467c74374c0c4498f9d152722ab44",
+      "bytes": 5292,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/f33986-text",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/text-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f33986-text/dynamic/400/color.webp",
+      "sha256": "8616079b358fcc3a947ec712d8d11cdd8c1bd462e954475c166189a5a3ee0a0f",
+      "bytes": 13000,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/f33986-text",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/thumb-down-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/d891e3-thumb-down/dynamic/400/clay.webp",
+      "sha256": "5646ed8c1338f6d0e4bafd085d7c3fd835cf454a9f53399e0a73f4dc5c07a323",
+      "bytes": 7186,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/d891e3-thumb-down",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/thumb-down-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/d891e3-thumb-down/dynamic/400/color.webp",
+      "sha256": "67ee04a1ee3c4723478ae9ffa60efa77d57a682e8a6a1db94a4cbea2c580d6d7",
+      "bytes": 15000,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/d891e3-thumb-down",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/thumb-up-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/4e7918-thumb-up/dynamic/400/clay.webp",
+      "sha256": "3a3869f7aabe36f2274da5b04eed760997b1c453fd114abe5b51854b8cfc1b90",
+      "bytes": 6728,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/4e7918-thumb-up",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/thumb-up-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/4e7918-thumb-up/dynamic/400/color.webp",
+      "sha256": "9478c7d0d1aef02fb735abcbd47146f8ec6a317826a16f2ef65e2d54a15f034c",
+      "bytes": 14308,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/4e7918-thumb-up",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/tick-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1b714e-tick/dynamic/400/clay.webp",
+      "sha256": "a415493dd19515ffc5f05a5a55a6e4519e11e09779479591d94a524486d1ccdf",
+      "bytes": 2754,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1b714e-tick",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/tick-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1b714e-tick/dynamic/400/color.webp",
+      "sha256": "57bf078f475b0bcbc9126866ea69ae25ab2c964dc73e5cc8bac74b64150caeb2",
+      "bytes": 8264,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/1b714e-tick",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/toggle-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/6d3198-toggle/dynamic/400/clay.webp",
+      "sha256": "d9ba5aa9d89a2badbcf33b7eaf71b20c65535a1511c89ad07fb3cba765a042cc",
+      "bytes": 5358,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/6d3198-toggle",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/toggle-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/6d3198-toggle/dynamic/400/color.webp",
+      "sha256": "40f4e93a73c08cf49d287aa7c0f711449b54aeb9693a35e439f7f112d0a1f01f",
+      "bytes": 14050,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/6d3198-toggle",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/tools-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ff5be0-tools/dynamic/400/clay.webp",
+      "sha256": "4ced9bad8aaed342f327a1875d3bea778466282f9b6f120303e25a6e384d2d31",
+      "bytes": 7356,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ff5be0-tools",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/tools-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ff5be0-tools/dynamic/400/color.webp",
+      "sha256": "fe170f91b6ae102f4778a86b24dd5bde82ea40828e0257712d9ae370fa1570cb",
+      "bytes": 18998,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/ff5be0-tools",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/trash-can-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/add2ea-trash-can/dynamic/400/clay.webp",
+      "sha256": "796bab4b2c58e5800664069594a64c3153c9ebd6c1c5daaae8f8299833bdec8f",
+      "bytes": 7464,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/add2ea-trash-can",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/trash-can-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/add2ea-trash-can/dynamic/400/color.webp",
+      "sha256": "53aa1d509544d680f50babe6a2f9dbb9f5bd9504bf8325f34cc301eb39f91e8d",
+      "bytes": 18568,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/add2ea-trash-can",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/travel-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/fa6099-travel/dynamic/400/clay.webp",
+      "sha256": "545573c3b9547bc6ed26a6191583007b9cf9c4f124e34e12419e0cfd988b4030",
+      "bytes": 7876,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/fa6099-travel",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/travel-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/fa6099-travel/dynamic/400/color.webp",
+      "sha256": "eb37cded3b5be10c9539e274cb11eefb47bd66af1e4db2065fc32c7eaf198540",
+      "bytes": 31278,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/fa6099-travel",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/trophy-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/49654f-trophy/dynamic/400/clay.webp",
+      "sha256": "688a5b7439ae434349188f58dc6fdfad9d2a6fc39f55554c68448bdd9781b814",
+      "bytes": 6304,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/49654f-trophy",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/trophy-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/49654f-trophy/dynamic/400/color.webp",
+      "sha256": "5d716231d3bd7c1e5280130e23bcfe20804ec3534a443f3ec0c29f5a1a802022",
+      "bytes": 18632,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/49654f-trophy",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/umbrella-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/3f82a3-umbrella/dynamic/400/clay.webp",
+      "sha256": "37579c63ab0cae804a70825722fa1148197e0d32e6bbe388b938d7430f859ca8",
+      "bytes": 5932,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/3f82a3-umbrella",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/umbrella-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/3f82a3-umbrella/dynamic/400/color.webp",
+      "sha256": "aa97094b954b70e764007009566182021e99ba36c18b4bb98a591267cf9962c5",
+      "bytes": 15480,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/3f82a3-umbrella",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/video-cam-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b1dccf-video-cam/dynamic/400/clay.webp",
+      "sha256": "4cf6044231ae84bbbb3a2a3b76d369ad81deef616c39eb3b547fafa83efe68bc",
+      "bytes": 6892,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b1dccf-video-cam",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/video-cam-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b1dccf-video-cam/dynamic/400/color.webp",
+      "sha256": "35d116844de73b9b94d764ba43a40cacf3a490bbc2385e71d1852a7e1b346379",
+      "bytes": 22582,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/b1dccf-video-cam",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/wallet-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/7d956f-wallet/dynamic/400/clay.webp",
+      "sha256": "e40c79ce7983a69d8fed567b5135513e3b9e157461098419bb51b07e31baae36",
+      "bytes": 10224,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/7d956f-wallet",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/wallet-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/7d956f-wallet/dynamic/400/color.webp",
+      "sha256": "3b69050b07b5587dc60246e50c25ae390dcb8740bc6a10afbcde7ac0c1394f21",
+      "bytes": 32100,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/7d956f-wallet",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/wifi-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/16f789-wifi/dynamic/400/clay.webp",
+      "sha256": "600cdf174eaf4e18aa671d9d0212ab99cece7519f19dc73a31d429c767219852",
+      "bytes": 7532,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/16f789-wifi",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/wifi-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/16f789-wifi/dynamic/400/color.webp",
+      "sha256": "52389accf02dc6b9306664a47c96b910d8ef1ee9f7c185fef3f3badbc42079c9",
+      "bytes": 20966,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/16f789-wifi",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/yuan-clay-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/5fdffa-yuan/dynamic/400/clay.webp",
+      "sha256": "c946fbb4320a605e88796a67116bf810dfb565745fdf85772aa291780c7eb50a",
+      "bytes": 6722,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/5fdffa-yuan",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/icons-3d/3dicons/originals/yuan-color-400.webp",
+      "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/5fdffa-yuan/dynamic/400/color.webp",
+      "sha256": "3a8e2f991f975d4d530e58beab0f8cfb42e116d569dea1b36061c7874747a7f3",
+      "bytes": 16322,
+      "source": "3dicons",
+      "source_url": "https://3dicons.co/icons/5fdffa-yuan",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
     },
     {
       "dest": "assets/icons-3d/fluent-emoji/originals/articulated-lorry.png",
@@ -3019,6 +5427,986 @@
       "bytes": 86742,
       "source": "Open Doodles",
       "source_url": "https://www.opendoodles.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/humaaans-scenes/originals/hero-1.svg",
+      "url": "https://cdn.prod.website-files.com/5bff8886c3964a992e90d465/5c0080fe9e397d3325abcf93_hero-1.svg",
+      "sha256": "4bf61328fc9bf414ba18a06f95f30776426574070d1eb13ca9edec2918ccc865",
+      "bytes": 12437,
+      "source": "Humaaans (site scenes)",
+      "source_url": "https://www.humaaans.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/humaaans-scenes/originals/hero-2.svg",
+      "url": "https://cdn.prod.website-files.com/5bff8886c3964a992e90d465/5c00fa0eb8b0816e1a10dfe6_hero-2.svg",
+      "sha256": "5d23b05de0de04f717347f129ba30c67c16e05650f6c30cac8c4c08c165470ad",
+      "bytes": 8381,
+      "source": "Humaaans (site scenes)",
+      "source_url": "https://www.humaaans.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/humaaans-scenes/originals/hero-3.svg",
+      "url": "https://cdn.prod.website-files.com/5bff8886c3964a992e90d465/5c00fa3ad82b40e853c9952f_hero-3.svg",
+      "sha256": "c5356c3123cd7f9e421bdae882efd59ee292dc275cd3a2622f07bc1670b85a15",
+      "bytes": 9295,
+      "source": "Humaaans (site scenes)",
+      "source_url": "https://www.humaaans.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/humaaans-scenes/originals/hero-4.svg",
+      "url": "https://cdn.prod.website-files.com/5bff8886c3964a992e90d465/5c001deda8e61a2c3ad905e5_hero-4.svg",
+      "sha256": "7368cc58a3af7e6f18fde640acfc97bd79f39c4e97debb2e28479d87e4aaa57f",
+      "bytes": 10827,
+      "source": "Humaaans (site scenes)",
+      "source_url": "https://www.humaaans.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/humaaans-scenes/originals/wide-shot.svg",
+      "url": "https://cdn.prod.website-files.com/5bff8886c3964a992e90d465/5c00621b7aefa4f9ee0f4303_wide-shot.svg",
+      "sha256": "28f27309347ea05d6b88149d0edd9ed2ba2aff4269e0e6b07412b605e345aee8",
+      "bytes": 81532,
+      "source": "Humaaans (site scenes)",
+      "source_url": "https://www.humaaans.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-105.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535dd92b568a729c1c42f5_peep-105.svg",
+      "sha256": "c590bb4b6893779edc11dfebdc0d398788bffec885540c75020e9f751515c5b7",
+      "bytes": 24606,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-11.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53517d8becbf5fe24ff444_peep-11.svg",
+      "sha256": "6517210e7a772451deb53942e1f2e89b13e3ee8e16e7f967f41ab7c0d170a004",
+      "bytes": 32701,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-13.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5351b17371bb6c489ad0cc_peep-13.svg",
+      "sha256": "829e09851dee7485d0e77dea6c3f2487ecf87b64dd76ff2609d2f7738e805d8c",
+      "bytes": 32739,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-14.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5351d6550b7663a1f206ad_peep-14.svg",
+      "sha256": "ea5dbb65bcad5f3703455e8f01eea9e7c0971bc4a0b89586892564a94438d787",
+      "bytes": 59441,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-18.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535256550b761288f23a7b_peep-18.svg",
+      "sha256": "ecec146f973847117ef332b24639d58421ba7015ef3f363cc96a92f1b5af4b45",
+      "bytes": 39986,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-2.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e532a4c258ffe237b8ef2c1_peep-2.svg",
+      "sha256": "6dcdec15ec142e1bbb7c22b4eb3c78fa4da8922d7b65e9315da42b9d856e6b34",
+      "bytes": 40682,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-20.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5352b1c99250785ac5ab18_peep-20.svg",
+      "sha256": "5cd5841f9012e412bdbbd12fcb60274c78631e29184da53da505f31cdad39e18",
+      "bytes": 81301,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-22.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53534d67293a6fe95a9616_peep-22.svg",
+      "sha256": "06088b7debd06d68237ac90888454c7aaa7a7786fefa2435f22862b33068eaa2",
+      "bytes": 25162,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-24.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53537dd39923575a522de0_peep-24.svg",
+      "sha256": "a97770395a496399fc290eb3773aa63ac2e6e8c22ca94d817e1032e88a5d15a6",
+      "bytes": 73311,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-26.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5353e82b568af2d916cbbd_peep-26.svg",
+      "sha256": "9f11ae4233a1b619f04668a83e6c19a736aeb88d3d3fce14e478a6190e2d9b99",
+      "bytes": 31627,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-28.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535421d399233b9b529696_peep-28.svg",
+      "sha256": "8278a7e9a26424c68941db99971e4691277f4cf32338a3b4c1e6201b3516fba3",
+      "bytes": 40311,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-29.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53543d8e2493ff6d04cae9_peep-29.svg",
+      "sha256": "441d6da7429b0f1176402cb69c197db589e3e14ee9f78b5086d1f5a55d8c1829",
+      "bytes": 24892,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-32.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5354c88e249320e005285e_peep-32.svg",
+      "sha256": "6e2564d398f3639d429df04eb210576e7e53e38b8060e9abd7b3505845d33e7d",
+      "bytes": 57998,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-34.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5355117488c21dec47cfba_peep-34.svg",
+      "sha256": "213ee336c2b39f43283e914cfee8027c8f3b0cd39663e5e97472785b2310b72b",
+      "bytes": 39672,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-36.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53554e46008016518d52e4_peep-36.svg",
+      "sha256": "c25021e8df1dd54d385964a7a5bf10df25ff1a4bc6174bd5e204499dd58bc66d",
+      "bytes": 34732,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-39.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535637d87131637b0e4379_peep-39.svg",
+      "sha256": "048fb4da33ea8dc58b47f0aa3e3b69afef94fc2f548bfbe037c72f2ae1d47075",
+      "bytes": 65753,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-40.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535652f5fa1ac5ecf7d744_peep-40.svg",
+      "sha256": "6977d8dd023d5a2b6dffc6f6fce8a428d38b7419914f6bc36a037d0cd70dc3eb",
+      "bytes": 40842,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-42.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535686f5fa1a3aa6f812cb_peep-42.svg",
+      "sha256": "8a961220600e92b875fb32b8b6322b233fa8fa328e25d5c73e555ed36c69d9b8",
+      "bytes": 33117,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-44.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5356be67293a8a335c71b0_peep-44.svg",
+      "sha256": "2c595bff2332bb1e052185b3e8330cefd914b87277836c88be05c16d42b72b19",
+      "bytes": 38704,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-45.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5356df7371bb368f9e42af_peep-45.svg",
+      "sha256": "d9c9d8f9ca55a9a63bd2309c8ee3599ca1c0d6cdb48b29b68adb045d4a10fa9a",
+      "bytes": 53227,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-46.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53570264109d16a7014c37_peep-46.svg",
+      "sha256": "ee843e95d1d35c1404836602c472526cc5e841147657b8bec3c0e5d54eb4602a",
+      "bytes": 44224,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-47.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535720d39923630d5487d7_peep-47.svg",
+      "sha256": "53ecf33b3e91d99b11b75ce0d9aa0f39376e8760c03bdea0c5ce9bb75f6ad571",
+      "bytes": 29942,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-48.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53573df5fa1a2163f8ed70_peep-48.svg",
+      "sha256": "6eb91e428d2064d811083d03c7b9adb293214c1e59268523fd49e5a041923202",
+      "bytes": 36886,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-49.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53575a550b769098f5249d_peep-49.svg",
+      "sha256": "c8698bec327c31fe4bcdefa5012e4dfc551b6121c1053ad4cad9686183ae228b",
+      "bytes": 41398,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-51.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53578d550b76b873f53c46_peep-51.svg",
+      "sha256": "63dc0870b362b0f66616f5f667d8faf3818007cc87f257e76c7de099a2e92088",
+      "bytes": 28834,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-52.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5357a8c992500f5fc84f40_peep-52.svg",
+      "sha256": "fc9e20365c5c0536e0527f94f1ede60b2977e827c36655c8eabc358017a21a73",
+      "bytes": 61830,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-55.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535822c99250c79ec8c2e3_peep-55.svg",
+      "sha256": "ffc2582700f5eff3be855a41dfbb04be22d2a51b8fd09cb33e7c112f49a3d4a2",
+      "bytes": 29541,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-58.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5358707371bb635d9f3338_peep-58.svg",
+      "sha256": "2d70c105a846c5bd54f835e1baec976f464331ce017059589826bd2965c6d6b4",
+      "bytes": 29372,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-59.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5358878e2493fbea064dd9_peep-59.svg",
+      "sha256": "e8a000aeb56760898371869e628eec79f7860714fba02cd740833780ecea2e08",
+      "bytes": 46705,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-62.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5358df64109d4cdc019647_peep-62.svg",
+      "sha256": "2a799636dfc685d0fe9f51fd69c95467d5ecdf21c3c366523d5082c12c597cc0",
+      "bytes": 47742,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-65.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535935f5fa1a5daffaf786_peep-65.svg",
+      "sha256": "68cf4547944fa767cfc05f963c5634c2e5df7b7dacffc191063b8f63f8a7c5da",
+      "bytes": 29372,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-67.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53596f8e24933d7a06b0c7_peep-67.svg",
+      "sha256": "1a8cbbebf4b1a796a7e67e66798cabc50c020a2fdefc165fcd167b24042248bb",
+      "bytes": 41388,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-7.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5350f9d399238698511b2f_peep-7.svg",
+      "sha256": "78085be066372871820677b3b8cd0c02d5593a7ba7b0eb3862c6bf3cae21ca8f",
+      "bytes": 39808,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-75.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535a648e249323fd077d2b_peep-75.svg",
+      "sha256": "813c9a0692f3e8c19436a31adf2e50d842642d60e3c1f90497e0035f3047d87e",
+      "bytes": 26810,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-78.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535ac39b55b0379854a1d8_peep-78.svg",
+      "sha256": "42793dce2038fc955974cb33fb75369531213f121274eba7aad620292dcf49c0",
+      "bytes": 51250,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-80.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535b00550b76252bf719e6_peep-80.svg",
+      "sha256": "b69c383e1e104ea8a8606d49d19b0a8d86452c00682693c287e3c192db716ff3",
+      "bytes": 32961,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-81.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535b1d67293aaf6b5e7a33_peep-81.svg",
+      "sha256": "e08e20cffa3a6a453ca15c5e080bbf7b63e82812a37b9ea4ac77307d1409cfa2",
+      "bytes": 40835,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-83.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535b57f5fa1ab5dbfc2764_peep-83.svg",
+      "sha256": "bfb840d675d998a92cf28515362877e973e10ebbb2d58f9e0e88af13471add3c",
+      "bytes": 50226,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-84.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535b7a8becbf1fc35460c4_peep-84.svg",
+      "sha256": "49a74c1057d57d8f136ea33a9facf63cf1e29bde15e682d939ea8aabf38733af",
+      "bytes": 23444,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-87.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535bcfc9925003b4cb6660_peep-87.svg",
+      "sha256": "0275f189003fdfc1a7e4e14020dbd3d59e093f36eafefdca36704713d4d99205",
+      "bytes": 28284,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-88.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535be8d871310468110f17_peep-88.svg",
+      "sha256": "4ab087fbace645a9b0227d60c3e9e5190cd211bd4884280daaf61b334bd3ba9e",
+      "bytes": 35403,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-89.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535c03c6b24912b82c061d_peep-89.svg",
+      "sha256": "fb34679ccdced9f30dd58922ea262d47753737faa257820e3817e6cd462e2e40",
+      "bytes": 35784,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-90.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535c225197058c80a6eabc_peep-90.svg",
+      "sha256": "e43e63445c08a4cb6d295cf18bc354ac35e042e38a321ded67cb2b2a0543cb04",
+      "bytes": 59481,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-91.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535c42c67e79a7a6962d19_peep-91.svg",
+      "sha256": "f5e6f7845897b42f021360edc84ad00cd18d647cbb9c3e3bf9542f5891e8ec1e",
+      "bytes": 30416,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-93.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535c7a550b76084df7d544_peep-93.svg",
+      "sha256": "20e93812e570df9531ec6921ac82a29e8c91dfe0b1c565b295c87755cac5d62f",
+      "bytes": 35673,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-96.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535cd6c67e798b229699d1_peep-96.svg",
+      "sha256": "ddf366f94a172a7bafc08eea0ff5e318e71dfb8d5b513e589859caf1fae4d5a5",
+      "bytes": 47403,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-97.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535cf47488c27eb04a70d1_peep-97.svg",
+      "sha256": "96dfeabba71db9741be210070ee7fca6c632a26e166fa85e3258f90a04ed03ee",
+      "bytes": 40012,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-98.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535d14550b766b43f85cf9_peep-98.svg",
+      "sha256": "59ea109be235d403a5665c80384c4fa315a1297f414a7faba2c5b26f6cbb6bb2",
+      "bytes": 33966,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-99.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535d314600800f758ffa34_peep-99.svg",
+      "sha256": "57861083037183f819e28739836545e55c56934bb60bf13c6205ccab6b84f9f5",
+      "bytes": 35406,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-1.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e532c65d871315ee7fcae9e_peep-sitting-1.svg",
+      "sha256": "50dee3a8f1a82d2b7d4fc0fc8a6325b5432e08f9256cdd3eb5921390eaa41fac",
+      "bytes": 38279,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-10.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535f0d9b55b01d2056cf00_peep-sitting-10.svg",
+      "sha256": "af8d7e0044c1fe1608bfa2754d0aaedbe812b5b9fe2ac74655242bf1b9d6f871",
+      "bytes": 55765,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-11.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535f2ad39923f7d558435b_peep-sitting-11.svg",
+      "sha256": "08417fc682525035adc2c3a06929aa297149a446d779e88e2d3c46fc192e6ccf",
+      "bytes": 37756,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-12.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535f438becbf2fab5619bb_peep-sitting-12.svg",
+      "sha256": "1ec3e10269037194259dc76a43aca43e5f41129702b7ad0a1e2cabe6a0c36b5f",
+      "bytes": 39008,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-14.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535f7d9b55b097be57089f_peep-sitting-14.svg",
+      "sha256": "32d3b9a600c33f1666541dcd96ce90563d1188b6e8c82638655b3f6a071a761b",
+      "bytes": 79121,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-15.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535f96c67e7961f5994532_peep-sitting-15.svg",
+      "sha256": "a63c4b9b071ad62a75cf841224c3ea38617bb4eabbfbcdaaed4988237b466964",
+      "bytes": 78845,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-17.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535fd95197054606a88bd2_peep-sitting-17.svg",
+      "sha256": "2070e61ed1381d132709429127a866d8bff509c4a480d8f0770c2b1e936815f3",
+      "bytes": 33443,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-18.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536006c67e7976719986dc_peep-sitting-18.svg",
+      "sha256": "fdd2238d466b12e13c391eff502f6131a08e45a428a8e9864a0c3239b8cd79b3",
+      "bytes": 35923,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-2.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535e2ce35d38156a694f11_peep-sitting-2.svg",
+      "sha256": "c247b61de194ffad2b14cd7256c724480995a16b95c2a31540d1958e49bea8b8",
+      "bytes": 45338,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-4.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535e658e24935b1b096148_peep-sitting-4.svg",
+      "sha256": "923eec36d10fc37583a8e6c934eb43b7b31368552668bf9c87ad3f2cbabcabc2",
+      "bytes": 40062,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-5.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535e838e249316920983c3_peep-sitting-5.svg",
+      "sha256": "9eed8e2fbe71e1351bd203e4b3fe292df1e4d4efa551b973128ec37ef99c1a5f",
+      "bytes": 44296,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-6.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535e9fc992502f35cd7902_peep-sitting-6.svg",
+      "sha256": "a0e20fa8e8c6afac16466a432315a46f14816e7db9d886cfc340157f621f8e65",
+      "bytes": 42072,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-7.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535eb7550b76782df9e820_peep-sitting-7.svg",
+      "sha256": "ab23b97b0ec13ea7a1bca9f04492b862fd1676eb3562818b65fa69628a88a116",
+      "bytes": 42150,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-sitting-9.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e535ef19b55b0b01256c383_peep-sitting-9.svg",
+      "sha256": "3f9c4836141437ba9dcceb8e90b09a9bf7cc9e36900170af27c457a52768457f",
+      "bytes": 38536,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-1.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536061519705b96fa8d804_peep-standing-1.svg",
+      "sha256": "e1407cb746080b97d0e8b73bd2919979148ac13e5312b446b22d669b8013e449",
+      "bytes": 67527,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-10.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53613f9b55b0a5a457c452_peep-standing-10.svg",
+      "sha256": "dbb5094014315744cca7e73d3387722df73bdb1a5be8007a9c208b9710042b28",
+      "bytes": 47567,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-11.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5361909b55b0502657e357_peep-standing-11.svg",
+      "sha256": "ae98aefaf10d95878bfeed159173064b276aa3746e40f3cae62125cd305ddfff",
+      "bytes": 35861,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-12.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5361abc992503993ce737e_peep-standing-12.svg",
+      "sha256": "8a9529aaf258ad2ace3adf3625b2a6b9ddf8bcdc6a8d8313aea0bcb90193fc21",
+      "bytes": 74095,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-13.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5361ccd3992383f7595afc_peep-standing-13.svg",
+      "sha256": "a8a87c1247b6b54d7319cba4f95c83a46385d1b0f9250054960719941989146b",
+      "bytes": 46063,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-14.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5361e9f3aa4be48230418f_peep-standing-14.svg",
+      "sha256": "36f34dd417a5a839102e983396872459fc46abc77428f3470eac02c0048ec781",
+      "bytes": 57232,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-15.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536210c67e798fb29b1e94_peep-standing-15.svg",
+      "sha256": "887a47e61a3be67ad9fac118d8d78469300258bcc01003de378643318332c060",
+      "bytes": 54693,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-16.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53622ec67e7957fc9b32e0_peep-standing-16.svg",
+      "sha256": "4776a6f7d5eeda7bbe5282f87cd3f1a3eb0f3853755d3562ce871c9ff1e1d9cc",
+      "bytes": 51322,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-17.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53624b9b55b0127f5851cf_peep-standing-17.svg",
+      "sha256": "7025ce2684ffcfff2f2017ffc332ae807e95d3b8befa266ebe66a186d3c03414",
+      "bytes": 50041,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-18.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536266c99250fe47cebfc0_peep-standing-18.svg",
+      "sha256": "319de94001c0d9293e1697428a35baad5f8c2f8189ebbb21e6de3777eccb24a6",
+      "bytes": 46669,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-19.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536281c992503d98cecdc1_peep-standing-19.svg",
+      "sha256": "3757c5e903835bba718d27f4606ca186f33c5b1b0ed1c40c3d98bca6cf8e9cef",
+      "bytes": 44505,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-2.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53607bc67e7906ad99cf5a_peep-standing-2.svg",
+      "sha256": "8829176407a2667abe2973fdd8cc12f1edb0b166d35642c1aaa84b5fbca5a276",
+      "bytes": 64570,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-20.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5362a27488c217864c784d_peep-standing-20.svg",
+      "sha256": "ba347f6a55ae2a4bf3e9e0b61d6e1aadfa250037396d1b6f844dc0d92dc75c19",
+      "bytes": 33028,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-21.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5362c164109d10570651c3_peep-standing-21.svg",
+      "sha256": "5f3b379be2cf13fbcb7d0be93c86c7e6b69e7618c29dc5f4f2d3b4fe754e4b53",
+      "bytes": 38011,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-22.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5362e2f5fa1aefa7ffe47c_peep-standing-22.svg",
+      "sha256": "f1a8454d3348651609893139485cddd3f9f7a784e9c144393e3079ca819a3664",
+      "bytes": 49850,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-23.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5362fa8becbf1d50570b23_peep-standing-23.svg",
+      "sha256": "b25c09bd3f2c2f5538f490bffce60f22caa954acd0da4cd010b3872c83c719fe",
+      "bytes": 53996,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-24.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5363188becbffe8c57172c_peep-standing-24.svg",
+      "sha256": "bf37099a78c2831bea2b775d7f432ea97fb8504a9e56c6c4f18caccd9f0ff878",
+      "bytes": 46092,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-25.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53633a7371bbe22da4c986_peep-standing-25.svg",
+      "sha256": "0c33051d7b39f72328403bd39159a82e44aaef45520f28178914caf0fd3d176d",
+      "bytes": 42154,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-26.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5365e367293a5eb7630824_peep-standing-26.svg",
+      "sha256": "b501d2c2552b3a7d461402788892318f55cedfce9881c6ce8cb1246acc17ca01",
+      "bytes": 31195,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-27.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536601c67e7916da9d1aa5_peep-standing-27.svg",
+      "sha256": "d7ac4962484f1d73708e4f69260e8f60f97decf37e1513d17a534cf8faa45a6c",
+      "bytes": 42903,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-28.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536624f5fa1ac60201cc6b_peep-standing-28.svg",
+      "sha256": "ee8c08ca99ecdea7775b9fb27e4ff87bf556088fd1ba3ad6c98311ff4afb576d",
+      "bytes": 61171,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-29.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53663e7488c27c5e4d068c_peep-standing-29.svg",
+      "sha256": "4d5802ad15444ee86652be7cefa08a917932019a0e0a6c512682d14bf153bada",
+      "bytes": 53100,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-3.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e536097c6b24990d02eef77_peep-standing-3.svg",
+      "sha256": "eeecd4f64dc85e88072f9533073da90df4b17683875e7a26a988fd23264d050f",
+      "bytes": 38146,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-30.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53665cc67e79756a9d2d1a_peep-standing-30.svg",
+      "sha256": "e0308b16a69b44afc97bb89cd8b24cdc6101e4e3bd3068d53aaf53d84000639d",
+      "bytes": 46912,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-4.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5360ba550b761a0bfabd32_peep-standing-4.svg",
+      "sha256": "43be974ee3561925b6e7f669bc29fb2744edb605db797b476e6b3ff9173f730f",
+      "bytes": 38893,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-5.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5360d39b55b049be5795a1_peep-standing-5.svg",
+      "sha256": "48ee978f47511ff66a373dd527072f02da57232edffceb37d0d108bbdc007c8a",
+      "bytes": 34651,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-6.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5360ee67293aa268617c67_peep-standing-6.svg",
+      "sha256": "8f779463fb2f05b1cc1f54859d53d3fe2d81c636f55092fc34d540e415124ad1",
+      "bytes": 43018,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-7.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53610ed3992333c259150c_peep-standing-7.svg",
+      "sha256": "5c2bca5a4b7f0a196fc5bc22d9fd4a60f113d35489a6b22246c4ad62ec022b30",
+      "bytes": 66003,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-8.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e53612767293a6c4f619687_peep-standing-8.svg",
+      "sha256": "5eec9e6928e6357e266439e081413e792a0458189364c0fba078067d98d3c049",
+      "bytes": 45541,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
+      "license": "CC0-1.0",
+      "retrieved": "2026-10-13"
+    },
+    {
+      "dest": "assets/illustrations/people/peeps/originals/peep-standing-9.svg",
+      "url": "https://cdn.prod.website-files.com/5e51c674258ffe10d286d30a/5e5361568e2493c0fa0ae191_peep-standing-9.svg",
+      "sha256": "604e17c6380d4b2de328ff1d325ae9ae588f59ea8a62fcce567bc195e793a973",
+      "bytes": 36626,
+      "source": "Open Peeps",
+      "source_url": "https://www.openpeeps.com/",
       "license": "CC0-1.0",
       "retrieved": "2026-10-13"
     }

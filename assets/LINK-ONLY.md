@@ -20,6 +20,8 @@ Terms re-read 2026-10-13 unless noted. Quotes are short excerpts; the linked lic
 
 ## Resolved since the upgrade brief
 
-- **Humaaans** (Pablo Stanley): the official site states **CC0** ("CC0 Free for commercial or personal use").
-  It is now cleared to vendor. The download is via Gumroad/Blush, so it is ingested from a manual zip like Open Peeps.
+- **Humaaans** (Pablo Stanley): the official site states **CC0**. The 5 scenes on the site are vendored in
+  `assets/illustrations/people/humaaans-scenes/`. The full mix-and-match library is only on Gumroad/Blush, whose
+  checkout asks for an email address, so it is left for the owner to download.
+- **Open Peeps**: CC0. The 93 ready-made peeps on the site are vendored in `assets/illustrations/people/peeps/`.
 - **Open Doodles**: CC0 with direct SVG links. Vendored in `assets/illustrations/people/doodles/`.

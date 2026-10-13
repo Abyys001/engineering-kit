@@ -1,0 +1,925 @@
+{
+  "source": "Kaykit",
+  "source_url": "https://kaylousberg.itch.io/restaurant-bits",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-13",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "restaurant",
+    "kitchen",
+    "food"
+  ],
+  "use_cases": [
+    "restaurant kitchen and ordering scenes"
+  ],
+  "files": [
+    {
+      "path": "bowl-dirty.glb",
+      "sha256": "969ef795c2a73b7dcf22addde8ca13b152971b5e3f5172901c82f37090d0c5a8",
+      "bytes": 9148,
+      "budget": "prop"
+    },
+    {
+      "path": "bowl-small.glb",
+      "sha256": "a75c2c08ebe8525d4e3addaec614e959ab466621d950b3ebd350fafd47027ab8",
+      "bytes": 7904,
+      "budget": "prop"
+    },
+    {
+      "path": "bowl.glb",
+      "sha256": "7c39f65b82aa1ba5ac06183bb0d0a4aa03d915a6ac9423ba0e139d5e43727229",
+      "bytes": 7804,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-a.glb",
+      "sha256": "07a6d33a6d9f3851e29bb6d2a9968d46856a09fb831f1050f35a6575d99a7ae7",
+      "bytes": 11188,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-b.glb",
+      "sha256": "cf674098583f6ff27839164c1a4e67046a9af4fdc77e2c6ef7dfaff2fac4e946",
+      "bytes": 11172,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-stool.glb",
+      "sha256": "f132cd6139cc0c0532e24b68bb26b955e096aec782fa2f1436c38611d775b9b5",
+      "bytes": 8340,
+      "budget": "prop"
+    },
+    {
+      "path": "crate-buns.glb",
+      "sha256": "18479f10f307d0cacf4c1c94255e243af6ff5979ec4d56fb4c240bac832ebb0a",
+      "bytes": 45640,
+      "budget": "prop"
+    },
+    {
+      "path": "crate-carrots.glb",
+      "sha256": "cc69d404bb9b6af45d17e2afecc10cf3aa7bd010687d405ba214d382eb75ca0b",
+      "bytes": 30204,
+      "budget": "prop"
+    },
+    {
+      "path": "crate-cheese.glb",
+      "sha256": "37d5deaf1fc8d709bc162f593627c36776f46cb155ce5037af1d8fc7ceb3edb2",
+      "bytes": 24548,
+      "budget": "prop"
+    },
+    {
+      "path": "crate-ham.glb",
+      "sha256": "ca48d976f2f18dbf6169ef8cb769a4d267b9575afe0d630c1e19ac839f9c5369",
+      "bytes": 14516,
+      "budget": "prop"
+    },
+    {
+      "path": "crate-lettuce.glb",
+      "sha256": "4a2ae570f1483728d29a3de0bd8e0e88c8ba33f547e8410cfd839e3b35744818",
+      "bytes": 32868,
+      "budget": "prop"
+    },
+    {
+      "path": "crate-lid.glb",
+      "sha256": "3c99b9f0582c36eebed33aad6550e17fd77d730bd0a7df398f74f1be184bdeda",
+      "bytes": 8152,
+      "budget": "prop"
+    },
+    {
+      "path": "crate-onions.glb",
+      "sha256": "f0e9e7988b68a2abf56a0d0745558c43f7eb5f323c7987a3ff897ab12025ffa6",
+      "bytes": 28996,
+      "budget": "prop"
+    },
+    {
+      "path": "crate-potatoes.glb",
+      "sha256": "caae817a02760f38d5f0ba21ae97a59cec70d94635567b171a9943b79aee88c0",
+      "bytes": 15628,
+      "budget": "prop"
+    },
+    {
+      "path": "crate-steak.glb",
+      "sha256": "e94de1649cea1a2a1e6906c2ff5a881f85bdb1a04c644694dacc69565b16b555",
+      "bytes": 23712,
+      "budget": "prop"
+    },
+    {
+      "path": "crate-tomatoes.glb",
+      "sha256": "64ad85b9d22b4f8b7b3c0091d076aabc65a7085321ae98ef2f62c159a1bee148",
+      "bytes": 36816,
+      "budget": "prop"
+    },
+    {
+      "path": "crate.glb",
+      "sha256": "380b0f4103526c4289479941786a076d6590a6331a941b59241cc233b5fa4e56",
+      "bytes": 7204,
+      "budget": "prop"
+    },
+    {
+      "path": "cuttingboard.glb",
+      "sha256": "243b8811bff8b62d2ce034f19d4c04050d6fabb47e5a9967535559d97e65bd31",
+      "bytes": 5260,
+      "budget": "prop"
+    },
+    {
+      "path": "dishrack-plates.glb",
+      "sha256": "8c47ace1e315daa222ac7ae2bfe568938cfa82d4873ec13ed34c56424388d551",
+      "bytes": 17848,
+      "budget": "prop"
+    },
+    {
+      "path": "dishrack.glb",
+      "sha256": "bf269de9aefbdb7223072fad8f0c7a8a907011bf77de26664c9d13fb42231be2",
+      "bytes": 9380,
+      "budget": "prop"
+    },
+    {
+      "path": "door-a.glb",
+      "sha256": "c26ebf6e33e5a34e353bb30ea69f10ee4496afd930b969578745fc268d193ade",
+      "bytes": 8572,
+      "budget": "prop"
+    },
+    {
+      "path": "door-b.glb",
+      "sha256": "3506d23a383b003f74aca01581a7a892345c110628d28e4a09bd09d09f9e0e1c",
+      "bytes": 8568,
+      "budget": "prop"
+    },
+    {
+      "path": "extractorhood.glb",
+      "sha256": "07cc9da255f5a7754c00976d6e21ddb6d97323a387801dbcb153eb8db5f5bedc",
+      "bytes": 8832,
+      "budget": "prop"
+    },
+    {
+      "path": "floor-kitchen-small.glb",
+      "sha256": "4e8a44b05dcb9c7d9607b623d2008084926c8096ac95b191a0c93fc61fb6118d",
+      "bytes": 5304,
+      "budget": "prop"
+    },
+    {
+      "path": "floor-kitchen.glb",
+      "sha256": "fdac04c32abc0345bcaff299636b2b5112c12d04982d1355460ef5c33b3095e4",
+      "bytes": 5312,
+      "budget": "prop"
+    },
+    {
+      "path": "food-burger.glb",
+      "sha256": "1bd29d290286ef0ef998ede0e942941e028a3e7db8cdd7d9bc6d2967ac233586",
+      "bytes": 28220,
+      "budget": "prop"
+    },
+    {
+      "path": "food-dinner.glb",
+      "sha256": "981153a9489b2bfecaaffb80f2093f7de9c47b0a72dc9f832accf110818df903",
+      "bytes": 22656,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-bun-bottom.glb",
+      "sha256": "ded106f6dd2101222c1e1524adc8353909bc7f82c1fce558855b73bb832e1b94",
+      "bytes": 6540,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-bun-top.glb",
+      "sha256": "43e501eff73002e897e7d808709a8ecd13e6862a9e9b25f592f4c3f8eecb669a",
+      "bytes": 9468,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-bun.glb",
+      "sha256": "a32d7ea65b2359c446052d4c55b06f9ba9a903cc95246064726703a723cd1039",
+      "bytes": 11160,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-burger-cooked.glb",
+      "sha256": "09532dd2760cd4a219555ce9bae11f11c4f5e12438e567ba4daba528093079c8",
+      "bytes": 7516,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-burger-trash.glb",
+      "sha256": "f5ae95f8b11c79c8ba3b054ed563b1a3ffbd30eec02945f2a4abba059b7bb6eb",
+      "bytes": 7496,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-burger-uncooked.glb",
+      "sha256": "ea34ac9b1aa6f0045163df42e514f04d2ec1fe170a330f665a116db1dce408af",
+      "bytes": 7288,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-carrot-chopped.glb",
+      "sha256": "3cded1f64e7dce69da3cccd109158350b177a1767ec17d6f7471b572cf32203b",
+      "bytes": 11904,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-carrot-pieces.glb",
+      "sha256": "21de755171d4519fce445e84ccbd65ea43915e03b804c11153844fcfcaaae9c2",
+      "bytes": 13824,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-carrot.glb",
+      "sha256": "a1819d5db107e04cf7029d720415fe691f6dafb01492c3902ebe8941e275fe12",
+      "bytes": 8884,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-cheese-chopped.glb",
+      "sha256": "7a6829b25c95dbf585ba011e0a1a77bc0724554a97dc9cb7a00f7ee42fbbb085",
+      "bytes": 8688,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-cheese-slice.glb",
+      "sha256": "1a45bf6036212a4ba4cdd55f192983d1f5b3a0a87e7ddb07c07d5b3ccef2c31a",
+      "bytes": 5464,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-cheese.glb",
+      "sha256": "9226b17468ed74286dffa2a8ec71752a9a12db42f275101a6e7584c954580760",
+      "bytes": 8944,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-ham-cooked.glb",
+      "sha256": "5f65a3b0793aa80130806e23db06d53bbbb18d235a1ad84ebf5d81621123d373",
+      "bytes": 8256,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-ham-trash.glb",
+      "sha256": "694eb5364bc17551502fc3439af3bba95e701170e38931d228b37068d87028d5",
+      "bytes": 8248,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-ham.glb",
+      "sha256": "7c7e70c2bd6cfc8e0ea6b2ffbbfd53acce51c25f01b443413e8b651c6d1b2101",
+      "bytes": 8244,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-lettuce-chopped.glb",
+      "sha256": "b1442ae01627deaabac74059ee54bbfbb792f72118b36101e7dfa06ac6506538",
+      "bytes": 11424,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-lettuce-slice.glb",
+      "sha256": "a4294d6b125e8592a167d0680c5e0c5de690337624733e313da53092ec51b903",
+      "bytes": 7112,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-lettuce.glb",
+      "sha256": "55c8faff681d5357708a3151d28b876aff92699d7578b25d3dcf266218dfacfb",
+      "bytes": 10956,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-onion-chopped.glb",
+      "sha256": "ed04aaf42105bb56aebd5478bd20da5b0bfb6dd16b3968392265d2a1807e3661",
+      "bytes": 14468,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-onion-rings.glb",
+      "sha256": "81f7aa0e50021662492613209aa9a8ccf6eee719c418b2273c386f054e479f29",
+      "bytes": 10176,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-onion.glb",
+      "sha256": "1b24c94dd2b373c81fa56596626f71406d72cca27cde864442ed99be322bcf89",
+      "bytes": 8996,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-potato-chopped.glb",
+      "sha256": "055cf77907797b817e28c34ae2207a744ec3a130dcc1a07b2eabd3296a471689",
+      "bytes": 8416,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-potato-mashed.glb",
+      "sha256": "38035e8ff8683bb3f00f92ba8c5c09e590565f65f7c123929a63ca600b0913ff",
+      "bytes": 5264,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-potato.glb",
+      "sha256": "b772f619dd81c0027b52c4ab67f4b1ebf66048ffd524c5dcd0dde76efa193aac",
+      "bytes": 6028,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-steak-pieces.glb",
+      "sha256": "7bae8abbc40e2426457ecdb97fe95c7a293bb9eaa24860f0184b40fb5344069e",
+      "bytes": 8488,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-steak.glb",
+      "sha256": "2b89a26cdf65b909c9b1bc3e25362bbe92d6a5905c084a21484411257cbd7418",
+      "bytes": 10168,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-tomato-slice.glb",
+      "sha256": "fcebe7896b7051443a49cd93e98d2fcb2e7ff05162c22ddbffc9097d0d293a59",
+      "bytes": 7684,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-tomato-slices.glb",
+      "sha256": "44daedaced9c0abe0b65a31e7ffc94bd88cf05d3c2a69f7039a8167012dd03a0",
+      "bytes": 12240,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-tomato.glb",
+      "sha256": "4da5a3b1a6f1d227cef43d32505f638fa8f070c174136659003bbc85f955df88",
+      "bytes": 10124,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-vegetableburger-cooked.glb",
+      "sha256": "95fb80cf670ac71f8b3b2908af14ce0a0ca5a3166b29801613f8da8ce837b7e4",
+      "bytes": 10872,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-vegetableburger-uncooked.glb",
+      "sha256": "388214be42265bd3ecfceabe05c75f096f2d52e46539d94c7b2d6a19c1a81fdb",
+      "bytes": 10644,
+      "budget": "prop"
+    },
+    {
+      "path": "food-stew.glb",
+      "sha256": "c519a649aec67419d47751cb844583159673d5597f9db38408bd47ecd458df33",
+      "bytes": 13776,
+      "budget": "prop"
+    },
+    {
+      "path": "food-vegetableburger.glb",
+      "sha256": "78d6d036563743659164d6c0beec7d7f16cda4d2a116498463176c1c0ca02af8",
+      "bytes": 30624,
+      "budget": "prop"
+    },
+    {
+      "path": "fridge-a-decorated-door-bottom.glb",
+      "sha256": "3a0344eed39b022588c6e6d60adbb497763580a8a4aa856b1b228f2b9e3c9e28",
+      "bytes": 7884,
+      "budget": "prop"
+    },
+    {
+      "path": "fridge-a-decorated-door-top.glb",
+      "sha256": "434d45e9cbe51a243bbff62e9e8115387716cacea9c7f0832fa89c8c2c42a3b0",
+      "bytes": 8076,
+      "budget": "prop"
+    },
+    {
+      "path": "fridge-a-decorated.glb",
+      "sha256": "4e781bcda16c5c6adc5dfe2d7de105bdc69bdb42c779353cedb6e7af4c0bc35c",
+      "bytes": 39548,
+      "budget": "prop"
+    },
+    {
+      "path": "fridge-a-door-bottom.glb",
+      "sha256": "03dc322a98c711a3f5bef8683b8113c8fd9046c432cc52c98b3c5f736bd4c6c9",
+      "bytes": 7824,
+      "budget": "prop"
+    },
+    {
+      "path": "fridge-a-door-top.glb",
+      "sha256": "a73453b3b041b8734a9178156693a812bd6cec3f7dbf3dd6a7b7ea0d9b33fa3c",
+      "bytes": 8016,
+      "budget": "prop"
+    },
+    {
+      "path": "fridge-a.glb",
+      "sha256": "f31c7029669f7f89bb4bf7ec2ee3139387995e98003ab8ee19a922e098cd7792",
+      "bytes": 14644,
+      "budget": "prop"
+    },
+    {
+      "path": "fridge-b-door.glb",
+      "sha256": "0e6ac84c96cc177b3c262dc47df699aec0de300804e5ffc10b11150e2e8e7abb",
+      "bytes": 8004,
+      "budget": "prop"
+    },
+    {
+      "path": "fridge-b.glb",
+      "sha256": "c3acab4e91b9340e5e51618f86750d1f6edb6402e72d8e08ae0e64b3d9fdb82e",
+      "bytes": 11516,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-a-large.glb",
+      "sha256": "12c5126e448c364cb7a6fc0d6711d8c77b10c067d17c5c0d04c6262607185c7e",
+      "bytes": 7112,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-a-medium.glb",
+      "sha256": "b550ea1e4d31db3c2503de65b72782435b90b3373d3fc6cd0a199b4de6b91762",
+      "bytes": 7380,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-a-small.glb",
+      "sha256": "cb3afd3e8064f41e7c1f0dddbf61be56badaf4eeafc6eab3aca727f1d59195f3",
+      "bytes": 7304,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-b-large.glb",
+      "sha256": "f585e9a0359081156b920f05df8b35259416aecbc15424f938900438f83a007e",
+      "bytes": 7108,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-b-medium.glb",
+      "sha256": "3ebbaa24384c9d369bb4c8153e70abdc16ce50122b30901f4b42e2547f181016",
+      "bytes": 7388,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-b-small.glb",
+      "sha256": "eec5335f20c26802463743ef10edaf2619f154230e248a1b4a24dcd1673ebba4",
+      "bytes": 7304,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-c-large.glb",
+      "sha256": "baa279bc37942377ed6acfd1da454355d1a96c7f4dc0816d9fc336fb86f17a5a",
+      "bytes": 7136,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-c-medium.glb",
+      "sha256": "4c43c9568794127e71c63e4c27a099f7243abf796181bb7d89712d9b04c27629",
+      "bytes": 7388,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-c-small.glb",
+      "sha256": "b894210298dcdc0fb3320af5dcf5e01c967a69a43188b721fa4b68ffa4948b70",
+      "bytes": 7344,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-d-large.glb",
+      "sha256": "88a6e8e5d20a0cd97267299452018371bddbff94b04da9f7121754c5ed1ffd73",
+      "bytes": 7140,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-d-medium.glb",
+      "sha256": "b99ac95fe644f445d0db7746d373dfc2979f95dd00346592c0106ca443b9c5d4",
+      "bytes": 7388,
+      "budget": "prop"
+    },
+    {
+      "path": "jar-d-small.glb",
+      "sha256": "383eefae6d57df1ec1341c83afdddb7c54a0e1bd20b5aaac9aa0b3d78776fc6f",
+      "bytes": 7348,
+      "budget": "prop"
+    },
+    {
+      "path": "ketchup.glb",
+      "sha256": "8ab220cc3d1b8ba9595e5d97321b9689af193581448d50d35f9f1e858d1deed3",
+      "bytes": 6924,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencabinet-corner-half.glb",
+      "sha256": "a71f40a117b8597c52b877bab010fa76e66ad53152c8efc919d4f363e0858a22",
+      "bytes": 7492,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencabinet-corner.glb",
+      "sha256": "9432277e08938752807dbcb067e2f34a46c8ec6f1e2c640a7062001cf71d456d",
+      "bytes": 7424,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencabinet-half.glb",
+      "sha256": "f2ff8b55c0c60e8bac6b0c9ba084b3c952e08195ef43a64a1270d7df97285ba7",
+      "bytes": 7192,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencabinet.glb",
+      "sha256": "e6a5935c2b22d166bcd13236de3d95ad13c8b5705622bf52da1d91fe7f3df68c",
+      "bytes": 7180,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-innercorner-backsplash.glb",
+      "sha256": "c8c3a5e09eed9f7ad3080b260ef494a434aa0476d02e84686be33a653129d841",
+      "bytes": 5504,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-innercorner.glb",
+      "sha256": "c797d97fa79d69c4705693d2c09d3ad766e3bc6157d12240fdf2724befa432fe",
+      "bytes": 5208,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-outercorner-backsplash.glb",
+      "sha256": "277c6d2a22d5d8ddc1f3492c10791cb8c0fa1421cc2b7c66fc1b354c068b0de5",
+      "bytes": 5572,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-outercorner.glb",
+      "sha256": "49ed0746e1fb923c639a19a9f0b5e783539d3a288d6ae175ab173bd19888cd1c",
+      "bytes": 5240,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-sink-backsplash.glb",
+      "sha256": "6168242a43656a57e57673d5e21f562ec7fec6e25eae0450380fc595f424a5f2",
+      "bytes": 14896,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-sink.glb",
+      "sha256": "9e23c4278bb817b7b0ffed739008db69674572266632023ddd7997c9449afd2f",
+      "bytes": 14768,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-straight-a-backsplash.glb",
+      "sha256": "cd02a8f25c1a1d9e76f04aa1af3c6e9f72123153fb20b78487f9f546213f2d0c",
+      "bytes": 7744,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-straight-a-decorated.glb",
+      "sha256": "76ed53cebd55502709208f8d8e9642d10d217620796499a62217fe2ea1e1727b",
+      "bytes": 27424,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-straight-a.glb",
+      "sha256": "7d738954785df8ca5add5978474037811d6270ecb468e642e5efb6cc6a5d4b34",
+      "bytes": 7520,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-straight-b-backsplash.glb",
+      "sha256": "938c558d1d72a18b1e8a804cdf694ee219c8acf9c010669433cb541138826b0d",
+      "bytes": 7608,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-straight-b.glb",
+      "sha256": "d48f4f7eabcad2971c58dff2805a7066ef21de9df3e5113d3acaa7ebd87921d2",
+      "bytes": 7372,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchencounter-straight-decorated.glb",
+      "sha256": "0c754b903ea07a73c6cb3188916947f9590a1638976a1d0cf56cfcc01a749d96",
+      "bytes": 18248,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchentable-a-large-decorated.glb",
+      "sha256": "6ca4fdb8d102022a7e655868554781363f93c6e3bce7143f63f163a2fa71a5a8",
+      "bytes": 33520,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchentable-a-large.glb",
+      "sha256": "b8e50e90767c2b0b01736acf64c71cf7fb783dda54237a127ee779327e5a59f7",
+      "bytes": 8236,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchentable-a.glb",
+      "sha256": "70bb3a269e7cd1453ff746826642c6c0963a63d54d8d01798b0460aba2eb1373",
+      "bytes": 8244,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchentable-b-large.glb",
+      "sha256": "1fd6d622c66decae805988ea9aa950364181f0c46930796467e9b856d31c6fba",
+      "bytes": 8244,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchentable-b.glb",
+      "sha256": "16ddc157eead70901ce006637022bd39ffd25f18dee49e75f17b654750a25db2",
+      "bytes": 8252,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchentable-sink-large-decorated.glb",
+      "sha256": "28f576f5251cd897cee39bebc3bd9192795ce9312c744503b1d41aefc7eed9b1",
+      "bytes": 43148,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchentable-sink-large.glb",
+      "sha256": "d075d8af947cb2f7a77d8eb3a766fc79cd1d8ffb2439b4f008191e5d6cc8fd57",
+      "bytes": 17224,
+      "budget": "prop"
+    },
+    {
+      "path": "kitchentable-sink.glb",
+      "sha256": "a17f5cb2310a8392422c99c804fea1d7d09945e0b1b52962001e1c1a710edcbe",
+      "bytes": 15436,
+      "budget": "prop"
+    },
+    {
+      "path": "knife.glb",
+      "sha256": "81d1af25a0c0d167b502ce521ef0d59a07cf221d05b751b1369f4409b485805a",
+      "bytes": 6480,
+      "budget": "prop"
+    },
+    {
+      "path": "lid-a.glb",
+      "sha256": "e19be0b84d5d6bcca74923ba689204568093576592da2a7304c9516e87168f68",
+      "bytes": 6960,
+      "budget": "prop"
+    },
+    {
+      "path": "lid-b.glb",
+      "sha256": "6557008c840a51c8b92ff5e9c380e4db2ae4ac45c31c8167360de97d3b99d07e",
+      "bytes": 6960,
+      "budget": "prop"
+    },
+    {
+      "path": "lid-large.glb",
+      "sha256": "0782dd52232ae7467e410eb43efce8a2aac2cfa98eee1e036ac79fd999b4b783",
+      "bytes": 7076,
+      "budget": "prop"
+    },
+    {
+      "path": "menu.glb",
+      "sha256": "9e2728c616e894ff301337cc4bebbb240c4c321404e81d380cf9b2d1789f6b41",
+      "bytes": 6640,
+      "budget": "prop"
+    },
+    {
+      "path": "mustard.glb",
+      "sha256": "e79e181fbe0ba437128977e3aad907780f20c357dd1591bc445723d0dbb8a08b",
+      "bytes": 6920,
+      "budget": "prop"
+    },
+    {
+      "path": "oven-door.glb",
+      "sha256": "2d77f01b4fa5ff0421df7deb66e7b9f4779ed2784c7cfdc322495239be1095ed",
+      "bytes": 6316,
+      "budget": "prop"
+    },
+    {
+      "path": "oven.glb",
+      "sha256": "c5d3538a39b9a935014a06aa28c06f976432ae161520f519ad329fea86a0e6ef",
+      "bytes": 15744,
+      "budget": "prop"
+    },
+    {
+      "path": "pan-006.glb",
+      "sha256": "12d680433171de2ddd3bcd1b0a4d269f0e9dedaf2c3682c5707ac522b2407239",
+      "bytes": 8220,
+      "variant": "006",
+      "budget": "prop"
+    },
+    {
+      "path": "pan-a.glb",
+      "sha256": "6f187f38c2d58eabec6133639500c5768beae0ba97982167671741b8c4c6e867",
+      "bytes": 8312,
+      "budget": "prop"
+    },
+    {
+      "path": "pan-b.glb",
+      "sha256": "2c3fa6f951795e36ef27ab54b82690292539b188fff4b78339b5a19a114cc0b3",
+      "bytes": 8312,
+      "budget": "prop"
+    },
+    {
+      "path": "papertowel.glb",
+      "sha256": "b13878713bea958e167fe8fabf67bba8cf067f949bfccd24e11e920c6d0fd194",
+      "bytes": 7596,
+      "budget": "prop"
+    },
+    {
+      "path": "pillar-a.glb",
+      "sha256": "d262369dd191656bfc4a2a423586ffb971d5a5d2dbceb8e116d7ba0ec911423e",
+      "bytes": 5476,
+      "budget": "prop"
+    },
+    {
+      "path": "pillar-b.glb",
+      "sha256": "df641e5006649739fd86448634b5f6124a48df26d3eef36a09e594645021ae0a",
+      "bytes": 5476,
+      "budget": "prop"
+    },
+    {
+      "path": "plate-dirty.glb",
+      "sha256": "d7393274326dc5ad14c628b6a6457f24f4bcff5836a2843ba323069df24d81b3",
+      "bytes": 8800,
+      "budget": "prop"
+    },
+    {
+      "path": "plate-small.glb",
+      "sha256": "0fb29a75dae6dba6fcf9dbd16a61c753e48227a042efb5dfbbff3ab3d92a3545",
+      "bytes": 6100,
+      "budget": "prop"
+    },
+    {
+      "path": "plate.glb",
+      "sha256": "8243e10b3e0f13ece7fcbf6dd472d22012c7ee543394255cfaf25a8981919cdb",
+      "bytes": 6612,
+      "budget": "prop"
+    },
+    {
+      "path": "pot-a-stew.glb",
+      "sha256": "edfb08a83247dfb29f67d56c3f49c68478304f2a2e9736c626dd3b53835f4333",
+      "bytes": 14648,
+      "budget": "prop"
+    },
+    {
+      "path": "pot-a.glb",
+      "sha256": "19749d9802ae82f5e2351f55a4fcf6a72e88bc287a99e52b9bdeaba0e6fd5f3f",
+      "bytes": 8948,
+      "budget": "prop"
+    },
+    {
+      "path": "pot-b-stew.glb",
+      "sha256": "7919c1904ec168c2d7baf78c72b3cf7292789af4a6e779e748fa12fa0227d2f5",
+      "bytes": 14652,
+      "budget": "prop"
+    },
+    {
+      "path": "pot-b.glb",
+      "sha256": "bbd86c6032931ee89ca152049c2fc0d1b577a9a72070df5ff7fcc424cfbc26a8",
+      "bytes": 8952,
+      "budget": "prop"
+    },
+    {
+      "path": "pot-large.glb",
+      "sha256": "f50f46153fc2367cb5cbb0ac7d325c2cc0d1d2f16c809d512edf264be53bd06e",
+      "bytes": 10784,
+      "budget": "prop"
+    },
+    {
+      "path": "shelf-papertowel-decorated.glb",
+      "sha256": "748801e97111f47818e75c7630464149b1ce36b4ea54a63a2a767cb3be98d84c",
+      "bytes": 17624,
+      "budget": "prop"
+    },
+    {
+      "path": "shelf-papertowel.glb",
+      "sha256": "00e41db097d966164f2e1109ab48511d2acce845baa20b5a447c278b402d4f80",
+      "bytes": 9428,
+      "budget": "prop"
+    },
+    {
+      "path": "stew-bowl.glb",
+      "sha256": "b3fa6b77a416950514da9a5dfe39a534466030bd2dcf325debbd8ee9f7ec8630",
+      "bytes": 10572,
+      "budget": "prop"
+    },
+    {
+      "path": "stew-pot.glb",
+      "sha256": "cb650c4a0070260e0c02b6a018ad98ce55fe083314fadc1bb740096ddb6086a4",
+      "bytes": 10520,
+      "budget": "prop"
+    },
+    {
+      "path": "stove-multi-countertop.glb",
+      "sha256": "6c56f9942ba7fefa680e42bb4e4ac6c3c69d06ee044e0928415c802041e72663",
+      "bytes": 16592,
+      "budget": "prop"
+    },
+    {
+      "path": "stove-multi-decorated.glb",
+      "sha256": "00f4124ec2f7fc0e8e213ad465aec5b7f8623b158833e01b8b6dcfd8dc2f297c",
+      "bytes": 41316,
+      "budget": "prop"
+    },
+    {
+      "path": "stove-multi.glb",
+      "sha256": "8f9762c9d2e5fcc86486d1bcda98ae5147c9e5b32fb7c7807aefdc7641319b77",
+      "bytes": 23360,
+      "budget": "prop"
+    },
+    {
+      "path": "stove-single-countertop.glb",
+      "sha256": "c55e2e296c6f27f0e3bb28a8e57ada009cca937ae6ccc59e086755ce9d0bc419",
+      "bytes": 10328,
+      "budget": "prop"
+    },
+    {
+      "path": "stove-single.glb",
+      "sha256": "39bd786a9745f082981e577f7ae1ff5531a0878427b5735231814fe2644b4c84",
+      "bytes": 17156,
+      "budget": "prop"
+    },
+    {
+      "path": "table-round-a-decorated.glb",
+      "sha256": "062941b4a32530b8b4b63ee197a78db7cdaaf71312f5c324ff3ac3aa443cafb5",
+      "bytes": 67244,
+      "budget": "prop"
+    },
+    {
+      "path": "table-round-a-small-decorated.glb",
+      "sha256": "26f642b3c14ecd31c2811cb464b3d47d9d59fd2ec87ddcc103c1adf03aaac2e2",
+      "bytes": 15484,
+      "budget": "prop"
+    },
+    {
+      "path": "table-round-a-small.glb",
+      "sha256": "831a0561afb156c7efa194177125370ceea3e8a11c8d1f93c4bb98aef72f4599",
+      "bytes": 8772,
+      "budget": "prop"
+    },
+    {
+      "path": "table-round-a.glb",
+      "sha256": "c9cf252491f9ddecc63713af6adb0a4518b2711124d0291e9c1e5017e37557bd",
+      "bytes": 8884,
+      "budget": "prop"
+    },
+    {
+      "path": "table-round-b.glb",
+      "sha256": "1774ad5a3719d5036a7b8935f083b9827e2ae0880e2d238babf78ae8b48013c5",
+      "bytes": 9536,
+      "budget": "prop"
+    },
+    {
+      "path": "towelrail.glb",
+      "sha256": "fb5044571b4104437b3e3ee7dd0fd89122ff03d97bed3087cb3cd6635f61949c",
+      "bytes": 7376,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-decorated.glb",
+      "sha256": "2e0145141ff7e5983495dc2110f8f7803215f83ede737ee5f2dbe66bada7c0a2",
+      "bytes": 64696,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-doorway.glb",
+      "sha256": "382bda01495c8b3d64fdee880261cc7a90cf1592852cc14f82f463fd0b806090",
+      "bytes": 7804,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-half.glb",
+      "sha256": "84f33593e07c2658b970861d256b6ebd5e0efbff6ac98231926e531516483b06",
+      "bytes": 6424,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-orderwindow-decorated.glb",
+      "sha256": "62ca2357cd05134af845017746f4de8d44a03a775cff665f30debd76a1670d60",
+      "bytes": 14628,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-orderwindow.glb",
+      "sha256": "60f763bc6aaa33d342c16c6367e23bb125986a914ea2d06f24328ac56e48809b",
+      "bytes": 8088,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-window-closed.glb",
+      "sha256": "9ce4d8fba5766e6f1241782ac87a71cb2435b7a9a0e0f6129aad9bd39560ce5b",
+      "bytes": 7992,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-window-open.glb",
+      "sha256": "ce6e58a90b99434ee7883fc96bf069d496d7dbec9dfb865c95f8945f5d56f71d",
+      "bytes": 7876,
+      "budget": "prop"
+    },
+    {
+      "path": "wall.glb",
+      "sha256": "444c1ac4b8b2fd9bff250199ae979eec3fab0c2e83d2febb24459a653dfab3da",
+      "bytes": 6448,
+      "budget": "prop"
+    }
+  ]
+}

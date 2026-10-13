@@ -86,7 +86,19 @@ export function RateCard({ base, quote, buy, sell, change, updatedAt, stale, loc
           <dd className="text-title-lg text-fg">{formatMoney(sell, quote, { locale, currencyDisplay: "none" })}</dd>
         </div>
       </dl>
-      <p className="mt-2 text-caption text-fg-subtle">Updated {formatUpdatedAt(updatedAt, locale)}</p>
+      <p className="mt-2 flex items-center gap-2 text-caption text-fg-subtle">
+        {change != null && change !== 0 && (
+          <span
+            dir="ltr"
+            className={cn("flex items-center gap-1 tabular-nums", change > 0 ? "text-market-up" : "text-market-down")}
+          >
+            {change > 0 ? <TrendingUp className="size-3.5" aria-hidden="true" /> : <TrendingDown className="size-3.5" aria-hidden="true" />}
+            {change > 0 ? "+" : "−"}
+            {formatMoney(Math.abs(change), quote, { locale, currencyDisplay: "none" })}
+          </span>
+        )}
+        <span>Updated {formatUpdatedAt(updatedAt, locale)}</span>
+      </p>
     </div>
   )
 }

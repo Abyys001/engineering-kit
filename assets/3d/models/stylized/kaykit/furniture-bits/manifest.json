@@ -1,0 +1,343 @@
+{
+  "source": "Kaykit",
+  "source_url": "https://kaylousberg.itch.io/furniture-bits",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-13",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "furniture",
+    "home",
+    "hotel",
+    "office"
+  ],
+  "use_cases": [
+    "home, hotel and office interiors"
+  ],
+  "files": [
+    {
+      "path": "armchair-pillows.glb",
+      "sha256": "3afbebfa42b617df4ac90520bee93fb251bf44a00091d756d72ac53d58540fae",
+      "bytes": 12612,
+      "budget": "prop"
+    },
+    {
+      "path": "armchair.glb",
+      "sha256": "27e216473ad25e0b39ccf2eea3341083c9de9b1b27112c6a8ebb33149052efe3",
+      "bytes": 11268,
+      "budget": "prop"
+    },
+    {
+      "path": "bed-double-a.glb",
+      "sha256": "8859067c2842bb2a02d63f65a0249b3b2de593cf50e63f17f7338a25d13a6ed7",
+      "bytes": 13896,
+      "budget": "prop"
+    },
+    {
+      "path": "bed-double-b.glb",
+      "sha256": "8093f6356e86d6348bde74a8b99ad2bcd084c3532c10bc5a6b0805a7ab3b8755",
+      "bytes": 14980,
+      "budget": "prop"
+    },
+    {
+      "path": "bed-single-a.glb",
+      "sha256": "387ffeed5ff700fd4754acd5ce8d38eedc916b69004a01a72962981d82b31a3d",
+      "bytes": 12792,
+      "budget": "prop"
+    },
+    {
+      "path": "bed-single-b.glb",
+      "sha256": "a1a9d81ce40476ebf4522615a9e0c416b8a7ce73bfcf6b63fcba4d1ecb463009",
+      "bytes": 13944,
+      "budget": "prop"
+    },
+    {
+      "path": "book-set.glb",
+      "sha256": "4f6e3804fbb22bbb3839ab9a98495c68eb1957b9ebecd9b304a682738a22559d",
+      "bytes": 8888,
+      "budget": "prop"
+    },
+    {
+      "path": "book-single.glb",
+      "sha256": "406d2e51c5dbcdd4542541f606e84414b9aafad6dd03a668d4670ba50d241dc8",
+      "bytes": 6016,
+      "budget": "prop"
+    },
+    {
+      "path": "cabinet-medium-decorated.glb",
+      "sha256": "3957298f5668ef17c07ffd4844f4e603e43f44154052e452a7abfeaaa8705c5a",
+      "bytes": 23548,
+      "budget": "prop"
+    },
+    {
+      "path": "cabinet-medium.glb",
+      "sha256": "02e870659d99d15d8ef88bfe7a3658872d2f624f69cf15b7d5692ff1f43f90ee",
+      "bytes": 13096,
+      "budget": "prop"
+    },
+    {
+      "path": "cabinet-small-decorated.glb",
+      "sha256": "eecb6b6deb63a3fc88b78c1bcac4990bedc0321d418103277c6f0e6ab4788b24",
+      "bytes": 14984,
+      "budget": "prop"
+    },
+    {
+      "path": "cabinet-small.glb",
+      "sha256": "ae316600165c7044cca4db1743535e2e2e829e1b672157125344d0c497236d9a",
+      "bytes": 11688,
+      "budget": "prop"
+    },
+    {
+      "path": "cactus-medium-a.glb",
+      "sha256": "f08732f1b53d44c0994b5b0578be5c5bcdce83038d00e26ec5d2125e2c21d60e",
+      "bytes": 11740,
+      "budget": "prop"
+    },
+    {
+      "path": "cactus-medium-b.glb",
+      "sha256": "3c7ee0e0bf41076adb2be0ab1d8c9834ce37a25581dcc52e1d136ad976848252",
+      "bytes": 11708,
+      "budget": "prop"
+    },
+    {
+      "path": "cactus-small-a.glb",
+      "sha256": "c5c9813004a4daa589735e18e949c7c57063c019bb4cf1d2c83bbc8017e84bc6",
+      "bytes": 8084,
+      "budget": "prop"
+    },
+    {
+      "path": "cactus-small-b.glb",
+      "sha256": "e19ca4fd43bc5af917adc0c6b5a85fbfbec1aaed35e45641e2b3a6ba8a66da87",
+      "bytes": 8088,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-a-wood.glb",
+      "sha256": "d5390ff36134e9f7c6aa1f642bd8bfed62aa0b0893edc678ddeccc97043118c7",
+      "bytes": 10860,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-a.glb",
+      "sha256": "5b1b770731fe07479b21bdf089f59afb30f32d508077c55d96fc36f94b2b7390",
+      "bytes": 10856,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-b-wood.glb",
+      "sha256": "f62892d10f51eeb08955a6a9daaeaf90c82fa6d90acb8bd495c12182017c76e5",
+      "bytes": 11724,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-b.glb",
+      "sha256": "aa5652080fc3e1f29b8934ea0fd399c11df529f19113df88d935a14b87779030",
+      "bytes": 11724,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-c.glb",
+      "sha256": "f19f4175e5bb51a5ffc20eb0c99baaa8ccf32b101767a309079b80334ee077ce",
+      "bytes": 9612,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-stool-wood.glb",
+      "sha256": "2f3ec3f1e91db13b5af652d1865d1cd208f6cb64bf10dbb0f652df1fccef7983",
+      "bytes": 8888,
+      "budget": "prop"
+    },
+    {
+      "path": "chair-stool.glb",
+      "sha256": "635dfd2322644785c7d222fad186541751ebf9471009b90e50160f5d0151de8f",
+      "bytes": 8888,
+      "budget": "prop"
+    },
+    {
+      "path": "couch-pillows.glb",
+      "sha256": "dda0adfaf58d6ff680fa5663134fa2a8b9c0942214b8b0cad4b80d93613c69ce",
+      "bytes": 15392,
+      "budget": "prop"
+    },
+    {
+      "path": "couch.glb",
+      "sha256": "da829f76bf55485f0a24e66935ac39cabe582d443254849ccca1abbaacd11e38",
+      "bytes": 12832,
+      "budget": "prop"
+    },
+    {
+      "path": "lamp-standing.glb",
+      "sha256": "38129d85b84e8f505e356405ada4ec0a6b60f7168c9548e132b2532404800108",
+      "bytes": 8936,
+      "budget": "prop"
+    },
+    {
+      "path": "lamp-table.glb",
+      "sha256": "5725cb50caf2c7098100292dde96675b110b032363186a6d7111ba53d3fd744a",
+      "bytes": 9516,
+      "budget": "prop"
+    },
+    {
+      "path": "pictureframe-large-a.glb",
+      "sha256": "d889fce9102caaadc117732d016c8374baee1dfff5e3f017b39be9859a08b0f4",
+      "bytes": 5696,
+      "budget": "prop"
+    },
+    {
+      "path": "pictureframe-large-b.glb",
+      "sha256": "c6b4610d15cda648a77e67e79239077fd704089f5cafd15e2e7c9a058923941a",
+      "bytes": 5584,
+      "budget": "prop"
+    },
+    {
+      "path": "pictureframe-medium.glb",
+      "sha256": "02b753c9eab21ed2ee41b0e9bdc6fa2cf106a776410e570cad116d870bb9a8c7",
+      "bytes": 5644,
+      "budget": "prop"
+    },
+    {
+      "path": "pictureframe-small-a.glb",
+      "sha256": "a235879c94709f3dcc67e4262577708b0dd44d6597b1bb9cf4a75c8bce80ef25",
+      "bytes": 5668,
+      "budget": "prop"
+    },
+    {
+      "path": "pictureframe-small-b.glb",
+      "sha256": "2147545388f2e5559d0e7e92b63d4bbb3b4ea0233105d350738f44694e637e6c",
+      "bytes": 5648,
+      "budget": "prop"
+    },
+    {
+      "path": "pictureframe-small-c.glb",
+      "sha256": "718e8e73f72ae254b50b5e150c2e0258935c5e395247fb802989d08f80c96785",
+      "bytes": 5680,
+      "budget": "prop"
+    },
+    {
+      "path": "pictureframe-standing-a.glb",
+      "sha256": "cc57ca0967c580ce0eeefab2420c700e25b7d31cf39a1863b6cf1f7c70de9aaf",
+      "bytes": 6164,
+      "budget": "prop"
+    },
+    {
+      "path": "pictureframe-standing-b.glb",
+      "sha256": "2bc5c03b29f32d7b1d3842b1066e8b54abcdd0c0dcfd4deec6d5fbc6585a9745",
+      "bytes": 6232,
+      "budget": "prop"
+    },
+    {
+      "path": "pillow-a.glb",
+      "sha256": "339566d414a8114646a237f659f8be084b679ef4cd6a62136420ac0b860134da",
+      "bytes": 5652,
+      "budget": "prop"
+    },
+    {
+      "path": "pillow-b.glb",
+      "sha256": "d63d79539210db8c01e705c16e488fbc4a185d8d5faf513100bb531427a8d789",
+      "bytes": 5648,
+      "budget": "prop"
+    },
+    {
+      "path": "rug-oval-a.glb",
+      "sha256": "092dbb0ad0281a7514237ef24fcff2499f54ee777577e2712c1a4ed301cb8503",
+      "bytes": 6972,
+      "budget": "prop"
+    },
+    {
+      "path": "rug-oval-b.glb",
+      "sha256": "7b29280b46ad302e88b8dba8a6ba0f1f8169ac79aadd36e6d643f94fc88c9d70",
+      "bytes": 6976,
+      "budget": "prop"
+    },
+    {
+      "path": "rug-rectangle-a.glb",
+      "sha256": "e831f0eb0e4457d13fd5272072af56c7bc9103f3d5690e1429ae5f483133b93c",
+      "bytes": 5108,
+      "budget": "prop"
+    },
+    {
+      "path": "rug-rectangle-b.glb",
+      "sha256": "878d3dc90de2986582fbb0073981c5d9a73ff7951e1bb8e6f4429a19b4b7980b",
+      "bytes": 5108,
+      "budget": "prop"
+    },
+    {
+      "path": "rug-rectangle-stripes-a.glb",
+      "sha256": "03df28de394751d1c5871f265e76921f977a83dc5e262fe6d1bd5c2f15bfdd79",
+      "bytes": 5364,
+      "budget": "prop"
+    },
+    {
+      "path": "rug-rectangle-stripes-b.glb",
+      "sha256": "a8f79af3ac94ae50fb8469576aa2681e9a44cacb88cb1cb3c1590af085046cd3",
+      "bytes": 5368,
+      "budget": "prop"
+    },
+    {
+      "path": "shelf-a-big.glb",
+      "sha256": "c24a435ac0468f10b6716ab022b35c14ff92db2e4d80d0281beabcfd1dc4eae2",
+      "bytes": 8364,
+      "budget": "prop"
+    },
+    {
+      "path": "shelf-a-small.glb",
+      "sha256": "31dfeadb47e17e8f3b56170ca521c39352285e73f876eb1a208781f76c8de7cf",
+      "bytes": 8384,
+      "budget": "prop"
+    },
+    {
+      "path": "shelf-b-large-decorated.glb",
+      "sha256": "f9d27b85647a89442dab24ff2585f0c9a47aab68d9e7a44382141aa35da2b51e",
+      "bytes": 14408,
+      "budget": "prop"
+    },
+    {
+      "path": "shelf-b-large.glb",
+      "sha256": "e17322f00588ad13b8650d7f6e4422603d83db3bf5cc96167a9c415b98405830",
+      "bytes": 8456,
+      "budget": "prop"
+    },
+    {
+      "path": "shelf-b-small-decorated.glb",
+      "sha256": "176935cb14fca2f52f62b8ee1bfcd3ab8a9cf6e00a2b1da7bd14db758d431258",
+      "bytes": 13692,
+      "budget": "prop"
+    },
+    {
+      "path": "shelf-b-small.glb",
+      "sha256": "6c7b65f1b2f4af6658fa9726f1876d54353dcddebb335f19bdbac99c504f0700",
+      "bytes": 8516,
+      "budget": "prop"
+    },
+    {
+      "path": "table-low.glb",
+      "sha256": "bf90ca146fb52f2e51eb66cf46736ed8333142223720d9ad0cf54f9f722c7b47",
+      "bytes": 9120,
+      "budget": "prop"
+    },
+    {
+      "path": "table-medium-long.glb",
+      "sha256": "d41b7f36e9ee14d5683436335239a1be85762447ed2952aae60d1e603c1f0f6b",
+      "bytes": 7916,
+      "budget": "prop"
+    },
+    {
+      "path": "table-medium.glb",
+      "sha256": "26a2119eb769fc478fca9bb5d9b62c1ddd1cb43686869ecccf6302fbece10fa7",
+      "bytes": 7912,
+      "budget": "prop"
+    },
+    {
+      "path": "table-small.glb",
+      "sha256": "5e5cab1ea972f361233044b665b398e93bd72e9ec2241a41d3cd2d666cc4ce52",
+      "bytes": 7992,
+      "budget": "prop"
+    }
+  ]
+}

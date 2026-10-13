@@ -1,0 +1,693 @@
+{
+  "source": "Quaternius",
+  "source_url": "https://quaternius.com/packs/sushirestaurantkit.html",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-13",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "restaurant",
+    "food",
+    "japanese",
+    "characters"
+  ],
+  "use_cases": [
+    "restaurant ordering and menu scenes"
+  ],
+  "files": [
+    {
+      "path": "decoration-bamboo.glb",
+      "sha256": "8db1f783e490f445b0ea07b8c75d68554c6de688737104ecb41050c2e15db746",
+      "bytes": 17808,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-bell.glb",
+      "sha256": "944dcbc8f12ca88fcb8b417e1dfa1fb437967b0e2478161f7e774f8a20595e74",
+      "bytes": 35392,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-carpet.glb",
+      "sha256": "84ff598cd2f1535ff668a7a7832610e45922f6057b2d86b2e63021af2c02bb37",
+      "bytes": 5688,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-fish.glb",
+      "sha256": "d545ea3480600f827d191e324e5289278232d1da1df9767a7241f1dd91af7963",
+      "bytes": 19940,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-light.glb",
+      "sha256": "6ddb3f5bb576823ceecf065ae6243404f7e93030d0490a8bc59cf15d2f02b180",
+      "bytes": 9232,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-painting-small.glb",
+      "sha256": "f6a3cc949bd5c8edf90c44851107f82d6fce98012db31333d80b9217ba9dab3b",
+      "bytes": 7396,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-painting.glb",
+      "sha256": "5925efe19dfe8baa4628830e68af0001f471b089926ec2a64ff2cacede98dfe0",
+      "bytes": 10940,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-plant1.glb",
+      "sha256": "cfee0cc074c4de12c11957e3ed99b692d8fda0a949450984ca0faf163e27d116",
+      "bytes": 12580,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-plant2.glb",
+      "sha256": "e74fb8a708ec73b705b51a691f04c70a170394ebe84047174879b4e0b1ae91ca",
+      "bytes": 14128,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-sakura-flower.glb",
+      "sha256": "de647a77030be4f16e7ff5b489844a13fe5c5e4b6bdb83073320c58645b397c6",
+      "bytes": 21224,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-sakura-tree.glb",
+      "sha256": "779d558704bcde4d92ea4df6e7d12a7d9ab6f7a5c7ac40625dfc6f03a34e86b2",
+      "bytes": 96000,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-sign-2.glb",
+      "sha256": "fd640df2e4211d4adea9b1363360175a801ff1a28ac61c06fcde9fff2ee31ae7",
+      "bytes": 55412,
+      "variant": "2",
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-sign-3.glb",
+      "sha256": "913db590524a0b965c698494037026fb412b061a2ea725b6687d95ca2a54c441",
+      "bytes": 24028,
+      "variant": "3",
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-sign.glb",
+      "sha256": "2796e8ad6cdbf77fbb12fd3961b36e14a55bf7360cc37bf79f0da10ca027b56a",
+      "bytes": 18772,
+      "budget": "prop"
+    },
+    {
+      "path": "decoration-wall-light.glb",
+      "sha256": "bd85d2def7baf62a6a9896a8a9d762a115139614d72928925ca84f6fa3dde6a2",
+      "bytes": 14924,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-arch.glb",
+      "sha256": "8da1df441fd849040ec176e245c779d416121bbea3bc334970f5c23c54eecc67",
+      "bytes": 6232,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-bench.glb",
+      "sha256": "77fc5351aeff504125254672a1c8a0a1a92ad197c7d191c8a664ededfce02d20",
+      "bytes": 8580,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-bottle.glb",
+      "sha256": "a5621694f0da9f627d58f10f81329b83420db1f6203425a7ad93d9c1337dc537",
+      "bytes": 7152,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-bottles.glb",
+      "sha256": "858419c21a8004caa04032bbea528126b434baa20dec91c8006ae21cb71d3e47",
+      "bytes": 23064,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-bowl.glb",
+      "sha256": "c85693653fe5a66170ba914e9a40dc551117c20ec403a3065f550a3606ecf46f",
+      "bytes": 9492,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-cabinet-corner.glb",
+      "sha256": "7f7162779fd8421568a249df4d9c58b470c35fff605d7da270f1ddab306a01df",
+      "bytes": 5840,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-cabinet-doors.glb",
+      "sha256": "ae36e6532d60b8b16ae61b03ec67776941806d1a0e55e618e798962c4eb80e38",
+      "bytes": 15280,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-cabinet-shelves-2.glb",
+      "sha256": "97cbd3c8700180d07b419aeeb284d52fa446d2607c10b2fef1b2cfa4704377cf",
+      "bytes": 7800,
+      "variant": "2",
+      "budget": "prop"
+    },
+    {
+      "path": "environment-cabinet-shelves.glb",
+      "sha256": "dcbce1204a76039d005352ffb97d13f7c6716e442cab3d4826e8ea904247bb5d",
+      "bytes": 7060,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-can-fridge.glb",
+      "sha256": "231dd135ba828d8527f35d436774b88ee5849f5b2618fb818ba33c0561cbaa95",
+      "bytes": 41104,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-chair1.glb",
+      "sha256": "0642ab16519c6ba8ec3ad04f18dea705a8e5e783c97cab49109549ec320a572f",
+      "bytes": 7640,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-chair2.glb",
+      "sha256": "aebfc08fcfef27d9a7ff9dcc63224fc965ab70295d1d737032d073e591f64cfa",
+      "bytes": 10748,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-chukaman-steamer.glb",
+      "sha256": "1ea935294622bb8fe4935b00cd76fe9eea0b05779f1d706c4ecac6bbea93b1b6",
+      "bytes": 89100,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-counter-corner.glb",
+      "sha256": "9d93a66bf3e239aba0c2618ecd9de700d5bf9ca920a165f86ad798d8d464767f",
+      "bytes": 12496,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-counter-door.glb",
+      "sha256": "09ec8db2a3449543800b53f759924b236b5ab14d9eed71da77740c513a904c97",
+      "bytes": 9088,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-counter-doors.glb",
+      "sha256": "742b295dd59041cd43f17e2ed024f1edc9570d2deef5210728c3dba95248a4c2",
+      "bytes": 14396,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-counter-drawers.glb",
+      "sha256": "1e7e5250e3e6774688e58e2eafca5a0e34b689318c77a13b1c23fee8b66db8b8",
+      "bytes": 14448,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-counter-end.glb",
+      "sha256": "7921b4bc31ce2bd9e59a9e4ffab6e74fd51b2f766cbda0e7f6e64f96a9b85707",
+      "bytes": 8908,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-counter-sink.glb",
+      "sha256": "25189c19c20a87472104f4dfb4ba79e172ca619b03a368922a7ca0b69ca308d5",
+      "bytes": 15252,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-counter-straight-2.glb",
+      "sha256": "62bbe5c2b076639950cca7adf353c16511459e750bf42d7e6c7ad75761a70562",
+      "bytes": 14152,
+      "variant": "2",
+      "budget": "prop"
+    },
+    {
+      "path": "environment-counter-straight.glb",
+      "sha256": "cb57690f5bc17e4dfc41be56df09ea9933f455f965a8b799dab9386c7774a968",
+      "bytes": 11484,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-cutting-table.glb",
+      "sha256": "9b73a99cdde16ba949c62ce6a2175dd36bd47a14f84bdc1d82cb87e268c8ed13",
+      "bytes": 10536,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-fridge.glb",
+      "sha256": "89e0f440661a4d086de58f3ce64b5ccbdc33a419431dbe4213d248afe527ed70",
+      "bytes": 18408,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-kitchen-knives.glb",
+      "sha256": "ee571f04783e578225705ec9f3922e8167b1c0757525899f5c5f1648540b2cfb",
+      "bytes": 13484,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-oven.glb",
+      "sha256": "0fc9e0e631b5461534bde57636262b72cd0dc495bdb74d49d3546e595d3c67c8",
+      "bytes": 27760,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-pan.glb",
+      "sha256": "e1ca8b9097a88a29540b863d7a495f2c2f4b9eb1ae35e41c78082f356e5bcb06",
+      "bytes": 8968,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-plate.glb",
+      "sha256": "74fae8a5220f842ddc5717ddc7e6a59398d2b4a74df488380f23c66fb3c67def",
+      "bytes": 7640,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-pot-1-empty.glb",
+      "sha256": "2a1e3b572eff8b51ea22f6d59d19fef7951b4008997a30fe450f091099001b1c",
+      "bytes": 12376,
+      "variant": "1",
+      "budget": "prop"
+    },
+    {
+      "path": "environment-pot-1-filled.glb",
+      "sha256": "7011ce618de7cfc5b91a84b5b4c41043f381625fbaaf83ad120f0f4ed13a2387",
+      "bytes": 12352,
+      "variant": "1",
+      "budget": "prop"
+    },
+    {
+      "path": "environment-pot-2-empty.glb",
+      "sha256": "83a2500ee58ae3fe7b15f84568e6b34651c2a8caf1f24fdb3df7a63b2cc895cf",
+      "bytes": 12484,
+      "variant": "2",
+      "budget": "prop"
+    },
+    {
+      "path": "environment-pot-2-filled.glb",
+      "sha256": "fe9d92f6a3e86149827786e8bb790735c76dd708c84a6441da23a79e1a149bee",
+      "bytes": 12568,
+      "variant": "2",
+      "budget": "prop"
+    },
+    {
+      "path": "environment-sofa.glb",
+      "sha256": "0ac6daa16a6bdf882b3fa0fbb95af86669f81ae9d02bcc891888014e0cd750a2",
+      "bytes": 8712,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-stool.glb",
+      "sha256": "da5100f98010605b9ec938eb90ee80abe4b15ce26e73cd60945f1316e029f5a4",
+      "bytes": 8228,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-table.glb",
+      "sha256": "ebbc2ad9aeb2e8d62995d80aaa7f72dc0b97a23396af129b9d88ae7dadd376e2",
+      "bytes": 8512,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-torii-gate.glb",
+      "sha256": "395902e6528b0087252472b9ceb3b73e29c29f172fe17dfc1bb0d9d33ee1c209",
+      "bytes": 7108,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-wooden-beam.glb",
+      "sha256": "ac533954554a643691983981be3949dbfb8cb2d5e4d3a8c2d27f10b18578b637",
+      "bytes": 4732,
+      "budget": "prop"
+    },
+    {
+      "path": "environment-wooden-board.glb",
+      "sha256": "2de48f59fe681ff091cf3cce115bb2acc8ca3f8f0e3f654363c49ce00d2c0253",
+      "bytes": 5596,
+      "budget": "prop"
+    },
+    {
+      "path": "floor-kitchen1.glb",
+      "sha256": "28e09525f5266fe897f4db82e815fde3373467eab78b5708cc3447afd0de4303",
+      "bytes": 5816,
+      "budget": "prop"
+    },
+    {
+      "path": "floor-kitchen2.glb",
+      "sha256": "3a222c970d1a1c2c1e02ae2c3d6445fc8822f167d391802f2ae5cf521e167b85",
+      "bytes": 5656,
+      "budget": "prop"
+    },
+    {
+      "path": "floor-tiles.glb",
+      "sha256": "e90add963bb6b00f591a8ce93135fb72a365bf9190e0d854d4b106927f28a7db",
+      "bytes": 11424,
+      "budget": "prop"
+    },
+    {
+      "path": "floor-wood-broken.glb",
+      "sha256": "b181d34bcf3a33391ff7cc93c4f07c4b5aa7cf17b020dbdaa6b8c02ed2944d61",
+      "bytes": 9900,
+      "budget": "prop"
+    },
+    {
+      "path": "floor-wood.glb",
+      "sha256": "12043dad24b48b8e1e61b454b77eb9fe72f9ad1b279ae0fabf712b13c882aa6e",
+      "bytes": 8424,
+      "budget": "prop"
+    },
+    {
+      "path": "food-chukaman.glb",
+      "sha256": "07d276857f97e8368b1ce0640a6b45c3ef8257aeb7c1a4c58b4cc6d1dcbd5aa1",
+      "bytes": 15016,
+      "budget": "prop"
+    },
+    {
+      "path": "food-dango.glb",
+      "sha256": "9535c5fe7cbefd4a17c41314c2ebba02f9323b41036957cb0c0ea499cddabae1",
+      "bytes": 18480,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ebi-nigiri.glb",
+      "sha256": "f52d6ce8e556f1e99a01f89e4d2fc7e05a212f656775793ba787383dba1b4dae",
+      "bytes": 14808,
+      "budget": "prop"
+    },
+    {
+      "path": "food-gyoza.glb",
+      "sha256": "ddd03dc35c443a09c0b2ad1082a45845d7adc12e9e977283f0fbadcae2c96433",
+      "bytes": 14360,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-avocado.glb",
+      "sha256": "faac0a98be7b9a53cdbe911ca81a4f09d68c1d7a9784cc2b3e8396c2c9d49e52",
+      "bytes": 8640,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-crabsticks.glb",
+      "sha256": "be99b4363d33fc12293c376e75c8f8343469e6a4034e5e46e6d3be6de4b1a076",
+      "bytes": 9364,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-cucumber.glb",
+      "sha256": "a1733f00d9ebcfd089f74d5eb601c64cb53abade1360d18718909203425d1ebb",
+      "bytes": 10312,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-ebi.glb",
+      "sha256": "1e42149b926cfeda31bcb9162d4efe21a9c5c878c75b8d33172459878fbe7129",
+      "bytes": 12684,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-eel.glb",
+      "sha256": "9cd37b0d23f80bfc2b1be86e514fb41c979cbe5d49812638d2a786eab025ec87",
+      "bytes": 18392,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-fish-fillet.glb",
+      "sha256": "75bca32438a8fa6d37e3b04930fb3db01efe29ff1e4ae904fc30251c7578fc07",
+      "bytes": 12848,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-fish.glb",
+      "sha256": "74748c16f1d3002cba2debcfd6be46cd79e597354f7dd634cce65476e326d868",
+      "bytes": 12476,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-flounder.glb",
+      "sha256": "4fabf686e891e5d36609f44c8d7a70433f1c8658adfe365350f5c16fc260a447",
+      "bytes": 27044,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-mackerel.glb",
+      "sha256": "cef6c93aed64bbef11ec88325962418eebe1abde8155132e152dda1481e9470e",
+      "bytes": 15760,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-nori.glb",
+      "sha256": "2842e1ca67039e02a55ab8d184e65ee678aacfd52f8233c46e7a33312fab130c",
+      "bytes": 5232,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-octopus.glb",
+      "sha256": "18ff2c2c51b3bac00d3d632424c8de1d9696db29163855188ba70394a01d9b8b",
+      "bytes": 19528,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-rice.glb",
+      "sha256": "983624ec3740fad359a64b2e3f73bcd510011f0b423c708d01bab7ed95108cad",
+      "bytes": 7760,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-salmon-fish.glb",
+      "sha256": "9384c5fdcb4092eb38047939f6f07950fcfaa11f652ff6e98ccf2332d8f87f38",
+      "bytes": 12980,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-salmon.glb",
+      "sha256": "5079d6acdc8d7a41767e2008ef11797c700e4a8639fff8a039f52e01f093cc8d",
+      "bytes": 17080,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-sea-urchin-open.glb",
+      "sha256": "aa1b94fa3baa90331475caa3c79f53018bf5ceb8f9f25db6a1ec2f6c39805e24",
+      "bytes": 8300,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-sea-urchin.glb",
+      "sha256": "389852f308b45e2c00cbb33d388e3363ebbc0f50873516da2224fd4a72a3e980",
+      "bytes": 8268,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-shimesaba.glb",
+      "sha256": "91341eb0c7260cbaafb08a884e8f11970f46729a5e76252d104621b4f093c9f5",
+      "bytes": 45208,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-sliced-cucumber.glb",
+      "sha256": "2d94c803af465f5a266e7b835b32fb3efdd643162cef6f8091e21e0c76257a06",
+      "bytes": 8976,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-squid.glb",
+      "sha256": "1b4dc2e56227b4f8daa70ef37df105e0c79f589b1fc7aac0607479290c41738f",
+      "bytes": 18236,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-tentacle.glb",
+      "sha256": "1c7e8feb7e3131e1af99b9d69f95161540f564b27e6dbb10ae79b148f6237050",
+      "bytes": 19648,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ingredient-tuna.glb",
+      "sha256": "7483afa72913d4d4a18b5a11a1ff790b2536dee781be856f651bed13ca24f50a",
+      "bytes": 20572,
+      "budget": "prop"
+    },
+    {
+      "path": "food-maguro-nigiri.glb",
+      "sha256": "e7accd62ebc6bee119c0bdbdb49161e92bf3988e773d927647d31225273d7431",
+      "bytes": 7680,
+      "budget": "prop"
+    },
+    {
+      "path": "food-octopus-nigiri.glb",
+      "sha256": "03d70359fcfd22d27028f1cd844f19b5871953fb4de715baad7aaa8c020fd32f",
+      "bytes": 21472,
+      "budget": "prop"
+    },
+    {
+      "path": "food-onigiri.glb",
+      "sha256": "93b80dda52a23ab825aee87f55c699b21a7bcee6c064ff6d0a03d18a44a1de7f",
+      "bytes": 9464,
+      "budget": "prop"
+    },
+    {
+      "path": "food-ramen.glb",
+      "sha256": "acddb62fd34b10d0dda776c62da797ab1048d23b092735f83538ed7ddfb7ee50",
+      "bytes": 68312,
+      "budget": "prop"
+    },
+    {
+      "path": "food-roll.glb",
+      "sha256": "b2a3c164d86e5db3684e70251756b934030804fad5652d0c0c01979aecefe1b4",
+      "bytes": 7336,
+      "budget": "prop"
+    },
+    {
+      "path": "food-salmon-nigiri.glb",
+      "sha256": "7ca85a6c152592f96c0791f2f746cea34a8e9e60450c770bc697357992e3cd58",
+      "bytes": 12796,
+      "budget": "prop"
+    },
+    {
+      "path": "food-salmon-roll.glb",
+      "sha256": "3160c7b9bac6351f4c32ffdc0b0bc1781e32d15528594c90a5cc8295e234826e",
+      "bytes": 14980,
+      "budget": "prop"
+    },
+    {
+      "path": "food-sea-urchin-roll.glb",
+      "sha256": "5e2b22058028fa1e150f5fbe0f52d3c3008f0fa2f94406f35efc61cf903342f1",
+      "bytes": 21240,
+      "budget": "prop"
+    },
+    {
+      "path": "food-tamago-nigiri.glb",
+      "sha256": "e915cb0355bae0f754c0e7ee28f30aa06c2572d4afec280fe6e93764010f2001",
+      "bytes": 9400,
+      "budget": "prop"
+    },
+    {
+      "path": "food-udon.glb",
+      "sha256": "2e14638ff64b962e13efdf1a2b4b14093038676a348a9bd6932b6dd920cafacb",
+      "bytes": 51812,
+      "budget": "prop"
+    },
+    {
+      "path": "food-wasabi.glb",
+      "sha256": "5fe66421fe11b0e7a42d63dfd32ce5e9797f8881dcb8dfd67122c66597b989ce",
+      "bytes": 7752,
+      "budget": "prop"
+    },
+    {
+      "path": "panda.glb",
+      "sha256": "b1a073525ee9afd5cd35fc4b363d694e07681f7dd43dbfd1e72db09c0bc9282c",
+      "bytes": 681424,
+      "budget": "hero"
+    },
+    {
+      "path": "preview-512.webp",
+      "sha256": "843cef5b916baf32a2dd7e17745cd0ac081ec3cf6ebe227f13bda81792c67c05",
+      "bytes": 16568,
+      "variant": "512"
+    },
+    {
+      "path": "rabbit-bald.glb",
+      "sha256": "60a8e4e3ff60796e108aa453b866ac97004a091fe13a50103cfbfab96a3c35b8",
+      "bytes": 680704,
+      "budget": "hero"
+    },
+    {
+      "path": "rabbit-blond.glb",
+      "sha256": "4b854484519f56fce3d7fb05c08a8e5c3509b9a65f0fed58e0b7338d0529bb2d",
+      "bytes": 729052,
+      "budget": "hero"
+    },
+    {
+      "path": "rabbit-cyan.glb",
+      "sha256": "c08569a742461d8b97ccbd031427d283e1f79422d45339d2d3882e2aa90e4c3e",
+      "bytes": 691484,
+      "budget": "hero"
+    },
+    {
+      "path": "rabbit-green.glb",
+      "sha256": "acd044601e948803d88b847492b09cb9e42e39e5a20a09026e5135e01c663698",
+      "bytes": 149580,
+      "budget": "prop"
+    },
+    {
+      "path": "rabbit-grey.glb",
+      "sha256": "c1b622761efd28cbab0b68021f635136cd717789f3f9c71c58741dc1a3e80b70",
+      "bytes": 723964,
+      "budget": "hero"
+    },
+    {
+      "path": "rabbit-pink.glb",
+      "sha256": "82bb94cf52f5ddadf0d691395c60ad804d00cd282219e253ee9df4ff26192746",
+      "bytes": 129624,
+      "budget": "prop"
+    },
+    {
+      "path": "rabbit-purple.glb",
+      "sha256": "57d7cfb202a614959e60ca613594a9968361edd6ff2152fd1acbda45745653dd",
+      "bytes": 718312,
+      "budget": "hero"
+    },
+    {
+      "path": "truck.glb",
+      "sha256": "95ab3f0aabe1914edd44cf04d500322b4f43c7b155eb64eca0172c2da5a8da9f",
+      "bytes": 155276,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-door.glb",
+      "sha256": "dd9926385ae7067715cbc888b5f7d34c843092b894034138e3bd5f4b959976c5",
+      "bytes": 8704,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-normal.glb",
+      "sha256": "dcf4f354893e47caa4d81d10ca3e36eeba23b54ea39830bb3e5aa0cf36a81a1a",
+      "bytes": 8812,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-red-wood.glb",
+      "sha256": "d1f77fb071cd66ec0b32f7c632f98f205aac42ea0965bc9840dac82a8dfe8890",
+      "bytes": 10696,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-shelves.glb",
+      "sha256": "5aa1c6d5ca5c271b1899080e6441075c6376408e60ceed911b3986630bbeebbd",
+      "bytes": 10208,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-shoji-interior.glb",
+      "sha256": "45f079515115d0adafbdc15c070af23b2c5b961f50716f9605de7d0aed29434e",
+      "bytes": 7516,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-shoji.glb",
+      "sha256": "b0e687d8b7c031c62425d01b194b53c9083dfcd4549cce53d9bcf1806a876fcd",
+      "bytes": 10872,
+      "budget": "prop"
+    },
+    {
+      "path": "wall-stains.glb",
+      "sha256": "3f224b694ac9a05a36ec5e3acb46010152e73bca953bf22321ef4e2f52012bfa",
+      "bytes": 9784,
+      "budget": "prop"
+    }
+  ]
+}

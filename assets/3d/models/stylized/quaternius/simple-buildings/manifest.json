@@ -1,0 +1,92 @@
+{
+  "source": "Quaternius",
+  "source_url": "https://quaternius.com/packs/simplebuildings.html",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-13",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "3d",
+    "model",
+    "glb",
+    "stylized",
+    "low-poly",
+    "buildings",
+    "city",
+    "bank",
+    "hospital",
+    "shop"
+  ],
+  "use_cases": [
+    "real-estate, banking, healthcare map scenes"
+  ],
+  "files": [
+    {
+      "path": "bank.glb",
+      "sha256": "1d2cbd08f8270ce229c4e0b34b2669d1167622438075c61131a83a8ceb03fb65",
+      "bytes": 118696,
+      "budget": "prop"
+    },
+    {
+      "path": "flat.glb",
+      "sha256": "24331fe1f8edbe7a31f9ecccb1c369772561e854c2063a29854be73eca579cfe",
+      "bytes": 18720,
+      "budget": "prop"
+    },
+    {
+      "path": "flat2.glb",
+      "sha256": "b3454d899d1691d41baf94b8781833bba0ce5db7ac782ba47cbc7a1fa9e1aa1c",
+      "bytes": 23344,
+      "budget": "prop"
+    },
+    {
+      "path": "hospital.glb",
+      "sha256": "4f5047d885baeb5b592e68d7aa4e398688f497d2acf2b6021fa8fef21010bb63",
+      "bytes": 60776,
+      "budget": "prop"
+    },
+    {
+      "path": "house.glb",
+      "sha256": "9639720dcb67fa565868d737d3bcf73f3fbb0bd5c5d4509284ee87412eeb664c",
+      "bytes": 60920,
+      "budget": "prop"
+    },
+    {
+      "path": "house2.glb",
+      "sha256": "ca96fc9e1b413940fd747cc6a668a64580fa0b0486bdb14a3d72b65736d859b9",
+      "bytes": 21588,
+      "budget": "prop"
+    },
+    {
+      "path": "house3.glb",
+      "sha256": "aaec813734b428cb2b39f160f53b3db331673495e7a0abf2417586ef22d97ac0",
+      "bytes": 47556,
+      "budget": "prop"
+    },
+    {
+      "path": "house4.glb",
+      "sha256": "ad8d9895960e62c22ed0dc70383192d22ad52140ad1d3725580ee6d922532358",
+      "bytes": 21748,
+      "budget": "prop"
+    },
+    {
+      "path": "house5.glb",
+      "sha256": "32a0561ada7264b100e36b173b9defdcfd6f73245beb5dc1bae6c76cfe91eee2",
+      "bytes": 30208,
+      "budget": "prop"
+    },
+    {
+      "path": "preview-512.webp",
+      "sha256": "9cfa4da1f676fd5c8357af126b60d7854528bb2065fd80859964c24d28a99871",
+      "bytes": 15264,
+      "variant": "512"
+    },
+    {
+      "path": "shop.glb",
+      "sha256": "4fdcabbdbeb40b4856b107ee898f0a7ddee430ccaae4fe6a20e817fb5156a844",
+      "bytes": 23092,
+      "budget": "prop"
+    }
+  ]
+}

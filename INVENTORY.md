@@ -6,13 +6,13 @@ Everything the kit contains. Rules: [`README.md`](README.md) · curated detail: 
 
 | Area | Count |
 |---|---|
-| Promoted items | 36 |
-| Web component modules | 89 |
-| Flutter widget modules | 35 |
+| Promoted items | 40 |
+| Web component modules | 106 |
+| Flutter widget modules | 38 |
 | Domains / domain features / shared features | 15 / 369 / 25 |
 | Sources (upstream repos) | 44 (ai 6, backend 4, dashboards 7, domains 10, mobile 2, registries 1, web 14) |
 | Fonts | 7 |
-| Asset files | 1707 |
+| Asset files | 3368 |
 
 ## Promoted items (catalog.json)
 
@@ -20,6 +20,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 
 | Name | Category | Platform | Path | Source · License |
 |---|---|---|---|---|
+| 3d-renders | assets | web, mobile | `assets/3d/renders` | kit-original (rendered from CC0 kit models) · kit-original |
 | animation-snippets | assets | web, mobile | `assets/animations` | kit-original · same as kit |
 | brand-logos | assets | web, mobile | `assets/logos` | Simple Icons 16.33.0 · CC0-1.0 (SVG data only; brand marks stay the owners' trademarks) |
 | circle-flags | assets | web, mobile | `assets/flags/circle-flags` | circle-flags 2.8.3 · MIT |
@@ -27,15 +28,17 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | decorative-graphics | assets | web, mobile | `assets/decorative` | kit-original · same as kit |
 | hdri-library | assets | web, mobile | `assets/3d/hdri` | Poly Haven (API, 2026-10-12) · CC0-1.0 |
 | icon-library | assets | web, mobile | `assets/icons` | Tabler Icons 3.48.0 + Phosphor Icons 2.1.1 · MIT |
-| icons-3d | assets | web, mobile | `assets/icons-3d/fluent-emoji` | Microsoft Fluent Emoji @1ffb34c · MIT |
+| icons-3d | assets | web, mobile | `assets/icons-3d` | 3dicons (CC0, 116 icons × clay/color) + Microsoft Fluent Emoji @1ffb34c (MIT, 92) · CC0-1.0 / MIT |
 | illustration-set | assets | web, mobile | `assets/illustrations` | kit-original · same as kit |
-| illustrations-people | assets | web, mobile | `assets/illustrations/people/doodles` | Open Doodles (Pablo Stanley) · CC0-1.0 |
+| illustrations-people | assets | web, mobile | `assets/illustrations/people` | Open Doodles, Open Peeps, Humaaans scenes (Pablo Stanley) · CC0-1.0 |
 | lucide-icons | assets | web, mobile | `assets/icons/lucide` | lucide-static 1.48.0 · ISC |
 | models-photoreal | assets | web, mobile | `assets/3d/models/photoreal` | Poly Haven · CC0-1.0 |
-| models-stylized | assets | web, mobile | `assets/3d/models/stylized` | Kenney (8 packs) · CC0-1.0 |
+| models-stylized | assets | web, mobile | `assets/3d/models/stylized` | Kenney (8 packs), Quaternius (6 packs incl. rigged animated characters), KayKit (3 packs) · CC0-1.0 |
 | nexora-brand-icons | assets | web | `assets/icons/nexora` | kit-original (Nexora Labs) · kit-original |
 | pbr-materials | assets | web, mobile | `assets/3d/materials` | Poly Haven + ambientCG · CC0-1.0 |
+| flutter-visual-widgets | components | mobile | `components/flutter/lib/src/visual` | kit-original · kit-original |
 | motion-primitives | components | web | `components/web/motion` | kit-original (promoted from SoftwareService) · kit-original |
+| web-3d-components | components | web | `components/web/3d` | kit-original · kit-original |
 | web-charts | components | web | `components/web/charts` | kit-original · kit-original |
 | web-data-display | components | web | `components/web/data-display` | kit-original (architecture after tablecn/Kiranism, MIT) · kit-original |
 | web-editor-patterns | components | web | `components/web/editor` | kit-original · kit-original |
@@ -56,6 +59,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | kit-ui-flutter | mobile | mobile | `components/flutter` | kit-original (analysis_options after flutter-structure, MIT) · kit-original |
 | xfam-design-tokens | tokens | web, mobile | `tokens` | kit-original · kit-original |
 | asset-pipeline | tools | web, mobile | `tools/assets` | kit-original · kit-original |
+| showcase-harness | tools | web | `docs/design-system/showcase` | kit-original · kit-original |
 
 ## Components
 
@@ -63,6 +67,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 
 | Group | Count | Components |
 |---|---|---|
+| `3d` | 17 | floating-canvas, floating-objects, frame-3d, hdri-stage, icon-3d, iso-canvas, iso-fit, iso-layouts, iso-scene, lottie-player, model-canvas, model-viewer, model, orbit, presets, product-turntable, use-3d-gate |
 | `charts` | 1 | rate-sparkline |
 | `data-display` | 7 | bulk-action-bar, data-table, pagination, toolbar, use-data-table, description-list, kpi-card |
 | `editor` | 1 | use-history |
@@ -87,6 +92,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | `overlays` | 1 | xfam_bottom_sheet |
 | `theme` | 2 | xfam_brand, xfam_theme |
 | `tokens` | 1 | xfam_tokens |
+| `visual` | 3 | animated_illustration, hero_artwork, icon_3d |
 | `workflow` | 7 | approval_action_bar, confirm_sheet, request_progress, sla_indicator, status_badge, timeline_list, wizard_stepper |
 
 ## Design system
@@ -115,7 +121,8 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 |---|---|
 | `assets/3d/hdri` | 21 |
 | `assets/3d/materials` | 62 |
-| `assets/3d/models` | 575 |
+| `assets/3d/models` | 1031 |
+| `assets/3d/renders` | 170 |
 | `assets/animations/backgrounds` | 2 |
 | `assets/animations/cards` | 3 |
 | `assets/animations/icons` | 4 |
@@ -142,12 +149,13 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | `assets/icons/security` | 28 |
 | `assets/icons/services` | 29 |
 | `assets/icons/technology` | 29 |
+| `assets/icons-3d/3dicons` | 931 |
 | `assets/icons-3d/fluent-emoji` | 371 |
 | `assets/illustrations/ai` | 4 |
 | `assets/illustrations/business` | 4 |
 | `assets/illustrations/cloud` | 4 |
 | `assets/illustrations/industries` | 4 |
-| `assets/illustrations/people` | 34 |
+| `assets/illustrations/people` | 138 |
 | `assets/illustrations/services` | 4 |
 | `assets/logos/integrations` | 13 |
 | `assets/logos/platforms` | 6 |
@@ -157,7 +165,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 
 - `docs/design-system`: [README](docs/design-system/README.md), [acquisition-report](docs/design-system/acquisition-report.md), [asset-catalog](docs/design-system/asset-catalog.md), [component-catalog](docs/design-system/component-catalog.md), [icon-families](docs/design-system/icon-families.md), [licensing](docs/design-system/licensing.md), [mobile-ui](docs/design-system/mobile-ui.md), [rtl](docs/design-system/rtl.md), [typography](docs/design-system/typography.md), [web-ui](docs/design-system/web-ui.md)
 - `docs/conventions`: [curation-and-builder-policy](docs/conventions/curation-and-builder-policy.md), [domain-intelligence-policy](docs/conventions/domain-intelligence-policy.md), [engineering-policy](docs/conventions/engineering-policy.md), [ui-design-policy](docs/conventions/ui-design-policy.md)
-- `docs/decisions`: [0001-catalog-reconciliation](docs/decisions/0001-catalog-reconciliation.md)
+- `docs/decisions`: [0001-catalog-reconciliation](docs/decisions/0001-catalog-reconciliation.md), [0002-3d-and-motion-runtime](docs/decisions/0002-3d-and-motion-runtime.md)
 - `product-builder`: [PRODUCT-BUILDER](product-builder/PRODUCT-BUILDER.md), [README](product-builder/README.md), [BLUEPRINT](product-builder/examples/restaurant-saas/BLUEPRINT.md), [blueprint](product-builder/templates/blueprint.md)
 
 ## Domains & features (`domains/`)
@@ -286,10 +294,11 @@ Folders reserved by the kit layout. Empty = planned, nothing promoted yet.
 - `tools/assets/check-glb.mjs`
 - `tools/assets/fetch-assets.py`
 - `tools/assets/hdr-preview.mjs`
+- `tools/assets/ingest_3dicons.py`
 - `tools/assets/ingest_ambientcg.py`
 - `tools/assets/ingest_fluent_emoji.py`
+- `tools/assets/ingest_illustrations.py`
 - `tools/assets/ingest_model_pack.py`
-- `tools/assets/ingest_open_doodles.py`
 - `tools/assets/ingest_polyhaven.py`
 - `tools/assets/optimize-gltf.mjs`
 - `tools/assets/optimize-raster.mjs`

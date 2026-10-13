@@ -1,8 +1,8 @@
 "use client"
 
-import { useRef, type ElementType, type PointerEvent, type ReactNode } from "react"
+import { useRef, type PointerEvent, type ReactNode } from "react"
 
-import { hasFinePointer, prefersReducedMotion } from "@/hooks/use-in-view"
+import { hasFinePointer, prefersReducedMotion, type MotionElement, type MotionTag } from "@/hooks/use-in-view"
 import { cn } from "@/lib/utils"
 
 /**
@@ -11,12 +11,12 @@ import { cn } from "@/lib/utils"
  * image shift / parallax). Writes go straight to style — no React re-render per move.
  */
 export function PointerSurface({
-  as: Tag = "div",
+  as = "div",
   className,
   children,
   ...rest
 }: {
-  as?: ElementType
+  as?: MotionTag
   className?: string
   children: ReactNode
 } & Record<string, unknown>) {
@@ -47,6 +47,8 @@ export function PointerSurface({
     node.style.setProperty("--py", "0")
   }
 
+  // Every MotionTag element takes HTMLElement props, so one concrete tag type covers them all.
+  const Tag = as as unknown as MotionElement
   return (
     <Tag
       ref={ref}

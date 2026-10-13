@@ -1,8 +1,8 @@
 "use client"
 
-import type { CSSProperties, ElementType, ReactNode } from "react"
+import type { CSSProperties, ReactNode } from "react"
 
-import { useInView } from "@/hooks/use-in-view"
+import { useInView, type MotionElement, type MotionTag } from "@/hooks/use-in-view"
 import { cn } from "@/lib/utils"
 
 /**
@@ -10,14 +10,14 @@ import { cn } from "@/lib/utils"
  * reduced motion: the hidden state only applies while `data-reveal="pending"`.
  */
 export function Reveal({
-  as: Tag = "div",
+  as = "div",
   children,
   className,
   delay = 0,
   variant = "up",
   style,
 }: {
-  as?: ElementType
+  as?: MotionTag
   children: ReactNode
   className?: string
   delay?: number
@@ -25,6 +25,8 @@ export function Reveal({
   style?: CSSProperties
 }) {
   const [ref, inView] = useInView<HTMLElement>()
+  // Every MotionTag element takes HTMLElement props, so one concrete tag type covers them all.
+  const Tag = as as unknown as MotionElement
   return (
     <Tag
       ref={ref}

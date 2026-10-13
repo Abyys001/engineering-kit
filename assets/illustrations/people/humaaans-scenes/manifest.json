@@ -1,0 +1,61 @@
+{
+  "source": "Humaaans (site scenes)",
+  "source_url": "https://www.humaaans.com/",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved": "2026-10-13",
+  "attribution_required": false,
+  "attribution_text": null,
+  "tags": [
+    "illustration",
+    "people",
+    "svg",
+    "flat"
+  ],
+  "use_cases": [
+    "marketing heroes",
+    "about/team pages"
+  ],
+  "css_variables": [],
+  "files": [
+    {
+      "path": "hero-1.svg",
+      "sha256": "2a2df86fc96ac4557e8163b813acd80f7977c2ef966f218349f1264beab0db0a",
+      "bytes": 5188,
+      "variant": "1",
+      "source_url": "https://cdn.prod.website-files.com/5bff8886c3964a992e90d465/5c0080fe9e397d3325abcf93_hero-1.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "hero-2.svg",
+      "sha256": "db4e9cd030e1b1f14b5ebc63f2f9702708b0cf20296b2b4e545c0bd2fb4a2212",
+      "bytes": 2888,
+      "variant": "2",
+      "source_url": "https://cdn.prod.website-files.com/5bff8886c3964a992e90d465/5c00fa0eb8b0816e1a10dfe6_hero-2.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "hero-3.svg",
+      "sha256": "7702f7fea531b1d9aecd667b6f17a489583e1d3ef41b7587d997b022a5d9c3d1",
+      "bytes": 3609,
+      "variant": "3",
+      "source_url": "https://cdn.prod.website-files.com/5bff8886c3964a992e90d465/5c00fa3ad82b40e853c9952f_hero-3.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "hero-4.svg",
+      "sha256": "2176972505ae9d78aea31d3541cb2ae2a57acd0308a7105a4dc58b0886037eb8",
+      "bytes": 4309,
+      "variant": "4",
+      "source_url": "https://cdn.prod.website-files.com/5bff8886c3964a992e90d465/5c001deda8e61a2c3ad905e5_hero-4.svg",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "wide-shot.svg",
+      "sha256": "aa2ae90b0f99398335f9a3a3189cb1c781b8fedeb603490a1ce38302d097972f",
+      "bytes": 31677,
+      "source_url": "https://cdn.prod.website-files.com/5bff8886c3964a992e90d465/5c00621b7aefa4f9ee0f4303_wide-shot.svg",
+      "license": "CC0-1.0"
+    }
+  ]
+}

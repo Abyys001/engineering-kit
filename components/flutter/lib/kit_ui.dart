@@ -40,6 +40,10 @@ export 'src/theme/xfam_brand.dart';
 export 'src/theme/xfam_theme.dart';
 // tokens
 export 'src/tokens/xfam_tokens.dart';
+// visual
+export 'src/visual/animated_illustration.dart';
+export 'src/visual/hero_artwork.dart';
+export 'src/visual/icon_3d.dart';
 // workflow
 export 'src/workflow/approval_action_bar.dart';
 export 'src/workflow/confirm_sheet.dart';
