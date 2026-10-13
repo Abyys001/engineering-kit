@@ -1,0 +1,310 @@
+{
+  "$description": "Admin console preset — calm neutrals, compact density, one accent, no 3D",
+  "$extensions": {
+    "kit.preset": {
+      "id": "admin-console",
+      "title": "Admin console",
+      "character": "calm neutrals, compact density, one accent, no 3D",
+      "default-mode": "light",
+      "density": "compact",
+      "icon-family": "lucide",
+      "illustrations": "none",
+      "icons-3d": "none",
+      "3d": "none",
+      "motion": "minimal"
+    }
+  },
+  "palette": {
+    "$type": "color",
+    "zinc": {
+      "50": {
+        "$value": "#fafafa"
+      },
+      "100": {
+        "$value": "#f4f4f5"
+      },
+      "200": {
+        "$value": "#e4e4e7"
+      },
+      "300": {
+        "$value": "#d4d4d8"
+      },
+      "400": {
+        "$value": "#a1a1aa"
+      },
+      "500": {
+        "$value": "#71717a"
+      },
+      "600": {
+        "$value": "#52525b"
+      },
+      "700": {
+        "$value": "#3f3f46"
+      },
+      "800": {
+        "$value": "#27272a"
+      },
+      "900": {
+        "$value": "#18181b"
+      },
+      "925": {
+        "$value": "#111114"
+      },
+      "950": {
+        "$value": "#09090b"
+      }
+    },
+    "teal": {
+      "50": {
+        "$value": "#f0fdfa"
+      },
+      "300": {
+        "$value": "#5eead4"
+      },
+      "400": {
+        "$value": "#2dd4bf"
+      },
+      "700": {
+        "$value": "#0f766e"
+      },
+      "800": {
+        "$value": "#115e59"
+      },
+      "950": {
+        "$value": "#042f2e"
+      }
+    }
+  },
+  "theme": {
+    "light": {
+      "$type": "color",
+      "bg": {
+        "$value": "{palette.zinc.50}"
+      },
+      "surface": {
+        "$value": "#ffffff"
+      },
+      "surface-raised": {
+        "$value": "#ffffff"
+      },
+      "surface-sunken": {
+        "$value": "{palette.zinc.100}"
+      },
+      "fg": {
+        "$value": "{palette.zinc.900}"
+      },
+      "fg-muted": {
+        "$value": "{palette.zinc.600}"
+      },
+      "fg-subtle": {
+        "$value": "{palette.zinc.500}"
+      },
+      "border": {
+        "$value": "{palette.zinc.200}"
+      },
+      "border-strong": {
+        "$value": "{palette.zinc.300}"
+      },
+      "neutral-subtle": {
+        "$value": "{palette.zinc.100}"
+      },
+      "neutral-subtle-fg": {
+        "$value": "{palette.zinc.700}"
+      },
+      "neutral-border": {
+        "$value": "{palette.zinc.200}"
+      },
+      "overlay": {
+        "$value": "#18181b80"
+      },
+      "brand": {
+        "$value": "{palette.teal.700}"
+      },
+      "brand-hover": {
+        "$value": "{palette.teal.800}"
+      },
+      "brand-fg": {
+        "$value": "#ffffff"
+      },
+      "brand-subtle": {
+        "$value": "{palette.teal.50}"
+      },
+      "brand-subtle-fg": {
+        "$value": "{palette.teal.800}"
+      }
+    },
+    "dark": {
+      "$type": "color",
+      "bg": {
+        "$value": "{palette.zinc.950}"
+      },
+      "surface": {
+        "$value": "{palette.zinc.900}"
+      },
+      "surface-raised": {
+        "$value": "{palette.zinc.800}"
+      },
+      "surface-sunken": {
+        "$value": "{palette.zinc.925}"
+      },
+      "fg": {
+        "$value": "{palette.zinc.50}"
+      },
+      "fg-muted": {
+        "$value": "{palette.zinc.300}"
+      },
+      "fg-subtle": {
+        "$value": "{palette.zinc.400}"
+      },
+      "border": {
+        "$value": "{palette.zinc.800}"
+      },
+      "border-strong": {
+        "$value": "{palette.zinc.700}"
+      },
+      "neutral-subtle": {
+        "$value": "{palette.zinc.800}"
+      },
+      "neutral-subtle-fg": {
+        "$value": "{palette.zinc.300}"
+      },
+      "neutral-border": {
+        "$value": "{palette.zinc.700}"
+      },
+      "overlay": {
+        "$value": "#09090bb3"
+      },
+      "brand": {
+        "$value": "{palette.teal.400}"
+      },
+      "brand-hover": {
+        "$value": "{palette.teal.300}"
+      },
+      "brand-fg": {
+        "$value": "{palette.teal.950}"
+      },
+      "brand-subtle": {
+        "$value": "{palette.teal.950}"
+      },
+      "brand-subtle-fg": {
+        "$value": "{palette.teal.300}"
+      }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "lg": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      }
+    }
+  },
+  "density": {
+    "$type": "number",
+    "spacing": {
+      "$value": 0.225,
+      "$description": "Tailwind v4 --spacing unit in rem (default 0.25)"
+    },
+    "touch-target": {
+      "$value": 40,
+      "$description": "Minimum control height, px"
+    }
+  },
+  "font": {
+    "$type": "fontFamily",
+    "sans-latin": {
+      "$value": [
+        "Inter",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "display": {
+      "$value": [
+        "Inter",
+        "Inter",
+        "system-ui",
+        "sans-serif"
+      ]
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "sm": {
+      "$value": {
+        "color": "#00000000",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 0,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 0,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "md": {
+      "$value": {
+        "color": "#0000000f",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 2,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "lg": {
+      "$value": {
+        "color": "#00000014",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 4,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 12,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    }
+  }
+}

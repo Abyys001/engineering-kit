@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'package:kit_ui/src/tokens/xfam_presets.dart';
 import 'package:kit_ui/src/tokens/xfam_tokens.dart';
 
 /// Tabular-figure helper for amounts, rates and identifiers.
@@ -28,14 +29,22 @@ _Script _scriptFor(Locale locale) {
 ///
 /// `colors` defaults to [XfamColors.light]/[XfamColors.dark] by [brightness];
 /// pass a tenant-branded copy (`XfamColors.light.withBrand(...)`) to re-skin.
+/// A [preset] (see [XfamPresets]) swaps colours, radii, touch-target size and
+/// the Latin typeface for a panel type; explicit `colors` still win.
 ThemeData buildXfamTheme({
   required Brightness brightness,
   required Locale locale,
   XfamColors? colors,
+  XfamPreset? preset,
 }) {
   final xfamColors =
       colors ??
+      preset?.colorsFor(brightness) ??
       (brightness == Brightness.dark ? XfamColors.dark : XfamColors.light);
+  final radiusSm = preset?.radiusSm ?? XfamRadius.sm;
+  final radiusMd = preset?.radiusMd ?? XfamRadius.md;
+  final radiusLg = preset?.radiusLg ?? XfamRadius.lg;
+  final touchTarget = preset?.touchTarget ?? XfamSize.touchTarget;
   final script = _scriptFor(locale);
   final isRtl = script != _Script.latin;
 
@@ -71,7 +80,7 @@ ThemeData buildXfamTheme({
   );
 
   final fontFamily = switch (script) {
-    _Script.latin => XfamFonts.sansLatin,
+    _Script.latin => preset?.fontLatin ?? XfamFonts.sansLatin,
     _Script.fa => XfamFonts.sansFa,
     _Script.ar => XfamFonts.sansAr,
   };
@@ -115,10 +124,10 @@ ThemeData buildXfamTheme({
   );
 
   final shapeSm = RoundedRectangleBorder(
-    borderRadius: BorderRadius.circular(XfamRadius.sm),
+    borderRadius: BorderRadius.circular(radiusSm),
   );
   final shapeMd = RoundedRectangleBorder(
-    borderRadius: BorderRadius.circular(XfamRadius.md),
+    borderRadius: BorderRadius.circular(radiusMd),
   );
 
   return ThemeData(
@@ -140,26 +149,26 @@ ThemeData buildXfamTheme({
     ),
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(
-        minimumSize: const Size(64, XfamSize.touchTarget),
+        minimumSize: Size(64, touchTarget),
         shape: shapeMd,
         textStyle: textTheme.labelLarge,
       ),
     ),
     outlinedButtonTheme: OutlinedButtonThemeData(
       style: OutlinedButton.styleFrom(
-        minimumSize: const Size(64, XfamSize.touchTarget),
+        minimumSize: Size(64, touchTarget),
         shape: shapeMd,
         side: BorderSide(color: xfamColors.border),
       ),
     ),
     textButtonTheme: TextButtonThemeData(
       style: TextButton.styleFrom(
-        minimumSize: const Size(48, XfamSize.touchTarget),
+        minimumSize: Size(48, touchTarget),
       ),
     ),
     iconButtonTheme: IconButtonThemeData(
       style: IconButton.styleFrom(
-        minimumSize: const Size(XfamSize.touchTarget, XfamSize.touchTarget),
+        minimumSize: Size(touchTarget, touchTarget),
       ),
     ),
     cardTheme: CardThemeData(
@@ -173,19 +182,19 @@ ThemeData buildXfamTheme({
       filled: true,
       fillColor: xfamColors.surfaceSunken,
       border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(XfamRadius.sm),
+        borderRadius: BorderRadius.circular(radiusSm),
         borderSide: BorderSide.none,
       ),
       enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(XfamRadius.sm),
+        borderRadius: BorderRadius.circular(radiusSm),
         borderSide: BorderSide(color: xfamColors.border),
       ),
       focusedBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(XfamRadius.sm),
+        borderRadius: BorderRadius.circular(radiusSm),
         borderSide: BorderSide(color: xfamColors.ring, width: 2),
       ),
       errorBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(XfamRadius.sm),
+        borderRadius: BorderRadius.circular(radiusSm),
         borderSide: BorderSide(color: xfamColors.danger),
       ),
       contentPadding: const EdgeInsets.symmetric(
@@ -195,9 +204,9 @@ ThemeData buildXfamTheme({
     ),
     bottomSheetTheme: BottomSheetThemeData(
       backgroundColor: xfamColors.surface,
-      shape: const RoundedRectangleBorder(
+      shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(
-          top: Radius.circular(XfamRadius.lg),
+          top: Radius.circular(radiusLg),
         ),
       ),
     ),

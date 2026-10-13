@@ -1,0 +1,338 @@
+{
+  "$description": "Marketing site preset — hero 3D scene, generated backgrounds, display type",
+  "$extensions": {
+    "kit.preset": {
+      "id": "marketing",
+      "title": "Marketing site",
+      "character": "hero 3D scene, generated backgrounds, display type",
+      "default-mode": "light",
+      "density": "spacious",
+      "icon-family": "lucide",
+      "illustrations": "assets/illustrations/people/humaaans-scenes",
+      "icons-3d": "assets/icons-3d/3dicons (color)",
+      "3d": "hero",
+      "backgrounds": "assets/decorative/generators (mesh-gradient, grain)",
+      "motion": "scroll-reveal"
+    }
+  },
+  "palette": {
+    "$type": "color",
+    "zinc": {
+      "50": {
+        "$value": "#fafafa"
+      },
+      "100": {
+        "$value": "#f4f4f5"
+      },
+      "200": {
+        "$value": "#e4e4e7"
+      },
+      "300": {
+        "$value": "#d4d4d8"
+      },
+      "400": {
+        "$value": "#a1a1aa"
+      },
+      "500": {
+        "$value": "#71717a"
+      },
+      "600": {
+        "$value": "#52525b"
+      },
+      "700": {
+        "$value": "#3f3f46"
+      },
+      "800": {
+        "$value": "#27272a"
+      },
+      "900": {
+        "$value": "#18181b"
+      },
+      "925": {
+        "$value": "#111114"
+      },
+      "950": {
+        "$value": "#09090b"
+      }
+    },
+    "emerald": {
+      "50": {
+        "$value": "#ecfdf5"
+      },
+      "300": {
+        "$value": "#6ee7b7"
+      },
+      "400": {
+        "$value": "#34d399"
+      },
+      "700": {
+        "$value": "#047857"
+      },
+      "800": {
+        "$value": "#065f46"
+      },
+      "950": {
+        "$value": "#022c22"
+      }
+    }
+  },
+  "theme": {
+    "light": {
+      "$type": "color",
+      "bg": {
+        "$value": "{palette.zinc.50}"
+      },
+      "surface": {
+        "$value": "#ffffff"
+      },
+      "surface-raised": {
+        "$value": "#ffffff"
+      },
+      "surface-sunken": {
+        "$value": "{palette.zinc.100}"
+      },
+      "fg": {
+        "$value": "{palette.zinc.900}"
+      },
+      "fg-muted": {
+        "$value": "{palette.zinc.600}"
+      },
+      "fg-subtle": {
+        "$value": "{palette.zinc.500}"
+      },
+      "border": {
+        "$value": "{palette.zinc.200}"
+      },
+      "border-strong": {
+        "$value": "{palette.zinc.300}"
+      },
+      "neutral-subtle": {
+        "$value": "{palette.zinc.100}"
+      },
+      "neutral-subtle-fg": {
+        "$value": "{palette.zinc.700}"
+      },
+      "neutral-border": {
+        "$value": "{palette.zinc.200}"
+      },
+      "overlay": {
+        "$value": "#18181b80"
+      },
+      "brand": {
+        "$value": "{palette.emerald.700}"
+      },
+      "brand-hover": {
+        "$value": "{palette.emerald.800}"
+      },
+      "brand-fg": {
+        "$value": "#ffffff"
+      },
+      "brand-subtle": {
+        "$value": "{palette.emerald.50}"
+      },
+      "brand-subtle-fg": {
+        "$value": "{palette.emerald.800}"
+      }
+    },
+    "dark": {
+      "$type": "color",
+      "bg": {
+        "$value": "{palette.zinc.950}"
+      },
+      "surface": {
+        "$value": "{palette.zinc.900}"
+      },
+      "surface-raised": {
+        "$value": "{palette.zinc.800}"
+      },
+      "surface-sunken": {
+        "$value": "{palette.zinc.925}"
+      },
+      "fg": {
+        "$value": "{palette.zinc.50}"
+      },
+      "fg-muted": {
+        "$value": "{palette.zinc.300}"
+      },
+      "fg-subtle": {
+        "$value": "{palette.zinc.400}"
+      },
+      "border": {
+        "$value": "{palette.zinc.800}"
+      },
+      "border-strong": {
+        "$value": "{palette.zinc.700}"
+      },
+      "neutral-subtle": {
+        "$value": "{palette.zinc.800}"
+      },
+      "neutral-subtle-fg": {
+        "$value": "{palette.zinc.300}"
+      },
+      "neutral-border": {
+        "$value": "{palette.zinc.700}"
+      },
+      "overlay": {
+        "$value": "#09090bb3"
+      },
+      "brand": {
+        "$value": "{palette.emerald.400}"
+      },
+      "brand-hover": {
+        "$value": "{palette.emerald.300}"
+      },
+      "brand-fg": {
+        "$value": "{palette.emerald.950}"
+      },
+      "brand-subtle": {
+        "$value": "{palette.emerald.950}"
+      },
+      "brand-subtle-fg": {
+        "$value": "{palette.emerald.300}"
+      }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 14,
+        "unit": "px"
+      }
+    },
+    "lg": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    }
+  },
+  "density": {
+    "$type": "number",
+    "spacing": {
+      "$value": 0.28,
+      "$description": "Tailwind v4 --spacing unit in rem (default 0.25)"
+    },
+    "touch-target": {
+      "$value": 44,
+      "$description": "Minimum control height, px"
+    }
+  },
+  "font": {
+    "$type": "fontFamily",
+    "sans-latin": {
+      "$value": [
+        "DM Sans",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "display": {
+      "$value": [
+        "Boldonse",
+        "DM Sans",
+        "system-ui",
+        "sans-serif"
+      ]
+    }
+  },
+  "font-size": {
+    "$type": "dimension",
+    "display": {
+      "$value": {
+        "value": 56,
+        "unit": "px"
+      }
+    },
+    "title-lg": {
+      "$value": {
+        "value": 36,
+        "unit": "px"
+      }
+    },
+    "title": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    },
+    "body-lg": {
+      "$value": {
+        "value": 19,
+        "unit": "px"
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "sm": {
+      "$value": {
+        "color": "#1c19170d",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 3,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "md": {
+      "$value": {
+        "color": "#1c191714",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 6,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 20,
+          "unit": "px"
+        },
+        "spread": {
+          "value": -4,
+          "unit": "px"
+        }
+      }
+    },
+    "lg": {
+      "$value": {
+        "color": "#1c19171f",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 18,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 40,
+          "unit": "px"
+        },
+        "spread": {
+          "value": -12,
+          "unit": "px"
+        }
+      }
+    }
+  }
+}

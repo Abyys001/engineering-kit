@@ -1,8 +1,10 @@
+@import "./fonts.css";
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "../../../../tokens/dist/xfam.css";
 @import "../../../../tokens/dist/xfam.tailwind.css";
 @import "../../../../components/web/motion/motion.css";
+@import "../../../../tokens/dist/themes/all.css";
 
 /* Scan the kit components for class names (they live outside this package). */
 @source "../../../../components/web";

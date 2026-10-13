@@ -84,6 +84,12 @@ Catalog with every component, example, RTL and dark support: [`docs/design-syste
 - **Depends on:** Node ≥ 20 (build), `dart` (formats the Dart output) · **Related:** `docs/design-system/`
 - **Use when:** XFAM surfaces · **Avoid when:** another product — copy and re-palette (UI policy §10)
 
+#### Design presets
+- **Purpose:** 7 panel presets — admin-console, ops-dense, customer-portal, mobile-consumer, marketing, kiosk-pos, price-board — swapping neutrals, brand, radius, density (`--spacing`), type pairing and shadows; AA-checked in both modes; web `[data-preset]` CSS + Flutter `XfamPresets` · **Platform:** web | mobile
+- **Path:** `tokens/themes/*.json` → `tokens/dist/themes/`, `components/flutter/lib/src/tokens/xfam_presets.dart` · **Docs:** `docs/design-system/presets.md`, screens in `docs/design-system/showcase/screens/`
+- **Related:** domain presets `domains/<domain>/DESIGN-PRESET.md` (from `domains/design-presets.json`, `tools/kb.py design <domain>`)
+- **Use when:** starting any panel; pick per role · **Avoid when:** shipping unchanged for a branded product — copy and re-palette (UI policy §10)
+
 ### Fonts
 
 Registry: [`fonts/README.md`](fonts/README.md).

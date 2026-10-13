@@ -805,6 +805,21 @@ def impl_statuses() -> dict[str, str]:
     return out
 
 
+def domain_design(domain: str) -> dict | None:
+    """Design direction for a domain from domains/design-presets.json (panel preset per role, assets)."""
+    path = DOMAINS / "design-presets.json"
+    if not path.exists():
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))["domains"].get(domain)
+
+
+def cmd_design(a: argparse.Namespace) -> None:
+    design = domain_design(a.domain)
+    if design is None:
+        sys.exit(f"no design preset for {a.domain!r} (domains/design-presets.json)")
+    print(json.dumps({"domain": a.domain, **design}, indent=2, ensure_ascii=False))
+
+
 def cmd_matrix(a: argparse.Namespace) -> None:
     graph, feats = dependency_graph()
     requested = [r for r in (a.requested or "").split(",") if r]
@@ -844,10 +859,15 @@ def cmd_matrix(a: argparse.Namespace) -> None:
                      "real_time": f.get("real_time_relevance", ""), "ai": f.get("ai_relevance", ""),
                      "compliance": f.get("compliance", []),
                      "implementation": {"status": status.get(fid, "unknown"), "plan": "build"}})
+    design = domain_design(a.domain)
     if a.json:
-        print(json.dumps({"schema": 1, "project": a.project or "", "features": [
+        print(json.dumps({"schema": 1, "project": a.project or "", "design": design, "features": [
             {k: v for k, v in r.items() if k not in {"real_time", "ai", "compliance"}} for r in rows]}, indent=2))
         return
+    if design:
+        panels = ", ".join(f"{role} → {preset}" for role, preset in sorted(design["panels"].items()))
+        print(f"Design ({a.domain}): {design['palette']} · icons {design['icon_family']} · panels: {panels}")
+        print(f"  details: domains/{a.domain}/DESIGN-PRESET.md\n")
     print("| Feature | Scope | Domain class | Requested | Existing impl | Platforms | RT | AI | Compliance |")
     print("|---|---|---|---|---|---|---|---|---|")
     for r in rows:
@@ -956,6 +976,8 @@ def main() -> None:
     m.add_argument("--requested", help="comma-separated feature ids explicitly asked for")
     m.add_argument("--json", action="store_true", help="emit feature-selection.json-shaped output")
     m.add_argument("--project")
+    ds = sub.add_parser("design", help="design direction for a domain (panel presets per role, assets)")
+    ds.add_argument("domain")
     sub.add_parser("check-sources")
     g = sub.add_parser("gaps")
     g.add_argument("domains", nargs="*", help="default: all domains in priority order")
@@ -979,6 +1001,8 @@ def main() -> None:
         cmd_find(a)
     elif a.cmd == "order":
         cmd_order(a)
+    elif a.cmd == "design":
+        cmd_design(a)
     elif a.cmd == "matrix":
         cmd_matrix(a)
     elif a.cmd == "gaps":

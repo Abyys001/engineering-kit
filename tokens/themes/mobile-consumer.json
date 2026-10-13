@@ -1,0 +1,215 @@
+{
+  "$description": "Mobile consumer preset — large touch targets, bottom nav, 3D icon accents, motion on success",
+  "$extensions": {
+    "kit.preset": {
+      "id": "mobile-consumer",
+      "title": "Mobile consumer",
+      "character": "large touch targets, bottom nav, 3D icon accents, motion on success",
+      "default-mode": "system",
+      "density": "touch",
+      "icon-family": "hugeicons-free",
+      "illustrations": "assets/illustrations/people/doodles",
+      "icons-3d": "assets/icons-3d/fluent-emoji",
+      "3d": "accent",
+      "motion": "expressive-on-success"
+    }
+  },
+  "palette": {
+    "$type": "color",
+    "violet": {
+      "50": {
+        "$value": "#f5f3ff"
+      },
+      "300": {
+        "$value": "#c4b5fd"
+      },
+      "400": {
+        "$value": "#a78bfa"
+      },
+      "700": {
+        "$value": "#6d28d9"
+      },
+      "800": {
+        "$value": "#5b21b6"
+      },
+      "950": {
+        "$value": "#2e1065"
+      }
+    }
+  },
+  "theme": {
+    "light": {
+      "$type": "color",
+      "overlay": {
+        "$value": "#0f172a80"
+      },
+      "brand": {
+        "$value": "{palette.violet.700}"
+      },
+      "brand-hover": {
+        "$value": "{palette.violet.800}"
+      },
+      "brand-fg": {
+        "$value": "#ffffff"
+      },
+      "brand-subtle": {
+        "$value": "{palette.violet.50}"
+      },
+      "brand-subtle-fg": {
+        "$value": "{palette.violet.800}"
+      }
+    },
+    "dark": {
+      "$type": "color",
+      "overlay": {
+        "$value": "#020617b3"
+      },
+      "brand": {
+        "$value": "{palette.violet.400}"
+      },
+      "brand-hover": {
+        "$value": "{palette.violet.300}"
+      },
+      "brand-fg": {
+        "$value": "{palette.violet.950}"
+      },
+      "brand-subtle": {
+        "$value": "{palette.violet.950}"
+      },
+      "brand-subtle-fg": {
+        "$value": "{palette.violet.300}"
+      }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    },
+    "lg": {
+      "$value": {
+        "value": 28,
+        "unit": "px"
+      }
+    }
+  },
+  "density": {
+    "$type": "number",
+    "spacing": {
+      "$value": 0.27,
+      "$description": "Tailwind v4 --spacing unit in rem (default 0.25)"
+    },
+    "touch-target": {
+      "$value": 48,
+      "$description": "Minimum control height, px"
+    }
+  },
+  "font": {
+    "$type": "fontFamily",
+    "sans-latin": {
+      "$value": [
+        "Inter",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "display": {
+      "$value": [
+        "DM Sans",
+        "Inter",
+        "system-ui",
+        "sans-serif"
+      ]
+    }
+  },
+  "font-size": {
+    "$type": "dimension",
+    "body": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "body-lg": {
+      "$value": {
+        "value": 18,
+        "unit": "px"
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "sm": {
+      "$value": {
+        "color": "#1c19170d",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 3,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "md": {
+      "$value": {
+        "color": "#1c191714",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 6,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 20,
+          "unit": "px"
+        },
+        "spread": {
+          "value": -4,
+          "unit": "px"
+        }
+      }
+    },
+    "lg": {
+      "$value": {
+        "color": "#1c19171f",
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 18,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 40,
+          "unit": "px"
+        },
+        "spread": {
+          "value": -12,
+          "unit": "px"
+        }
+      }
+    }
+  }
+}

@@ -39,6 +39,7 @@ export 'src/overlays/xfam_bottom_sheet.dart';
 export 'src/theme/xfam_brand.dart';
 export 'src/theme/xfam_theme.dart';
 // tokens
+export 'src/tokens/xfam_presets.dart';
 export 'src/tokens/xfam_tokens.dart';
 // visual
 export 'src/visual/animated_illustration.dart';

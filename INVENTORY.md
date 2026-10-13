@@ -6,9 +6,9 @@ Everything the kit contains. Rules: [`README.md`](README.md) · curated detail: 
 
 | Area | Count |
 |---|---|
-| Promoted items | 40 |
+| Promoted items | 42 |
 | Web component modules | 106 |
-| Flutter widget modules | 38 |
+| Flutter widget modules | 39 |
 | Domains / domain features / shared features | 15 / 369 / 25 |
 | Sources (upstream repos) | 44 (ai 6, backend 4, dashboards 7, domains 10, mobile 2, registries 1, web 14) |
 | Fonts | 7 |
@@ -49,6 +49,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | web-ui-primitives | components | web | `components/web/ui` | shadcn/ui v4 Base UI registry, adapted 2026-09-28 · MIT |
 | web-workflow-components | components | web | `components/web/workflow` | kit-original (timeline layout after Origin UI, MIT) · kit-original |
 | design-system-docs | docs | web, mobile | `docs/design-system` | kit-original · kit-original |
+| domain-design-presets | domains | web, mobile | `domains/design-presets.json` | kit-original · kit-original |
 | font-boldonse | fonts | web, mobile | `fonts/boldonse` | Google Fonts Boldonse (single weight 400; version not recorded) · OFL-1.1 |
 | font-dm-sans | fonts | web, mobile | `fonts/dm-sans` | Google Fonts DM Sans (variable opsz+wght; version not recorded) · OFL-1.1 |
 | font-ibm-plex-sans-arabic | fonts | web, mobile | `fonts/ibm-plex-sans-arabic` | IBM/plex @ibm/plex-sans-arabic 1.1.0 · OFL-1.1 |
@@ -57,6 +58,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | font-silkscreen | fonts | web, mobile | `fonts/silkscreen` | Google Fonts Silkscreen (single weight; version not recorded) · OFL-1.1 |
 | font-vazirmatn | fonts | web, mobile | `fonts/vazirmatn` | rastikerdar/vazirmatn v33.003 · OFL-1.1 |
 | kit-ui-flutter | mobile | mobile | `components/flutter` | kit-original (analysis_options after flutter-structure, MIT) · kit-original |
+| design-presets | tokens | web, mobile | `tokens/themes` | kit-original · kit-original |
 | xfam-design-tokens | tokens | web, mobile | `tokens` | kit-original · kit-original |
 | asset-pipeline | tools | web, mobile | `tools/assets` | kit-original · kit-original |
 | showcase-harness | tools | web | `docs/design-system/showcase` | kit-original · kit-original |
@@ -91,7 +93,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | `navigation` | 1 | adaptive_scaffold |
 | `overlays` | 1 | xfam_bottom_sheet |
 | `theme` | 2 | xfam_brand, xfam_theme |
-| `tokens` | 1 | xfam_tokens |
+| `tokens` | 2 | xfam_presets, xfam_tokens |
 | `visual` | 3 | animated_illustration, hero_artwork, icon_3d |
 | `workflow` | 7 | approval_action_bar, confirm_sheet, request_progress, sla_indicator, status_badge, timeline_list, wizard_stepper |
 
@@ -100,7 +102,9 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 ### Tokens (`tokens/`)
 
 - `tokens/README.md`
+- `tokens/build-themes.mjs`
 - `tokens/build.mjs`
+- `tokens/lib.mjs`
 - `tokens/xfam-tokens.json`
 
 ### Fonts (`fonts/`)
@@ -163,7 +167,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 
 ### Docs
 
-- `docs/design-system`: [README](docs/design-system/README.md), [acquisition-report](docs/design-system/acquisition-report.md), [asset-catalog](docs/design-system/asset-catalog.md), [component-catalog](docs/design-system/component-catalog.md), [icon-families](docs/design-system/icon-families.md), [licensing](docs/design-system/licensing.md), [mobile-ui](docs/design-system/mobile-ui.md), [rtl](docs/design-system/rtl.md), [typography](docs/design-system/typography.md), [web-ui](docs/design-system/web-ui.md)
+- `docs/design-system`: [README](docs/design-system/README.md), [acquisition-report](docs/design-system/acquisition-report.md), [asset-catalog](docs/design-system/asset-catalog.md), [component-catalog](docs/design-system/component-catalog.md), [icon-families](docs/design-system/icon-families.md), [licensing](docs/design-system/licensing.md), [mobile-ui](docs/design-system/mobile-ui.md), [presets](docs/design-system/presets.md), [rtl](docs/design-system/rtl.md), [typography](docs/design-system/typography.md), [web-ui](docs/design-system/web-ui.md)
 - `docs/conventions`: [curation-and-builder-policy](docs/conventions/curation-and-builder-policy.md), [domain-intelligence-policy](docs/conventions/domain-intelligence-policy.md), [engineering-policy](docs/conventions/engineering-policy.md), [ui-design-policy](docs/conventions/ui-design-policy.md)
 - `docs/decisions`: [0001-catalog-reconciliation](docs/decisions/0001-catalog-reconciliation.md), [0002-3d-and-motion-runtime](docs/decisions/0002-3d-and-motion-runtime.md)
 - `product-builder`: [PRODUCT-BUILDER](product-builder/PRODUCT-BUILDER.md), [README](product-builder/README.md), [BLUEPRINT](product-builder/examples/restaurant-saas/BLUEPRINT.md), [blueprint](product-builder/templates/blueprint.md)
@@ -307,6 +311,7 @@ Folders reserved by the kit layout. Empty = planned, nothing promoted yet.
 - `tools/assets/package-lock.json`
 - `tools/assets/package.json`
 - `tools/assets/svgo.config.mjs`
+- `tools/design_presets.py`
 - `tools/fetch-sources.sh`
 - `tools/inventory.py`
 - `tools/kb.py`

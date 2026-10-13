@@ -1311,6 +1311,74 @@
         "web-3d-components",
         "asset-pipeline"
       ]
+    },
+    {
+      "name": "design-presets",
+      "category": "tokens",
+      "path": "tokens/themes",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "preset",
+        "theme",
+        "density",
+        "dtcg",
+        "admin",
+        "ops",
+        "portal",
+        "marketing",
+        "kiosk",
+        "price-board",
+        "wcag"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [
+        "node >= 20 (build)"
+      ],
+      "use_cases": [
+        "giving each panel type a distinct look from the same components",
+        "starting a product's palette/density/type"
+      ],
+      "avoid_when": [
+        "shipping as-is for a branded product — copy and re-palette"
+      ],
+      "related": [
+        "xfam-design-tokens",
+        "domain-design-presets",
+        "showcase-harness"
+      ]
+    },
+    {
+      "name": "domain-design-presets",
+      "category": "domains",
+      "path": "domains/design-presets.json",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "design",
+        "domain",
+        "roles",
+        "assets"
+      ],
+      "source": "kit-original",
+      "license": "kit-original",
+      "dependencies": [],
+      "use_cases": [
+        "choosing presets per role and fitting 3D/illustration/icon assets for a domain (kb.py design)"
+      ],
+      "avoid_when": [
+        "—"
+      ],
+      "related": [
+        "design-presets",
+        "models-stylized",
+        "icons-3d"
+      ]
     }
   ],
   "sources": [

@@ -41,3 +41,17 @@ Static tokens carry the `--xf-` prefix so they never collide with Tailwind v4's 
   flip them.
 - Per UI policy §10 these are **XFAM's** tokens. Another product copies the file, renames it, and
   changes the palette. It doesn't import XFAM's.
+
+## Panel presets
+
+`themes/*.json` are partial token trees for panel types (admin console, ops dense, customer portal, mobile
+consumer, marketing, kiosk/POS, price board). `node tokens/build-themes.mjs` merges each over
+`xfam-tokens.json`, runs the same AA contrast checks plus a font-availability check, and writes:
+
+- `dist/themes/<id>.css`: `[data-preset]`-scoped variables
+- `dist/themes/all.css`: all presets, for the showcase
+- `dist/themes/presets.json`: a summary for tools and docs
+- `components/flutter/lib/src/tokens/xfam_presets.dart`: `XfamPresets.*`
+
+Shared helpers live in `lib.mjs`. Usage: `docs/design-system/presets.md`.
+
