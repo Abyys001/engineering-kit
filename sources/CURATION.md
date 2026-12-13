@@ -132,6 +132,15 @@ All from `mobile/flutter-structure/source/lib/`:
 
 Build `@siavash/*` once roughly 20 items are promoted. Format: shadcn's MIT schemas at `web/shadcn-ui/source/apps/v4/public/schema/registry.json` and `registry-item.json`. Layout reference only (no license): `registries/shadcn-registry-template/source/registry.json`, built with `shadcn build` into static `public/r/*.json`. Private-registry auth isn't covered by any source — a gap.
 
+## Reference-only sources (not promoted)
+
+Design references kept for study; nothing here is extracted into the kit.
+
+| Source | Added | Status | Use |
+|---|---|---|---|
+| `design-thief/unitravels-co-uk` | 2026-10-23 | reference-only, client-owned (Uni Travel brand, owner-provided) | Brand tokens, fonts and artwork for the UniTravel restyle only; never reuse in other products. Payload in `source/` is git-ignored. |
+| `references/travel-brand-2026` | 2026-10-23 | reference-only, proprietary websites — inspiration only | 8 travel/airline/cargo home pages (desktop + mobile screenshots) with pattern notes and a UniTravel synthesis in its `README.md`. Screenshots are not for copying. |
+
 ## Gaps — no local source; build from official docs
 
 - AI (Python): LLM provider abstraction, structured output, embeddings, RAG, evaluation, AI workers.

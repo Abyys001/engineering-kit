@@ -1,0 +1,416 @@
+[
+  {
+    "family": "Alexandria",
+    "folder": "alexandria/",
+    "source": "https://github.com/google/fonts/tree/main/ofl/alexandria",
+    "license": "OFL-1.1",
+    "licenseFile": "alexandria/OFL.txt",
+    "version": "5.100",
+    "released": "2026-03-03",
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "variable": true,
+    "files": {
+      "ttf": [
+        "alexandria/Alexandria[wght].ttf",
+        "alexandria/static/Alexandria-Bold.ttf",
+        "alexandria/static/Alexandria-ExtraBold.ttf",
+        "alexandria/static/Alexandria-SemiBold.ttf"
+      ],
+      "woff2": [
+        "alexandria/web/Alexandria-Variable-arabic.woff2",
+        "alexandria/web/Alexandria-Variable.woff2"
+      ]
+    },
+    "tnum": true,
+    "persianDigits": true,
+    "coverageOk": false,
+    "maintained": "upstream dormant since 2022; google/fonts build",
+    "notes": "Geometric Arabic+Latin display. U+200C not in cmap (browsers fine, check desktop apps)."
+  },
+  {
+    "family": "Estedad",
+    "folder": "estedad/",
+    "source": "https://github.com/aminabedi68/Estedad",
+    "license": "OFL-1.1",
+    "licenseFile": "estedad/OFL.txt",
+    "version": "8.5",
+    "released": "2026-03-20",
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "variable": true,
+    "files": {
+      "ttf": [
+        "estedad/Estedad-Bold.ttf",
+        "estedad/Estedad-Medium.ttf",
+        "estedad/Estedad-Regular.ttf",
+        "estedad/Estedad-SemiBold.ttf",
+        "estedad/Estedad[wght].ttf"
+      ],
+      "woff2": [
+        "estedad/Estedad[wght].woff2"
+      ]
+    },
+    "tnum": true,
+    "persianDigits": true,
+    "coverageOk": true,
+    "maintained": "yes",
+    "notes": "Geometric sans, strong heavy weights; best display choice. Statics 400-700 instanced."
+  },
+  {
+    "family": "IBM Plex Sans Arabic",
+    "folder": "ibm-plex-sans-arabic/",
+    "source": "https://github.com/IBM/plex",
+    "license": "OFL-1.1 (RFN Plex)",
+    "licenseFile": "ibm-plex-sans-arabic/OFL.txt",
+    "version": "1.005",
+    "released": "2024-11-13",
+    "weights": [
+      400,
+      500,
+      600,
+      700
+    ],
+    "variable": false,
+    "files": {
+      "ttf": [
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Bold.ttf",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Medium.ttf",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Regular.ttf",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-SemiBold.ttf"
+      ],
+      "woff2": [
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Bold.woff2",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Medium.woff2",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-Regular.woff2",
+        "ibm-plex-sans-arabic/IBMPlexSansArabic-SemiBold.woff2"
+      ]
+    },
+    "tnum": false,
+    "persianDigits": true,
+    "coverageOk": false,
+    "maintained": "yes",
+    "notes": "Neutral corporate sans; no tnum; U+200C not in cmap. Upstream also ships 100-300, not copied."
+  },
+  {
+    "family": "Lalezar",
+    "folder": "lalezar/",
+    "source": "https://github.com/google/fonts/tree/main/ofl/lalezar",
+    "license": "OFL-1.1",
+    "licenseFile": "lalezar/OFL.txt",
+    "version": "1.004",
+    "released": "2026-05-21",
+    "weights": [
+      400
+    ],
+    "variable": false,
+    "files": {
+      "ttf": [
+        "lalezar/Lalezar-Regular.ttf"
+      ],
+      "woff2": [
+        "lalezar/web/Lalezar.woff2"
+      ]
+    },
+    "tnum": false,
+    "persianDigits": true,
+    "coverageOk": false,
+    "maintained": "upstream dormant since 2016; google/fonts build",
+    "notes": "Heavy poster display only; no tnum; U+200C not in cmap."
+  },
+  {
+    "family": "Noto Kufi Arabic",
+    "folder": "noto-kufi-arabic/",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notokufiarabic",
+    "license": "OFL-1.1",
+    "licenseFile": "noto-kufi-arabic/OFL.txt",
+    "version": "2.109",
+    "released": "2024-02-12",
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "variable": true,
+    "files": {
+      "ttf": [
+        "noto-kufi-arabic/NotoKufiArabic[wght].ttf"
+      ],
+      "woff2": [
+        "noto-kufi-arabic/web/NotoKufiArabic-Variable.woff2"
+      ]
+    },
+    "tnum": true,
+    "persianDigits": true,
+    "coverageOk": true,
+    "maintained": "yes",
+    "notes": "Geometric Kufi for short headings. Upstream notofonts/arabic has 2.110 (2025-10-15)."
+  },
+  {
+    "family": "Noto Naskh Arabic",
+    "folder": "noto-naskh-arabic/",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notonaskharabic",
+    "license": "OFL-1.1",
+    "licenseFile": "noto-naskh-arabic/OFL.txt",
+    "version": "2.021",
+    "released": "2026-01-16",
+    "weights": [
+      400,
+      500,
+      600,
+      700
+    ],
+    "variable": true,
+    "files": {
+      "ttf": [
+        "noto-naskh-arabic/NotoNaskhArabic[wght].ttf"
+      ],
+      "woff2": [
+        "noto-naskh-arabic/web/NotoNaskhArabic-Variable.woff2"
+      ]
+    },
+    "tnum": true,
+    "persianDigits": true,
+    "coverageOk": true,
+    "maintained": "yes",
+    "notes": "Best-maintained Naskh; serif partner (pairs with Fraunces). Variable only: instance statics for old print apps."
+  },
+  {
+    "family": "Noto Sans Arabic",
+    "folder": "noto-sans-arabic/",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notosansarabic",
+    "license": "OFL-1.1",
+    "licenseFile": "noto-sans-arabic/OFL.txt",
+    "version": "2.012",
+    "released": "2023-11-07",
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "variable": true,
+    "files": {
+      "ttf": [
+        "noto-sans-arabic/NotoSansArabic[wdth,wght].ttf"
+      ],
+      "woff2": [
+        "noto-sans-arabic/web/NotoSansArabic-Variable.woff2"
+      ]
+    },
+    "tnum": true,
+    "persianDigits": true,
+    "coverageOk": true,
+    "maintained": "yes",
+    "notes": "Neutral sans with wdth 62.5-100 axis. Upstream notofonts/arabic has 2.013 (2025-10-15), not yet in google/fonts."
+  },
+  {
+    "family": "Parastoo",
+    "folder": "parastoo/",
+    "source": "https://github.com/rastikerdar/parastoo-font",
+    "license": "OFL-1.1",
+    "licenseFile": "parastoo/LICENSE",
+    "version": "2.0.1",
+    "released": "2019-11-27",
+    "weights": [
+      400,
+      700
+    ],
+    "variable": false,
+    "files": {
+      "ttf": [
+        "parastoo/Parastoo-Bold.ttf",
+        "parastoo/Parastoo.ttf",
+        "parastoo/print/Parastoo-Print-Bold.ttf",
+        "parastoo/print/Parastoo-Print.ttf"
+      ],
+      "woff2": [
+        "parastoo/web/Parastoo-Bold.woff2",
+        "parastoo/web/Parastoo.woff2"
+      ]
+    },
+    "tnum": false,
+    "persianDigits": true,
+    "coverageOk": true,
+    "maintained": "archived",
+    "notes": "Naskh-inspired, calligraphic contrast; 525 glyphs; proportional digits. print/ = upstream print build (family 'Parastoo Print', tighter vertical metrics)."
+  },
+  {
+    "family": "Sahel",
+    "folder": "sahel/",
+    "source": "https://github.com/rastikerdar/sahel-font",
+    "license": "OFL-1.1",
+    "licenseFile": "sahel/LICENSE",
+    "version": "3.4.0",
+    "released": "2020-02-21",
+    "weights": [
+      300,
+      400,
+      600,
+      700,
+      900
+    ],
+    "variable": false,
+    "files": {
+      "ttf": [
+        "sahel/Sahel-Black.ttf",
+        "sahel/Sahel-Bold.ttf",
+        "sahel/Sahel-Light.ttf",
+        "sahel/Sahel-SemiBold.ttf",
+        "sahel/Sahel-VF.ttf",
+        "sahel/Sahel.ttf"
+      ],
+      "woff2": [
+        "sahel/web/Sahel-Black.woff2",
+        "sahel/web/Sahel-Bold.woff2",
+        "sahel/web/Sahel-Light.woff2",
+        "sahel/web/Sahel-SemiBold.woff2",
+        "sahel/web/Sahel-VF.woff2",
+        "sahel/web/Sahel.woff2"
+      ]
+    },
+    "tnum": false,
+    "persianDigits": true,
+    "coverageOk": true,
+    "maintained": "dormant since 2021",
+    "notes": "Vazir-derived compact sans. Sahel-VF (wght 400-900) has NO Latin/ASCII digits; use the statics for bilingual text."
+  },
+  {
+    "family": "Samim",
+    "folder": "samim/",
+    "source": "https://github.com/rastikerdar/samim-font",
+    "license": "OFL-1.1 + Apache-2.0 (Latin from Open Sans)",
+    "licenseFile": "samim/LICENSE",
+    "version": "4.0.5",
+    "released": "2020-04-14",
+    "weights": [
+      400,
+      500,
+      700
+    ],
+    "variable": false,
+    "files": {
+      "ttf": [
+        "samim/Samim-Bold.ttf",
+        "samim/Samim-Medium.ttf",
+        "samim/Samim.ttf"
+      ],
+      "woff2": [
+        "samim/web/Samim-Bold.woff2",
+        "samim/web/Samim-Medium.woff2",
+        "samim/web/Samim.woff2"
+      ]
+    },
+    "tnum": false,
+    "persianDigits": true,
+    "coverageOk": true,
+    "maintained": "archived",
+    "notes": "Low-contrast compact sans with Open Sans Latin."
+  },
+  {
+    "family": "Shabnam",
+    "folder": "shabnam/",
+    "source": "https://github.com/rastikerdar/shabnam-font",
+    "license": "OFL-1.1 + Apache-2.0 (Latin from Roboto)",
+    "licenseFile": "shabnam/LICENSE",
+    "version": "5.0.1",
+    "released": "2019-11-16",
+    "weights": [
+      100,
+      300,
+      400,
+      500,
+      700
+    ],
+    "variable": false,
+    "files": {
+      "ttf": [
+        "shabnam/Shabnam-Bold.ttf",
+        "shabnam/Shabnam-Light.ttf",
+        "shabnam/Shabnam-Medium.ttf",
+        "shabnam/Shabnam-Thin.ttf",
+        "shabnam/Shabnam.ttf"
+      ],
+      "woff2": [
+        "shabnam/web/Shabnam-Bold.woff2",
+        "shabnam/web/Shabnam-Light.woff2",
+        "shabnam/web/Shabnam-Medium.woff2",
+        "shabnam/web/Shabnam-Thin.woff2",
+        "shabnam/web/Shabnam.woff2"
+      ]
+    },
+    "tnum": false,
+    "persianDigits": true,
+    "coverageOk": true,
+    "maintained": "archived",
+    "notes": "Vazir-derived friendly sans with Roboto Latin; has a Thin."
+  },
+  {
+    "family": "Vazirmatn",
+    "folder": "vazirmatn/",
+    "source": "https://github.com/rastikerdar/vazirmatn",
+    "license": "OFL-1.1",
+    "licenseFile": "vazirmatn/OFL.txt",
+    "version": "33.003",
+    "released": "2022-06-22",
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "variable": true,
+    "files": {
+      "ttf": [
+        "vazirmatn/Vazirmatn-Bold.ttf",
+        "vazirmatn/Vazirmatn-ExtraBold.ttf",
+        "vazirmatn/Vazirmatn-Medium.ttf",
+        "vazirmatn/Vazirmatn-Regular.ttf",
+        "vazirmatn/Vazirmatn-SemiBold.ttf",
+        "vazirmatn/Vazirmatn[wght].ttf"
+      ],
+      "woff2": [
+        "vazirmatn/Vazirmatn[wght].woff2"
+      ]
+    },
+    "tnum": true,
+    "persianDigits": true,
+    "coverageOk": true,
+    "maintained": "low activity (last release 2022)",
+    "notes": "Most complete modern Persian sans; default for UI and body. Statics 400-800."
+  }
+]

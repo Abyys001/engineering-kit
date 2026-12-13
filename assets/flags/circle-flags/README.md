@@ -1,14 +1,14 @@
 # Circle flags
 
-41 circular flag SVGs from [HatScripts/circle-flags](https://github.com/HatScripts/circle-flags)
+Every ISO 3166-1 alpha-2 circular flag SVG (265 files, full set added 2026-12-10 for UniTravel) from [HatScripts/circle-flags](https://github.com/HatScripts/circle-flags)
 (`circle-flags` npm 2.8.3, MIT — `LICENSE.md`), copied unmodified from `flags/`. Downloaded 2026-09-28.
 
 Used for currencies, countries, exchange pairs, and bank/country selectors.
 
 - `currencies.json` maps 33 ISO 4217 codes to a flag file and the minor units the UI displays.
   Symbols and names come from `Intl` / the app's i18n, not from this file.
-- The rest are country flags for bank/residence selectors (`de fr es it nl at be`) and `xx.svg`, the
-  unknown-flag fallback.
+- The rest are country flags for bank/residence selectors (`de fr es it nl at be`), destination pickers
+  (`pl gr fi ie pt cz hu`, added 2026-11-02 for UniTravel's airport list) and `xx.svg`, the unknown-flag fallback.
 - File name = ISO 3166-1 alpha-2 in lower case (`eu` for the euro).
 
 ## Using them

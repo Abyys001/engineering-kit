@@ -6,13 +6,13 @@ Everything the kit contains. Rules: [`README.md`](README.md) · curated detail: 
 
 | Area | Count |
 |---|---|
-| Promoted items | 58 |
-| Web component modules | 106 |
+| Promoted items | 60 |
+| Web component modules | 110 |
 | Flutter widget modules | 39 |
 | Domains / domain features / shared features | 15 / 369 / 25 |
 | Sources (upstream repos) | 44 (ai 6, backend 4, dashboards 7, domains 10, mobile 2, registries 1, web 14) |
-| Fonts | 7 |
-| Asset files | 3368 |
+| Fonts | 29 |
+| Asset files | 3375 |
 
 ## Promoted items (catalog.json)
 
@@ -47,6 +47,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | backend-notifications | backend | backend | `backend/notifications` | kit-original (model after Novu, MIT outside enterprise/) · kit-original |
 | backend-permissions | backend | backend | `backend/permissions` | kit-original (model after BoxyHQ, Apache-2.0) · kit-original |
 | flutter-visual-widgets | components | mobile | `components/flutter/lib/src/visual` | kit-original · kit-original |
+| i18n-web | components | web | `components/web/i18n` | kit-original · same as kit |
 | motion-primitives | components | web | `components/web/motion` | kit-original (promoted from SoftwareService) · kit-original |
 | web-3d-components | components | web | `components/web/3d` | kit-original · kit-original |
 | web-charts | components | web | `components/web/charts` | kit-original · kit-original |
@@ -59,6 +60,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | web-ui-primitives | components | web | `components/web/ui` | shadcn/ui v4 Base UI registry, adapted 2026-09-28 · MIT |
 | web-workflow-components | components | web | `components/web/workflow` | kit-original (timeline layout after Origin UI, MIT) · kit-original |
 | design-system-docs | docs | web, mobile | `docs/design-system` | kit-original · kit-original |
+| persian-localization-pack | docs | web, mobile | `docs/localization/persian` | kit-original · same as kit |
 | domain-design-presets | domains | web, mobile | `domains/design-presets.json` | kit-original · kit-original |
 | font-boldonse | fonts | web, mobile | `fonts/boldonse` | Google Fonts Boldonse (single weight 400; version not recorded) · OFL-1.1 |
 | font-dm-sans | fonts | web, mobile | `fonts/dm-sans` | Google Fonts DM Sans (variable opsz+wght; version not recorded) · OFL-1.1 |
@@ -91,7 +93,8 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | `editor` | 1 | use-history |
 | `feedback` | 5 | empty-state, error-state, group-by-day, notification-center, offline-banner |
 | `finance` | 10 | amount-input, currency-flag, currency-pair, currency-select, exchange-calculator, fee-breakdown, identifier, money, payment-summary, rate-card |
-| `forms` | 4 | file-dropzone, form-section, otp-field, use-multi-step-form |
+| `forms` | 5 | calendar, file-dropzone, form-section, otp-field, use-multi-step-form |
+| `i18n` | 3 | digits, format-fa, message-types |
 | `lib` | 1 | xfam-status |
 | `motion` | 6 | animated-counter, live-region, magnetic, pointer-surface, reveal, use-in-view |
 | `navigation` | 2 | account-switcher, mobile-bottom-nav |
@@ -127,13 +130,34 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 
 | Family | Licence | Used by |
 |---|---|---|
+| Archivo | OFL 1.1 | Abyys personal site (display, expanded/condensed) |
+| Alexandria | OFL 1.1 | UniTravel (Persian display, ADR-0023) |
 | Boldonse | OFL 1.1 | SoftwareService (headings) |
 | DM Sans | OFL 1.1 | SoftwareService (body) |
+| Estedad | OFL 1.1 | XFAM (Persian/Arabic UI and display, replaces Vazirmatn) |
+| Hanken Grotesk | OFL 1.1 | Evaluated for UniTravel 2026-11-01, not used |
 | IBM Plex Sans Arabic | OFL 1.1 | XFAM (Arabic alternative/fallback) |
+| Figtree | OFL 1.1 | UniTravel (Latin text and UI, ADR-0023) |
+| Fraunces | OFL 1.1 | UniTravel until 2026-10-23 (replaced by Montserrat, real brand) |
+| Geist | OFL 1.1 | XFAM (Latin UI, display, figures) |
+| Geist Mono | OFL 1.1 | XFAM (IBAN, references, logs) |
 | Inter | OFL 1.1 | XFAM (Latin UI, numbers) |
 | JetBrains Mono | OFL 1.1 | SoftwareService (terminal labels, data), XFAM (IBAN/reference numbers) |
+| Lalezar | OFL 1.1 | Evaluated for UniTravel 2026-11-01, not used |
+| Manrope | OFL 1.1 | Evaluated for UniTravel 2026-11-01, not used |
+| Montserrat | OFL 1.1 | UniTravel (brand: Latin display and logo, from unitravels.co.uk; text moved to Figtree 2026-11-01) |
+| Noto Kufi Arabic | OFL 1.1 | Evaluated for UniTravel 2026-11-01, not used |
+| Noto Naskh Arabic | OFL 1.1 | Added 2026-11-21 for the bilingual business card test |
+| Noto Sans Arabic | OFL 1.1 | Added 2026-11-21 for the bilingual business card test |
+| Parastoo | OFL 1.1 | Added 2026-11-21 for the bilingual business card test |
+| Plus Jakarta Sans | OFL 1.1 | Evaluated for UniTravel 2026-11-01, not used |
+| Readex Pro | OFL 1.1 (Reserved Font Name "RevReading Lexend") | Evaluated for UniTravel 2026-11-01, rejected |
+| Sahel | OFL 1.1 | Added 2026-11-21 for the bilingual business card test |
+| Saira | OFL 1.1 | Evaluated for XFAM display 2026-10-13, replaced by Geist |
+| Samim | OFL 1.1 + Apache 2.0 (Latin from Open Sans) | Added 2026-11-21 for the bilingual business card test |
+| Shabnam | OFL 1.1 + Apache 2.0 (Latin from Roboto) | Added 2026-11-21 for the bilingual business card test |
 | Silkscreen | OFL 1.1 | SoftwareService (pixel accents) |
-| Vazirmatn | OFL 1.1 | XFAM (Persian/Arabic UI, price boards) |
+| Vazirmatn | OFL 1.1 | XFAM (Persian/Arabic UI, price boards), UniTravel (Persian text and UI, logo) |
 
 ### Assets (`assets/`)
 
@@ -154,7 +178,7 @@ Ready to copy into projects. Details: [`INDEX.md`](INDEX.md).
 | `assets/decorative/gradients` | 7 |
 | `assets/decorative/patterns` | 8 |
 | `assets/decorative/shapes` | 12 |
-| `assets/flags/circle-flags` | 44 |
+| `assets/flags/circle-flags` | 51 |
 | `assets/icons/ai` | 15 |
 | `assets/icons/analytics` | 19 |
 | `assets/icons/automation` | 20 |
@@ -292,6 +316,9 @@ Reference only; promote into the kit before use. Picks per need: [`sources/CURAT
 | [Shadcn Space](sources/web/shadcnspace/SOURCE.md) | web | [shadcnspace/shadcnspace](https://github.com/shadcnspace/shadcnspace) | MIT | extraction-safe |
 | [tablecn](sources/web/tablecn/SOURCE.md) | web | [sadmann7/tablecn](https://github.com/sadmann7/tablecn) | MIT | extraction-safe |
 | [Workflow Builder](sources/web/workflowbuilder/SOURCE.md) | web | [synergycodes/workflowbuilder](https://github.com/synergycodes/workflowbuilder) | Apache-2.0 | extraction-safe |
+| chatgpt-com | design-thief | — | — | not in catalog.json |
+| unitravels-co-uk | design-thief | — | — | not in catalog.json |
+| travel-brand-2026 | references | — | — | not in catalog.json |
 
 ## Scaffold areas
 

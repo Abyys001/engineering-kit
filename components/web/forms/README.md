@@ -4,6 +4,7 @@
 |---|---|
 | `file-dropzone.tsx` | `<FileDropzone files onFilesAdded onFileRemove accept maxFileSize>`: drag/drop + click, client-side accept/size validation, per-file progress bar (caller-driven, no fake upload simulation), image previews via `URL.createObjectURL`, PDF/other via a file icon, keyboard accessible (`role="button"`, Enter/Space) |
 | `otp-field.tsx` | `<OtpField value onChange length>`: wraps `@/components/ui/input-otp`, forces `dir="ltr"`, normalizes pasted Persian/Arabic-Indic digits to ASCII |
+| `calendar.tsx` | `<Calendar mode="single"\|"range" start end min today minSpan locale calendar labels onCommit cursorRef footer>`: custom date picker (no native `<input type=date>`, no date library). Gregorian or Solar Hijri (Jalali) months via `Intl`, the other calendar's months under each title, Saturday/Monday week start, weekend tint, range fill with hover preview, Depart/Return chips that switch the end being picked, roving focus (arrows, PageUp/PageDown), 2 months from 768px. Put it in a solid popover (`PopoverContent initialFocus={cursorRef}`). Colours use the tokens `orange navy-900/950 royal cloud steel line`; map them to the project's palette |
 | `form-section.tsx` | `<FormSection title description>`: titled field group for longer forms |
 | `use-multi-step-form.ts` | `useMultiStepForm({ steps, validateStep })`: step-navigation state (next/back/goTo, visited-step tracking so users can't skip ahead) — pairs with `@tanstack/react-form` + zod per step, see example below |
 
@@ -27,6 +28,7 @@
   owns step navigation and gates `next()` on a caller-supplied `validateStep`.
 
 ## Dependencies
+- `calendar.tsx`: `lucide-react` (`ChevronLeft`, `ChevronRight`) only. Source: UniTravel (2026-11-02), flight search and stays
 - `lucide-react` (ISC) — `UploadCloud`, `FileIcon`, `Trash2`
 - `@/components/ui/input-otp` (wraps `input-otp`, MIT) — shadcn Base UI primitive
 - `@tanstack/react-form@^1` (MIT) + `zod@^4` (MIT) — for the multi-step pattern (peer deps, not imported by `use-multi-step-form.ts` itself)

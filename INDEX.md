@@ -22,6 +22,12 @@ Record each item under an area heading (Web components, Features, Backend, Mobil
 - **Depends on:** react 19, tailwindcss 4 · **Related:** Animation snippets, Nexora brand icons
 - **Use when:** marketing sites need premium, accessible hover/scroll motion without Motion/GSAP · **Avoid when:** the project already standardises on an animation library
 
+### i18n (web)
+- **Purpose:** typed message catalogs (`Shape`/`Paths` → missing key = type error), Persian/Jalali date + number formatting via Intl, digit-agnostic number parsing · **Platform:** web
+- **Path:** `components/web/i18n/` · **Source:** kit-original (from Ritualift, 2026-11)
+- **Depends on:** none (Intl, full ICU) · **Related:** Persian localization pack, `forms/calendar.tsx` (Jalali picker), `finance/amount-input.tsx`
+- **Use when:** a web app needs fa/en (or more) with RTL and Jalali dates without a date or i18n library · **Avoid when:** the project already standardises on i18next/FormatJS — reuse only `format-fa.ts`/`digits.ts`
+
 ### Web components (XFAM design library)
 
 Catalog with every component, example, RTL and dark support: [`docs/design-system/component-catalog.md`](docs/design-system/component-catalog.md). All validated together 2026-09-28 (TS strict, Vite build, Vitest 44/44).
@@ -45,7 +51,7 @@ Catalog with every component, example, RTL and dark support: [`docs/design-syste
 - **Use when:** request lifecycles, review/approval queues · **Avoid when:** — 
 
 #### Data display, feedback, forms, navigation, charts
-- **Purpose:** DataTable (TanStack Table 8, selection/bulk/expand/density/URL-state adapter), KpiCard, DescriptionList · EmptyState, ErrorState, OfflineBanner, NotificationCenter · FileDropzone, OtpField, FormSection, useMultiStepForm · MobileBottomNav, AccountSwitcher · RateSparkline · **Platform:** web
+- **Purpose:** DataTable (TanStack Table 8, selection/bulk/expand/density/URL-state adapter), KpiCard, DescriptionList · EmptyState, ErrorState, OfflineBanner, NotificationCenter · FileDropzone, OtpField, FormSection, useMultiStepForm, Calendar (single/range, Gregorian/Jalali) · MobileBottomNav, AccountSwitcher · RateSparkline · **Platform:** web
 - **Path:** `components/web/{data-display,feedback,forms,navigation,charts}/` · **Source:** kit-original (table architecture after tablecn/Kiranism, MIT) · **License:** kit
 - **Depends on:** `ui/`, `@tanstack/react-table` ^8.21.3, `recharts` · **Related:** `sources/web/tablecn`, `sources/web/data-table-filters` for advanced filters
 - **Use when:** data-heavy staff/owner consoles, customer mobile web · **Avoid when:** virtualized 10k+ rows (add `@tanstack/react-virtual`)
@@ -107,6 +113,12 @@ Registry: [`fonts/README.md`](fonts/README.md).
 #### Design system docs
 - **Purpose:** typography, RTL, web and mobile conventions, component catalog, asset catalog, licensing (approved/rejected/needs review), acquisition report · **Platform:** web | mobile
 - **Path:** `docs/design-system/` · **Source:** kit-original
+
+#### Persian localization pack
+- **Purpose:** Persian UX writing guide (voice, anti-calque rules, ZWNJ/ی/ک typography), approved UI terminology, fitness glossary with exercise names, Jalali/digit policy + Intl pitfalls · **Platform:** web | mobile
+- **Path:** `docs/localization/persian/` · **Source:** kit-original (from Ritualift, 2026-11)
+- **Depends on:** — · **Related:** i18n (web), Design system docs (`rtl.md`), Fonts (`fonts/persian/`)
+- **Use when:** any product ships Persian copy · **Avoid when:** —
 
 ### Assets
 

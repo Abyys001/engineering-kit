@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-10-13",
+  "updated": "2026-11-21",
   "item_fields": [
     "name",
     "category",
@@ -451,7 +451,11 @@
         "otp",
         "multi-step-form",
         "tanstack-form",
-        "zod"
+        "zod",
+        "calendar",
+        "date-picker",
+        "date-range",
+        "jalali"
       ],
       "source": "kit-original (drag handling after KokonutUI, MIT)",
       "license": "kit-original",
@@ -462,7 +466,8 @@
         "KYC/document upload",
         "OTP entry",
         "long forms",
-        "wizards with TanStack Form + zod"
+        "wizards with TanStack Form + zod",
+        "date or date-range picking (flights, stays) in Gregorian or Jalali"
       ],
       "avoid_when": [
         "phone input — gap, use react-phone-number-input in the app"
@@ -1916,6 +1921,74 @@
         "kit-ui-flutter",
         "flutter-visual-widgets",
         "design-presets"
+      ]
+    },
+    {
+      "name": "persian-localization-pack",
+      "category": "docs",
+      "path": "docs/localization/persian",
+      "platform": [
+        "web",
+        "mobile"
+      ],
+      "tags": [
+        "persian",
+        "farsi",
+        "rtl",
+        "i18n",
+        "ux-writing",
+        "glossary",
+        "jalali",
+        "fitness",
+        "original"
+      ],
+      "source": "kit-original",
+      "license": "same as kit",
+      "dependencies": [],
+      "use_cases": [
+        "Persian UX copy that reads native",
+        "approved UI terminology",
+        "fitness/gym Persian glossary",
+        "Jalali date and Persian digit policy"
+      ],
+      "avoid_when": [],
+      "related": [
+        "i18n-web",
+        "design-system-docs",
+        "font-vazirmatn"
+      ]
+    },
+    {
+      "name": "i18n-web",
+      "category": "components",
+      "path": "components/web/i18n",
+      "platform": [
+        "web"
+      ],
+      "tags": [
+        "i18n",
+        "typescript",
+        "persian",
+        "jalali",
+        "intl",
+        "digits",
+        "rtl",
+        "original"
+      ],
+      "source": "kit-original",
+      "license": "same as kit",
+      "dependencies": [],
+      "use_cases": [
+        "typed translation keys with missing-key type errors",
+        "Jalali dates via Intl",
+        "Persian digit display and parsing"
+      ],
+      "avoid_when": [
+        "project already uses i18next/FormatJS — reuse only the formatters"
+      ],
+      "related": [
+        "persian-localization-pack",
+        "design-system-docs"
       ]
     }
   ],

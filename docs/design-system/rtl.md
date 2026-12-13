@@ -23,12 +23,22 @@ XFAM ships EN, FA, AR, DE, ES, FR, TR. RTL is a first-class layout, not a mirror
    which puts them on the left in RTL. Sort and filter icons mirror their position, not their glyph.
 8. **Charts**: time axes stay left→right in every locale (the financial convention). Axis labels and legends
    use the locale's digits.
-9. **Dates**: Jalali (Solar Hijri) for `fa` where the tenant requires it. Web: `date-fns-jalali` +
-   `react-day-picker` Persian calendar support. Flutter: `shamsi_date` for conversion + a Jalali picker.
+9. **Dates**: Jalali (Solar Hijri) for `fa` where the tenant requires it. Web: Intl
+   `fa-IR-u-ca-persian` with no library (`components/web/i18n/format-fa.ts`, picker
+   `components/web/forms/calendar.tsx`; pitfalls in `docs/localization/persian/dates-and-numbers.md`),
+   or `date-fns-jalali` + `react-day-picker` when the project already uses date-fns. Flutter: `shamsi_date` for conversion + a Jalali picker.
    Store UTC ISO-8601, and convert only for display.
 10. **Mixed-script names**: a Latin name in Persian UI renders in Vazirmatn's Latin, with no font switch. User-entered
     text gets `dir="auto"`.
 11. **Line height**: 1.6 for RTL scripts, via `:lang()` (web) and the locale (Flutter).
+12. **No case, no tracking in Persian.** `uppercase` and `letter-spacing` break joins. Products that use
+    Tailwind `uppercase`/`tracking-*` for Latin eyebrows neutralise them with an unlayered
+    `:lang(fa) :is(.uppercase, .tracking-wider…) { text-transform: none; letter-spacing: 0 }`.
+13. **Fonts per document language**: route Tailwind font utilities through runtime variables
+    (`@theme inline { --font-sans: var(--f-sans) }`, `:root:lang(fa) { --f-sans: 'Vazirmatn', … }`) so
+    one class set serves both scripts. `@theme inline` alone bakes the literal and cannot switch.
+14. **Formatted strings with numbers + units** (`۱۵ کیلو × ۱۲`) in joined lists: isolate each item
+    (`<bdi>` or U+2068…U+2069), not the whole list — otherwise neighbours swap places in RTL.
 
 ## Testing
 
