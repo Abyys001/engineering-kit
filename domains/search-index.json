@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-09-27",
+  "generated": "2026-09-29",
   "generator": "tools/kb.py build",
   "entries": [
     {
@@ -224,6 +224,7 @@
         "communication",
         "customer",
         "email_provider",
+        "librebooking",
         "missing",
         "mobile",
         "provider",
@@ -283,6 +284,7 @@
         "caldiy",
         "customer",
         "customer_portal",
+        "librebooking",
         "missing",
         "mobile",
         "payment",
@@ -349,6 +351,7 @@
         "caldiy",
         "customer",
         "customer_portal",
+        "librebooking",
         "missing",
         "mobile",
         "provider",
@@ -386,6 +389,7 @@
         "admin",
         "backend",
         "caldiy",
+        "easyappointments",
         "manager",
         "missing",
         "mobile",
@@ -408,6 +412,7 @@
         "booking_lifecycle",
         "caldiy",
         "customer_portal",
+        "librebooking",
         "manager",
         "missing",
         "mobile",
@@ -762,6 +767,15 @@
       ]
     },
     {
+      "kind": "source",
+      "id": "booking:librebooking",
+      "domain": "booking",
+      "keys": [
+        "implementation",
+        "GPL-3.0"
+      ]
+    },
+    {
       "kind": "feature",
       "id": "crm.contacts",
       "domain": "crm",
@@ -770,8 +784,11 @@
         "backend",
         "contact",
         "core",
+        "data_subject_request",
+        "duplicate_detection_merge",
         "espocrm",
         "gdpr_crm",
+        "gdpr_data_subject_rights",
         "mobile",
         "nextcrm",
         "odoo-crm",
@@ -779,6 +796,8 @@
         "sales_manager",
         "sales_rep",
         "staff",
+        "suitecrm",
+        "twenty-crm",
         "web"
       ]
     },
@@ -791,6 +810,7 @@
         "backend",
         "company",
         "core",
+        "duplicate_detection_merge",
         "espocrm",
         "mobile",
         "nextcrm",
@@ -799,6 +819,8 @@
         "sales_manager",
         "sales_rep",
         "staff",
+        "suitecrm",
+        "twenty-crm",
         "web"
       ]
     },
@@ -809,10 +831,13 @@
       "keys": [
         "ai",
         "backend",
+        "campaign_execution",
         "core",
         "espocrm",
         "gdpr_crm",
+        "gdpr_data_subject_rights",
         "lead",
+        "lead_assignment_routing",
         "lead_lifecycle",
         "marketing_user",
         "mobile",
@@ -821,6 +846,8 @@
         "reference",
         "sales_rep",
         "staff",
+        "suitecrm",
+        "twenty-crm",
         "web"
       ]
     },
@@ -837,9 +864,12 @@
         "espocrm",
         "lead",
         "lead_lifecycle",
+        "nextcrm",
+        "odoo-crm",
         "reference",
         "sales_rep",
         "staff",
+        "suitecrm",
         "web",
         "workflow"
       ]
@@ -856,14 +886,18 @@
         "deal",
         "deal_lifecycle",
         "espocrm",
+        "forecast_review",
         "mobile",
         "nextcrm",
         "odoo-crm",
         "pipeline_stage",
+        "quote_to_won_deal",
         "reference",
         "sales_manager",
         "sales_rep",
         "staff",
+        "suitecrm",
+        "twenty-crm",
         "web",
         "workflow"
       ]
@@ -874,10 +908,12 @@
       "domain": "crm",
       "keys": [
         "activity",
+        "activity_follow_up_cycle",
         "backend",
         "calendar_provider",
         "core",
         "espocrm",
+        "forecast_review",
         "mobile",
         "nextcrm",
         "odoo-crm",
@@ -885,7 +921,9 @@
         "sales_rep",
         "scheduling",
         "staff",
+        "suitecrm",
         "task",
+        "twenty-crm",
         "web"
       ]
     },
@@ -895,19 +933,24 @@
       "domain": "crm",
       "keys": [
         "activity",
+        "activity_follow_up_cycle",
         "backend",
         "common",
         "company",
         "contact",
         "deal",
         "document",
+        "email_thread_sync",
         "espocrm",
+        "gdpr_data_subject_rights",
         "mobile",
         "nextcrm",
         "reference",
         "sales_manager",
         "sales_rep",
         "staff",
+        "suitecrm",
+        "twenty-crm",
         "web"
       ]
     },
@@ -916,16 +959,21 @@
       "id": "crm.record_assignment",
       "domain": "crm",
       "keys": [
+        "activity_follow_up_cycle",
         "admin",
         "backend",
         "common",
         "company",
         "deal",
+        "espocrm",
         "lead",
+        "lead_assignment_routing",
         "nextcrm",
+        "odoo-crm",
         "reference",
         "sales_manager",
         "staff",
+        "suitecrm",
         "web"
       ]
     },
@@ -939,6 +987,7 @@
         "communication",
         "email_message",
         "email_provider",
+        "email_thread_sync",
         "espocrm",
         "nextcrm",
         "reference",
@@ -958,11 +1007,13 @@
         "calendar_provider",
         "mobile",
         "nextcrm",
+        "odoo-crm",
         "recommended",
         "reference",
         "sales_rep",
         "scheduling",
         "staff",
+        "suitecrm",
         "web"
       ]
     },
@@ -975,8 +1026,11 @@
         "analytics",
         "backend",
         "campaign",
+        "campaign_execution",
         "common",
+        "eprivacy_direct_marketing",
         "espocrm",
+        "gdpr_consent_demonstrability",
         "marketing_user",
         "nextcrm",
         "reference",
@@ -992,8 +1046,11 @@
         "admin",
         "analytics",
         "backend",
+        "campaign_execution",
         "common",
+        "eprivacy_direct_marketing",
         "espocrm",
+        "gdpr_consent_demonstrability",
         "marketing_user",
         "nextcrm",
         "reference",
@@ -1012,14 +1069,17 @@
         "deal",
         "document",
         "nextcrm",
+        "odoo-crm",
         "payment",
         "quote",
         "quote_approval",
+        "quote_to_won_deal",
         "recommended",
         "reference",
         "sales_manager",
         "sales_rep",
         "staff",
+        "suitecrm",
         "web"
       ]
     },
@@ -1034,11 +1094,14 @@
         "deal",
         "document",
         "nextcrm",
+        "odoo-crm",
         "product",
+        "quote_to_won_deal",
         "reference",
         "sales_manager",
         "sales_rep",
         "staff",
+        "suitecrm",
         "web"
       ]
     },
@@ -1051,11 +1114,14 @@
         "backend",
         "deal",
         "lead",
+        "lead_assignment_routing",
         "nextcrm",
+        "odoo-crm",
         "recommended",
         "reference",
         "sales_manager",
         "staff",
+        "suitecrm",
         "system",
         "web",
         "workflow"
@@ -1071,6 +1137,7 @@
         "analytics",
         "backend",
         "deal",
+        "forecast_review",
         "management",
         "missing",
         "nextcrm",
@@ -1088,10 +1155,12 @@
         "backend",
         "company",
         "nextcrm",
+        "odoo-crm",
         "optional",
         "reference",
         "sales_manager",
         "staff",
+        "suitecrm",
         "web"
       ]
     },
@@ -1104,13 +1173,17 @@
         "analytics",
         "backend",
         "common",
+        "data_subject_request",
         "deal",
+        "forecast_review",
         "lead",
         "management",
         "nextcrm",
+        "odoo-crm",
         "reference",
         "reporting",
         "sales_manager",
+        "suitecrm",
         "web"
       ]
     },
@@ -1122,11 +1195,80 @@
         "admin",
         "backend",
         "common",
+        "data_subject_request",
         "document",
+        "duplicate_detection_merge",
+        "espocrm",
+        "gdpr_data_subject_rights",
         "marketing_user",
         "nextcrm",
+        "odoo-crm",
         "product",
         "reference",
+        "sales_ops_admin",
+        "segment",
+        "suitecrm",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "crm.duplicate_detection_merge",
+      "domain": "crm",
+      "keys": [
+        "admin",
+        "ai",
+        "backend",
+        "common",
+        "company",
+        "contact",
+        "data_enrichment",
+        "duplicate_detection_merge",
+        "fuzzy_matching",
+        "gdpr_crm",
+        "gdpr_data_subject_rights",
+        "lead",
+        "lead_capture_forms",
+        "nextcrm",
+        "odoo-crm",
+        "record_merge",
+        "reference",
+        "sales_ops_admin",
+        "sales_rep",
+        "search",
+        "suitecrm",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "crm.consent_preferences",
+      "domain": "crm",
+      "keys": [
+        "admin",
+        "backend",
+        "campaign",
+        "campaign_execution",
+        "can-spam",
+        "can_spam",
+        "communication",
+        "compliance",
+        "consent_audit_trail",
+        "contact",
+        "customer_portal",
+        "data_subject_request",
+        "eprivacy_direct_marketing",
+        "espocrm",
+        "gdpr-2016-679",
+        "gdpr_consent_demonstrability",
+        "gdpr_crm",
+        "gdpr_data_subject_rights",
+        "lead",
+        "marketing_email",
+        "marketing_user",
+        "missing",
+        "opt_out_suppression",
         "sales_ops_admin",
         "segment",
         "web"
@@ -1297,6 +1439,15 @@
       ]
     },
     {
+      "kind": "entity",
+      "id": "crm:consent_record",
+      "domain": "crm",
+      "keys": [
+        "crm.consent_preferences",
+        "crm.campaign_management"
+      ]
+    },
+    {
       "kind": "workflow",
       "id": "crm:lead_lifecycle",
       "domain": "crm",
@@ -1330,6 +1481,123 @@
       ]
     },
     {
+      "kind": "workflow",
+      "id": "crm:lead_assignment_routing",
+      "domain": "crm",
+      "keys": [
+        "crm.record_assignment",
+        "crm.leads",
+        "crm.pipeline_automation",
+        "lead",
+        "contact",
+        "company"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "crm:activity_follow_up_cycle",
+      "domain": "crm",
+      "keys": [
+        "crm.activities_tasks",
+        "crm.contact_timeline",
+        "crm.record_assignment",
+        "activity",
+        "task",
+        "contact",
+        "deal",
+        "lead"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "crm:email_thread_sync",
+      "domain": "crm",
+      "keys": [
+        "crm.email_sync",
+        "crm.contact_timeline",
+        "email_message",
+        "contact",
+        "lead",
+        "deal"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "crm:campaign_execution",
+      "domain": "crm",
+      "keys": [
+        "crm.campaign_management",
+        "crm.segmentation",
+        "crm.consent_preferences",
+        "crm.leads",
+        "campaign",
+        "segment",
+        "contact",
+        "lead",
+        "consent_record"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "crm:duplicate_detection_merge",
+      "domain": "crm",
+      "keys": [
+        "crm.duplicate_detection_merge",
+        "crm.data_import",
+        "crm.contacts",
+        "crm.companies_accounts",
+        "lead",
+        "contact",
+        "company",
+        "activity"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "crm:data_subject_request",
+      "domain": "crm",
+      "keys": [
+        "crm.consent_preferences",
+        "crm.contacts",
+        "crm.data_import",
+        "crm.reports_dashboards",
+        "contact",
+        "lead",
+        "consent_record",
+        "email_message",
+        "activity"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "crm:quote_to_won_deal",
+      "domain": "crm",
+      "keys": [
+        "crm.quotes",
+        "crm.deal_products",
+        "crm.deals_pipelines",
+        "quote",
+        "product",
+        "deal",
+        "contact",
+        "company"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "crm:forecast_review",
+      "domain": "crm",
+      "keys": [
+        "crm.forecasting",
+        "crm.deals_pipelines",
+        "crm.reports_dashboards",
+        "crm.activities_tasks",
+        "deal",
+        "pipeline_stage",
+        "activity"
+      ]
+    },
+    {
       "kind": "integration",
       "id": "crm:email_provider",
       "domain": "crm",
@@ -1357,6 +1625,91 @@
       ]
     },
     {
+      "kind": "integration",
+      "id": "crm:telephony",
+      "domain": "crm",
+      "keys": [
+        "REST",
+        "SIP",
+        "common",
+        "communication",
+        "crm.activities_tasks",
+        "crm.contact_timeline",
+        "webhooks"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "crm:lead_capture_forms",
+      "domain": "crm",
+      "keys": [
+        "HTTP POST",
+        "REST",
+        "acquisition",
+        "common",
+        "crm.campaign_management",
+        "crm.duplicate_detection_merge",
+        "crm.leads",
+        "webhooks"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "crm:marketing_email",
+      "domain": "crm",
+      "keys": [
+        "REST",
+        "SMTP",
+        "common",
+        "communication",
+        "crm.campaign_management",
+        "crm.consent_preferences",
+        "crm.segmentation",
+        "webhooks"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "crm:data_enrichment",
+      "domain": "crm",
+      "keys": [
+        "REST",
+        "crm.companies_accounts",
+        "crm.duplicate_detection_merge",
+        "crm.leads",
+        "data",
+        "optional"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "crm:accounting_invoicing",
+      "domain": "crm",
+      "keys": [
+        "CSV export",
+        "REST",
+        "accounting",
+        "crm.deal_products",
+        "crm.deals_pipelines",
+        "crm.quotes",
+        "recommended"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "crm:public_api_webhooks",
+      "domain": "crm",
+      "keys": [
+        "GraphQL",
+        "REST",
+        "crm.data_import",
+        "crm.pipeline_automation",
+        "crm.record_assignment",
+        "platform",
+        "webhooks"
+      ]
+    },
+    {
       "kind": "compliance",
       "id": "crm:gdpr_crm",
       "domain": "crm",
@@ -1376,6 +1729,44 @@
         "United States",
         "crm.campaign_management",
         "crm.email_sync",
+        "crm.segmentation",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "crm:gdpr_data_subject_rights",
+      "domain": "crm",
+      "keys": [
+        "European Union / EEA",
+        "crm.consent_preferences",
+        "crm.contact_timeline",
+        "crm.contacts",
+        "crm.data_import",
+        "crm.leads",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "crm:gdpr_consent_demonstrability",
+      "domain": "crm",
+      "keys": [
+        "European Union / EEA",
+        "crm.campaign_management",
+        "crm.consent_preferences",
+        "crm.segmentation",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "crm:eprivacy_direct_marketing",
+      "domain": "crm",
+      "keys": [
+        "European Union / EEA (transposed into national law, so the detail differs per member state)",
+        "crm.campaign_management",
+        "crm.consent_preferences",
         "crm.segmentation",
         "regulation"
       ]
@@ -1441,6 +1832,2832 @@
       "keys": [
         "authoritative",
         "Public — US federal government publication"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.contracts",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "archival",
+        "assignment",
+        "backend",
+        "contract",
+        "contract_lifecycle",
+        "contract_numbering",
+        "contract_version",
+        "core",
+        "customer_portal",
+        "documenso",
+        "document",
+        "docuseal",
+        "duplication",
+        "libresign",
+        "locking",
+        "metadata",
+        "mobile",
+        "opensign",
+        "org_admin",
+        "ownership",
+        "partial",
+        "recipient",
+        "sender",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.contract_state_machine",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "contract",
+        "contract_lifecycle",
+        "core",
+        "documenso",
+        "docuseal",
+        "guarded_transitions",
+        "opensign",
+        "partial",
+        "sender",
+        "system",
+        "terminal_states",
+        "transition_events",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.document_management",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "core",
+        "documenso",
+        "document",
+        "document_file",
+        "document_processing",
+        "docuseal",
+        "file_abstraction",
+        "file_metadata",
+        "immutable_versions",
+        "libresign",
+        "missing",
+        "mobile",
+        "object_storage",
+        "opensign",
+        "sender",
+        "storage_object",
+        "upload_validation",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.upload_security",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "core",
+        "decompression_limits",
+        "document_file",
+        "document_processing",
+        "identity",
+        "mime_sniffing",
+        "missing",
+        "owasp-asvs",
+        "pdf_preflight",
+        "pdfjs",
+        "quarantine",
+        "sender",
+        "storage_object",
+        "system",
+        "virus_scan",
+        "virus_scanner"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.document_processing_pipeline",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "cantoo-pdf-lib",
+        "completion_sealing",
+        "contract",
+        "core",
+        "dead_letter",
+        "document",
+        "document_file",
+        "document_processing",
+        "job_stages",
+        "mupdf-js",
+        "pdfjs",
+        "pdfkit",
+        "reference",
+        "retries",
+        "system",
+        "text_extraction",
+        "thumbnails"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.pdf_viewer",
+      "domain": "e-signature",
+      "keys": [
+        "cc_recipient",
+        "core",
+        "customer_portal",
+        "documenso",
+        "document",
+        "document_preparation",
+        "docuseal",
+        "embedpdf",
+        "lazy_page_render",
+        "missing",
+        "mobile",
+        "page_navigation",
+        "pdfjs",
+        "react-pdf",
+        "rotation",
+        "sender",
+        "signer",
+        "signing_flow",
+        "thumbnails",
+        "web",
+        "witness",
+        "zoom"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.document_preparation",
+      "domain": "e-signature",
+      "keys": [
+        "autosave",
+        "contract",
+        "core",
+        "customer_portal",
+        "documenso",
+        "document",
+        "document_preparation",
+        "docuseal",
+        "field",
+        "libresign",
+        "missing",
+        "mobile",
+        "opensign",
+        "prep_sidebar",
+        "preview_as_recipient",
+        "properties_panel",
+        "recipient",
+        "sender",
+        "template_manager",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.field_placement",
+      "domain": "e-signature",
+      "keys": [
+        "core",
+        "documenso",
+        "document",
+        "document_preparation",
+        "docuseal",
+        "drag_drop",
+        "duplicate",
+        "field",
+        "iso-32000",
+        "mobile",
+        "multi_page",
+        "partial",
+        "pdfme",
+        "relative_coordinates",
+        "resize",
+        "sender",
+        "snap_to_grid",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.field_types",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "core",
+        "documenso",
+        "document",
+        "document_preparation",
+        "docuseal",
+        "docusign-esign-node",
+        "field",
+        "field_schema",
+        "field_versioning",
+        "mobile",
+        "opensign",
+        "partial",
+        "recipient_binding",
+        "sender",
+        "signer",
+        "signing_flow",
+        "validation_rules",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.recipient_management",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "cc_recipient",
+        "core",
+        "customer",
+        "customer_portal",
+        "documenso",
+        "docuseal",
+        "internal_external",
+        "libresign",
+        "missing",
+        "mobile",
+        "opensign",
+        "recipient",
+        "recipient_activity",
+        "recipient_status",
+        "resend",
+        "roles",
+        "sender",
+        "signature_request",
+        "signer",
+        "signing_flow",
+        "status_tracking",
+        "web",
+        "witness",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.signing_order",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "core",
+        "documenso",
+        "docusign-esign-node",
+        "missing",
+        "opensign",
+        "optional_recipients",
+        "parallel",
+        "recipient",
+        "routing_groups",
+        "sender",
+        "sequential",
+        "signature_request",
+        "signing_flow",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.signature_capture",
+      "domain": "e-signature",
+      "keys": [
+        "adopt_once_reuse",
+        "core",
+        "documenso",
+        "docuseal",
+        "drawn",
+        "identity",
+        "mobile",
+        "opensign",
+        "partial",
+        "signature",
+        "signature-pad",
+        "signature_appearance",
+        "signer",
+        "signing_flow",
+        "typed",
+        "uploaded",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.initials_capture",
+      "domain": "e-signature",
+      "keys": [
+        "common",
+        "documenso",
+        "docuseal",
+        "field",
+        "important",
+        "initials",
+        "missing",
+        "mobile",
+        "per_page_initials",
+        "signature",
+        "signer",
+        "signing_flow",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.consent",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "compliance",
+        "consent",
+        "consent_record",
+        "consent_text_versioning",
+        "core",
+        "documenso",
+        "eidas",
+        "eidas-910-2014",
+        "esign-act",
+        "esign_act",
+        "gdpr",
+        "identity",
+        "missing",
+        "mobile",
+        "signer",
+        "signing_flow",
+        "signing_session",
+        "ueta",
+        "web",
+        "withdraw_consent"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.signing_session",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "completion_screen",
+        "core",
+        "customer_portal",
+        "device_ip_signals",
+        "documenso",
+        "docuseal",
+        "identity",
+        "missing",
+        "mobile",
+        "owasp-forgot-password",
+        "progress",
+        "recipient",
+        "required_field_navigation",
+        "session_binding",
+        "signer",
+        "signing_flow",
+        "signing_session",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.secure_tokens",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "core",
+        "expiry",
+        "hashed_storage",
+        "identity",
+        "owasp-asvs",
+        "owasp-forgot-password",
+        "partial",
+        "recipient",
+        "replay_protection",
+        "revocation",
+        "rotation",
+        "signer",
+        "signing_flow",
+        "signing_session",
+        "system",
+        "token_lifecycle"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.otp_verification",
+      "domain": "e-signature",
+      "keys": [
+        "attempt_limits",
+        "audit_events",
+        "backend",
+        "challenge_hash",
+        "common",
+        "identity",
+        "important",
+        "mobile",
+        "otp_challenge",
+        "otp_flow",
+        "owasp-asvs",
+        "owasp-forgot-password",
+        "partial",
+        "rate_limits",
+        "recipient",
+        "resend_cooldown",
+        "signer",
+        "sms_gateway",
+        "system",
+        "transactional_email",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.identity_verification",
+      "domain": "e-signature",
+      "keys": [
+        "access_code",
+        "assurance_levels",
+        "backend",
+        "common",
+        "compliance",
+        "documenso",
+        "docusign-esign-node",
+        "eidas",
+        "identity",
+        "idv_provider",
+        "important",
+        "level_evidence",
+        "missing",
+        "mobile",
+        "opensign",
+        "otp_challenge",
+        "otp_flow",
+        "recipient",
+        "sender",
+        "signer",
+        "signing_flow",
+        "signing_session",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.email_delivery",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "bounce_complaint_handling",
+        "communication",
+        "core",
+        "delivery_events",
+        "documenso",
+        "docuseal",
+        "email_event",
+        "email_message",
+        "idempotency",
+        "message_delivery",
+        "open_click_tracking",
+        "opensign",
+        "org_admin",
+        "provider_interface",
+        "reference",
+        "smtp_provider",
+        "system",
+        "template_rendering",
+        "transactional_email"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.email_notifications",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "branding",
+        "cc_recipient",
+        "communication",
+        "completion_email",
+        "core",
+        "documenso",
+        "docuseal",
+        "email_message",
+        "invitation",
+        "libresign",
+        "message_delivery",
+        "missing",
+        "opensign",
+        "preview",
+        "recipient",
+        "sender",
+        "signer",
+        "signing_flow",
+        "template_variables",
+        "transactional_email",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.sms_notifications",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "common",
+        "communication",
+        "country_controls",
+        "delivery_receipts",
+        "documenso",
+        "important",
+        "message_delivery",
+        "missing",
+        "opensign",
+        "otp_flow",
+        "provider_interface",
+        "rate_limits",
+        "sender",
+        "signer",
+        "sms_gateway",
+        "sms_message",
+        "system"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.notification_centre",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "common",
+        "communication",
+        "deep_links",
+        "documenso",
+        "important",
+        "inbox",
+        "message_delivery",
+        "notification",
+        "opensign",
+        "org_admin",
+        "preferences",
+        "read_state",
+        "real_time",
+        "reference",
+        "sender",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.reminders_expiry",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "cadence",
+        "common",
+        "contract",
+        "dedupe_keys",
+        "documenso",
+        "docuseal",
+        "expiry",
+        "important",
+        "opensign",
+        "reference",
+        "reminder",
+        "reminder_expiry",
+        "resend",
+        "sender",
+        "stop_on_complete",
+        "system",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.versioning",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "common",
+        "contract_lifecycle",
+        "contract_version",
+        "corrected_copy",
+        "documenso",
+        "document",
+        "document_file",
+        "docuseal",
+        "immutable_versions",
+        "important",
+        "missing",
+        "sender",
+        "version_list",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.document_hashing",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "cantoo-pdf-lib",
+        "completion_sealing",
+        "core",
+        "documenso",
+        "document",
+        "document_file",
+        "hash_in_evidence",
+        "hash_on_download",
+        "missing",
+        "public_verification",
+        "sha256_streaming",
+        "signpdf",
+        "system",
+        "verification_record"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.final_pdf_generation",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "cantoo-pdf-lib",
+        "completion_sealing",
+        "contract",
+        "coordinate_conversion",
+        "core",
+        "documenso",
+        "document",
+        "document_file",
+        "docuseal",
+        "flatten",
+        "iso-32000",
+        "merge",
+        "opensign",
+        "partial",
+        "signature",
+        "single_flight",
+        "stamp",
+        "system"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.immutable_signed_documents",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "completion_sealing",
+        "compliance",
+        "compliance_officer",
+        "core",
+        "documenso",
+        "document_file",
+        "hash_pinning",
+        "libresign",
+        "missing",
+        "object_lock",
+        "object_storage",
+        "retention_deletion",
+        "storage_object",
+        "system",
+        "write_once"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.completion_certificate",
+      "domain": "e-signature",
+      "keys": [
+        "audit_event",
+        "backend",
+        "certificate_layout",
+        "completion_certificate",
+        "completion_sealing",
+        "compliance",
+        "compliance_officer",
+        "core",
+        "documenso",
+        "document",
+        "docuseal",
+        "event_list",
+        "hash_summary",
+        "missing",
+        "opensign",
+        "pdfkit",
+        "sender",
+        "signer",
+        "signer_evidence"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.audit_trail",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "append_only",
+        "audit_event",
+        "backend",
+        "compliance",
+        "compliance_officer",
+        "contract",
+        "contract_lifecycle",
+        "core",
+        "correlation_ids",
+        "documenso",
+        "docuseal",
+        "export",
+        "libresign",
+        "opensign",
+        "partial",
+        "per_contract_hash_chain",
+        "retention",
+        "sender",
+        "signing_flow",
+        "system",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.public_verification",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "common",
+        "completion_certificate",
+        "compliance",
+        "customer_portal",
+        "documenso",
+        "hash_lookup",
+        "important",
+        "libresign",
+        "missing",
+        "no_enumeration",
+        "public_verification",
+        "public_verifier",
+        "qr_code",
+        "signature_validation",
+        "signer",
+        "verification_record",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.download_security",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "cc_recipient",
+        "core",
+        "documenso",
+        "download",
+        "download_audit",
+        "identity",
+        "missing",
+        "object_authorisation",
+        "object_storage",
+        "owasp-asvs",
+        "sender",
+        "signed_urls",
+        "signer",
+        "signing_flow",
+        "storage_object",
+        "streaming",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.storage_abstraction",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "core",
+        "documenso",
+        "document_processing",
+        "docuseal",
+        "encryption",
+        "infrastructure",
+        "lifecycle",
+        "missing",
+        "multipart",
+        "object_storage",
+        "provider_interface",
+        "storage_object",
+        "system",
+        "tenant_prefix"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.webhooks",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "api_integrator",
+        "backend",
+        "common",
+        "documenso",
+        "endpoint_verification",
+        "event_catalog",
+        "important",
+        "integration",
+        "org_admin",
+        "partial",
+        "secret_rotation",
+        "ssrf_guard",
+        "standard-webhooks",
+        "standard_webhooks_signing",
+        "svix-webhooks",
+        "web",
+        "webhook_consumers",
+        "webhook_delivery",
+        "webhook_delivery_flow",
+        "webhook_endpoint"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.webhook_retry",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "api_integrator",
+        "backend",
+        "backoff_jitter",
+        "common",
+        "dead_letter",
+        "delivery_log",
+        "important",
+        "integration",
+        "partial",
+        "redrive",
+        "replay_window",
+        "standard-webhooks",
+        "svix-webhooks",
+        "system",
+        "web",
+        "webhook_delivery",
+        "webhook_delivery_flow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.search_filtering",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "common",
+        "contract",
+        "contract_lifecycle",
+        "documenso",
+        "docuseal",
+        "fulltext",
+        "gin_index",
+        "important",
+        "org_admin",
+        "recipient",
+        "reference",
+        "saved_filters",
+        "search",
+        "sender",
+        "tenant_scoped_search",
+        "trigram",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.exports",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "async_export",
+        "audit_event",
+        "audit_export",
+        "backend",
+        "common",
+        "compliance_officer",
+        "contract",
+        "csv_export",
+        "documenso",
+        "download",
+        "important",
+        "missing",
+        "org_admin",
+        "reporting",
+        "retention_deletion",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.templates",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "common",
+        "core",
+        "documenso",
+        "document",
+        "docuseal",
+        "field",
+        "important",
+        "libresign",
+        "missing",
+        "opensign",
+        "preview",
+        "publish_archive",
+        "sender",
+        "template",
+        "template_manager",
+        "template_publish",
+        "template_roles",
+        "template_version",
+        "template_versions",
+        "variables",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.org_branding",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "brand_colours",
+        "common",
+        "documenso",
+        "docuseal",
+        "email_from",
+        "important",
+        "logo",
+        "missing",
+        "org_admin",
+        "organisation",
+        "signing_page_theme",
+        "template_publish",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.rbac_permission_overrides",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "common",
+        "contract",
+        "contract_lifecycle",
+        "documenso",
+        "docuseal",
+        "identity",
+        "important",
+        "object_level_authorisation",
+        "opensign",
+        "org_admin",
+        "overrides",
+        "policy_tests",
+        "reference",
+        "role_permission",
+        "roles",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.multi_tenancy",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "contract_lifecycle",
+        "core",
+        "drizzle-rls",
+        "identity",
+        "org_admin",
+        "organisation",
+        "owasp-asvs",
+        "partial",
+        "rls",
+        "system",
+        "tenant_context",
+        "tenant_scoped_cache",
+        "tenant_scoped_jobs",
+        "tenant_scoped_storage"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.concurrency_idempotency",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "completion_sealing",
+        "contract",
+        "core",
+        "documenso",
+        "idempotency_keys",
+        "missing",
+        "optimistic_version",
+        "owasp-asvs",
+        "recipient",
+        "row_locking",
+        "signature",
+        "signing_flow",
+        "single_flight_jobs",
+        "system",
+        "unique_constraints"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.rate_limiting_anti_abuse",
+      "domain": "e-signature",
+      "keys": [
+        "audit_event",
+        "backend",
+        "bot_challenge",
+        "core",
+        "identity",
+        "org_admin",
+        "otp_challenge",
+        "otp_flow",
+        "owasp-asvs",
+        "owasp-forgot-password",
+        "per_token_limits",
+        "quota",
+        "reference",
+        "sliding_window",
+        "system"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.security_events",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "alerts",
+        "audit_event",
+        "backend",
+        "common",
+        "compliance",
+        "compliance_officer",
+        "important",
+        "missing",
+        "org_admin",
+        "otp_flow",
+        "owasp-asvs",
+        "security_event_catalog",
+        "siem_export"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.admin_security",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "api_keys",
+        "common",
+        "documenso",
+        "docuseal",
+        "identity",
+        "important",
+        "ip_allowlist",
+        "mfa_enforcement",
+        "org_admin",
+        "organisation",
+        "reference",
+        "retention_deletion",
+        "role_permission",
+        "security_policy",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.observability",
+      "domain": "e-signature",
+      "keys": [
+        "audit_event",
+        "backend",
+        "common",
+        "completion_sealing",
+        "important",
+        "infrastructure",
+        "metrics",
+        "otel_observability",
+        "owasp-asvs",
+        "reference",
+        "structured_logging",
+        "stuck_job_alerts",
+        "system",
+        "tracing"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.i18n_rtl",
+      "domain": "e-signature",
+      "keys": [
+        "calendar_systems",
+        "common",
+        "documenso",
+        "docuseal",
+        "important",
+        "locale_per_recipient",
+        "mobile",
+        "partial",
+        "recipient",
+        "rtl_layout",
+        "sender",
+        "signer",
+        "signing_flow",
+        "template",
+        "translated_messages",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.gdpr_retention",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "audit_event",
+        "backend",
+        "completion_certificate",
+        "compliance",
+        "compliance_officer",
+        "data_export",
+        "erasure_requests",
+        "gdpr",
+        "gdpr-2016-679",
+        "important",
+        "missing",
+        "org_admin",
+        "organisation",
+        "retention_deletion",
+        "retention_policy",
+        "scheduled_deletion"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.legal_hold",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "audit",
+        "audit_event",
+        "backend",
+        "compliance",
+        "compliance_officer",
+        "contract",
+        "gdpr",
+        "gdpr-2016-679",
+        "hold_flag",
+        "missing",
+        "optional",
+        "release",
+        "retention_deletion"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.data_residency",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "compliance",
+        "future",
+        "gdpr",
+        "gdpr-2016-679",
+        "infrastructure",
+        "missing",
+        "org_admin",
+        "organisation",
+        "premium",
+        "region_routing",
+        "region_selection",
+        "retention_deletion",
+        "storage_object"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.billing_readiness",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "billing",
+        "common",
+        "contract_lifecycle",
+        "documenso",
+        "docuseal",
+        "entitlements",
+        "important",
+        "missing",
+        "org_admin",
+        "organisation",
+        "quota_checks",
+        "usage_events"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.api_documentation",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "api_integrator",
+        "api_key",
+        "api_key_lifecycle",
+        "backend",
+        "cursor_pagination",
+        "documenso",
+        "docuseal",
+        "docusign-esign-node",
+        "idempotency",
+        "idempotency_key",
+        "important",
+        "integration",
+        "openapi",
+        "opensign",
+        "platform",
+        "reference",
+        "sandbox",
+        "scoped_keys",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.testing_strategy",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "contract",
+        "important",
+        "infrastructure",
+        "isolation_tests",
+        "missing",
+        "owasp-asvs",
+        "pdf_fixtures",
+        "pdfjs",
+        "race_tests",
+        "replay_tests",
+        "signature",
+        "signing_flow",
+        "system"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.backup_recovery",
+      "domain": "e-signature",
+      "keys": [
+        "audit_event",
+        "backend",
+        "cross_region_copy",
+        "gdpr-2016-679",
+        "hash_reverify",
+        "important",
+        "infrastructure",
+        "missing",
+        "pitr",
+        "restore_drill",
+        "retention_deletion",
+        "storage_object",
+        "system"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.mobile_signing",
+      "domain": "e-signature",
+      "keys": [
+        "biometric_unlock",
+        "common",
+        "customer_portal",
+        "documenso",
+        "field_navigation",
+        "important",
+        "mobile",
+        "pdfjs",
+        "reference",
+        "secure_storage",
+        "signature",
+        "signature-pad",
+        "signer",
+        "signing_flow",
+        "signing_session",
+        "sticky_actions",
+        "touch_signature",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.decline_void_correct",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "common",
+        "contract",
+        "contract_lifecycle",
+        "corrected_copy",
+        "decline_reason",
+        "decline_void",
+        "documenso",
+        "docuseal",
+        "docusign-esign-node",
+        "important",
+        "missing",
+        "opensign",
+        "recipient",
+        "sender",
+        "signer",
+        "void",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.delegation_reassign",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "decline_void",
+        "delegate",
+        "docusign-esign-node",
+        "identity",
+        "missing",
+        "opensign",
+        "optional",
+        "reassign",
+        "recipient",
+        "sender",
+        "signer",
+        "token_rotation",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.witness_signing",
+      "domain": "e-signature",
+      "keys": [
+        "documenso",
+        "docusign-esign-node",
+        "host_session",
+        "identity",
+        "in_person",
+        "missing",
+        "mobile",
+        "optional",
+        "recipient",
+        "sender",
+        "signer",
+        "signing_flow",
+        "signing_session",
+        "web",
+        "witness",
+        "witness_role",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.bulk_send",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "batch_report",
+        "bulk_send",
+        "contract",
+        "csv_import",
+        "docuseal",
+        "missing",
+        "opensign",
+        "optional",
+        "reporting",
+        "sender",
+        "template",
+        "throttling",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.public_signing_links",
+      "domain": "e-signature",
+      "keys": [
+        "contract",
+        "customer_portal",
+        "docuseal",
+        "docusign-esign-node",
+        "missing",
+        "opensign",
+        "optional",
+        "papermark",
+        "public_link",
+        "qr_code",
+        "sender",
+        "signer",
+        "signing_flow",
+        "submission_quota",
+        "template",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.conditional_calculated_fields",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "conditions",
+        "document",
+        "docuseal",
+        "docusign-esign-node",
+        "field",
+        "formulas",
+        "missing",
+        "optional",
+        "safe_evaluator",
+        "sender",
+        "signer",
+        "signing_flow",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.attachment_requests",
+      "domain": "e-signature",
+      "keys": [
+        "attachment_field",
+        "backend",
+        "document",
+        "document_file",
+        "docuseal",
+        "docusign-esign-node",
+        "field",
+        "missing",
+        "optional",
+        "signer",
+        "signing_flow",
+        "upload_security",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.embedded_signing",
+      "domain": "e-signature",
+      "keys": [
+        "api_integrator",
+        "backend",
+        "documenso",
+        "docuseal",
+        "docusign-esign-node",
+        "embed_url",
+        "frame_ancestors",
+        "integration",
+        "missing",
+        "optional",
+        "postmessage",
+        "signer",
+        "signing_flow",
+        "signing_session",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.sso_scim",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "api_key_lifecycle",
+        "backend",
+        "documenso",
+        "identity",
+        "oidc",
+        "optional",
+        "org_admin",
+        "organisation",
+        "reference",
+        "role_permission",
+        "saml",
+        "scim",
+        "sso_idp"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.approval_workflow",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "approval_step",
+        "approver",
+        "backend",
+        "contract",
+        "contract_lifecycle",
+        "docusign-esign-node",
+        "missing",
+        "opensign",
+        "optional",
+        "recipient",
+        "reject_with_comment",
+        "sender",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.comments_collaboration",
+      "domain": "e-signature",
+      "keys": [
+        "approver",
+        "comments",
+        "contract",
+        "contract_lifecycle",
+        "mentions",
+        "missing",
+        "notification",
+        "opensign",
+        "optional",
+        "real_time",
+        "sender",
+        "visibility_scope",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.contract_repository",
+      "domain": "e-signature",
+      "keys": [
+        "admin",
+        "backend",
+        "contract",
+        "folders",
+        "metadata_schema",
+        "missing",
+        "opensign",
+        "optional",
+        "org_admin",
+        "reminder_expiry",
+        "renewal_reminders",
+        "search",
+        "sender",
+        "web",
+        "workflow"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.advanced_signatures",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "completion_certificate",
+        "completion_sealing",
+        "compliance",
+        "compliance_officer",
+        "eidas",
+        "eidas-910-2014",
+        "etsi-pades",
+        "future",
+        "identity",
+        "kms_hsm",
+        "libresign",
+        "missing",
+        "pades",
+        "pades_levels",
+        "pkijs",
+        "premium",
+        "rfc-3161",
+        "rfc_3161",
+        "sender",
+        "signature",
+        "signature_provider_interface",
+        "signpdf",
+        "trust_service_provider",
+        "tsa",
+        "uae_46_2021",
+        "uk_eidas"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.kyc_id_verification",
+      "domain": "e-signature",
+      "keys": [
+        "backend",
+        "compliance",
+        "compliance_officer",
+        "docusign-esign-node",
+        "evidence_reference",
+        "future",
+        "gdpr",
+        "gdpr-2016-679",
+        "identity",
+        "idv_adapter",
+        "idv_provider",
+        "missing",
+        "otp_challenge",
+        "premium",
+        "recipient",
+        "retention_limits",
+        "signer",
+        "signing_flow",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "e-signature.ai_contract_intelligence",
+      "domain": "e-signature",
+      "keys": [
+        "ai",
+        "backend",
+        "clause_extraction",
+        "comparison",
+        "contract",
+        "documenso",
+        "document",
+        "document_processing",
+        "future",
+        "missing",
+        "ocr",
+        "ocr_llm",
+        "org_admin",
+        "premium",
+        "semantic_search",
+        "sender",
+        "summarisation",
+        "web"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "e-signature:sender",
+      "domain": "e-signature",
+      "keys": [
+        "staff",
+        "e-signature.contracts",
+        "e-signature.document_preparation",
+        "e-signature.recipient_management"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "e-signature:signer",
+      "domain": "e-signature",
+      "keys": [
+        "customer",
+        "e-signature.signature_capture",
+        "e-signature.signing_session",
+        "e-signature.mobile_signing"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "e-signature:cc_recipient",
+      "domain": "e-signature",
+      "keys": [
+        "customer",
+        "e-signature.recipient_management",
+        "e-signature.email_notifications"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "e-signature:witness",
+      "domain": "e-signature",
+      "keys": [
+        "customer",
+        "e-signature.witness_signing"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "e-signature:approver",
+      "domain": "e-signature",
+      "keys": [
+        "staff",
+        "e-signature.approval_workflow"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "e-signature:org_admin",
+      "domain": "e-signature",
+      "keys": [
+        "administration",
+        "e-signature.admin_security",
+        "e-signature.org_branding",
+        "e-signature.rbac_permission_overrides"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "e-signature:template_manager",
+      "domain": "e-signature",
+      "keys": [
+        "management",
+        "e-signature.templates"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "e-signature:compliance_officer",
+      "domain": "e-signature",
+      "keys": [
+        "management",
+        "e-signature.audit_trail",
+        "e-signature.gdpr_retention",
+        "e-signature.legal_hold"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "e-signature:public_verifier",
+      "domain": "e-signature",
+      "keys": [
+        "customer",
+        "e-signature.public_verification"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "e-signature:api_integrator",
+      "domain": "e-signature",
+      "keys": [
+        "partner",
+        "e-signature.api_documentation",
+        "e-signature.webhooks"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "e-signature:system",
+      "domain": "e-signature",
+      "keys": [
+        "system",
+        "e-signature.document_processing_pipeline",
+        "e-signature.reminders_expiry"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:organisation",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.multi_tenancy",
+        "e-signature.org_branding"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:user",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.rbac_permission_overrides"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:role_permission",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.rbac_permission_overrides"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:contract",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.contracts",
+        "e-signature.contract_state_machine"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:contract_version",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.versioning"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:document",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.document_management"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:document_file",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.document_management",
+        "e-signature.document_hashing",
+        "e-signature.immutable_signed_documents"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:storage_object",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.storage_abstraction"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:template",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.templates"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:template_version",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.templates"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:recipient",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.recipient_management",
+        "e-signature.signing_order"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:signature_request",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.recipient_management",
+        "e-signature.reminders_expiry"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:field",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.field_types",
+        "e-signature.field_placement"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:signature",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.signature_capture",
+        "e-signature.initials_capture"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:signing_session",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.signing_session",
+        "e-signature.secure_tokens"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:otp_challenge",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.otp_verification"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:consent",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.consent"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:audit_event",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.audit_trail",
+        "e-signature.security_events"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:email_message",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.email_delivery",
+        "e-signature.email_notifications"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:email_event",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.email_delivery"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:sms_message",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.sms_notifications"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:reminder",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.reminders_expiry"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:notification",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.notification_centre"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:webhook_endpoint",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.webhooks"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:webhook_delivery",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.webhook_retry"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:download",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.download_security"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:completion_certificate",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.completion_certificate"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:verification_record",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.public_verification"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:api_key",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.api_documentation"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "e-signature:idempotency_key",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.concurrency_idempotency",
+        "e-signature.api_documentation"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:contract_lifecycle",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.contracts",
+        "e-signature.contract_state_machine",
+        "e-signature.versioning",
+        "e-signature.search_filtering",
+        "contract",
+        "recipient",
+        "audit_event"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:recipient_status",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.recipient_management",
+        "e-signature.signing_order",
+        "recipient"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:document_preparation",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.document_preparation",
+        "e-signature.field_placement",
+        "e-signature.field_types",
+        "e-signature.pdf_viewer",
+        "e-signature.conditional_calculated_fields",
+        "document",
+        "field",
+        "recipient"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:signing_flow",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.signing_session",
+        "e-signature.signature_capture",
+        "e-signature.initials_capture",
+        "e-signature.consent",
+        "e-signature.signing_order",
+        "e-signature.mobile_signing",
+        "e-signature.embedded_signing",
+        "e-signature.public_signing_links",
+        "e-signature.i18n_rtl",
+        "signing_session",
+        "recipient",
+        "signature",
+        "consent",
+        "field"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:token_lifecycle",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.secure_tokens",
+        "e-signature.delegation_reassign",
+        "recipient",
+        "signing_session"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:otp_flow",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.otp_verification",
+        "e-signature.identity_verification",
+        "e-signature.rate_limiting_anti_abuse",
+        "e-signature.security_events",
+        "e-signature.kyc_id_verification",
+        "otp_challenge",
+        "recipient"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:completion_sealing",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.final_pdf_generation",
+        "e-signature.completion_certificate",
+        "e-signature.document_hashing",
+        "e-signature.immutable_signed_documents",
+        "e-signature.advanced_signatures",
+        "e-signature.concurrency_idempotency",
+        "contract",
+        "document_file",
+        "completion_certificate",
+        "verification_record"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:document_processing",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.upload_security",
+        "e-signature.document_processing_pipeline",
+        "e-signature.document_management",
+        "e-signature.ai_contract_intelligence",
+        "e-signature.attachment_requests",
+        "document_file",
+        "storage_object"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:message_delivery",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.email_delivery",
+        "e-signature.email_notifications",
+        "e-signature.sms_notifications",
+        "e-signature.notification_centre",
+        "email_message",
+        "email_event",
+        "sms_message",
+        "notification"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:webhook_delivery_flow",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.webhooks",
+        "e-signature.webhook_retry",
+        "webhook_endpoint",
+        "webhook_delivery"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:reminder_expiry",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.reminders_expiry",
+        "e-signature.contract_repository",
+        "e-signature.approval_workflow",
+        "reminder",
+        "contract"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:template_publish",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.templates",
+        "e-signature.org_branding",
+        "template",
+        "template_version"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:decline_void",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.decline_void_correct",
+        "e-signature.delegation_reassign",
+        "e-signature.witness_signing",
+        "contract",
+        "recipient"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:public_verification",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.public_verification",
+        "verification_record"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:retention_deletion",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.gdpr_retention",
+        "e-signature.legal_hold",
+        "e-signature.data_residency",
+        "e-signature.exports",
+        "e-signature.backup_recovery",
+        "e-signature.admin_security",
+        "organisation",
+        "storage_object",
+        "audit_event"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:bulk_send",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.bulk_send",
+        "template",
+        "contract"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "e-signature:api_key_lifecycle",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.api_documentation",
+        "e-signature.sso_scim",
+        "api_key"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:transactional_email",
+      "domain": "e-signature",
+      "keys": [
+        "REST",
+        "SMTP",
+        "communication",
+        "core",
+        "e-signature.email_delivery",
+        "e-signature.email_notifications",
+        "e-signature.otp_verification",
+        "webhooks"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:smtp_provider",
+      "domain": "e-signature",
+      "keys": [
+        "SMTP",
+        "common",
+        "communication",
+        "e-signature.email_delivery"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:sms_gateway",
+      "domain": "e-signature",
+      "keys": [
+        "REST",
+        "common",
+        "communication",
+        "e-signature.otp_verification",
+        "e-signature.sms_notifications",
+        "webhooks"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:object_storage",
+      "domain": "e-signature",
+      "keys": [
+        "S3 API",
+        "core",
+        "e-signature.document_management",
+        "e-signature.download_security",
+        "e-signature.immutable_signed_documents",
+        "e-signature.storage_abstraction",
+        "storage"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:virus_scanner",
+      "domain": "e-signature",
+      "keys": [
+        "clamd socket/TCP",
+        "common",
+        "e-signature.upload_security",
+        "security"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:tsa",
+      "domain": "e-signature",
+      "keys": [
+        "RFC 3161",
+        "e-signature.advanced_signatures",
+        "integration",
+        "trust"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:kms_hsm",
+      "domain": "e-signature",
+      "keys": [
+        "PKCS#11",
+        "cloud APIs",
+        "e-signature.advanced_signatures",
+        "integration",
+        "trust"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:trust_service_provider",
+      "domain": "e-signature",
+      "keys": [
+        "CSC API",
+        "REST",
+        "e-signature.advanced_signatures",
+        "integration",
+        "trust"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:idv_provider",
+      "domain": "e-signature",
+      "keys": [
+        "REST",
+        "e-signature.identity_verification",
+        "e-signature.kyc_id_verification",
+        "identity",
+        "integration",
+        "webhooks"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:sso_idp",
+      "domain": "e-signature",
+      "keys": [
+        "OIDC",
+        "SAML 2.0",
+        "SCIM",
+        "e-signature.sso_scim",
+        "identity",
+        "integration"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:webhook_consumers",
+      "domain": "e-signature",
+      "keys": [
+        "HTTPS",
+        "Standard Webhooks",
+        "core",
+        "e-signature.webhook_retry",
+        "e-signature.webhooks",
+        "integration"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:otel_observability",
+      "domain": "e-signature",
+      "keys": [
+        "OTLP",
+        "common",
+        "e-signature.observability",
+        "operations"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "e-signature:ocr_llm",
+      "domain": "e-signature",
+      "keys": [
+        "REST",
+        "ai",
+        "e-signature.ai_contract_intelligence",
+        "optional"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "e-signature:eidas",
+      "domain": "e-signature",
+      "keys": [
+        "EU",
+        "e-signature.advanced_signatures",
+        "e-signature.consent",
+        "e-signature.identity_verification",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "e-signature:uk_eidas",
+      "domain": "e-signature",
+      "keys": [
+        "United Kingdom",
+        "e-signature.advanced_signatures",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "e-signature:esign_act",
+      "domain": "e-signature",
+      "keys": [
+        "United States (federal)",
+        "e-signature.consent",
+        "e-signature.gdpr_retention",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "e-signature:ueta",
+      "domain": "e-signature",
+      "keys": [
+        "United States (state-level)",
+        "e-signature.consent",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "e-signature:uae_46_2021",
+      "domain": "e-signature",
+      "keys": [
+        "United Arab Emirates",
+        "e-signature.advanced_signatures",
+        "e-signature.consent",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "e-signature:gdpr",
+      "domain": "e-signature",
+      "keys": [
+        "EU (UK GDPR is a separate text)",
+        "e-signature.consent",
+        "e-signature.data_residency",
+        "e-signature.gdpr_retention",
+        "e-signature.kyc_id_verification",
+        "e-signature.legal_hold",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "e-signature:pades",
+      "domain": "e-signature",
+      "keys": [
+        "EU / international",
+        "e-signature.advanced_signatures",
+        "standard"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "e-signature:rfc_3161",
+      "domain": "e-signature",
+      "keys": [
+        "IETF",
+        "e-signature.advanced_signatures",
+        "standard"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "e-signature:iso_32000",
+      "domain": "e-signature",
+      "keys": [
+        "International",
+        "e-signature.field_placement",
+        "e-signature.final_pdf_generation",
+        "standard"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "e-signature:owasp_asvs",
+      "domain": "e-signature",
+      "keys": [
+        "e-signature.download_security",
+        "e-signature.multi_tenancy",
+        "e-signature.otp_verification",
+        "e-signature.rate_limiting_anti_abuse",
+        "e-signature.secure_tokens",
+        "e-signature.upload_security",
+        "guideline",
+        "international"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:documenso",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "AGPL-3.0 (root LICENSE); packages/ee under a separate Commercial License"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:docuseal",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "AGPL-3.0 + LICENSE_ADDITIONAL_TERMS (DocuSeal attribution must remain in the UI)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:opensign",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "AGPL-3.0 with carve-out for apps/OpenSignServer/cloud/customRoute (GitHub reports NOASSERTION)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:libresign",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "AGPL-3.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:papermark",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "AGPL-3.0 outside ee/ and app/(ee); ee content is Commercial"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:svix-webhooks",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:standard-webhooks",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:owasp-forgot-password",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:drizzle-rls",
+      "domain": "e-signature",
+      "keys": [
+        "secondary",
+        "MIT (documentation of MIT-licensed Drizzle ORM)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:pdfjs",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:react-pdf",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:cantoo-pdf-lib",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:signpdf",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:pkijs",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "BSD-3-Clause"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:pdfkit",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:signature-pad",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:pdfme",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:embedpdf",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "Apache-2.0 for most packages; cloudpdf/server is FCL-1.0-ALv2 (LICENSING.md decides per package)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:docusign-esign-node",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:mupdf-js",
+      "domain": "e-signature",
+      "keys": [
+        "implementation",
+        "AGPL-3.0-or-later"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:iso-32000",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "© ISO; paywalled, public summary page"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:rfc-3161",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "IETF Trust Legal Provisions"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:etsi-pades",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "© ETSI; free download"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:eidas-910-2014",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "EU official legislation; EUR-Lex reuse policy"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:esign-act",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "Public — US federal statute"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:ueta",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "© Uniform Law Commission; model act text freely available"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:uk-eidas-2016",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "Open Government Licence v3.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:uae-46-2021",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "UAE official legislation portal"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:gdpr-2016-679",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "EU official legislation; EUR-Lex reuse policy"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "e-signature:owasp-asvs",
+      "domain": "e-signature",
+      "keys": [
+        "authoritative",
+        "CC BY-SA 4.0"
       ]
     },
     {
@@ -3561,9 +6778,12 @@
         "chfx-odoo-modules",
         "core",
         "customer",
+        "customer_onboarding_kyc",
         "customer_portal",
         "identity",
         "missing",
+        "msb_registration_uk",
+        "msb_registration_us",
         "profile_crud",
         "repeat_customer_lookup",
         "teller",
@@ -3585,6 +6805,7 @@
         "currency_crud",
         "iso4217",
         "missing",
+        "rate_update_lifecycle",
         "teller",
         "web"
       ]
@@ -3629,6 +6850,7 @@
         "mid_rate_snapshot",
         "missing",
         "rate_source",
+        "rate_update_lifecycle",
         "real-time",
         "real_time",
         "scheduled_pull",
@@ -3697,11 +6919,14 @@
         "common",
         "customer",
         "customer_portal",
+        "eu-tfr-2023-1113",
+        "iso20022",
         "missing",
         "network_partner_lookup",
         "payment",
         "receive",
         "remittance",
+        "remittance_lifecycle",
         "remittance_network",
         "send",
         "teller",
@@ -3714,6 +6939,7 @@
       "domain": "exchange",
       "keys": [
         "admin",
+        "apache-fineract",
         "backend",
         "branch",
         "branch_manager",
@@ -3737,6 +6963,7 @@
       "keys": [
         "admin",
         "administrator",
+        "apache-fineract",
         "backend",
         "branch",
         "branch_crud",
@@ -3746,6 +6973,8 @@
         "location",
         "missing",
         "per_branch_rate_override",
+        "rate_update_lifecycle",
+        "settlement_reconciliation",
         "web"
       ]
     },
@@ -3756,10 +6985,12 @@
       "keys": [
         "admin",
         "administrator",
+        "apache-fineract",
         "backend",
         "bdc-api",
         "branch",
         "branch_manager",
+        "cash_session_lifecycle",
         "chfx-odoo-modules",
         "common",
         "missing",
@@ -3777,14 +7008,18 @@
         "admin",
         "backend",
         "bdc-api",
+        "chfx-odoo-modules",
         "common",
         "customer",
         "customer_portal",
         "document",
         "duplicate_reprint",
         "exchange_transaction",
+        "exchange_transaction_lifecycle",
         "missing",
+        "pci_dss",
         "receipt_generation",
+        "refund_cancellation",
         "teller",
         "web"
       ]
@@ -3800,13 +7035,18 @@
         "compliance",
         "compliance_officer",
         "customer",
+        "customer_onboarding_kyc",
         "enhanced_due_diligence",
         "exchange_transaction",
+        "exchange_transaction_lifecycle",
         "fatf-recommendations",
         "id_capture",
         "identity",
+        "identity_verification_provider",
         "kyc_thresholds",
         "missing",
+        "msb_registration_uk",
+        "msb_registration_us",
         "teller",
         "threshold_config",
         "web"
@@ -3828,6 +7068,8 @@
         "exchange_transaction",
         "fatf-recommendations",
         "missing",
+        "msb_registration_uk",
+        "msb_registration_us",
         "str_case_management",
         "system",
         "threshold_flagging",
@@ -3842,14 +7084,18 @@
         "actor_attribution",
         "admin",
         "administrator",
+        "apache-fineract",
         "append_only_log",
         "backend",
+        "blnk",
         "chfx-odoo-modules",
         "compliance",
         "compliance_officer",
         "core",
         "exchange_transaction",
+        "exchange_transaction_lifecycle",
         "missing",
+        "msb_registration_us",
         "web"
       ]
     },
@@ -3861,6 +7107,7 @@
         "admin",
         "administrator",
         "analytics",
+        "apache-fineract",
         "backend",
         "branch",
         "branch_comparison",
@@ -3872,6 +7119,7 @@
         "margin_report",
         "missing",
         "reporting",
+        "settlement_reconciliation",
         "web"
       ]
     },
@@ -3889,6 +7137,7 @@
         "optional",
         "rate_alert",
         "real_time",
+        "remittance_lifecycle",
         "remittance_ready_alert",
         "system",
         "web"
@@ -3908,6 +7157,8 @@
         "missing",
         "mobile",
         "optional",
+        "pci_dss",
+        "quote_lifecycle",
         "rate_lookup",
         "reserve_for_pickup",
         "web"
@@ -3920,14 +7171,144 @@
       "keys": [
         "admin",
         "administrator",
+        "apache-fineract",
         "backend",
         "branch_manager",
         "chfx-odoo-modules",
         "commission_rule_config",
         "common",
         "exchange_transaction",
+        "exchange_transaction_lifecycle",
         "missing",
         "per_channel_fee",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "exchange.sanctions_screening",
+      "domain": "exchange",
+      "keys": [
+        "admin",
+        "ai",
+        "aml_str",
+        "backend",
+        "compliance",
+        "compliance_officer",
+        "customer",
+        "customer_onboarding_kyc",
+        "false_positive_clearing",
+        "fatf-recommendations",
+        "hit_review_queue",
+        "identity",
+        "missing",
+        "moov-io-customers",
+        "moov-io-watchman",
+        "msb_registration_uk",
+        "real_time",
+        "sanctions_screening_escalation",
+        "sanctions_watchlist_screening",
+        "screening_match",
+        "system",
+        "watchlist_match_scoring",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "exchange.settlement_reconciliation",
+      "domain": "exchange",
+      "keys": [
+        "accounting_system",
+        "admin",
+        "auto_matching",
+        "backend",
+        "bank_transfer_rail",
+        "blnk",
+        "branch",
+        "branch_manager",
+        "cash_session",
+        "chfx-odoo-modules",
+        "common",
+        "compliance",
+        "core",
+        "discrepancy_flagging",
+        "exchange_transaction",
+        "manual_match_override",
+        "reference",
+        "reporting",
+        "settlement_batch",
+        "settlement_reconciliation",
+        "system",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "exchange.refunds_cancellations",
+      "domain": "exchange",
+      "keys": [
+        "admin",
+        "backend",
+        "bdc-api",
+        "blnk",
+        "cancel_before_settlement",
+        "chfx-odoo-modules",
+        "common",
+        "customer",
+        "exchange_request",
+        "exchange_transaction",
+        "payment",
+        "post_completion_refund",
+        "reference",
+        "refund_cancellation",
+        "teller",
+        "till_position_reversal",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "exchange.beneficiary_management",
+      "domain": "exchange",
+      "keys": [
+        "admin",
+        "backend",
+        "beneficiary",
+        "beneficiary_crud",
+        "beneficiary_lookup",
+        "chfx-odoo-modules",
+        "common",
+        "customer",
+        "customer_portal",
+        "missing",
+        "remittance",
+        "remittance_lifecycle",
+        "teller",
+        "web"
+      ]
+    },
+    {
+      "kind": "feature",
+      "id": "exchange.transaction_limits",
+      "domain": "exchange",
+      "keys": [
+        "admin",
+        "administrator",
+        "aml_str",
+        "backend",
+        "compliance",
+        "compliance_officer",
+        "customer",
+        "customer_onboarding_kyc",
+        "daily_monthly_aggregate_cap",
+        "exchange_transaction",
+        "fatf-recommendations",
+        "kyc_thresholds",
+        "missing",
+        "per_transaction_cap",
+        "real_time",
+        "velocity_alerting",
         "web"
       ]
     },
@@ -4092,6 +7473,35 @@
       ]
     },
     {
+      "kind": "entity",
+      "id": "exchange:beneficiary",
+      "domain": "exchange",
+      "keys": [
+        "exchange.beneficiary_management",
+        "exchange.remittance",
+        "Creditor / CreditorAccount (pacs.008)"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "exchange:screening_match",
+      "domain": "exchange",
+      "keys": [
+        "exchange.sanctions_screening",
+        "exchange.aml_reporting"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "exchange:settlement_batch",
+      "domain": "exchange",
+      "keys": [
+        "exchange.settlement_reconciliation",
+        "exchange.reports_analytics",
+        "camt.053 BankToCustomerStatement"
+      ]
+    },
+    {
       "kind": "workflow",
       "id": "exchange:exchange_transaction_lifecycle",
       "domain": "exchange",
@@ -4135,6 +7545,93 @@
       ]
     },
     {
+      "kind": "workflow",
+      "id": "exchange:customer_onboarding_kyc",
+      "domain": "exchange",
+      "keys": [
+        "exchange.customer_management",
+        "exchange.kyc_thresholds",
+        "exchange.sanctions_screening",
+        "exchange.transaction_limits",
+        "customer",
+        "screening_match"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "exchange:sanctions_screening_escalation",
+      "domain": "exchange",
+      "keys": [
+        "exchange.sanctions_screening",
+        "exchange.aml_reporting",
+        "exchange.audit_log",
+        "screening_match",
+        "customer",
+        "beneficiary",
+        "aml_report"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "exchange:quote_lifecycle",
+      "domain": "exchange",
+      "keys": [
+        "exchange.exchange_requests",
+        "exchange.rate_management",
+        "exchange.online_ordering",
+        "exchange.commission_management",
+        "exchange_request",
+        "exchange_rate",
+        "currency"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "exchange:remittance_lifecycle",
+      "domain": "exchange",
+      "keys": [
+        "exchange.remittance",
+        "exchange.beneficiary_management",
+        "exchange.notifications",
+        "exchange.sanctions_screening",
+        "remittance",
+        "beneficiary",
+        "customer",
+        "exchange_transaction"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "exchange:settlement_reconciliation",
+      "domain": "exchange",
+      "keys": [
+        "exchange.settlement_reconciliation",
+        "exchange.branch_management",
+        "exchange.reports_analytics",
+        "exchange.receipts_payments",
+        "settlement_batch",
+        "exchange_transaction",
+        "remittance",
+        "cash_session"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "exchange:refund_cancellation",
+      "domain": "exchange",
+      "keys": [
+        "exchange.refunds_cancellations",
+        "exchange.receipts_payments",
+        "exchange.till_cash_management",
+        "exchange.audit_log",
+        "exchange.commission_management",
+        "exchange_transaction",
+        "till",
+        "remittance",
+        "settlement_batch"
+      ]
+    },
+    {
       "kind": "integration",
       "id": "exchange:rate_source",
       "domain": "exchange",
@@ -4156,6 +7653,63 @@
         "exchange.remittance",
         "payments",
         "proprietary partner APIs"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "exchange:identity_verification_provider",
+      "domain": "exchange",
+      "keys": [
+        "REST",
+        "common",
+        "exchange.customer_management",
+        "exchange.kyc_thresholds",
+        "exchange.online_ordering",
+        "identity",
+        "webhooks"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "exchange:sanctions_watchlist_screening",
+      "domain": "exchange",
+      "keys": [
+        "REST",
+        "bulk file download",
+        "compliance",
+        "exchange.aml_reporting",
+        "exchange.beneficiary_management",
+        "exchange.sanctions_screening"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "exchange:bank_transfer_rail",
+      "domain": "exchange",
+      "keys": [
+        "ISO 20022 (pacs.008, pacs.002, camt.053)",
+        "NACHA ACH file",
+        "REST",
+        "SFTP",
+        "common",
+        "exchange.receipts_payments",
+        "exchange.remittance",
+        "exchange.settlement_reconciliation",
+        "payments"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "exchange:accounting_system",
+      "domain": "exchange",
+      "keys": [
+        "CSV/journal export",
+        "REST",
+        "accounting",
+        "common",
+        "exchange.commission_management",
+        "exchange.reports_analytics",
+        "exchange.settlement_reconciliation"
       ]
     },
     {
@@ -4190,6 +7744,43 @@
         "exchange.customer_management",
         "exchange.kyc_thresholds",
         "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "exchange:msb_registration_us",
+      "domain": "exchange",
+      "keys": [
+        "United States (FinCEN)",
+        "exchange.aml_reporting",
+        "exchange.audit_log",
+        "exchange.customer_management",
+        "exchange.kyc_thresholds",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "exchange:msb_registration_uk",
+      "domain": "exchange",
+      "keys": [
+        "United Kingdom (HMRC as supervisor; FCA for payment/e-money permissions)",
+        "exchange.aml_reporting",
+        "exchange.customer_management",
+        "exchange.kyc_thresholds",
+        "exchange.sanctions_screening",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "exchange:pci_dss",
+      "domain": "exchange",
+      "keys": [
+        "exchange.online_ordering",
+        "exchange.receipts_payments",
+        "global (card-network contractual, not statutory)",
+        "standard"
       ]
     },
     {
@@ -4247,6 +7838,105 @@
       ]
     },
     {
+      "kind": "source",
+      "id": "exchange:blnk",
+      "domain": "exchange",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "exchange:moov-io-watchman",
+      "domain": "exchange",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "exchange:moov-io-customers",
+      "domain": "exchange",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "exchange:moov-io-ach",
+      "domain": "exchange",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "exchange:moov-io-iso20022",
+      "domain": "exchange",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "exchange:pci-dss",
+      "domain": "exchange",
+      "keys": [
+        "authoritative",
+        "PCI Security Standards Council public standard"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "exchange:eu-tfr-2023-1113",
+      "domain": "exchange",
+      "keys": [
+        "authoritative",
+        "EU public law (EUR-Lex)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "exchange:fincen-msb",
+      "domain": "exchange",
+      "keys": [
+        "authoritative",
+        "US federal government public information"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "exchange:hmrc-msb-guidance",
+      "domain": "exchange",
+      "keys": [
+        "authoritative",
+        "UK Open Government Licence"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "exchange:wolfsberg-correspondent-banking",
+      "domain": "exchange",
+      "keys": [
+        "authoritative",
+        "Wolfsberg Group public guidance"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "exchange:apache-fineract",
+      "domain": "exchange",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
       "kind": "feature",
       "id": "fintech.party_management",
       "domain": "fintech",
@@ -4263,6 +7953,7 @@
         "customer_portal",
         "gdpr",
         "identity",
+        "kyc_onboarding_lifecycle",
         "mobile",
         "party",
         "profile_crud",
@@ -4310,6 +8001,7 @@
       "domain": "fintech",
       "keys": [
         "account",
+        "account_closure_workflow",
         "admin",
         "administrator",
         "apache-fineract",
@@ -4349,6 +8041,7 @@
         "spend",
         "top_up",
         "wallet",
+        "wallet_funding_and_withdrawal_workflow",
         "web"
       ]
     },
@@ -4395,6 +8088,7 @@
         "common",
         "customer",
         "customer_portal",
+        "internal_transfer_and_p2p_workflow",
         "mobile",
         "own_account_move",
         "p2p_move",
@@ -4418,6 +8112,7 @@
         "customer_portal",
         "handle_lookup",
         "instant_settlement",
+        "internal_transfer_and_p2p_workflow",
         "iso20022",
         "missing",
         "mobile",
@@ -4440,12 +8135,15 @@
         "apache-fineract",
         "backend",
         "card",
+        "card_issuance_lifecycle",
         "card_issuing_processor",
         "common",
         "customer",
         "customer_portal",
+        "emvco-specifications",
         "missing",
         "mobile",
+        "moov-io-iso8583",
         "pan_tokenization",
         "payment",
         "pci_dss",
@@ -4464,15 +8162,18 @@
         "apache-fineract",
         "backend",
         "card",
+        "card_issuance_lifecycle",
         "card_issuing_processor",
         "common",
         "customer",
         "customer_portal",
         "freeze",
+        "iso18245-mcc",
         "limit_override",
         "mcc_block",
         "missing",
         "mobile",
+        "moov-io-iso8583",
         "pci_dss",
         "web"
       ]
@@ -4542,10 +8243,10 @@
         "capitalization",
         "daily_accrual",
         "finance_ops",
+        "interest_accrual_workflow",
         "ledger_entry",
         "loan",
         "missing",
-        "mobile",
         "recommended",
         "web"
       ]
@@ -4564,9 +8265,10 @@
         "credit_bureau",
         "internal_scoring_model",
         "loan",
+        "loan_lifecycle",
         "loan_officer",
         "missing",
-        "mobile",
+        "moov-io-metro2",
         "party",
         "recommended",
         "risk_analyst",
@@ -4593,6 +8295,7 @@
         "pdf_generation",
         "period_close",
         "statement",
+        "statement_generation_workflow",
         "web"
       ]
     },
@@ -4609,10 +8312,10 @@
         "backend",
         "common",
         "fee",
+        "fee_assessment_workflow",
         "fee_schedule",
         "finance_ops",
         "missing",
-        "mobile",
         "payment",
         "waiver",
         "web"
@@ -4642,6 +8345,7 @@
         "real_time",
         "tier_based_limits",
         "velocity_check",
+        "wallet_funding_and_withdrawal_workflow",
         "web"
       ]
     },
@@ -4656,13 +8360,16 @@
         "backend",
         "compliance",
         "core",
+        "eu-psd2",
         "fraud_alert",
+        "fraud_alert_triage_workflow",
         "fraud_engine",
         "missing",
         "ml_scoring",
-        "mobile",
+        "moov-io-iso8583",
         "party",
         "payment",
+        "payment_lifecycle",
         "psd2_sca",
         "real-time",
         "real_time",
@@ -4687,9 +8394,9 @@
         "eu-amlr",
         "eu_amlr",
         "fatf-recommendations",
+        "fraud_alert_triage_workflow",
         "fraud_engine",
         "missing",
-        "mobile",
         "party",
         "pattern_detection",
         "payment",
@@ -4714,9 +8421,9 @@
         "eu_amlr",
         "fatf-recommendations",
         "kyc_case",
+        "kyc_onboarding_lifecycle",
         "kyc_provider",
         "missing",
-        "mobile",
         "party",
         "periodic_rescreen",
         "system",
@@ -4746,6 +8453,8 @@
         "payment",
         "payment_rail",
         "pci_dss",
+        "reg-e-efta",
+        "reg_e",
         "support_agent",
         "web"
       ]
@@ -4763,7 +8472,6 @@
         "discrepancy_reporting",
         "finance_ops",
         "ledger_entry",
-        "mobile",
         "payment_rail",
         "reconciliation_run",
         "reconciliation_workflow",
@@ -4785,6 +8493,7 @@
         "customer_portal",
         "finance_ops",
         "fx_conversion",
+        "fx_conversion_workflow",
         "iso4217",
         "ledger_entry",
         "mobile",
@@ -4805,8 +8514,10 @@
         "customer",
         "customer_portal",
         "iso20022",
+        "mandate_recurring_payment_workflow",
         "missing",
         "mobile",
+        "moov-io-ach",
         "optional",
         "party",
         "payment",
@@ -4828,8 +8539,10 @@
         "biller_directory",
         "customer",
         "customer_portal",
+        "mandate_recurring_payment_workflow",
         "missing",
         "mobile",
+        "moov-io-ach",
         "one_off_payment",
         "optional",
         "party",
@@ -4843,6 +8556,7 @@
       "id": "fintech.savings_goals",
       "domain": "fintech",
       "keys": [
+        "actual-budget",
         "admin",
         "apache-fineract",
         "auto_round_up",
@@ -4853,6 +8567,7 @@
         "missing",
         "mobile",
         "optional",
+        "savings_goal_workflow",
         "wallet",
         "web"
       ]
@@ -4862,6 +8577,7 @@
       "id": "fintech.spend_analytics",
       "domain": "fintech",
       "keys": [
+        "actual-budget",
         "admin",
         "ai",
         "analytics",
@@ -4869,11 +8585,13 @@
         "backend",
         "customer",
         "customer_portal",
+        "iso18245-mcc",
         "merchant_categorization",
         "missing",
         "mobile",
         "optional",
         "payment",
+        "spend_insights_workflow",
         "trend_insights",
         "web"
       ]
@@ -4888,6 +8606,7 @@
         "auto_allocation",
         "backend",
         "customer",
+        "customer_portal",
         "dedicated_number_issuance",
         "finance_ops",
         "iso13616-iban",
@@ -4896,6 +8615,7 @@
         "party",
         "payment_rail",
         "recommended",
+        "virtual_account_provisioning_workflow",
         "web"
       ]
     },
@@ -4912,10 +8632,12 @@
         "compliance",
         "consent_management",
         "customer",
+        "customer_portal",
         "eu-psd2",
         "integration",
         "missing",
         "mobile",
+        "open_banking_consent_workflow",
         "party",
         "payment_rail",
         "pisp_api",
@@ -4936,14 +8658,14 @@
         "event_delivery",
         "integration",
         "missing",
-        "mobile",
         "payment",
         "real_time",
         "retry_backoff",
         "signature_verification",
         "system",
         "web",
-        "webhook_delivery"
+        "webhook_delivery",
+        "webhook_delivery_workflow"
       ]
     },
     {
@@ -5179,6 +8901,7 @@
       "keys": [
         "fintech.kyc_onboarding",
         "fintech.sanctions_screening",
+        "fintech.party_management",
         "party",
         "kyc_case"
       ]
@@ -5201,6 +8924,7 @@
       "keys": [
         "fintech.lending_origination",
         "fintech.loan_servicing",
+        "fintech.credit_scoring",
         "loan",
         "loan_schedule"
       ]
@@ -5223,6 +8947,168 @@
         "fintech.reconciliation",
         "reconciliation_run",
         "ledger_entry"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:card_issuance_lifecycle",
+      "domain": "fintech",
+      "keys": [
+        "fintech.card_issuing",
+        "fintech.card_controls",
+        "card",
+        "wallet"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:wallet_funding_and_withdrawal_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.wallets",
+        "fintech.limits_management",
+        "wallet",
+        "account",
+        "payment",
+        "limit"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:internal_transfer_and_p2p_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.internal_transfers",
+        "fintech.p2p_transfers",
+        "transfer",
+        "wallet",
+        "party"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:interest_accrual_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.interest_accrual",
+        "account",
+        "loan",
+        "ledger_entry"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:statement_generation_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.statements",
+        "statement",
+        "account",
+        "ledger_entry"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:fee_assessment_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.fee_management",
+        "fee",
+        "account",
+        "payment"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:fraud_alert_triage_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.fraud_monitoring",
+        "fintech.aml_transaction_monitoring",
+        "fraud_alert",
+        "payment",
+        "party"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:fx_conversion_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.multi_currency_ledger",
+        "account",
+        "ledger_entry",
+        "payment"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:mandate_recurring_payment_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.recurring_payments",
+        "fintech.bill_pay",
+        "payment",
+        "party"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:savings_goal_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.savings_goals",
+        "wallet"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:spend_insights_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.spend_analytics",
+        "payment"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:virtual_account_provisioning_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.virtual_accounts",
+        "account",
+        "party"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:open_banking_consent_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.open_banking_connectivity",
+        "account",
+        "party"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:webhook_delivery_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.webhooks_events",
+        "payment",
+        "account"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "fintech:account_closure_workflow",
+      "domain": "fintech",
+      "keys": [
+        "fintech.ledger_accounts",
+        "account",
+        "party",
+        "card"
       ]
     },
     {
@@ -5373,6 +9259,17 @@
       ]
     },
     {
+      "kind": "compliance",
+      "id": "fintech:reg_e",
+      "domain": "fintech",
+      "keys": [
+        "United States",
+        "fintech.dispute_management",
+        "fintech.payments",
+        "regulation"
+      ]
+    },
+    {
       "kind": "source",
       "id": "fintech:blnk",
       "domain": "fintech",
@@ -5481,6 +9378,69 @@
       ]
     },
     {
+      "kind": "source",
+      "id": "fintech:moov-io-iso8583",
+      "domain": "fintech",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "fintech:moov-io-metro2",
+      "domain": "fintech",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "fintech:moov-io-ach",
+      "domain": "fintech",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "fintech:actual-budget",
+      "domain": "fintech",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "fintech:iso18245-mcc",
+      "domain": "fintech",
+      "keys": [
+        "authoritative",
+        "ISO copyright; standard summary freely accessible"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "fintech:reg-e-efta",
+      "domain": "fintech",
+      "keys": [
+        "authoritative",
+        "US public law, CFPB-administered (eCFR)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "fintech:emvco-specifications",
+      "domain": "fintech",
+      "keys": [
+        "authoritative",
+        "EMVCo published specifications (free registration to access some documents)"
+      ]
+    },
+    {
       "kind": "feature",
       "id": "general-saas.workspace_management",
       "domain": "general-saas",
@@ -5490,8 +9450,10 @@
         "boxyhq-saas-starter",
         "core",
         "reference",
+        "signup_workspace_onboarding",
         "tenant_admin",
         "tenant_owner",
+        "twenty-crm",
         "web",
         "workspace"
       ]
@@ -5501,11 +9463,13 @@
       "id": "general-saas.onboarding_flow",
       "domain": "general-saas",
       "keys": [
-        "boxyhq-saas-starter",
+        "chatwoot",
         "common",
         "core",
         "missing",
+        "signup_workspace_onboarding",
         "tenant_owner",
+        "twenty-crm",
         "web",
         "workspace"
       ]
@@ -5525,6 +9489,7 @@
         "team_invite_lifecycle",
         "tenant_admin",
         "tenant_owner",
+        "twenty-crm",
         "web",
         "workspace"
       ]
@@ -5542,10 +9507,12 @@
         "lago-api",
         "payment",
         "plan",
+        "plan_change_with_proration",
         "platform_support",
         "reference",
         "stripe_billing",
         "tenant_owner",
+        "usage_quota_enforcement",
         "web",
         "workspace"
       ]
@@ -5561,10 +9528,12 @@
         "common",
         "lago-api",
         "missing",
+        "openmeter",
         "payment",
         "platform_support",
         "system",
         "usage_event",
+        "usage_quota_enforcement",
         "workspace"
       ]
     },
@@ -5595,6 +9564,7 @@
         "admin",
         "backend",
         "boxyhq-saas-starter",
+        "chatwoot",
         "common",
         "developer",
         "generic_webhook_receiver",
@@ -5616,11 +9586,13 @@
       "keys": [
         "admin",
         "backend",
+        "chatwoot",
         "core",
         "missing",
         "platform_support",
         "soc2-tsc",
         "soc2_type_ii",
+        "support_impersonation",
         "web",
         "workspace"
       ]
@@ -5636,6 +9608,7 @@
         "communication",
         "customer_portal",
         "missing",
+        "openstatus",
         "platform_support",
         "real_time",
         "recommended",
@@ -5650,13 +9623,15 @@
       "domain": "general-saas",
       "keys": [
         "admin",
-        "boxyhq-saas-starter",
         "changelog_entry",
+        "changelog_publishing",
+        "chatwoot",
         "communication",
         "customer_portal",
         "missing",
         "optional",
         "tenant_member",
+        "twenty-crm",
         "web"
       ]
     },
@@ -5671,6 +9646,7 @@
         "common",
         "gdpr",
         "identity",
+        "oidc-core",
         "reference",
         "saml-core-2.0",
         "saml_idp",
@@ -5697,6 +9673,7 @@
         "scim-rfc",
         "scim_connection",
         "scim_idp",
+        "scim_user_provisioning",
         "tenant_admin",
         "web",
         "workspace"
@@ -5719,6 +9696,7 @@
         "gdpr-2016-679",
         "missing",
         "tenant_owner",
+        "twenty-crm",
         "web",
         "workspace"
       ]
@@ -5733,6 +9711,8 @@
         "common",
         "developer",
         "feature_flag",
+        "feature_flag_rollout",
+        "flagsmith",
         "missing",
         "platform_support",
         "unleash",
@@ -5746,8 +9726,10 @@
       "domain": "general-saas",
       "keys": [
         "admin",
+        "audit_log_review",
         "backend",
         "boxyhq-saas-starter",
+        "chatwoot",
         "common",
         "compliance",
         "platform_support",
@@ -5767,11 +9749,14 @@
         "backend",
         "boxyhq-saas-starter",
         "core",
+        "failed_payment_dunning",
         "payment",
         "plan",
+        "plan_change_with_proration",
         "reference",
         "stripe_billing",
         "tenant_owner",
+        "twenty-crm",
         "web",
         "workspace"
       ]
@@ -5789,6 +9774,7 @@
         "missing",
         "payment",
         "plan",
+        "seat_lifecycle",
         "tenant_admin",
         "tenant_owner",
         "web",
@@ -5802,10 +9788,12 @@
       "keys": [
         "admin",
         "backend",
-        "boxyhq-saas-starter",
+        "chatwoot",
+        "custom_role_authoring",
         "missing",
         "recommended",
         "tenant_owner",
+        "twenty-crm",
         "web",
         "workspace"
       ]
@@ -5825,6 +9813,8 @@
         "stripe_billing",
         "system",
         "tenant_owner",
+        "trial_conversion",
+        "twenty-crm",
         "web",
         "workspace"
       ]
@@ -5856,10 +9846,12 @@
       "keys": [
         "api_key",
         "backend",
-        "boxyhq-saas-starter",
+        "chatwoot",
         "developer",
         "infrastructure",
-        "missing"
+        "missing",
+        "rate_limit_enforcement",
+        "twenty-crm"
       ]
     },
     {
@@ -5873,6 +9865,7 @@
         "developer",
         "missing",
         "optional",
+        "sandbox_provisioning",
         "web",
         "workspace"
       ]
@@ -5885,6 +9878,7 @@
         "admin",
         "backend",
         "compliance",
+        "data_residency_selection",
         "gdpr",
         "gdpr-2016-679",
         "iso-27001-2022",
@@ -5892,6 +9886,7 @@
         "missing",
         "premium",
         "tenant_owner",
+        "twenty-crm",
         "web",
         "workspace"
       ]
@@ -6077,6 +10072,14 @@
       ]
     },
     {
+      "kind": "entity",
+      "id": "general-saas:system_component",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.status_page"
+      ]
+    },
+    {
       "kind": "workflow",
       "id": "general-saas:team_invite_lifecycle",
       "domain": "general-saas",
@@ -6146,6 +10149,156 @@
       ]
     },
     {
+      "kind": "workflow",
+      "id": "general-saas:signup_workspace_onboarding",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.workspace_management",
+        "general-saas.onboarding_flow",
+        "workspace"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:usage_quota_enforcement",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.usage_metering",
+        "general-saas.plans_entitlements",
+        "usage_event",
+        "entitlement",
+        "workspace"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:plan_change_with_proration",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.plans_entitlements",
+        "general-saas.billing_portal",
+        "general-saas.seat_management",
+        "plan",
+        "entitlement",
+        "workspace"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:failed_payment_dunning",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.billing_portal",
+        "general-saas.plans_entitlements",
+        "workspace",
+        "plan"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:trial_conversion",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.trial_management",
+        "workspace",
+        "plan"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:seat_lifecycle",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.seat_management",
+        "workspace",
+        "plan"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:scim_user_provisioning",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.scim_provisioning",
+        "scim_connection",
+        "workspace"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:feature_flag_rollout",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.feature_flags",
+        "feature_flag",
+        "workspace"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:audit_log_review",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.audit_log_viewer",
+        "workspace"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:support_impersonation",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.admin_console",
+        "workspace"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:changelog_publishing",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.changelog",
+        "changelog_entry"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:custom_role_authoring",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.custom_roles",
+        "workspace"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:rate_limit_enforcement",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.public_api_rate_limiting",
+        "api_key"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:sandbox_provisioning",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.sandbox_environment",
+        "workspace",
+        "api_key"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "general-saas:data_residency_selection",
+      "domain": "general-saas",
+      "keys": [
+        "general-saas.data_residency",
+        "workspace"
+      ]
+    },
+    {
       "kind": "integration",
       "id": "general-saas:stripe_billing",
       "domain": "general-saas",
@@ -6164,6 +10317,7 @@
       "id": "general-saas:saml_idp",
       "domain": "general-saas",
       "keys": [
+        "OpenID Connect",
         "SAML 2.0",
         "common",
         "general-saas.sso_saml",
@@ -6360,6 +10514,51 @@
       ]
     },
     {
+      "kind": "source",
+      "id": "general-saas:chatwoot",
+      "domain": "general-saas",
+      "keys": [
+        "implementation",
+        "MIT (core; content under enterprise/ is under a separate Chatwoot Enterprise commercial license per LICENSE)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "general-saas:twenty-crm",
+      "domain": "general-saas",
+      "keys": [
+        "implementation",
+        "AGPL-3.0 (core; twenty-shared, twenty-ui, twenty-sdk, twenty-client-sdk, create-twenty-app, and twenty-apps sub-packages are MIT; files marked `@license Enterprise` are commercial) — verified from repo LICENSE file"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "general-saas:openstatus",
+      "domain": "general-saas",
+      "keys": [
+        "implementation",
+        "AGPL-3.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "general-saas:flagsmith",
+      "domain": "general-saas",
+      "keys": [
+        "implementation",
+        "BSD-3-Clause"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "general-saas:openmeter",
+      "domain": "general-saas",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
       "kind": "feature",
       "id": "healthcare.patient_registration",
       "domain": "healthcare",
@@ -6501,6 +10700,7 @@
         "openemr",
         "patient",
         "sms_gateway",
+        "std:fhir-r4",
         "web"
       ]
     },
@@ -6809,6 +11009,7 @@
         "hipaa",
         "medplum",
         "reference",
+        "std:fhir-r4",
         "system_integration",
         "web"
       ]
@@ -6888,6 +11089,7 @@
         "patient",
         "patient_intake_workflow",
         "reference",
+        "std:fhir-r4",
         "web"
       ]
     },
@@ -7649,6 +11851,7 @@
         "property",
         "property_configuration",
         "property_manager",
+        "property_setup_workflow",
         "qloapps",
         "reference",
         "web"
@@ -7669,6 +11872,7 @@
         "frappe-hospitality",
         "mobile",
         "property_manager",
+        "property_setup_workflow",
         "qloapps",
         "reference",
         "revenue_manager",
@@ -7686,11 +11890,14 @@
         "core",
         "frappe-hospitality",
         "housekeeper",
+        "maintenance_engineer",
         "mobile",
         "property_manager",
+        "property_setup_workflow",
         "qloapps",
         "reference",
         "room",
+        "room_maintenance_workflow",
         "room_status_tracking",
         "staff",
         "web"
@@ -7707,8 +11914,8 @@
         "customer_portal",
         "date_ranged_pricing",
         "frappe-hospitality",
-        "mobile",
         "qloapps",
+        "rate_and_restriction_management_workflow",
         "rate_plan",
         "reference",
         "revenue_manager",
@@ -7725,6 +11932,7 @@
         "availability_check",
         "backend",
         "calendar",
+        "channel_ari_sync_workflow",
         "channel_manager",
         "core",
         "customer_portal",
@@ -7734,6 +11942,7 @@
         "property_manager",
         "qloapps",
         "real_time",
+        "reservation_lifecycle",
         "reservation_room_stay",
         "revenue_manager",
         "room",
@@ -7764,6 +11973,7 @@
         "reservation",
         "reservation_lifecycle",
         "reservation_room_stay",
+        "reservations_agent",
         "web"
       ]
     },
@@ -7810,8 +12020,10 @@
         "identity",
         "missing",
         "mobile",
+        "post_stay_engagement_workflow",
         "profile_management",
         "qloapps",
+        "reservation_lifecycle",
         "web"
       ]
     },
@@ -7827,6 +12039,8 @@
         "folio",
         "folio_billing_workflow",
         "front_desk_agent",
+        "guesthub",
+        "hotelio",
         "missing",
         "mobile",
         "payment",
@@ -7870,13 +12084,14 @@
         "common",
         "customer_portal",
         "missing",
-        "mobile",
         "qloapps",
+        "rate_and_restriction_management_workflow",
         "rate_plan",
         "rate_restriction",
         "restriction_enforcement",
         "revenue_manager",
-        "web"
+        "web",
+        "woopms"
       ]
     },
     {
@@ -7886,6 +12101,7 @@
       "keys": [
         "admin",
         "backend",
+        "cancellation_and_no_show_workflow",
         "cancellation_policy",
         "common",
         "customer_portal",
@@ -7897,7 +12113,8 @@
         "refund_calculation",
         "reservation",
         "revenue_manager",
-        "web"
+        "web",
+        "woopms"
       ]
     },
     {
@@ -7940,6 +12157,7 @@
         "frappe-hospitality",
         "mobile",
         "property_manager",
+        "property_setup_workflow",
         "qloapps",
         "reference",
         "room_type",
@@ -7951,11 +12169,13 @@
       "id": "hospitality.add_on_services",
       "domain": "hospitality",
       "keys": [
+        "add_on_and_upsell_workflow",
         "add_on_service",
         "admin",
         "backend",
         "customer",
         "customer_portal",
+        "frappe-hospitality",
         "front_desk_agent",
         "guest",
         "missing",
@@ -7987,6 +12207,7 @@
         "mobile",
         "qloapps",
         "reservation",
+        "reservation_lifecycle",
         "web"
       ]
     },
@@ -8004,6 +12225,7 @@
         "missing",
         "mobile",
         "optional",
+        "property_setup_workflow",
         "qloapps",
         "room",
         "room_linking",
@@ -8017,10 +12239,13 @@
       "keys": [
         "admin",
         "backend",
+        "cross_property_oversight_workflow",
         "cross_property_reporting",
         "frappe-hospitality",
+        "general_manager",
         "missing",
         "mobile",
+        "owner",
         "property",
         "property_manager",
         "qloapps",
@@ -8066,6 +12291,7 @@
         "mobile",
         "night_audit_run",
         "night_audit_workflow",
+        "night_auditor",
         "property_manager",
         "recommended",
         "reporting",
@@ -8094,6 +12320,7 @@
         "reservation",
         "reservation_lifecycle",
         "reservation_room_stay",
+        "reservations_agent",
         "web"
       ]
     },
@@ -8108,10 +12335,12 @@
         "customer_portal",
         "guest",
         "guest_profile",
+        "guesthub",
         "missing",
         "mobile",
         "optional",
         "points_accrual",
+        "post_stay_engagement_workflow",
         "property_manager",
         "web",
         "wikipedia-loyalty-program"
@@ -8132,7 +12361,9 @@
         "missing",
         "mobile",
         "optional",
+        "post_stay_engagement_workflow",
         "property_manager",
+        "qloapps",
         "web",
         "wikipedia-customer-review"
       ]
@@ -8149,6 +12380,7 @@
         "missing",
         "mobile",
         "optional",
+        "rate_and_restriction_management_workflow",
         "rate_plan",
         "revenue_manager",
         "web",
@@ -8208,6 +12440,56 @@
         "hospitality.properties",
         "hospitality.room_types",
         "hospitality.multi_property_management"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "hospitality:owner",
+      "domain": "hospitality",
+      "keys": [
+        "administration",
+        "hospitality.multi_property_management",
+        "hospitality.properties"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "hospitality:general_manager",
+      "domain": "hospitality",
+      "keys": [
+        "management",
+        "hospitality.properties",
+        "hospitality.multi_property_management",
+        "hospitality.night_audit"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "hospitality:reservations_agent",
+      "domain": "hospitality",
+      "keys": [
+        "staff",
+        "hospitality.reservations",
+        "hospitality.group_bookings",
+        "hospitality.booking_voucher_confirmation"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "hospitality:maintenance_engineer",
+      "domain": "hospitality",
+      "keys": [
+        "staff",
+        "hospitality.rooms"
+      ]
+    },
+    {
+      "kind": "role",
+      "id": "hospitality:night_auditor",
+      "domain": "hospitality",
+      "keys": [
+        "staff",
+        "hospitality.night_audit"
       ]
     },
     {
@@ -8276,7 +12558,8 @@
       "domain": "hospitality",
       "keys": [
         "hospitality.guest_profiles",
-        "hospitality.loyalty_program"
+        "hospitality.loyalty_program",
+        "hospitality.guest_reviews"
       ]
     },
     {
@@ -8366,6 +12649,10 @@
       "keys": [
         "hospitality.reservations",
         "hospitality.front_desk_checkin_checkout",
+        "hospitality.availability_inventory",
+        "hospitality.guest_profiles",
+        "hospitality.booking_voucher_confirmation",
+        "hospitality.group_bookings",
         "reservation",
         "reservation_room_stay",
         "guest_profile",
@@ -8398,6 +12685,7 @@
       "domain": "hospitality",
       "keys": [
         "hospitality.channel_manager",
+        "hospitality.availability_inventory",
         "channel",
         "reservation",
         "rate_plan"
@@ -8413,6 +12701,86 @@
         "folio",
         "payment",
         "deposit"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "hospitality:property_setup_workflow",
+      "domain": "hospitality",
+      "keys": [
+        "hospitality.properties",
+        "hospitality.room_types",
+        "hospitality.rooms",
+        "hospitality.amenities",
+        "hospitality.connecting_rooms",
+        "property",
+        "room_type",
+        "room",
+        "amenity"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "hospitality:rate_and_restriction_management_workflow",
+      "domain": "hospitality",
+      "keys": [
+        "hospitality.rate_plans",
+        "hospitality.rate_restrictions",
+        "hospitality.dynamic_pricing",
+        "rate_plan",
+        "rate_restriction"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "hospitality:cancellation_and_no_show_workflow",
+      "domain": "hospitality",
+      "keys": [
+        "hospitality.cancellation_policies",
+        "hospitality.reservations",
+        "cancellation_policy",
+        "reservation",
+        "deposit"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "hospitality:add_on_and_upsell_workflow",
+      "domain": "hospitality",
+      "keys": [
+        "hospitality.add_on_services",
+        "add_on_service",
+        "reservation",
+        "folio"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "hospitality:cross_property_oversight_workflow",
+      "domain": "hospitality",
+      "keys": [
+        "hospitality.multi_property_management",
+        "property"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "hospitality:post_stay_engagement_workflow",
+      "domain": "hospitality",
+      "keys": [
+        "hospitality.guest_reviews",
+        "hospitality.loyalty_program",
+        "guest_profile"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "hospitality:room_maintenance_workflow",
+      "domain": "hospitality",
+      "keys": [
+        "hospitality.rooms",
+        "hospitality.availability_inventory",
+        "room"
       ]
     },
     {
@@ -8627,6 +12995,33 @@
       ]
     },
     {
+      "kind": "source",
+      "id": "hospitality:woopms",
+      "domain": "hospitality",
+      "keys": [
+        "implementation",
+        "AGPL-3.0 (verified from repository LICENSE file)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "hospitality:hotelio",
+      "domain": "hospitality",
+      "keys": [
+        "implementation",
+        "MIT (verified from repository LICENSE file)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "hospitality:guesthub",
+      "domain": "hospitality",
+      "keys": [
+        "implementation",
+        "none found (no LICENSE file in the repository; all-rights-reserved by default; verify before any reuse)"
+      ]
+    },
+    {
       "kind": "feature",
       "id": "logistics.customers_shippers",
       "domain": "logistics",
@@ -8636,6 +13031,7 @@
         "billing_profile",
         "core",
         "customer",
+        "customer_onboarding_and_rates",
         "customer_portal",
         "fleetbase",
         "identity",
@@ -8672,6 +13068,7 @@
         "order_to_shipment",
         "reference",
         "shipper",
+        "uncefact-iftmin-ifcsum",
         "web"
       ]
     },
@@ -8687,6 +13084,7 @@
         "core",
         "customer",
         "customer_portal",
+        "gs1-general-specifications",
         "karrio",
         "multi_parcel",
         "ops_manager",
@@ -8698,6 +13096,7 @@
         "shipment_lifecycle",
         "shipper",
         "staff",
+        "std:gs1-epcis",
         "support_agent",
         "web"
       ]
@@ -8715,12 +13114,15 @@
         "core",
         "customer_portal",
         "dimensional_weight",
+        "gs1-general-specifications",
         "karrio",
         "mobile",
         "parcel",
         "reference",
         "shipper",
         "staff",
+        "std:gs1-epcis",
+        "warehouse_fulfillment",
         "warehouse_staff",
         "web"
       ]
@@ -8737,6 +13139,7 @@
         "core",
         "customer",
         "customer_portal",
+        "fleetbase",
         "karrio",
         "multi_carrier_comparison",
         "ops_manager",
@@ -8759,6 +13162,7 @@
         "carrier",
         "carrier_account_config",
         "carrier_api",
+        "carrier_manifest_closeout",
         "carrier_service",
         "core",
         "integration",
@@ -8779,6 +13183,7 @@
         "core",
         "customer_portal",
         "document",
+        "gs1-general-specifications",
         "invoice_generation",
         "karrio",
         "label",
@@ -8789,6 +13194,7 @@
         "shipment_lifecycle",
         "shipper",
         "staff",
+        "upu-s10",
         "warehouse_staff",
         "web"
       ]
@@ -8802,6 +13208,7 @@
         "backend",
         "carrier_api",
         "carrier_closeout",
+        "carrier_manifest_closeout",
         "common",
         "core",
         "dispatch_and_route_planning",
@@ -8810,6 +13217,7 @@
         "driver",
         "driver_stop_list",
         "fleetbase",
+        "gs1-general-specifications",
         "karrio",
         "manifest",
         "mobile",
@@ -8842,6 +13250,7 @@
         "scheduling",
         "shipper",
         "time_window",
+        "uncefact-iftmin-ifcsum",
         "web"
       ]
     },
@@ -8866,6 +13275,7 @@
         "reference",
         "shipment",
         "shipper",
+        "std:gs1-epcis",
         "support_agent",
         "system",
         "tracking_and_visibility",
@@ -8917,6 +13327,7 @@
         "reference",
         "scheduling",
         "staff",
+        "uncefact-iftmin-ifcsum",
         "vehicle",
         "web"
       ]
@@ -8943,6 +13354,7 @@
         "staff",
         "stop_sequencing",
         "time_windows",
+        "uncefact-mmt-rdm",
         "waypoint",
         "web"
       ]
@@ -8969,6 +13381,7 @@
         "reference",
         "skills_matching",
         "staff",
+        "traccar",
         "web"
       ]
     },
@@ -8990,6 +13403,8 @@
         "staff",
         "telematics",
         "telemetry",
+        "telemetry_geofencing_and_scoring",
+        "traccar",
         "vehicle",
         "web"
       ]
@@ -9003,6 +13418,7 @@
         "backend",
         "common",
         "core",
+        "gs1-general-specifications",
         "location",
         "location_hierarchy",
         "missing",
@@ -9011,6 +13427,7 @@
         "staff",
         "std:gs1-epcis",
         "warehouse",
+        "warehouse_fulfillment",
         "warehouse_staff",
         "web"
       ]
@@ -9038,6 +13455,7 @@
         "return",
         "return_label_generation",
         "staff",
+        "std:gs1-epcis",
         "support_agent",
         "web"
       ]
@@ -9053,15 +13471,18 @@
         "customer",
         "customer_portal",
         "customs_document",
+        "customs_export_declaration",
         "customs_regulations",
         "declared_value",
         "document",
         "hs_code_lookup",
+        "incoterms-2020",
         "karrio",
         "ops_manager",
         "recommended",
         "reference",
         "shipper",
+        "wco-data-model",
         "web"
       ]
     },
@@ -9109,6 +13530,8 @@
         "reference",
         "service_area_boundaries",
         "staff",
+        "telemetry_geofencing_and_scoring",
+        "traccar",
         "web",
         "zone"
       ]
@@ -9131,6 +13554,7 @@
         "reference",
         "scheduling",
         "staff",
+        "traccar",
         "vehicle",
         "web"
       ]
@@ -9144,6 +13568,7 @@
         "admin",
         "backend",
         "customer",
+        "customer_onboarding_and_rates",
         "customer_portal",
         "deliverability_check",
         "integration",
@@ -9165,6 +13590,7 @@
         "backend",
         "carrier_api",
         "carrier_service",
+        "customer_onboarding_and_rates",
         "fleetbase",
         "integration",
         "markup_rules",
@@ -9191,6 +13617,7 @@
         "customer_portal",
         "exception",
         "fleetbase",
+        "freight_settlement",
         "optional",
         "reference",
         "shipment",
@@ -9216,6 +13643,8 @@
         "reference",
         "reporting",
         "staff",
+        "telemetry_geofencing_and_scoring",
+        "traccar",
         "vehicle",
         "web"
       ]
@@ -9231,6 +13660,7 @@
         "cod_reconciliation",
         "driver",
         "fleetbase",
+        "freight_settlement",
         "mobile",
         "optional",
         "order",
@@ -9254,6 +13684,7 @@
         "dispatcher",
         "dynamic_eta",
         "fleetbase",
+        "load_planning_and_eta",
         "mapping_geocoding",
         "mobile",
         "optional",
@@ -9284,6 +13715,7 @@
         "reporting",
         "scorecard",
         "staff",
+        "telemetry_geofencing_and_scoring",
         "web"
       ]
     },
@@ -9298,6 +13730,7 @@
         "consolidation",
         "dispatcher",
         "fleetbase",
+        "load_planning_and_eta",
         "optional",
         "order",
         "parcel",
@@ -9318,6 +13751,7 @@
         "backend",
         "carrier_api",
         "discrepancy_flagging",
+        "freight_settlement",
         "invoice_reconciliation",
         "karrio",
         "ops_manager",
@@ -9327,7 +13761,8 @@
         "reference",
         "reporting",
         "shipment",
-        "web"
+        "web",
+        "x12-transportation"
       ]
     },
     {
@@ -9472,7 +13907,8 @@
       "domain": "logistics",
       "keys": [
         "logistics.parcels",
-        "logistics.load_planning"
+        "logistics.load_planning",
+        "CBV business steps: receiving, storing, picking, packing, staging_outbound, shipping"
       ]
     },
     {
@@ -9544,7 +13980,7 @@
       "domain": "logistics",
       "keys": [
         "logistics.tracking_events",
-        "EPCIS event (what/when/where/why)"
+        "EPCIS event (what/when/where/why), corroborated by CBV business steps shipping/receiving/transporting/holding"
       ]
     },
     {
@@ -9626,7 +14062,7 @@
       "domain": "logistics",
       "keys": [
         "logistics.warehouses",
-        "Global Location Number (GLN)"
+        "bizLocation / readPoint identified by a GLN (Global Location Number)"
       ]
     },
     {
@@ -9770,6 +14206,97 @@
       ]
     },
     {
+      "kind": "workflow",
+      "id": "logistics:warehouse_fulfillment",
+      "domain": "logistics",
+      "keys": [
+        "logistics.warehouses",
+        "logistics.parcels",
+        "warehouse",
+        "parcel",
+        "commodity"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "logistics:carrier_manifest_closeout",
+      "domain": "logistics",
+      "keys": [
+        "logistics.manifests",
+        "logistics.carriers",
+        "manifest",
+        "label",
+        "shipment",
+        "carrier"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "logistics:customer_onboarding_and_rates",
+      "domain": "logistics",
+      "keys": [
+        "logistics.customers_shippers",
+        "logistics.address_validation",
+        "logistics.contract_rates",
+        "customer",
+        "carrier_service",
+        "rate_quote"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "logistics:customs_export_declaration",
+      "domain": "logistics",
+      "keys": [
+        "logistics.customs_documents",
+        "customs_document",
+        "shipment",
+        "commodity"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "logistics:telemetry_geofencing_and_scoring",
+      "domain": "logistics",
+      "keys": [
+        "logistics.vehicles",
+        "logistics.geofencing_zones",
+        "logistics.fuel_tracking",
+        "logistics.driver_scoring",
+        "vehicle",
+        "zone",
+        "driver",
+        "maintenance_record"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "logistics:load_planning_and_eta",
+      "domain": "logistics",
+      "keys": [
+        "logistics.load_planning",
+        "logistics.eta_prediction",
+        "vehicle",
+        "parcel",
+        "order",
+        "route"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "logistics:freight_settlement",
+      "domain": "logistics",
+      "keys": [
+        "logistics.freight_invoicing",
+        "logistics.cod_collection",
+        "logistics.claims",
+        "rate_quote",
+        "shipment",
+        "order",
+        "exception"
+      ]
+    },
+    {
       "kind": "integration",
       "id": "logistics:carrier_api",
       "domain": "logistics",
@@ -9859,6 +14386,17 @@
       ]
     },
     {
+      "kind": "integration",
+      "id": "logistics:customs_broker_api",
+      "domain": "logistics",
+      "keys": [
+        "REST",
+        "compliance",
+        "integration",
+        "logistics.customs_documents"
+      ]
+    },
+    {
       "kind": "compliance",
       "id": "logistics:driver_hours_of_service",
       "domain": "logistics",
@@ -9875,7 +14413,7 @@
       "id": "logistics:dangerous_goods",
       "domain": "logistics",
       "keys": [
-        "ADR: Europe (road); IATA DGR: global (air, contractual via carriers)",
+        "ADR: Europe and UNECE contracting parties (road, 53 countries); IATA DGR: global (air, contractual via IATA member airlines); IMDG Code: global (sea, IMO member states via SOLAS/MARPOL)",
         "logistics.customs_documents",
         "logistics.parcels",
         "regulation"
@@ -9910,6 +14448,114 @@
       ]
     },
     {
+      "kind": "source",
+      "id": "logistics:gs1-general-specifications",
+      "domain": "logistics",
+      "keys": [
+        "authoritative",
+        "GS1 IP Policy disclaimer (no OSI license; preserve GS1 copyright/disclaimer verbatim)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "logistics:upu-s10",
+      "domain": "logistics",
+      "keys": [
+        "authoritative",
+        "UPU standard, publicly published; no OSI license"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "logistics:uncefact-iftmin-ifcsum",
+      "domain": "logistics",
+      "keys": [
+        "authoritative",
+        "UN/EDIFACT (UNECE/UNTDID), publicly published; no OSI license"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "logistics:uncefact-mmt-rdm",
+      "domain": "logistics",
+      "keys": [
+        "authoritative",
+        "UN/CEFACT (UNECE), publicly published; no OSI license"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "logistics:x12-transportation",
+      "domain": "logistics",
+      "keys": [
+        "secondary",
+        "ASC X12 standard; official transaction-set text is a paid X12.org publication and was not accessed directly"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "logistics:iata-eawb-cargoxml",
+      "domain": "logistics",
+      "keys": [
+        "authoritative",
+        "IATA standard; publicly described on iata.org, full toolkit is a member publication"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "logistics:incoterms-2020",
+      "domain": "logistics",
+      "keys": [
+        "authoritative",
+        "ICC copyrighted rules; publicly summarized, full text is a paid ICC publication"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "logistics:wco-data-model",
+      "domain": "logistics",
+      "keys": [
+        "authoritative",
+        "World Customs Organization standard; publicly described, full data model publication has WCO usage terms"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "logistics:adr-2025",
+      "domain": "logistics",
+      "keys": [
+        "authoritative",
+        "UNECE treaty text, publicly published; no OSI license"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "logistics:iata-dgr-67",
+      "domain": "logistics",
+      "keys": [
+        "authoritative",
+        "IATA standard; publicly described, full manual is a paid IATA publication"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "logistics:imdg-2024",
+      "domain": "logistics",
+      "keys": [
+        "authoritative",
+        "IMO instrument, publicly described; full code is a paid IMO publication"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "logistics:traccar",
+      "domain": "logistics",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
       "kind": "feature",
       "id": "manufacturing.items_products",
       "domain": "manufacturing",
@@ -9921,6 +14567,7 @@
         "inventree",
         "item",
         "make_buy_flags",
+        "manufacturing_master_data_setup",
         "mobile",
         "odoo-mrp",
         "part_master",
@@ -9964,8 +14611,10 @@
         "admin",
         "backend",
         "bom_line",
+        "erpnext-manufacturing",
         "inventory",
         "inventree",
+        "manufacturing_master_data_setup",
         "optional",
         "production_planner",
         "reference",
@@ -9982,7 +14631,9 @@
         "admin",
         "backend",
         "core",
+        "erpnext-manufacturing",
         "expected_duration",
+        "isa-95-iec-62264",
         "odoo-mrp",
         "operation_sequencing",
         "production_planner",
@@ -10005,6 +14656,9 @@
         "capacity_tracking",
         "core",
         "cost_per_hour",
+        "erpnext-manufacturing",
+        "isa-95-iec-62264",
+        "manufacturing_master_data_setup",
         "mobile",
         "odoo-mrp",
         "production_planner",
@@ -10053,6 +14707,7 @@
         "ai",
         "backend",
         "capacity_check",
+        "erpnext-manufacturing",
         "odoo-mrp",
         "planned_date",
         "production_planner",
@@ -10076,7 +14731,9 @@
         "backend",
         "common",
         "core",
+        "erpnext-manufacturing",
         "inventory",
+        "inventree",
         "item",
         "material_requirements_planning",
         "odoo-mrp",
@@ -10102,6 +14759,7 @@
         "inventory",
         "inventree",
         "lot_tracking",
+        "manufacturing_master_data_setup",
         "mobile",
         "odoo-mrp",
         "production_planner",
@@ -10126,6 +14784,7 @@
         "inventree",
         "location_hierarchy",
         "location_types",
+        "manufacturing_master_data_setup",
         "mobile",
         "production_planner",
         "reference",
@@ -10143,9 +14802,11 @@
         "admin",
         "backend",
         "common",
+        "erpnext-manufacturing",
         "integration",
         "inventree",
         "purchase_order",
+        "purchase_to_receipt",
         "purchasing_agent",
         "receipt_tracking",
         "reference",
@@ -10163,8 +14824,10 @@
       "keys": [
         "admin",
         "backend",
+        "erpnext-manufacturing",
         "integration",
         "inventree",
+        "manufacturing_master_data_setup",
         "optional",
         "purchasing_agent",
         "reference",
@@ -10185,6 +14848,7 @@
         "common",
         "compliance",
         "core",
+        "erpnext-manufacturing",
         "inventree",
         "mobile",
         "pass_fail_recording",
@@ -10207,10 +14871,13 @@
         "backend",
         "compliance",
         "disposition_tracking",
+        "erpnext-manufacturing",
         "inventree",
+        "iso-9001",
         "mobile",
         "non_conformance",
         "plant_manager",
+        "quality_inspection_workflow",
         "quality_inspector",
         "recommended",
         "reference",
@@ -10227,6 +14894,8 @@
         "admin",
         "backend",
         "downtime_logging",
+        "equipment_maintenance_workflow",
+        "erpnext-manufacturing",
         "maintenance_technician",
         "mobile",
         "odoo-mrp",
@@ -10249,6 +14918,7 @@
         "barcode_scanner",
         "barcode_scanning",
         "core",
+        "gs1-general-specifications",
         "inventree",
         "mobile",
         "operator_login",
@@ -10294,6 +14964,7 @@
         "admin",
         "backend",
         "component_recovery",
+        "disassembly_unbuild_workflow",
         "inventory",
         "inventree",
         "mobile",
@@ -10314,6 +14985,7 @@
       "keys": [
         "admin",
         "backend",
+        "erpnext-manufacturing",
         "external_operation",
         "integration",
         "inventree",
@@ -10323,6 +14995,7 @@
         "recommended",
         "reference",
         "staff",
+        "subcontract_operation_execution",
         "supplier",
         "supplier_edi",
         "web"
@@ -10338,6 +15011,7 @@
         "inventory",
         "inventree",
         "item",
+        "manufacturing_master_data_setup",
         "odoo-mrp",
         "optional",
         "product_variant",
@@ -10357,6 +15031,7 @@
         "backend",
         "barcode_scanner",
         "count_scheduling",
+        "erpnext-manufacturing",
         "inventory",
         "inventree",
         "mobile",
@@ -10367,6 +15042,7 @@
         "shop_floor_operator",
         "staff",
         "stock_item",
+        "stocktake_cycle_counting_workflow",
         "variance_reporting",
         "web"
       ]
@@ -10385,6 +15061,7 @@
         "odoo-mrp",
         "optional",
         "plant_manager",
+        "production_cost_and_capacity_reporting",
         "production_order",
         "production_planner",
         "reference",
@@ -10401,12 +15078,14 @@
         "admin",
         "ai",
         "backend",
+        "isa-95-iec-62264",
         "late_order_flagging",
         "load_visualization",
         "management",
         "odoo-mrp",
         "optional",
         "plant_manager",
+        "production_cost_and_capacity_reporting",
         "production_planner",
         "real_time",
         "reference",
@@ -10428,6 +15107,7 @@
         "inventree",
         "mobile",
         "non_conformance",
+        "odoo-mrp",
         "optional",
         "production_order",
         "quality_inspector",
@@ -10436,7 +15116,8 @@
         "scrap_reason_codes",
         "shop_floor_operator",
         "staff",
-        "web"
+        "web",
+        "work_order_execution"
       ]
     },
     {
@@ -10449,7 +15130,9 @@
         "bom_byproduct",
         "byproduct_yield",
         "common",
+        "erpnext-manufacturing",
         "inventory",
+        "manufacturing_master_data_setup",
         "odoo-mrp",
         "production_planner",
         "reference",
@@ -10685,6 +15368,22 @@
       ]
     },
     {
+      "kind": "entity",
+      "id": "manufacturing:production_plan",
+      "domain": "manufacturing",
+      "keys": [
+        "manufacturing.material_requirements_planning"
+      ]
+    },
+    {
+      "kind": "entity",
+      "id": "manufacturing:subcontract_order",
+      "domain": "manufacturing",
+      "keys": [
+        "manufacturing.subcontracting"
+      ]
+    },
+    {
       "kind": "workflow",
       "id": "manufacturing:bom_management",
       "domain": "manufacturing",
@@ -10717,6 +15416,7 @@
         "manufacturing.work_order_scheduling",
         "manufacturing.shop_floor_data_collection",
         "manufacturing.routings_operations",
+        "manufacturing.production_scrap_tracking",
         "work_order",
         "work_center",
         "production_order"
@@ -10728,6 +15428,7 @@
       "domain": "manufacturing",
       "keys": [
         "manufacturing.material_requirements_planning",
+        "production_plan",
         "item",
         "stock_item",
         "purchase_order",
@@ -10754,6 +15455,93 @@
         "manufacturing.traceability",
         "traceability_record",
         "stock_item",
+        "production_order"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "manufacturing:manufacturing_master_data_setup",
+      "domain": "manufacturing",
+      "keys": [
+        "manufacturing.items_products",
+        "manufacturing.product_variants",
+        "manufacturing.work_centers",
+        "manufacturing.stock_locations",
+        "manufacturing.inventory_lots_serials",
+        "manufacturing.supplier_management",
+        "manufacturing.bom_substitutes",
+        "manufacturing.bom_byproducts",
+        "item",
+        "product_variant",
+        "work_center",
+        "stock_location",
+        "stock_item",
+        "supplier",
+        "bom_line",
+        "bom_byproduct"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "manufacturing:purchase_to_receipt",
+      "domain": "manufacturing",
+      "keys": [
+        "manufacturing.purchase_orders",
+        "purchase_order",
+        "supplier",
+        "stock_item",
+        "quality_inspection"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "manufacturing:subcontract_operation_execution",
+      "domain": "manufacturing",
+      "keys": [
+        "manufacturing.subcontracting",
+        "subcontract_order",
+        "production_order",
+        "supplier",
+        "stock_item"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "manufacturing:equipment_maintenance_workflow",
+      "domain": "manufacturing",
+      "keys": [
+        "manufacturing.equipment_maintenance",
+        "work_center"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "manufacturing:disassembly_unbuild_workflow",
+      "domain": "manufacturing",
+      "keys": [
+        "manufacturing.disassembly_unbuild",
+        "production_order",
+        "stock_item"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "manufacturing:stocktake_cycle_counting_workflow",
+      "domain": "manufacturing",
+      "keys": [
+        "manufacturing.stocktake_cycle_counting",
+        "stock_item",
+        "stock_location"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "manufacturing:production_cost_and_capacity_reporting",
+      "domain": "manufacturing",
+      "keys": [
+        "manufacturing.cost_tracking",
+        "manufacturing.workcenter_capacity_planning",
+        "work_center",
         "production_order"
       ]
     },
@@ -10785,6 +15573,87 @@
       ]
     },
     {
+      "kind": "integration",
+      "id": "manufacturing:machine_connectivity",
+      "domain": "manufacturing",
+      "keys": [
+        "MQTT",
+        "OPC UA (IEC 62541)",
+        "integration",
+        "manufacturing.shop_floor_data_collection",
+        "manufacturing.work_centers",
+        "manufacturing.workcenter_capacity_planning",
+        "shop_floor"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "manufacturing:label_printing",
+      "domain": "manufacturing",
+      "keys": [
+        "REST print servers",
+        "ZPL",
+        "integration",
+        "manufacturing.inventory_lots_serials",
+        "manufacturing.shop_floor_data_collection",
+        "manufacturing.stocktake_cycle_counting",
+        "shop_floor"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "manufacturing:accounting_gl_integration",
+      "domain": "manufacturing",
+      "keys": [
+        "CSV/batch export",
+        "REST",
+        "finance",
+        "integration",
+        "manufacturing.cost_tracking",
+        "manufacturing.purchase_orders"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "manufacturing:plm_cad_integration",
+      "domain": "manufacturing",
+      "keys": [
+        "REST",
+        "engineering",
+        "file import (STEP/CSV)",
+        "integration",
+        "manufacturing.bill_of_materials",
+        "manufacturing.items_products"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "manufacturing:warehouse_shipping_integration",
+      "domain": "manufacturing",
+      "keys": [
+        "EDI",
+        "REST",
+        "integration",
+        "logistics",
+        "manufacturing.inventory_lots_serials",
+        "manufacturing.stock_locations",
+        "webhooks"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "manufacturing:public_api_webhooks",
+      "domain": "manufacturing",
+      "keys": [
+        "REST",
+        "manufacturing.inventory_lots_serials",
+        "manufacturing.production_orders",
+        "manufacturing.quality_inspections",
+        "platform",
+        "webhooks"
+      ]
+    },
+    {
       "kind": "compliance",
       "id": "manufacturing:product_traceability_regulations",
       "domain": "manufacturing",
@@ -10806,6 +15675,60 @@
       ]
     },
     {
+      "kind": "compliance",
+      "id": "manufacturing:iso_10012_measurement_management",
+      "domain": "manufacturing",
+      "keys": [
+        "Global (voluntary; often required where calibrated measurement equipment underpins quality inspection records)",
+        "manufacturing.quality_inspections",
+        "standard"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "manufacturing:fda_21_cfr_part_11",
+      "domain": "manufacturing",
+      "keys": [
+        "United States (FDA-regulated industries, e.g. medical device and pharmaceutical manufacturing)",
+        "manufacturing.non_conformance_management",
+        "manufacturing.quality_inspections",
+        "manufacturing.traceability",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "manufacturing:fda_qmsr_21_cfr_part_820",
+      "domain": "manufacturing",
+      "keys": [
+        "United States (medical device manufacturers)",
+        "manufacturing.non_conformance_management",
+        "manufacturing.quality_inspections",
+        "manufacturing.traceability",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "manufacturing:eu_mdr_2017_745",
+      "domain": "manufacturing",
+      "keys": [
+        "European Union (medical devices placed on the EU market)",
+        "manufacturing.traceability",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "manufacturing:fsma_204_food_traceability",
+      "domain": "manufacturing",
+      "keys": [
+        "United States (manufacturers/processors/packers/holders of foods on the FDA Food Traceability List)",
+        "manufacturing.traceability",
+        "regulation"
+      ]
+    },
+    {
       "kind": "source",
       "id": "manufacturing:inventree",
       "domain": "manufacturing",
@@ -10821,6 +15744,105 @@
       "keys": [
         "implementation",
         "LGPL-3.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "manufacturing:erpnext-manufacturing",
+      "domain": "manufacturing",
+      "keys": [
+        "implementation",
+        "GPL-3.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "manufacturing:isa-95-iec-62264",
+      "domain": "manufacturing",
+      "keys": [
+        "authoritative",
+        "Proprietary (ISA/IEC standard; full text requires purchase)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "manufacturing:b2mml",
+      "domain": "manufacturing",
+      "keys": [
+        "authoritative",
+        "MESA International custom license — royalty-free use/redistribution with attribution, not an OSI-approved license (verified from the repository's own LICENSE file text, not a README badge)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "manufacturing:gs1-general-specifications",
+      "domain": "manufacturing",
+      "keys": [
+        "authoritative",
+        "GS1 IP Policy (freely accessible reference document; GS1 copyright)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "manufacturing:opc-ua-iec-62541",
+      "domain": "manufacturing",
+      "keys": [
+        "authoritative",
+        "Proprietary (IEC-adopted standard; OPC Foundation specifications are free to read, redistribution restricted)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "manufacturing:iso-9001",
+      "domain": "manufacturing",
+      "keys": [
+        "authoritative",
+        "Proprietary (ISO copyright; full text requires purchase)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "manufacturing:iso-10012",
+      "domain": "manufacturing",
+      "keys": [
+        "authoritative",
+        "Proprietary (ISO copyright; full text requires purchase)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "manufacturing:fda-qmsr-21cfr820",
+      "domain": "manufacturing",
+      "keys": [
+        "authoritative",
+        "US Government work (public domain)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "manufacturing:fda-21cfr-part11",
+      "domain": "manufacturing",
+      "keys": [
+        "authoritative",
+        "US Government work (public domain)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "manufacturing:eu-mdr-2017-745",
+      "domain": "manufacturing",
+      "keys": [
+        "authoritative",
+        "EU public-domain legal text"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "manufacturing:fda-fsma-204",
+      "domain": "manufacturing",
+      "keys": [
+        "authoritative",
+        "US Government work (public domain)"
       ]
     },
     {
@@ -10854,6 +15876,7 @@
         "core",
         "customer_portal",
         "identity",
+        "importer_migration",
         "kanboard",
         "member_roles",
         "mobile",
@@ -10875,15 +15898,20 @@
         "admin",
         "assignees",
         "backend",
+        "backlog_refinement",
+        "calendar_sync",
         "contributor",
         "core",
         "customer_portal",
         "due_dates",
+        "importer_migration",
+        "issue_intake_and_triage",
         "kanboard",
         "mobile",
         "plane",
         "priority",
         "project_manager",
+        "public_api_webhooks",
         "real_time",
         "reference",
         "rich_description",
@@ -10928,6 +15956,7 @@
         "core",
         "custom_states",
         "default_state",
+        "leantime",
         "plane",
         "project_manager",
         "reference",
@@ -10946,6 +15975,7 @@
       "keys": [
         "admin",
         "backend",
+        "board_column_wip_and_automation",
         "contributor",
         "core",
         "customer_portal",
@@ -10980,10 +16010,12 @@
         "git_provider",
         "plane",
         "project_manager",
+        "redmine",
         "reference",
         "staff",
         "task_relation",
         "typed_relations",
+        "vikunja",
         "web",
         "workflow"
       ]
@@ -11003,14 +16035,17 @@
         "core",
         "customer_portal",
         "guest_client",
+        "kanboard",
         "mentions",
         "mobile",
         "plane",
+        "public_api_webhooks",
         "reactions",
         "real_time",
         "reference",
         "staff",
         "threaded_comments",
+        "vikunja",
         "web"
       ]
     },
@@ -11021,6 +16056,7 @@
       "keys": [
         "admin",
         "backend",
+        "backlog_refinement",
         "burndown_ready",
         "common",
         "contributor",
@@ -11028,10 +16064,12 @@
         "cycle",
         "cycle_planning",
         "date_bounded",
+        "leantime",
         "plane",
         "project_manager",
         "reference",
         "scheduling",
+        "scrum-guide-2020",
         "staff",
         "web"
       ]
@@ -11043,6 +16081,7 @@
       "keys": [
         "admin",
         "backend",
+        "backlog_refinement",
         "cross_cycle_grouping",
         "module",
         "module_status",
@@ -11051,6 +16090,7 @@
         "recommended",
         "reference",
         "staff",
+        "taiga-back",
         "web",
         "workflow"
       ]
@@ -11062,12 +16102,16 @@
       "keys": [
         "admin",
         "backend",
+        "calendar_sync",
         "common",
         "customer_portal",
+        "leantime",
         "milestone",
-        "plane",
+        "openproject",
         "project_manager",
+        "redmine",
         "reference",
+        "release_version_cut",
         "reporting",
         "scheduling",
         "staff",
@@ -11084,11 +16128,13 @@
         "backend",
         "date_based_layout",
         "dependency_lines",
+        "openproject",
         "plane",
         "project_manager",
         "recommended",
         "reference",
         "reporting",
+        "reporting_and_dashboards",
         "scheduling",
         "staff",
         "task",
@@ -11106,6 +16152,7 @@
         "common",
         "contributor",
         "kanboard",
+        "leantime",
         "manual_entry",
         "mobile",
         "per_task_totals",
@@ -11182,6 +16229,7 @@
         "shared_views",
         "staff",
         "view",
+        "vikunja",
         "web"
       ]
     },
@@ -11222,6 +16270,7 @@
         "per_project_feed",
         "plane",
         "project_manager",
+        "public_api_webhooks",
         "real_time",
         "recommended",
         "reference",
@@ -11238,8 +16287,10 @@
       "keys": [
         "admin",
         "backend",
+        "backlog_refinement",
         "contributor",
         "estimate",
+        "leantime",
         "per_project_scale",
         "plane",
         "point_scale",
@@ -11263,10 +16314,12 @@
         "kanboard",
         "optional",
         "recurrence_rules",
+        "recurring_task_regeneration",
         "reference",
         "scheduling",
         "staff",
         "task",
+        "vikunja",
         "web"
       ]
     },
@@ -11279,12 +16332,14 @@
         "ai",
         "backend",
         "management",
+        "openproject",
         "optional",
         "per_assignee_load",
         "plane",
         "project_manager",
         "reference",
         "reporting",
+        "reporting_and_dashboards",
         "task",
         "web"
       ]
@@ -11306,6 +16361,8 @@
         "project_manager",
         "reference",
         "reporting",
+        "reporting_and_dashboards",
+        "taiga-back",
         "velocity_trend",
         "web"
       ]
@@ -11320,6 +16377,7 @@
         "backend",
         "customer",
         "customer_portal",
+        "focalboard",
         "optional",
         "plane",
         "project_manager",
@@ -11340,6 +16398,7 @@
         "customer",
         "customer_portal",
         "guest_client",
+        "issue_intake_and_triage",
         "optional",
         "plane",
         "project_manager",
@@ -11365,6 +16424,7 @@
         "reference",
         "staff",
         "task",
+        "vikunja",
         "web"
       ]
     },
@@ -11380,6 +16440,7 @@
         "plane",
         "project",
         "project_manager",
+        "redmine",
         "reference",
         "visibility_control",
         "web",
@@ -11647,6 +16708,73 @@
       ]
     },
     {
+      "kind": "workflow",
+      "id": "project-management:issue_intake_and_triage",
+      "domain": "project-management",
+      "keys": [
+        "project-management.intake_triage",
+        "project-management.tasks_issues",
+        "task"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "project-management:backlog_refinement",
+      "domain": "project-management",
+      "keys": [
+        "project-management.tasks_issues",
+        "project-management.modules_epics",
+        "project-management.estimates_story_points",
+        "project-management.cycles_sprints",
+        "task",
+        "module",
+        "estimate"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "project-management:release_version_cut",
+      "domain": "project-management",
+      "keys": [
+        "project-management.milestones",
+        "milestone",
+        "task"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "project-management:board_column_wip_and_automation",
+      "domain": "project-management",
+      "keys": [
+        "project-management.boards_kanban",
+        "task",
+        "state",
+        "swimlane"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "project-management:reporting_and_dashboards",
+      "domain": "project-management",
+      "keys": [
+        "project-management.workload_capacity",
+        "project-management.burndown_velocity_reports",
+        "project-management.gantt_timeline",
+        "task",
+        "cycle",
+        "estimate"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "project-management:recurring_task_regeneration",
+      "domain": "project-management",
+      "keys": [
+        "project-management.recurring_tasks",
+        "task"
+      ]
+    },
+    {
       "kind": "integration",
       "id": "project-management:git_provider",
       "domain": "project-management",
@@ -11673,6 +16801,49 @@
       ]
     },
     {
+      "kind": "integration",
+      "id": "project-management:public_api_webhooks",
+      "domain": "project-management",
+      "keys": [
+        "HMAC request signing",
+        "OAuth 2.0",
+        "REST",
+        "development",
+        "integration",
+        "project-management.activity_feed",
+        "project-management.comments_mentions",
+        "project-management.tasks_issues",
+        "webhooks"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "project-management:calendar_sync",
+      "domain": "project-management",
+      "keys": [
+        "CalDAV",
+        "iCalendar (ICS)",
+        "integration",
+        "project-management.milestones",
+        "project-management.tasks_issues",
+        "scheduling"
+      ]
+    },
+    {
+      "kind": "integration",
+      "id": "project-management:importer_migration",
+      "domain": "project-management",
+      "keys": [
+        "OAuth 2.0",
+        "REST",
+        "data",
+        "file upload",
+        "integration",
+        "project-management.projects",
+        "project-management.tasks_issues"
+      ]
+    },
+    {
       "kind": "compliance",
       "id": "project-management:data_residency",
       "domain": "project-management",
@@ -11680,6 +16851,29 @@
         "Customer- and jurisdiction-specific (e.g. EU customers requiring EU data residency)",
         "project-management.attachments",
         "project-management.guest_client_access",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "project-management:gdpr_personal_data",
+      "domain": "project-management",
+      "keys": [
+        "EU/EEA (and materially similar regimes elsewhere, e.g. UK GDPR)",
+        "project-management.comments_mentions",
+        "project-management.guest_client_access",
+        "project-management.tasks_issues",
+        "project-management.time_tracking",
+        "regulation"
+      ]
+    },
+    {
+      "kind": "compliance",
+      "id": "project-management:working_time_recording",
+      "domain": "project-management",
+      "keys": [
+        "EU/EEA member states (national implementing laws vary); comparable but distinct rules exist in other jurisdictions and are out of scope here",
+        "project-management.time_tracking",
         "regulation"
       ]
     },
@@ -11699,6 +16893,114 @@
       "keys": [
         "implementation",
         "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:redmine",
+      "domain": "project-management",
+      "keys": [
+        "implementation",
+        "GPL-2.0 or later (LICENSE.txt, \"either version 2 of the License, or any later version\")"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:openproject",
+      "domain": "project-management",
+      "keys": [
+        "implementation",
+        "GPL-3.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:vikunja",
+      "domain": "project-management",
+      "keys": [
+        "implementation",
+        "AGPL-3.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:focalboard",
+      "domain": "project-management",
+      "keys": [
+        "implementation",
+        "AGPL-3.0 (source) or commercial; MIT applies ONLY to compiled binaries produced by Mattermost, and Apache-2.0 only to webapp/html-templates/, app-config.json, config.json, webapp/i18n/, server/model/ and plugin/"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:leantime",
+      "domain": "project-management",
+      "keys": [
+        "implementation",
+        "AGPL-3.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:taiga-back",
+      "domain": "project-management",
+      "keys": [
+        "implementation",
+        "MPL-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:scrum-guide-2020",
+      "domain": "project-management",
+      "keys": [
+        "authoritative",
+        "Publicly published by scrumguides.org (brand-neutral, maintained by Ken Schwaber and Jeff Sutherland)"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:iso-21502",
+      "domain": "project-management",
+      "keys": [
+        "authoritative",
+        "ISO copyright; scope/abstract freely accessible, full text is a paid standard"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:pmbok-guide-7",
+      "domain": "project-management",
+      "keys": [
+        "authoritative",
+        "PMI copyright; FAQs/summary freely accessible, full text requires PMI membership or purchase"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:kanban-method-guide",
+      "domain": "project-management",
+      "keys": [
+        "authoritative",
+        "Publicly published by Kanban University"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:rfc6749-oauth2",
+      "domain": "project-management",
+      "keys": [
+        "authoritative",
+        "IETF public standard"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "project-management:rfc4791-caldav",
+      "domain": "project-management",
+      "keys": [
+        "authoritative",
+        "IETF public standard"
       ]
     },
     {
@@ -12831,6 +18133,7 @@
         "staff",
         "table",
         "table_status_tracking",
+        "table_turn_lifecycle",
         "ury",
         "web"
       ]
@@ -12851,7 +18154,7 @@
         "manager",
         "menu",
         "menu_item",
-        "mobile",
+        "menu_item_lifecycle",
         "odoo-pos-restaurant",
         "pricing",
         "reference",
@@ -12870,8 +18173,8 @@
         "cashier",
         "common",
         "menu_item",
+        "menu_item_lifecycle",
         "missing",
-        "mobile",
         "modifier",
         "modifier_group",
         "odoo-pos-restaurant",
@@ -12904,6 +18207,7 @@
         "reference",
         "reservation",
         "reservation_lifecycle",
+        "satisfecho-pos",
         "sms_gateway",
         "staff",
         "table",
@@ -12925,6 +18229,7 @@
         "host",
         "missing",
         "mobile",
+        "satisfecho-pos",
         "sms_gateway",
         "staff",
         "table",
@@ -13000,13 +18305,13 @@
         "integration",
         "manager",
         "missing",
-        "mobile",
         "odoo-pos-restaurant",
         "order",
         "order_sync",
         "payment",
         "payment_sync",
         "pos",
+        "square-nodejs-sdk",
         "ury",
         "web"
       ]
@@ -13072,12 +18377,14 @@
         "billing_and_payment_lifecycle",
         "cashier",
         "common",
+        "enatega-food-delivery-multivendor",
         "frappe-hospitality",
         "labor_tip_regulations",
         "missing",
         "mobile",
         "payment",
         "payment_gateway",
+        "satisfecho-pos",
         "server",
         "staff",
         "tip_capture",
@@ -13103,6 +18410,7 @@
         "order_item",
         "pickup_scheduling",
         "pos",
+        "restopos",
         "ury",
         "web"
       ]
@@ -13124,13 +18432,17 @@
         "delivery_dispatch_lifecycle",
         "delivery_driver",
         "delivery_marketplace",
+        "delivery_marketplace_integration_lifecycle",
+        "enatega-food-delivery-multivendor",
         "missing",
         "mobile",
+        "optional",
         "order",
         "order_fulfillment_lifecycle",
         "order_item",
         "real-time",
         "real_time",
+        "satisfecho-pos",
         "web",
         "wikipedia-online-food-ordering"
       ]
@@ -13143,15 +18455,16 @@
         "admin",
         "backend",
         "delivery_marketplace",
+        "delivery_marketplace_integration_lifecycle",
         "integration",
         "manager",
         "menu",
         "menu_sync",
         "missing",
-        "mobile",
         "order",
         "order_import",
         "recommended",
+        "satisfecho-pos",
         "web",
         "wikipedia-online-food-ordering"
       ]
@@ -13164,17 +18477,19 @@
         "admin",
         "backend",
         "common",
+        "flutter-pos-system",
         "inventory",
+        "inventory_depletion_workflow",
         "inventory_item",
         "kitchen_staff",
         "low_stock_alerts",
         "manager",
         "missing",
-        "mobile",
+        "restopos",
+        "satisfecho-pos",
         "staff",
         "stock_tracking",
-        "web",
-        "wikipedia-point-of-sale"
+        "web"
       ]
     },
     {
@@ -13187,16 +18502,17 @@
         "backend",
         "common",
         "costing",
+        "flutter-pos-system",
+        "inventory_depletion_workflow",
         "inventory_item",
         "kitchen_staff",
         "manager",
         "menu_item",
         "missing",
-        "mobile",
         "recipe",
+        "satisfecho-pos",
         "staff",
-        "web",
-        "wikipedia-point-of-sale"
+        "web"
       ]
     },
     {
@@ -13210,13 +18526,16 @@
         "manager",
         "missing",
         "mobile",
+        "restopos",
+        "satisfecho-pos",
         "scheduling",
         "shift",
         "shift_planning",
+        "square-nodejs-sdk",
         "staff",
+        "staff_shift_lifecycle",
         "time_tracking",
-        "web",
-        "wikipedia-point-of-sale"
+        "web"
       ]
     },
     {
@@ -13230,15 +18549,18 @@
         "customer_portal",
         "guest",
         "loyalty_account",
+        "loyalty_program_lifecycle",
         "manager",
         "missing",
         "mobile",
+        "optional",
         "points_accrual",
         "recommended",
         "redemption",
-        "ury",
-        "web",
-        "wikipedia-loyalty-program"
+        "restopos",
+        "satisfecho-pos",
+        "square-nodejs-sdk",
+        "web"
       ]
     },
     {
@@ -13250,14 +18572,16 @@
         "backend",
         "customer",
         "customer_portal",
+        "enatega-food-delivery-multivendor",
         "feedback_collection",
         "manager",
         "missing",
         "mobile",
         "recommended",
         "review",
-        "web",
-        "wikipedia-customer-review"
+        "review_lifecycle",
+        "satisfecho-pos",
+        "web"
       ]
     },
     {
@@ -13272,14 +18596,15 @@
         "common",
         "customer",
         "customer_portal",
+        "enatega-food-delivery-multivendor",
         "menu",
         "missing",
         "mobile",
         "order",
         "order_fulfillment_lifecycle",
         "payment_gateway",
-        "web",
-        "wikipedia-online-food-ordering"
+        "satisfecho-pos",
+        "web"
       ]
     },
     {
@@ -13298,8 +18623,8 @@
         "eu_food_information_regulation",
         "manager",
         "menu_item",
+        "menu_item_lifecycle",
         "missing",
-        "mobile",
         "us-fda-menu-labeling",
         "us_fda_menu_labeling",
         "web"
@@ -13320,6 +18645,7 @@
         "order",
         "order_fulfillment_lifecycle",
         "recommended",
+        "satisfecho-pos",
         "self_order",
         "table",
         "web",
@@ -13336,8 +18662,11 @@
         "cashier",
         "customer",
         "customer_portal",
+        "gift_card",
+        "gift_card_lifecycle",
         "missing",
         "mobile",
+        "opensourcepos",
         "optional",
         "payment",
         "payment_gateway",
@@ -13378,9 +18707,10 @@
         "frappe-hospitality",
         "manager",
         "missing",
-        "mobile",
         "optional",
         "restaurant_location",
+        "restopos",
+        "square-nodejs-sdk",
         "web"
       ]
     },
@@ -13638,6 +18968,14 @@
       ]
     },
     {
+      "kind": "entity",
+      "id": "restaurant:gift_card",
+      "domain": "restaurant",
+      "keys": [
+        "restaurant.gift_cards"
+      ]
+    },
+    {
       "kind": "workflow",
       "id": "restaurant:reservation_lifecycle",
       "domain": "restaurant",
@@ -13702,6 +19040,94 @@
       "keys": [
         "restaurant.delivery_orders",
         "delivery",
+        "order"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "restaurant:table_turn_lifecycle",
+      "domain": "restaurant",
+      "keys": [
+        "restaurant.tables",
+        "table",
+        "order",
+        "reservation"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "restaurant:menu_item_lifecycle",
+      "domain": "restaurant",
+      "keys": [
+        "restaurant.menu",
+        "restaurant.menu_modifiers",
+        "restaurant.menu_allergen_labeling",
+        "menu_item",
+        "modifier_group",
+        "modifier"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "restaurant:staff_shift_lifecycle",
+      "domain": "restaurant",
+      "keys": [
+        "restaurant.staff_shifts",
+        "shift"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "restaurant:loyalty_program_lifecycle",
+      "domain": "restaurant",
+      "keys": [
+        "restaurant.loyalty",
+        "loyalty_account",
+        "guest",
+        "payment"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "restaurant:review_lifecycle",
+      "domain": "restaurant",
+      "keys": [
+        "restaurant.reviews",
+        "review",
+        "guest",
+        "order"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "restaurant:gift_card_lifecycle",
+      "domain": "restaurant",
+      "keys": [
+        "restaurant.gift_cards",
+        "gift_card",
+        "payment",
+        "guest"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "restaurant:inventory_depletion_workflow",
+      "domain": "restaurant",
+      "keys": [
+        "restaurant.inventory",
+        "restaurant.recipes",
+        "order_item",
+        "recipe",
+        "inventory_item"
+      ]
+    },
+    {
+      "kind": "workflow",
+      "id": "restaurant:delivery_marketplace_integration_lifecycle",
+      "domain": "restaurant",
+      "keys": [
+        "restaurant.third_party_delivery_integration",
+        "restaurant.delivery_orders",
         "order"
       ]
     },
@@ -13962,6 +19388,60 @@
       "keys": [
         "secondary",
         "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "restaurant:satisfecho-pos",
+      "domain": "restaurant",
+      "keys": [
+        "implementation",
+        "AGPL-3.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "restaurant:enatega-food-delivery-multivendor",
+      "domain": "restaurant",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "restaurant:restopos",
+      "domain": "restaurant",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "restaurant:flutter-pos-system",
+      "domain": "restaurant",
+      "keys": [
+        "implementation",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "restaurant:opensourcepos",
+      "domain": "restaurant",
+      "keys": [
+        "implementation",
+        "MIT"
+      ]
+    },
+    {
+      "kind": "source",
+      "id": "restaurant:square-nodejs-sdk",
+      "domain": "restaurant",
+      "keys": [
+        "implementation",
+        "MIT"
       ]
     },
     {

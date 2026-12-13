@@ -15,1982 +15,2239 @@
     "related"
   ],
   "items": [
-    {
-      "name": "icon-library",
-      "category": "assets",
-      "path": "assets/icons",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "icons",
-        "svg",
-        "outline",
-        "tabler",
-        "phosphor",
-        "industries",
-        "services",
-        "technology",
-        "business",
-        "ai",
-        "cloud",
-        "security",
-        "ecommerce",
-        "mobile",
-        "analytics",
-        "automation"
-      ],
-      "source": "Tabler Icons 3.48.0 + Phosphor Icons 2.1.1",
-      "license": "MIT",
-      "dependencies": [],
-      "use_cases": [
-        "domain-specific outline icon for a UI category",
-        "theming via currentColor"
-      ],
-      "avoid_when": [
-        "project already has an icon set installed (e.g. lucide via shadcn/ui) — don't mix icon families"
-      ],
-      "related": [
-        "illustration-set",
-        "decorative-graphics"
-      ]
-    },
-    {
-      "name": "illustration-set",
-      "category": "assets",
-      "path": "assets/illustrations",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "illustration",
-        "svg",
-        "original",
-        "services",
-        "industries",
-        "ai",
-        "cloud",
-        "business"
-      ],
-      "source": "kit-original",
-      "license": "same as kit",
-      "dependencies": [],
-      "use_cases": [
-        "empty state illustration",
-        "marketing section art",
-        "onboarding scene"
-      ],
-      "avoid_when": [
-        "product needs a distinctive custom illustration style — adapt, don't ship as-is"
-      ],
-      "related": [
-        "icon-library",
-        "decorative-graphics"
-      ]
-    },
-    {
-      "name": "decorative-graphics",
-      "category": "assets",
-      "path": "assets/decorative",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "patterns",
-        "gradients",
-        "shapes",
-        "backgrounds",
-        "svg",
-        "css",
-        "original"
-      ],
-      "source": "kit-original",
-      "license": "same as kit",
-      "dependencies": [],
-      "use_cases": [
-        "tileable background pattern",
-        "mesh gradient background",
-        "abstract accent shape",
-        "large section background"
-      ],
-      "avoid_when": [
-        "design system calls for photography or 3D render backgrounds"
-      ],
-      "related": [
-        "illustration-set",
-        "animation-snippets"
-      ]
-    },
-    {
-      "name": "animation-snippets",
-      "category": "assets",
-      "path": "assets/animations",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "css",
-        "svg",
-        "animation",
-        "micro-interaction",
-        "reduced-motion",
-        "original"
-      ],
-      "source": "kit-original",
-      "license": "same as kit",
-      "dependencies": [],
-      "use_cases": [
-        "loading skeleton shimmer",
-        "spinner/pulse/typing-caret",
-        "gradient border sweep",
-        "count-up stat tile",
-        "focus pulse",
-        "button press feedback"
-      ],
-      "avoid_when": [
-        "interaction needs physics/gesture response — use motion-framer or react-spring-physics instead"
-      ],
-      "related": [
-        "decorative-graphics"
-      ]
-    },
-    {
-      "name": "brand-logos",
-      "category": "assets",
-      "path": "assets/logos",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "logos",
-        "brands",
-        "svg",
-        "simple-icons",
-        "technology",
-        "integrations",
-        "platforms"
-      ],
-      "source": "Simple Icons 16.33.0",
-      "license": "CC0-1.0 (SVG data only; brand marks stay the owners' trademarks)",
-      "dependencies": [],
-      "use_cases": [
-        "\"built with\" / \"integrates with\" logo strip"
-      ],
-      "avoid_when": [
-        "use implies endorsement/sponsorship by the brand — check that brand's guidelines first"
-      ],
-      "related": [
-        "icon-library"
-      ]
-    },
-    {
-      "name": "motion-primitives",
-      "category": "components",
-      "path": "components/web/motion",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "motion",
-        "animation",
-        "scroll-reveal",
-        "hover",
-        "parallax",
-        "counter",
-        "magnetic",
-        "tailwind",
-        "react"
-      ],
-      "source": "kit-original (promoted from SoftwareService)",
-      "license": "kit-original",
-      "dependencies": [
-        "react>=19",
-        "tailwindcss>=4"
-      ],
-      "use_cases": [
-        "scroll-in reveals",
-        "count-up stats",
-        "pointer glow / image-shift cards",
-        "magnetic CTAs",
-        "pausing decorative loops off-screen"
-      ],
-      "avoid_when": [
-        "project already uses Motion/GSAP for the same effects"
-      ],
-      "related": [
-        "animation-snippets",
-        "nexora-brand-icons"
-      ]
-    },
-    {
-      "name": "nexora-brand-icons",
-      "category": "assets",
-      "path": "assets/icons/nexora",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "icons",
-        "animated",
-        "svg",
-        "industries",
-        "services",
-        "brand"
-      ],
-      "source": "kit-original (Nexora Labs)",
-      "license": "kit-original",
-      "dependencies": [],
-      "use_cases": [
-        "animated industry (26) and service (16) icons with hover motion via icons.css",
-        "generate a typed React component with build-tsx.mjs"
-      ],
-      "avoid_when": [
-        "a different brand needs its own visual language — fork the generator instead of reusing the Nexora look verbatim"
-      ],
-      "related": [
-        "icon-library",
-        "motion-primitives"
-      ]
-    },
-    {
-      "name": "web-ui-primitives",
-      "category": "components",
-      "path": "components/web/ui",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "shadcn",
-        "base-ui",
-        "primitives",
-        "rtl",
-        "dark-mode",
-        "tailwind-v4"
-      ],
-      "source": "shadcn/ui v4 Base UI registry, adapted 2026-09-28",
-      "license": "MIT",
-      "dependencies": [
-        "@base-ui/react@1.8.0",
-        "class-variance-authority@0.7.1",
-        "cmdk@1.1.1",
-        "sonner@2.0.8",
-        "next-themes@0.4.6",
-        "react-day-picker@10.0.1",
-        "input-otp@1.5.0",
-        "vaul@1.1.2",
-        "recharts@3.10.1",
-        "tw-animate-css@1.4.0",
-        "lucide-react@1.48.0"
-      ],
-      "use_cases": [
-        "base controls, overlays, sidebar, command palette, table, chart for any React app"
-      ],
-      "avoid_when": [
-        "the project already has its own shadcn copy — diff instead of duplicating"
-      ],
-      "related": [
-        "xfam-design-tokens",
-        "web-finance-components",
-        "web-workflow-components"
-      ]
-    },
-    {
-      "name": "web-finance-components",
-      "category": "components",
-      "path": "components/web/finance",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "finance",
-        "money",
-        "currency",
-        "rates",
-        "iban",
-        "rtl",
-        "persian-digits"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "web-ui-primitives",
-        "lucide-react"
-      ],
-      "use_cases": [
-        "amounts with per-currency minor units",
-        "amount input accepting Persian/Arabic-Indic digits",
-        "currency select/pair",
-        "rate board rows and cards",
-        "exchange calculator",
-        "fee breakdown",
-        "payment summary",
-        "IBAN/card identifiers"
-      ],
-      "avoid_when": [
-        "crypto order-book precision"
-      ],
-      "related": [
-        "circle-flags",
-        "kit-ui-flutter"
-      ]
-    },
-    {
-      "name": "web-workflow-components",
-      "category": "components",
-      "path": "components/web/workflow",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "status",
-        "stepper",
-        "timeline",
-        "audit",
-        "sla",
-        "approval",
-        "confirm"
-      ],
-      "source": "kit-original (timeline layout after Origin UI, MIT)",
-      "license": "kit-original",
-      "dependencies": [
-        "web-ui-primitives",
-        "components/web/lib/xfam-status.ts"
-      ],
-      "use_cases": [
-        "request status badges",
-        "progress tracker",
-        "wizard stepper",
-        "activity/audit timeline",
-        "SLA indicator",
-        "approve/reject/request-info",
-        "dangerous confirmation"
-      ],
-      "avoid_when": [],
-      "related": [
-        "xfam-design-tokens"
-      ]
-    },
-    {
-      "name": "web-data-display",
-      "category": "components",
-      "path": "components/web/data-display",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "data-table",
-        "tanstack-table",
-        "kpi",
-        "description-list",
-        "bulk-actions"
-      ],
-      "source": "kit-original (architecture after tablecn/Kiranism, MIT)",
-      "license": "kit-original",
-      "dependencies": [
-        "web-ui-primitives",
-        "@tanstack/react-table@^8.21.3"
-      ],
-      "use_cases": [
-        "dense staff queues",
-        "selection + bulk actions",
-        "expandable rows",
-        "density switch",
-        "request detail key/values",
-        "KPI with delta"
-      ],
-      "avoid_when": [
-        "10k+ rows without adding @tanstack/react-virtual"
-      ],
-      "related": [
-        "web-feedback-components"
-      ]
-    },
-    {
-      "name": "web-feedback-components",
-      "category": "components",
-      "path": "components/web/feedback",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "empty-state",
-        "error-state",
-        "offline",
-        "notification-center"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "web-ui-primitives"
-      ],
-      "use_cases": [
-        "designed empty/error states with retry",
-        "offline banner",
-        "notification center with read/unread and day grouping"
-      ],
-      "avoid_when": [],
-      "related": [
-        "web-data-display"
-      ]
-    },
-    {
-      "name": "web-forms-components",
-      "category": "components",
-      "path": "components/web/forms",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "file-upload",
-        "dropzone",
-        "otp",
-        "multi-step-form",
-        "tanstack-form",
-        "zod",
-        "calendar",
-        "date-picker",
-        "date-range",
-        "jalali"
-      ],
-      "source": "kit-original (drag handling after KokonutUI, MIT)",
-      "license": "kit-original",
-      "dependencies": [
-        "web-ui-primitives"
-      ],
-      "use_cases": [
-        "KYC/document upload",
-        "OTP entry",
-        "long forms",
-        "wizards with TanStack Form + zod",
-        "date or date-range picking (flights, stays) in Gregorian or Jalali"
-      ],
-      "avoid_when": [
-        "phone input — gap, use react-phone-number-input in the app"
-      ],
-      "related": [
-        "web-workflow-components"
-      ]
-    },
-    {
-      "name": "web-navigation-components",
-      "category": "components",
-      "path": "components/web/navigation",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "bottom-nav",
-        "account-switcher",
-        "tenant"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "web-ui-primitives"
-      ],
-      "use_cases": [
-        "mobile-web bottom navigation",
-        "tenant/branch switcher"
-      ],
-      "avoid_when": [],
-      "related": [
-        "web-ui-primitives"
-      ]
-    },
-    {
-      "name": "web-charts",
-      "category": "components",
-      "path": "components/web/charts",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "sparkline",
-        "recharts",
-        "rates"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "recharts@3.10.1"
-      ],
-      "use_cases": [
-        "rate trend sparkline with accessible summary"
-      ],
-      "avoid_when": [
-        "full analytics — use ui/chart"
-      ],
-      "related": [
-        "web-ui-primitives"
-      ]
-    },
-    {
-      "name": "web-editor-patterns",
-      "category": "components",
-      "path": "components/web/editor",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "editor",
-        "undo-redo",
-        "dnd",
-        "builder"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [],
-      "use_cases": [
-        "choosing an editor stack for template editors/website builders",
-        "undo/redo history"
-      ],
-      "avoid_when": [],
-      "related": [
-        "sources/web/workflowbuilder",
-        "sources/dashboards/openterminal"
-      ]
-    },
-    {
-      "name": "kit-ui-flutter",
-      "category": "mobile",
-      "path": "components/flutter",
-      "platform": [
-        "mobile"
-      ],
-      "tags": [
-        "flutter",
-        "material3",
-        "theme",
-        "finance",
-        "workflow",
-        "rtl",
-        "dark-mode",
-        "state-agnostic"
-      ],
-      "source": "kit-original (analysis_options after flutter-structure, MIT)",
-      "license": "kit-original",
-      "dependencies": [
-        "intl@^0.20.0",
-        "flutter_svg@^2.3.0",
-        "lucide_icons_flutter@^3.1.0"
-      ],
-      "use_cases": [
-        "Material 3 theme from tokens with tenant brand",
-        "money/amount/currency/rate widgets",
-        "status badge, progress, stepper, approval bar",
-        "OTP, document picker tile, IBAN field",
-        "empty/error/offline/skeleton",
-        "adaptive bottom-bar/rail shell"
-      ],
-      "avoid_when": [],
-      "related": [
-        "xfam-design-tokens",
-        "web-finance-components"
-      ]
-    },
-    {
-      "name": "xfam-design-tokens",
-      "category": "tokens",
-      "path": "tokens",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "design-tokens",
-        "dtcg",
-        "dark-mode",
-        "rtl",
-        "status",
-        "tenant-brand",
-        "wcag"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "node>=20"
-      ],
-      "use_cases": [
-        "single source for CSS vars, Tailwind v4 theme, TS status map and Flutter ThemeExtension"
-      ],
-      "avoid_when": [
-        "non-XFAM products — copy and re-palette (UI policy §10)"
-      ],
-      "related": [
-        "web-ui-primitives",
-        "kit-ui-flutter"
-      ]
-    },
-    {
-      "name": "lucide-icons",
-      "category": "assets",
-      "path": "assets/icons/lucide",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "icons",
-        "lucide",
-        "svg",
-        "finance"
-      ],
-      "source": "lucide-static 1.48.0",
-      "license": "ISC",
-      "dependencies": [],
-      "use_cases": [
-        "primary icon family for XFAM / shadcn-based UIs"
-      ],
-      "avoid_when": [
-        "projects standardised on Tabler"
-      ],
-      "related": [
-        "icon-library",
-        "xfam-design-tokens"
-      ]
-    },
-    {
-      "name": "circle-flags",
-      "category": "assets",
-      "path": "assets/flags/circle-flags",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "flags",
-        "currency",
-        "country",
-        "svg"
-      ],
-      "source": "circle-flags 2.8.3",
-      "license": "MIT",
-      "dependencies": [],
-      "use_cases": [
-        "currency and country display",
-        "currency → flag + minor units map"
-      ],
-      "avoid_when": [
-        "flag as the only label"
-      ],
-      "related": [
-        "web-finance-components",
-        "kit-ui-flutter"
-      ]
-    },
-    {
-      "name": "font-vazirmatn",
-      "category": "fonts",
-      "path": "fonts/vazirmatn",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "font",
-        "persian",
-        "arabic",
-        "rtl",
-        "tabular"
-      ],
-      "source": "rastikerdar/vazirmatn v33.003",
-      "license": "OFL-1.1",
-      "dependencies": [],
-      "use_cases": [
-        "Persian/Arabic UI and price boards"
-      ],
-      "avoid_when": [],
-      "related": [
-        "font-inter"
-      ]
-    },
-    {
-      "name": "font-inter",
-      "category": "fonts",
-      "path": "fonts/inter",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "font",
-        "latin",
-        "tabular"
-      ],
-      "source": "rsms/inter v4.1 + @fontsource-variable/inter 5.3.0",
-      "license": "OFL-1.1",
-      "dependencies": [],
-      "use_cases": [
-        "Latin UI and numbers"
-      ],
-      "avoid_when": [],
-      "related": [
-        "font-vazirmatn"
-      ]
-    },
-    {
-      "name": "font-ibm-plex-sans-arabic",
-      "category": "fonts",
-      "path": "fonts/ibm-plex-sans-arabic",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "font",
-        "arabic"
-      ],
-      "source": "IBM/plex @ibm/plex-sans-arabic 1.1.0",
-      "license": "OFL-1.1",
-      "dependencies": [],
-      "use_cases": [
-        "Arabic alternative to Vazirmatn"
-      ],
-      "avoid_when": [
-        "tabular numbers — no tnum; render digits in Vazirmatn"
-      ],
-      "related": [
-        "font-vazirmatn"
-      ]
-    },
-    {
-      "name": "font-jetbrains-mono",
-      "category": "fonts",
-      "path": "fonts/jetbrains-mono",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "font",
-        "monospace",
-        "latin",
-        "tabular"
-      ],
-      "source": "JetBrains/JetBrainsMono font 2.211 (upstream 2.304 not adopted)",
-      "license": "OFL-1.1",
-      "dependencies": [],
-      "use_cases": [
-        "identifiers (IBAN, references), terminal-style labels, data cells"
-      ],
-      "avoid_when": [
-        "body text"
-      ],
-      "related": [
-        "font-inter"
-      ]
-    },
-    {
-      "name": "font-dm-sans",
-      "category": "fonts",
-      "path": "fonts/dm-sans",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "font",
-        "latin",
-        "variable"
-      ],
-      "source": "Google Fonts DM Sans (variable opsz+wght; version not recorded)",
-      "license": "OFL-1.1",
-      "dependencies": [],
-      "use_cases": [
-        "body text for marketing sites"
-      ],
-      "avoid_when": [
-        "Persian/Arabic text — no Arabic script"
-      ],
-      "related": [
-        "font-boldonse"
-      ]
-    },
-    {
-      "name": "font-boldonse",
-      "category": "fonts",
-      "path": "fonts/boldonse",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "font",
-        "latin",
-        "display"
-      ],
-      "source": "Google Fonts Boldonse (single weight 400; version not recorded)",
-      "license": "OFL-1.1",
-      "dependencies": [],
-      "use_cases": [
-        "display headings on marketing sites"
-      ],
-      "avoid_when": [
-        "body text, dense UI"
-      ],
-      "related": [
-        "font-dm-sans"
-      ]
-    },
-    {
-      "name": "font-silkscreen",
-      "category": "fonts",
-      "path": "fonts/silkscreen",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "font",
-        "latin",
-        "pixel",
-        "display"
-      ],
-      "source": "Google Fonts Silkscreen (single weight; version not recorded)",
-      "license": "OFL-1.1",
-      "dependencies": [],
-      "use_cases": [
-        "small pixel accents and labels"
-      ],
-      "avoid_when": [
-        "anything longer than a label"
-      ],
-      "related": [
-        "font-dm-sans"
-      ]
-    },
-    {
-      "name": "design-system-docs",
-      "category": "docs",
-      "path": "docs/design-system",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "docs",
-        "design-system",
-        "licensing",
-        "rtl",
-        "typography"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [],
-      "use_cases": [
-        "conventions, catalogs, licensing decisions"
-      ],
-      "avoid_when": [],
-      "related": [
-        "xfam-design-tokens"
-      ]
-    },
-    {
-      "name": "hdri-library",
-      "category": "assets",
-      "path": "assets/3d/hdri",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "3d",
-        "hdri",
-        "environment",
-        "lighting"
-      ],
-      "source": "Poly Haven (API, 2026-10-12)",
-      "license": "CC0-1.0",
-      "dependencies": [
-        "three (EXRLoader/HDRLoader)"
-      ],
-      "use_cases": [
-        "3D product hero lighting",
-        "model viewer environment",
-        "pre-rendered 3D icons"
-      ],
-      "avoid_when": [
-        "flat 2D UIs — no 3D in the design direction"
-      ],
-      "related": [
-        "pbr-materials",
-        "models-photoreal",
-        "asset-pipeline"
-      ]
-    },
-    {
-      "name": "pbr-materials",
-      "category": "assets",
-      "path": "assets/3d/materials",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "3d",
-        "pbr",
-        "material",
-        "texture"
-      ],
-      "source": "Poly Haven + ambientCG",
-      "license": "CC0-1.0",
-      "dependencies": [
-        "three"
-      ],
-      "use_cases": [
-        "floors, walls and surfaces in 3D scenes"
-      ],
-      "avoid_when": [
-        "UI backgrounds — use decorative generators instead"
-      ],
-      "related": [
-        "hdri-library",
-        "models-photoreal"
-      ]
-    },
-    {
-      "name": "models-photoreal",
-      "category": "assets",
-      "path": "assets/3d/models/photoreal",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "3d",
-        "glb",
-        "meshopt",
-        "props",
-        "office"
-      ],
-      "source": "Poly Haven",
-      "license": "CC0-1.0",
-      "dependencies": [
-        "three GLTFLoader + MeshoptDecoder"
-      ],
-      "use_cases": [
-        "product/office hero scenes",
-        "pre-rendered illustrations"
-      ],
-      "avoid_when": [
-        "low-end mobile runtime 3D — ship pre-rendered images"
-      ],
-      "related": [
-        "hdri-library",
-        "models-stylized"
-      ]
-    },
-    {
-      "name": "models-stylized",
-      "category": "assets",
-      "path": "assets/3d/models/stylized",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "3d",
-        "glb",
-        "low-poly",
-        "vehicles",
-        "furniture",
-        "food",
-        "factory",
-        "city",
-        "retail",
-        "characters",
-        "animated",
-        "restaurant",
-        "nature",
-        "kaykit",
-        "quaternius"
-      ],
-      "source": "Kenney (8 packs), Quaternius (6 packs incl. rigged animated characters), KayKit (3 packs)",
-      "license": "CC0-1.0",
-      "dependencies": [
-        "three GLTFLoader + MeshoptDecoder"
-      ],
-      "use_cases": [
-        "isometric domain scenes (logistics, restaurant, hotel, retail, manufacturing, real estate)",
-        "3D empty states"
-      ],
-      "avoid_when": [
-        "photoreal brand direction"
-      ],
-      "related": [
-        "models-photoreal",
-        "hdri-library"
-      ]
-    },
-    {
-      "name": "icons-3d",
-      "category": "assets",
-      "path": "assets/icons-3d",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "3d",
-        "emoji",
-        "icons",
-        "feedback",
-        "empty-state",
-        "onboarding",
-        "3dicons"
-      ],
-      "source": "3dicons (CC0, 116 icons × clay/color) + Microsoft Fluent Emoji @1ffb34c (MIT, 92)",
-      "license": "CC0-1.0 / MIT",
-      "dependencies": [],
-      "use_cases": [
-        "success/error feedback",
-        "empty states",
-        "onboarding",
-        "reactions"
-      ],
-      "avoid_when": [
-        "inline in buttons or tables — use the flat icon family"
-      ],
-      "related": [
-        "icon-library",
-        "illustrations-people"
-      ]
-    },
-    {
-      "name": "illustrations-people",
-      "category": "assets",
-      "path": "assets/illustrations/people",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "illustration",
-        "people",
-        "svg",
-        "hand-drawn",
-        "themeable",
-        "open-peeps"
-      ],
-      "source": "Open Doodles, Open Peeps, Humaaans scenes (Pablo Stanley)",
-      "license": "CC0-1.0",
-      "dependencies": [],
-      "use_cases": [
-        "empty states",
-        "onboarding",
-        "friendly marketing sections"
-      ],
-      "avoid_when": [
-        "formal finance/healthcare surfaces where the tone is too playful"
-      ],
-      "related": [
-        "illustration-set",
-        "icons-3d"
-      ]
-    },
-    {
-      "name": "decorative-generators",
-      "category": "assets",
-      "path": "assets/decorative/generators",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "svg",
-        "generator",
-        "background",
-        "seeded",
-        "mesh-gradient",
-        "topographic",
-        "grain"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "node >= 20"
-      ],
-      "use_cases": [
-        "unique reproducible per-product backgrounds"
-      ],
-      "avoid_when": [
-        "data-dense screens — UI policy §7"
-      ],
-      "related": [
-        "decorative-graphics",
-        "xfam-design-tokens"
-      ]
-    },
-    {
-      "name": "asset-pipeline",
-      "category": "tools",
-      "path": "tools/assets",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "gltf",
-        "meshopt",
-        "webp",
-        "avif",
-        "svgo",
-        "thumbhash",
-        "fetch",
-        "manifest"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "@gltf-transform/* 4.5.1",
-        "sharp 0.35.5",
-        "svgo 4.1.0",
-        "meshoptimizer 1.3.0",
-        "thumbhash 0.1.1",
-        "gltf-validator"
-      ],
-      "use_cases": [
-        "ingesting new licensed assets",
-        "restoring git-ignored originals",
-        "budget and validity checks"
-      ],
-      "avoid_when": [
-        "runtime use — dev tooling only"
-      ],
-      "related": [
-        "hdri-library",
-        "models-stylized",
-        "icons-3d"
-      ]
-    },
-    {
-      "name": "web-3d-components",
-      "category": "components",
-      "path": "components/web/3d",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "3d",
-        "three",
-        "r3f",
-        "model-viewer",
-        "isometric",
-        "lottie",
-        "icon-3d",
-        "lazy",
-        "a11y"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "three 0.186.1",
-        "@react-three/fiber 9.8.1",
-        "lottie-web 5.13.0",
-        "react >=19 <19.4"
-      ],
-      "use_cases": [
-        "product viewers and turntables",
-        "isometric domain scenes",
-        "3D marketing heroes",
-        "3D icon accents",
-        "Lottie micro-animations"
-      ],
-      "avoid_when": [
-        "dense ops/admin screens (UI policy §7)",
-        "when no poster exists — render one first"
-      ],
-      "related": [
-        "hdri-library",
-        "models-photoreal",
-        "models-stylized",
-        "3d-renders",
-        "icons-3d",
-        "motion-primitives"
-      ]
-    },
-    {
-      "name": "flutter-visual-widgets",
-      "category": "components",
-      "path": "components/flutter/lib/src/visual",
-      "platform": [
-        "mobile"
-      ],
-      "tags": [
-        "flutter",
-        "3d",
-        "pre-rendered",
-        "frame-sequence",
-        "icon-3d"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "kit_ui (no new dependency)"
-      ],
-      "use_cases": [
-        "3D icon accents",
-        "hero artwork",
-        "product turntables from frame sequences"
-      ],
-      "avoid_when": [
-        "interactive 3D — out of scope; see decision 0002"
-      ],
-      "related": [
-        "kit-ui-flutter",
-        "3d-renders",
-        "icons-3d"
-      ]
-    },
-    {
-      "name": "3d-renders",
-      "category": "assets",
-      "path": "assets/3d/renders",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "3d",
-        "render",
-        "poster",
-        "sequence",
-        "isometric"
-      ],
-      "source": "kit-original (rendered from CC0 kit models)",
-      "license": "kit-original",
-      "dependencies": [],
-      "use_cases": [
-        "posters for web 3D components",
-        "Flutter turntable sequences",
-        "static 3D art"
-      ],
-      "avoid_when": [
-        "—"
-      ],
-      "related": [
-        "web-3d-components",
-        "flutter-visual-widgets",
-        "models-photoreal"
-      ]
-    },
-    {
-      "name": "showcase-harness",
-      "category": "tools",
-      "path": "docs/design-system/showcase",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "vite",
-        "vitest",
-        "playwright",
-        "typecheck",
-        "harness",
-        "showcase",
-        "render"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "react 19.3.0",
-        "vite 8.3.4",
-        "typescript 7.0.2",
-        "vitest 5.0.4",
-        "@playwright/test 1.64.0"
-      ],
-      "use_cases": [
-        "validating every components/web change (tsc strict, tests, build, e2e)",
-        "rendering 3D posters and sequences",
-        "design preset showcase (Phase 3)"
-      ],
-      "avoid_when": [
-        "shipping — dev only"
-      ],
-      "related": [
-        "web-3d-components",
-        "asset-pipeline"
-      ]
-    },
-    {
-      "name": "design-presets",
-      "category": "tokens",
-      "path": "tokens/themes",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "preset",
-        "theme",
-        "density",
-        "dtcg",
-        "admin",
-        "ops",
-        "portal",
-        "marketing",
-        "kiosk",
-        "price-board",
-        "wcag"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "node >= 20 (build)"
-      ],
-      "use_cases": [
-        "giving each panel type a distinct look from the same components",
-        "starting a product's palette/density/type"
-      ],
-      "avoid_when": [
-        "shipping as-is for a branded product — copy and re-palette"
-      ],
-      "related": [
-        "xfam-design-tokens",
-        "domain-design-presets",
-        "showcase-harness"
-      ]
-    },
-    {
-      "name": "domain-design-presets",
-      "category": "domains",
-      "path": "domains/design-presets.json",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "design",
-        "domain",
-        "roles",
-        "assets"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [],
-      "use_cases": [
-        "choosing presets per role and fitting 3D/illustration/icon assets for a domain (kb.py design)"
-      ],
-      "avoid_when": [
-        "—"
-      ],
-      "related": [
-        "design-presets",
-        "models-stylized",
-        "icons-3d"
-      ]
-    },
-    {
-      "name": "backend-database",
-      "category": "backend",
-      "path": "backend/database",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "drizzle",
-        "postgres",
-        "rls",
-        "tenant",
-        "uuidv7",
-        "outbox",
-        "money"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "drizzle-orm 0.45.4",
-        "pg 8.23.1",
-        "PostgreSQL 18"
-      ],
-      "use_cases": [
-        "tenant-isolated data access",
-        "column conventions",
-        "transactional outbox"
-      ],
-      "avoid_when": [
-        "non-Postgres stores"
-      ],
-      "related": [
-        "backend-jobs",
-        "patterns-database"
-      ]
-    },
-    {
-      "name": "backend-logging",
-      "category": "backend",
-      "path": "backend/logging",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "pino",
-        "logging",
-        "correlation-id",
-        "redaction",
-        "opentelemetry"
-      ],
-      "source": "kit-original (pattern from nestjs-starter, MIT)",
-      "license": "kit-original",
-      "dependencies": [
-        "nestjs-pino 5.3.1",
-        "pino 10.4.0",
-        "@opentelemetry/api 1.9.1"
-      ],
-      "use_cases": [
-        "structured JSON logs with request ids and secret redaction"
-      ],
-      "avoid_when": [
-        "—"
-      ],
-      "related": [
-        "backend-http"
-      ]
-    },
-    {
-      "name": "backend-http",
-      "category": "backend",
-      "path": "backend/http",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "problem+json",
-        "rfc9457",
-        "zod",
-        "openapi",
-        "idempotency",
-        "rate-limit",
-        "webhooks",
-        "valkey"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "zod 4.6.7",
-        "@nestjs/swagger 12.0.2",
-        "@nestjs/throttler 6.7.1",
-        "ioredis 6.0.0"
-      ],
-      "use_cases": [
-        "uniform API errors and validation",
-        "retry-safe POSTs",
-        "shared rate limits",
-        "signed webhooks"
-      ],
-      "avoid_when": [
-        "—"
-      ],
-      "related": [
-        "patterns-api",
-        "backend-logging"
-      ]
-    },
-    {
-      "name": "backend-authentication",
-      "category": "backend",
-      "path": "backend/authentication",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "better-auth",
-        "passkey",
-        "2fa",
-        "magic-link",
-        "organization",
-        "oauth",
-        "sessions"
-      ],
-      "source": "kit-original on Better Auth 1.7.7 (MIT)",
-      "license": "kit-original",
-      "dependencies": [
-        "better-auth 1.7.7",
-        "@better-auth/passkey 1.7.7",
-        "@thallesp/nestjs-better-auth 2.8.0"
-      ],
-      "use_cases": [
-        "sign-up/in, passkeys, 2FA, magic link, organizations as tenants"
-      ],
-      "avoid_when": [
-        "machine-to-machine auth — use API keys/service tokens"
-      ],
-      "related": [
-        "backend-permissions",
-        "backend-authorization"
-      ]
-    },
-    {
-      "name": "backend-permissions",
-      "category": "backend",
-      "path": "backend/permissions",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "rbac",
-        "roles",
-        "permissions",
-        "tenant"
-      ],
-      "source": "kit-original (model after BoxyHQ, Apache-2.0)",
-      "license": "kit-original",
-      "dependencies": [
-        "drizzle-orm"
-      ],
-      "use_cases": [
-        "role → resource:action permissions per tenant"
-      ],
-      "avoid_when": [
-        "ABAC needs — extend can() with attributes"
-      ],
-      "related": [
-        "backend-authorization"
-      ]
-    },
-    {
-      "name": "backend-authorization",
-      "category": "backend",
-      "path": "backend/authorization",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "guard",
-        "decorator",
-        "can",
-        "refine",
-        "access-control"
-      ],
-      "source": "kit-original (contract after Refine, MIT)",
-      "license": "kit-original",
-      "dependencies": [
-        "@nestjs/common 12"
-      ],
-      "use_cases": [
-        "@RequirePermission on every mutation, /access/can for UIs"
-      ],
-      "avoid_when": [
-        "—"
-      ],
-      "related": [
-        "backend-permissions",
-        "backend-database"
-      ]
-    },
-    {
-      "name": "backend-jobs",
-      "category": "backend",
-      "path": "backend/jobs",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "bullmq",
-        "valkey",
-        "queue",
-        "retries",
-        "dlq",
-        "outbox"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "bullmq 6.3.14",
-        "@nestjs/bullmq 12.0.0"
-      ],
-      "use_cases": [
-        "background work with retries, dead letters and outbox delivery"
-      ],
-      "avoid_when": [
-        "sub-second scheduling at huge scale — evaluate a stream processor"
-      ],
-      "related": [
-        "backend-database",
-        "backend-notifications"
-      ]
-    },
-    {
-      "name": "backend-file-storage",
-      "category": "backend",
-      "path": "backend/file-storage",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "s3",
-        "presigned",
-        "upload",
-        "virus-scan",
-        "sharp",
-        "variants"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "@aws-sdk/client-s3 3.1150.0",
-        "sharp 0.35.5"
-      ],
-      "use_cases": [
-        "direct-to-S3 uploads with scanning and image variants"
-      ],
-      "avoid_when": [
-        "files needing server-side streaming transforms beyond images"
-      ],
-      "related": [
-        "backend-jobs"
-      ]
-    },
-    {
-      "name": "backend-notifications",
-      "category": "backend",
-      "path": "backend/notifications",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "notifications",
-        "inbox",
-        "email",
-        "react-email",
-        "push",
-        "preferences",
-        "novu"
-      ],
-      "source": "kit-original (model after Novu, MIT outside enterprise/)",
-      "license": "kit-original",
-      "dependencies": [
-        "@react-email/components 1.0.12",
-        "@react-email/render 2.1.0",
-        "nodemailer 10.1.0 (MIT-0)"
-      ],
-      "use_cases": [
-        "in-app inbox, transactional email, per-channel preferences"
-      ],
-      "avoid_when": [
-        "marketing campaigns — use a dedicated tool"
-      ],
-      "related": [
-        "backend-jobs",
-        "backend-authentication"
-      ]
-    },
-    {
-      "name": "backend-audit-log",
-      "category": "backend",
-      "path": "backend/audit-log",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "audit",
-        "hash-chain",
-        "tamper-evident",
-        "compliance"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "drizzle-orm"
-      ],
-      "use_cases": [
-        "tamper-evident business event history per tenant"
-      ],
-      "avoid_when": [
-        "high-volume telemetry — use logs/analytics"
-      ],
-      "related": [
-        "backend-database"
-      ]
-    },
-    {
-      "name": "patterns-api",
-      "category": "patterns",
-      "path": "patterns/api",
-      "platform": [
-        "web",
-        "mobile",
-        "backend"
-      ],
-      "tags": [
-        "openapi",
-        "orval",
-        "contract",
-        "cors",
-        "csrf",
-        "idempotency",
-        "problem+json"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [],
-      "use_cases": [
-        "one OpenAPI 3.1 contract → generated clients; API conventions"
-      ],
-      "avoid_when": [
-        "—"
-      ],
-      "related": [
-        "backend-http"
-      ]
-    },
-    {
-      "name": "patterns-database",
-      "category": "patterns",
-      "path": "patterns/database",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "postgres",
-        "rls",
-        "migrations",
-        "seeds",
-        "pgvector",
-        "full-text",
-        "outbox",
-        "audit",
-        "replica"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [],
-      "use_cases": [
-        "schema conventions and verified SQL recipes"
-      ],
-      "avoid_when": [
-        "—"
-      ],
-      "related": [
-        "backend-database"
-      ]
-    },
-    {
-      "name": "starter-backend-api",
-      "category": "starters",
-      "path": "starters/backend-api",
-      "platform": [
-        "backend"
-      ],
-      "tags": [
-        "nestjs",
-        "starter",
-        "docker",
-        "e2e",
-        "openapi"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "NestJS 12.1.3",
-        "Node >= 22"
-      ],
-      "use_cases": [
-        "new API for a product — copy, vendor-kit.sh, adapt"
-      ],
-      "avoid_when": [
-        "—"
-      ],
-      "related": [
-        "backend-database",
-        "backend-http",
-        "patterns-api"
-      ]
-    },
-    {
-      "name": "starter-ai-service",
-      "category": "starters",
-      "path": "starters/ai-service",
-      "platform": [
-        "backend",
-        "ai"
-      ],
-      "tags": [
-        "fastapi",
-        "pydantic-ai",
-        "pgvector",
-        "rag",
-        "hybrid-search",
-        "sse",
-        "rls",
-        "ai-mock-mode"
-      ],
-      "source": "kit-original (patterns from full-stack-ai-agent-template, MIT)",
-      "license": "kit-original",
-      "dependencies": [
-        "fastapi 0.143.0",
-        "pydantic-ai-slim 2.55.0",
-        "asyncpg 0.32.0",
-        "pgvector 0.5.1",
-        "redis 8.1.0"
-      ],
-      "use_cases": [
-        "tenant-scoped RAG: ingest, hybrid search, cited chat with streaming",
-        "offline tests via AI_MOCK_MODE"
-      ],
-      "avoid_when": [
-        "no AI features in scope"
-      ],
-      "related": [
-        "starter-backend-api",
-        "patterns-database"
-      ]
-    },
-    {
-      "name": "starter-web-saas",
-      "category": "starters",
-      "path": "starters/web-saas",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "nextjs",
-        "react",
-        "tailwind",
-        "orval",
-        "tanstack-query",
-        "msw",
-        "better-auth",
-        "presets",
-        "playwright"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "next 16.4.0",
-        "react 19.3.0",
-        "better-auth 1.7.7",
-        "@tanstack/react-query 5.104.2",
-        "orval 8.41.0 (dev)",
-        "msw 3.0.3 (dev)"
-      ],
-      "use_cases": [
-        "product web app: auth, organisations, permission-aware UI, CRUD, uploads, notifications on the kit backend"
-      ],
-      "avoid_when": [
-        "static marketing-only sites"
-      ],
-      "related": [
-        "starter-backend-api",
-        "web-ui-primitives",
-        "design-presets",
-        "patterns-api"
-      ]
-    },
-    {
-      "name": "starter-flutter-app",
-      "category": "starters",
-      "path": "starters/flutter-app",
-      "platform": [
-        "mobile"
-      ],
-      "tags": [
-        "flutter",
-        "riverpod",
-        "go_router",
-        "dio",
-        "retrofit",
-        "swagger_parser",
-        "kit_ui",
-        "rtl",
-        "l10n"
-      ],
-      "source": "kit-original",
-      "license": "kit-original",
-      "dependencies": [
-        "Flutter 3.47 / Dart 3.13",
-        "flutter_riverpod 3.4.3",
-        "go_router 18.0.2",
-        "dio 5.11.1",
-        "retrofit 4.10.0",
-        "swagger_parser 1.45.0 (dev)"
-      ],
-      "use_cases": [
-        "mobile app on the kit backend: cookie sessions, organisations, projects, uploads, inbox; fa/en RTL"
-      ],
-      "avoid_when": [
-        "—"
-      ],
-      "related": [
-        "starter-backend-api",
-        "kit-ui-flutter",
-        "flutter-visual-widgets",
-        "design-presets"
-      ]
-    },
-    {
-      "name": "persian-localization-pack",
-      "category": "docs",
-      "path": "docs/localization/persian",
-      "platform": [
-        "web",
-        "mobile"
-      ],
-      "tags": [
-        "persian",
-        "farsi",
-        "rtl",
-        "i18n",
-        "ux-writing",
-        "glossary",
-        "jalali",
-        "fitness",
-        "original"
-      ],
-      "source": "kit-original",
-      "license": "same as kit",
-      "dependencies": [],
-      "use_cases": [
-        "Persian UX copy that reads native",
-        "approved UI terminology",
-        "fitness/gym Persian glossary",
-        "Jalali date and Persian digit policy"
-      ],
-      "avoid_when": [],
-      "related": [
-        "i18n-web",
-        "design-system-docs",
-        "font-vazirmatn"
-      ]
-    },
-    {
-      "name": "i18n-web",
-      "category": "components",
-      "path": "components/web/i18n",
-      "platform": [
-        "web"
-      ],
-      "tags": [
-        "i18n",
-        "typescript",
-        "persian",
-        "jalali",
-        "intl",
-        "digits",
-        "rtl",
-        "original"
-      ],
-      "source": "kit-original",
-      "license": "same as kit",
-      "dependencies": [],
-      "use_cases": [
-        "typed translation keys with missing-key type errors",
-        "Jalali dates via Intl",
-        "Persian digit display and parsing"
-      ],
-      "avoid_when": [
-        "project already uses i18next/FormatJS — reuse only the formatters"
-      ],
-      "related": [
-        "persian-localization-pack",
-        "design-system-docs"
-      ]
-    }
+      {
+        "name": "icon-library",
+        "category": "assets",
+        "path": "assets/icons",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "icons",
+          "svg",
+          "outline",
+          "tabler",
+          "phosphor",
+          "industries",
+          "services",
+          "technology",
+          "business",
+          "ai",
+          "cloud",
+          "security",
+          "ecommerce",
+          "mobile",
+          "analytics",
+          "automation"
+        ],
+        "source": "Tabler Icons 3.48.0 + Phosphor Icons 2.1.1",
+        "license": "MIT",
+        "dependencies": [],
+        "use_cases": [
+          "domain-specific outline icon for a UI category",
+          "theming via currentColor"
+        ],
+        "avoid_when": [
+          "project already has an icon set installed (e.g. lucide via shadcn/ui) — don't mix icon families"
+        ],
+        "related": [
+          "illustration-set",
+          "decorative-graphics"
+        ]
+      },
+      {
+        "name": "illustration-set",
+        "category": "assets",
+        "path": "assets/illustrations",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "illustration",
+          "svg",
+          "original",
+          "services",
+          "industries",
+          "ai",
+          "cloud",
+          "business"
+        ],
+        "source": "kit-original",
+        "license": "same as kit",
+        "dependencies": [],
+        "use_cases": [
+          "empty state illustration",
+          "marketing section art",
+          "onboarding scene"
+        ],
+        "avoid_when": [
+          "product needs a distinctive custom illustration style — adapt, don't ship as-is"
+        ],
+        "related": [
+          "icon-library",
+          "decorative-graphics"
+        ]
+      },
+      {
+        "name": "decorative-graphics",
+        "category": "assets",
+        "path": "assets/decorative",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "patterns",
+          "gradients",
+          "shapes",
+          "backgrounds",
+          "svg",
+          "css",
+          "original"
+        ],
+        "source": "kit-original",
+        "license": "same as kit",
+        "dependencies": [],
+        "use_cases": [
+          "tileable background pattern",
+          "mesh gradient background",
+          "abstract accent shape",
+          "large section background"
+        ],
+        "avoid_when": [
+          "design system calls for photography or 3D render backgrounds"
+        ],
+        "related": [
+          "illustration-set",
+          "animation-snippets"
+        ]
+      },
+      {
+        "name": "animation-snippets",
+        "category": "assets",
+        "path": "assets/animations",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "css",
+          "svg",
+          "animation",
+          "micro-interaction",
+          "reduced-motion",
+          "original"
+        ],
+        "source": "kit-original",
+        "license": "same as kit",
+        "dependencies": [],
+        "use_cases": [
+          "loading skeleton shimmer",
+          "spinner/pulse/typing-caret",
+          "gradient border sweep",
+          "count-up stat tile",
+          "focus pulse",
+          "button press feedback"
+        ],
+        "avoid_when": [
+          "interaction needs physics/gesture response — use motion-framer or react-spring-physics instead"
+        ],
+        "related": [
+          "decorative-graphics"
+        ]
+      },
+      {
+        "name": "brand-logos",
+        "category": "assets",
+        "path": "assets/logos",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "logos",
+          "brands",
+          "svg",
+          "simple-icons",
+          "technology",
+          "integrations",
+          "platforms"
+        ],
+        "source": "Simple Icons 16.33.0",
+        "license": "CC0-1.0 (SVG data only; brand marks stay the owners' trademarks)",
+        "dependencies": [],
+        "use_cases": [
+          "\"built with\" / \"integrates with\" logo strip"
+        ],
+        "avoid_when": [
+          "use implies endorsement/sponsorship by the brand — check that brand's guidelines first"
+        ],
+        "related": [
+          "icon-library"
+        ]
+      },
+      {
+        "name": "motion-primitives",
+        "category": "components",
+        "path": "components/web/motion",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "motion",
+          "animation",
+          "scroll-reveal",
+          "hover",
+          "parallax",
+          "counter",
+          "magnetic",
+          "tailwind",
+          "react"
+        ],
+        "source": "kit-original (promoted from SoftwareService)",
+        "license": "kit-original",
+        "dependencies": [
+          "react>=19",
+          "tailwindcss>=4"
+        ],
+        "use_cases": [
+          "scroll-in reveals",
+          "count-up stats",
+          "pointer glow / image-shift cards",
+          "magnetic CTAs",
+          "pausing decorative loops off-screen"
+        ],
+        "avoid_when": [
+          "project already uses Motion/GSAP for the same effects"
+        ],
+        "related": [
+          "animation-snippets",
+          "nexora-brand-icons"
+        ]
+      },
+      {
+        "name": "nexora-brand-icons",
+        "category": "assets",
+        "path": "assets/icons/nexora",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "icons",
+          "animated",
+          "svg",
+          "industries",
+          "services",
+          "brand"
+        ],
+        "source": "kit-original (Nexora Labs)",
+        "license": "kit-original",
+        "dependencies": [],
+        "use_cases": [
+          "animated industry (26) and service (16) icons with hover motion via icons.css",
+          "generate a typed React component with build-tsx.mjs"
+        ],
+        "avoid_when": [
+          "a different brand needs its own visual language — fork the generator instead of reusing the Nexora look verbatim"
+        ],
+        "related": [
+          "icon-library",
+          "motion-primitives"
+        ]
+      },
+      {
+        "name": "web-ui-primitives",
+        "category": "components",
+        "path": "components/web/ui",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "shadcn",
+          "base-ui",
+          "primitives",
+          "rtl",
+          "dark-mode",
+          "tailwind-v4"
+        ],
+        "source": "shadcn/ui v4 Base UI registry, adapted 2026-09-28",
+        "license": "MIT",
+        "dependencies": [
+          "@base-ui/react@1.8.0",
+          "class-variance-authority@0.7.1",
+          "cmdk@1.1.1",
+          "sonner@2.0.8",
+          "next-themes@0.4.6",
+          "react-day-picker@10.0.1",
+          "input-otp@1.5.0",
+          "vaul@1.1.2",
+          "recharts@3.10.1",
+          "tw-animate-css@1.4.0",
+          "lucide-react@1.48.0"
+        ],
+        "use_cases": [
+          "base controls, overlays, sidebar, command palette, table, chart for any React app"
+        ],
+        "avoid_when": [
+          "the project already has its own shadcn copy — diff instead of duplicating"
+        ],
+        "related": [
+          "xfam-design-tokens",
+          "web-finance-components",
+          "web-workflow-components"
+        ]
+      },
+      {
+        "name": "web-finance-components",
+        "category": "components",
+        "path": "components/web/finance",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "finance",
+          "money",
+          "currency",
+          "rates",
+          "iban",
+          "rtl",
+          "persian-digits"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "web-ui-primitives",
+          "lucide-react"
+        ],
+        "use_cases": [
+          "amounts with per-currency minor units",
+          "amount input accepting Persian/Arabic-Indic digits",
+          "currency select/pair",
+          "rate board rows and cards",
+          "exchange calculator",
+          "fee breakdown",
+          "payment summary",
+          "IBAN/card identifiers"
+        ],
+        "avoid_when": [
+          "crypto order-book precision"
+        ],
+        "related": [
+          "circle-flags",
+          "kit-ui-flutter"
+        ]
+      },
+      {
+        "name": "web-workflow-components",
+        "category": "components",
+        "path": "components/web/workflow",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "status",
+          "stepper",
+          "timeline",
+          "audit",
+          "sla",
+          "approval",
+          "confirm"
+        ],
+        "source": "kit-original (timeline layout after Origin UI, MIT)",
+        "license": "kit-original",
+        "dependencies": [
+          "web-ui-primitives",
+          "components/web/lib/xfam-status.ts"
+        ],
+        "use_cases": [
+          "request status badges",
+          "progress tracker",
+          "wizard stepper",
+          "activity/audit timeline",
+          "SLA indicator",
+          "approve/reject/request-info",
+          "dangerous confirmation"
+        ],
+        "avoid_when": [],
+        "related": [
+          "xfam-design-tokens"
+        ]
+      },
+      {
+        "name": "web-data-display",
+        "category": "components",
+        "path": "components/web/data-display",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "data-table",
+          "tanstack-table",
+          "kpi",
+          "description-list",
+          "bulk-actions"
+        ],
+        "source": "kit-original (architecture after tablecn/Kiranism, MIT)",
+        "license": "kit-original",
+        "dependencies": [
+          "web-ui-primitives",
+          "@tanstack/react-table@^8.21.3"
+        ],
+        "use_cases": [
+          "dense staff queues",
+          "selection + bulk actions",
+          "expandable rows",
+          "density switch",
+          "request detail key/values",
+          "KPI with delta"
+        ],
+        "avoid_when": [
+          "10k+ rows without adding @tanstack/react-virtual"
+        ],
+        "related": [
+          "web-feedback-components"
+        ]
+      },
+      {
+        "name": "web-feedback-components",
+        "category": "components",
+        "path": "components/web/feedback",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "empty-state",
+          "error-state",
+          "offline",
+          "notification-center"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "web-ui-primitives"
+        ],
+        "use_cases": [
+          "designed empty/error states with retry",
+          "offline banner",
+          "notification center with read/unread and day grouping"
+        ],
+        "avoid_when": [],
+        "related": [
+          "web-data-display"
+        ]
+      },
+      {
+        "name": "web-forms-components",
+        "category": "components",
+        "path": "components/web/forms",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "file-upload",
+          "dropzone",
+          "otp",
+          "multi-step-form",
+          "tanstack-form",
+          "zod",
+          "calendar",
+          "date-picker",
+          "date-range",
+          "jalali"
+        ],
+        "source": "kit-original (drag handling after KokonutUI, MIT)",
+        "license": "kit-original",
+        "dependencies": [
+          "web-ui-primitives"
+        ],
+        "use_cases": [
+          "KYC/document upload",
+          "OTP entry",
+          "long forms",
+          "wizards with TanStack Form + zod",
+          "date or date-range picking (flights, stays) in Gregorian or Jalali"
+        ],
+        "avoid_when": [
+          "phone input — gap, use react-phone-number-input in the app"
+        ],
+        "related": [
+          "web-workflow-components"
+        ]
+      },
+      {
+        "name": "web-navigation-components",
+        "category": "components",
+        "path": "components/web/navigation",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "bottom-nav",
+          "account-switcher",
+          "tenant"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "web-ui-primitives"
+        ],
+        "use_cases": [
+          "mobile-web bottom navigation",
+          "tenant/branch switcher"
+        ],
+        "avoid_when": [],
+        "related": [
+          "web-ui-primitives"
+        ]
+      },
+      {
+        "name": "web-charts",
+        "category": "components",
+        "path": "components/web/charts",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "sparkline",
+          "recharts",
+          "rates"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "recharts@3.10.1"
+        ],
+        "use_cases": [
+          "rate trend sparkline with accessible summary"
+        ],
+        "avoid_when": [
+          "full analytics — use ui/chart"
+        ],
+        "related": [
+          "web-ui-primitives"
+        ]
+      },
+      {
+        "name": "web-editor-patterns",
+        "category": "components",
+        "path": "components/web/editor",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "editor",
+          "undo-redo",
+          "dnd",
+          "builder"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [],
+        "use_cases": [
+          "choosing an editor stack for template editors/website builders",
+          "undo/redo history"
+        ],
+        "avoid_when": [],
+        "related": [
+          "sources/web/workflowbuilder",
+          "sources/dashboards/openterminal"
+        ]
+      },
+      {
+        "name": "kit-ui-flutter",
+        "category": "mobile",
+        "path": "components/flutter",
+        "platform": [
+          "mobile"
+        ],
+        "tags": [
+          "flutter",
+          "material3",
+          "theme",
+          "finance",
+          "workflow",
+          "rtl",
+          "dark-mode",
+          "state-agnostic"
+        ],
+        "source": "kit-original (analysis_options after flutter-structure, MIT)",
+        "license": "kit-original",
+        "dependencies": [
+          "intl@^0.20.0",
+          "flutter_svg@^2.3.0",
+          "lucide_icons_flutter@^3.1.0"
+        ],
+        "use_cases": [
+          "Material 3 theme from tokens with tenant brand",
+          "money/amount/currency/rate widgets",
+          "status badge, progress, stepper, approval bar",
+          "OTP, document picker tile, IBAN field",
+          "empty/error/offline/skeleton",
+          "adaptive bottom-bar/rail shell"
+        ],
+        "avoid_when": [],
+        "related": [
+          "xfam-design-tokens",
+          "web-finance-components"
+        ]
+      },
+      {
+        "name": "xfam-design-tokens",
+        "category": "tokens",
+        "path": "tokens",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "design-tokens",
+          "dtcg",
+          "dark-mode",
+          "rtl",
+          "status",
+          "tenant-brand",
+          "wcag"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "node>=20"
+        ],
+        "use_cases": [
+          "single source for CSS vars, Tailwind v4 theme, TS status map and Flutter ThemeExtension"
+        ],
+        "avoid_when": [
+          "non-XFAM products — copy and re-palette (UI policy §10)"
+        ],
+        "related": [
+          "web-ui-primitives",
+          "kit-ui-flutter"
+        ]
+      },
+      {
+        "name": "lucide-icons",
+        "category": "assets",
+        "path": "assets/icons/lucide",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "icons",
+          "lucide",
+          "svg",
+          "finance"
+        ],
+        "source": "lucide-static 1.48.0",
+        "license": "ISC",
+        "dependencies": [],
+        "use_cases": [
+          "primary icon family for XFAM / shadcn-based UIs"
+        ],
+        "avoid_when": [
+          "projects standardised on Tabler"
+        ],
+        "related": [
+          "icon-library",
+          "xfam-design-tokens"
+        ]
+      },
+      {
+        "name": "circle-flags",
+        "category": "assets",
+        "path": "assets/flags/circle-flags",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "flags",
+          "currency",
+          "country",
+          "svg"
+        ],
+        "source": "circle-flags 2.8.3",
+        "license": "MIT",
+        "dependencies": [],
+        "use_cases": [
+          "currency and country display",
+          "currency → flag + minor units map"
+        ],
+        "avoid_when": [
+          "flag as the only label"
+        ],
+        "related": [
+          "web-finance-components",
+          "kit-ui-flutter"
+        ]
+      },
+      {
+        "name": "font-vazirmatn",
+        "category": "fonts",
+        "path": "fonts/vazirmatn",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "font",
+          "persian",
+          "arabic",
+          "rtl",
+          "tabular"
+        ],
+        "source": "rastikerdar/vazirmatn v33.003",
+        "license": "OFL-1.1",
+        "dependencies": [],
+        "use_cases": [
+          "Persian/Arabic UI and price boards"
+        ],
+        "avoid_when": [],
+        "related": [
+          "font-inter"
+        ]
+      },
+      {
+        "name": "font-inter",
+        "category": "fonts",
+        "path": "fonts/inter",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "font",
+          "latin",
+          "tabular"
+        ],
+        "source": "rsms/inter v4.1 + @fontsource-variable/inter 5.3.0",
+        "license": "OFL-1.1",
+        "dependencies": [],
+        "use_cases": [
+          "Latin UI and numbers"
+        ],
+        "avoid_when": [],
+        "related": [
+          "font-vazirmatn"
+        ]
+      },
+      {
+        "name": "font-ibm-plex-sans-arabic",
+        "category": "fonts",
+        "path": "fonts/ibm-plex-sans-arabic",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "font",
+          "arabic"
+        ],
+        "source": "IBM/plex @ibm/plex-sans-arabic 1.1.0",
+        "license": "OFL-1.1",
+        "dependencies": [],
+        "use_cases": [
+          "Arabic alternative to Vazirmatn"
+        ],
+        "avoid_when": [
+          "tabular numbers — no tnum; render digits in Vazirmatn"
+        ],
+        "related": [
+          "font-vazirmatn"
+        ]
+      },
+      {
+        "name": "font-jetbrains-mono",
+        "category": "fonts",
+        "path": "fonts/jetbrains-mono",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "font",
+          "monospace",
+          "latin",
+          "tabular"
+        ],
+        "source": "JetBrains/JetBrainsMono font 2.211 (upstream 2.304 not adopted)",
+        "license": "OFL-1.1",
+        "dependencies": [],
+        "use_cases": [
+          "identifiers (IBAN, references), terminal-style labels, data cells"
+        ],
+        "avoid_when": [
+          "body text"
+        ],
+        "related": [
+          "font-inter"
+        ]
+      },
+      {
+        "name": "font-dm-sans",
+        "category": "fonts",
+        "path": "fonts/dm-sans",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "font",
+          "latin",
+          "variable"
+        ],
+        "source": "Google Fonts DM Sans (variable opsz+wght; version not recorded)",
+        "license": "OFL-1.1",
+        "dependencies": [],
+        "use_cases": [
+          "body text for marketing sites"
+        ],
+        "avoid_when": [
+          "Persian/Arabic text — no Arabic script"
+        ],
+        "related": [
+          "font-boldonse"
+        ]
+      },
+      {
+        "name": "font-boldonse",
+        "category": "fonts",
+        "path": "fonts/boldonse",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "font",
+          "latin",
+          "display"
+        ],
+        "source": "Google Fonts Boldonse (single weight 400; version not recorded)",
+        "license": "OFL-1.1",
+        "dependencies": [],
+        "use_cases": [
+          "display headings on marketing sites"
+        ],
+        "avoid_when": [
+          "body text, dense UI"
+        ],
+        "related": [
+          "font-dm-sans"
+        ]
+      },
+      {
+        "name": "font-silkscreen",
+        "category": "fonts",
+        "path": "fonts/silkscreen",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "font",
+          "latin",
+          "pixel",
+          "display"
+        ],
+        "source": "Google Fonts Silkscreen (single weight; version not recorded)",
+        "license": "OFL-1.1",
+        "dependencies": [],
+        "use_cases": [
+          "small pixel accents and labels"
+        ],
+        "avoid_when": [
+          "anything longer than a label"
+        ],
+        "related": [
+          "font-dm-sans"
+        ]
+      },
+      {
+        "name": "design-system-docs",
+        "category": "docs",
+        "path": "docs/design-system",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "docs",
+          "design-system",
+          "licensing",
+          "rtl",
+          "typography"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [],
+        "use_cases": [
+          "conventions, catalogs, licensing decisions"
+        ],
+        "avoid_when": [],
+        "related": [
+          "xfam-design-tokens"
+        ]
+      },
+      {
+        "name": "hdri-library",
+        "category": "assets",
+        "path": "assets/3d/hdri",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "3d",
+          "hdri",
+          "environment",
+          "lighting"
+        ],
+        "source": "Poly Haven (API, 2026-10-12)",
+        "license": "CC0-1.0",
+        "dependencies": [
+          "three (EXRLoader/HDRLoader)"
+        ],
+        "use_cases": [
+          "3D product hero lighting",
+          "model viewer environment",
+          "pre-rendered 3D icons"
+        ],
+        "avoid_when": [
+          "flat 2D UIs — no 3D in the design direction"
+        ],
+        "related": [
+          "pbr-materials",
+          "models-photoreal",
+          "asset-pipeline"
+        ]
+      },
+      {
+        "name": "pbr-materials",
+        "category": "assets",
+        "path": "assets/3d/materials",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "3d",
+          "pbr",
+          "material",
+          "texture"
+        ],
+        "source": "Poly Haven + ambientCG",
+        "license": "CC0-1.0",
+        "dependencies": [
+          "three"
+        ],
+        "use_cases": [
+          "floors, walls and surfaces in 3D scenes"
+        ],
+        "avoid_when": [
+          "UI backgrounds — use decorative generators instead"
+        ],
+        "related": [
+          "hdri-library",
+          "models-photoreal"
+        ]
+      },
+      {
+        "name": "models-photoreal",
+        "category": "assets",
+        "path": "assets/3d/models/photoreal",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "3d",
+          "glb",
+          "meshopt",
+          "props",
+          "office"
+        ],
+        "source": "Poly Haven",
+        "license": "CC0-1.0",
+        "dependencies": [
+          "three GLTFLoader + MeshoptDecoder"
+        ],
+        "use_cases": [
+          "product/office hero scenes",
+          "pre-rendered illustrations"
+        ],
+        "avoid_when": [
+          "low-end mobile runtime 3D — ship pre-rendered images"
+        ],
+        "related": [
+          "hdri-library",
+          "models-stylized"
+        ]
+      },
+      {
+        "name": "models-stylized",
+        "category": "assets",
+        "path": "assets/3d/models/stylized",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "3d",
+          "glb",
+          "low-poly",
+          "vehicles",
+          "furniture",
+          "food",
+          "factory",
+          "city",
+          "retail",
+          "characters",
+          "animated",
+          "restaurant",
+          "nature",
+          "kaykit",
+          "quaternius"
+        ],
+        "source": "Kenney (8 packs), Quaternius (6 packs incl. rigged animated characters), KayKit (3 packs)",
+        "license": "CC0-1.0",
+        "dependencies": [
+          "three GLTFLoader + MeshoptDecoder"
+        ],
+        "use_cases": [
+          "isometric domain scenes (logistics, restaurant, hotel, retail, manufacturing, real estate)",
+          "3D empty states"
+        ],
+        "avoid_when": [
+          "photoreal brand direction"
+        ],
+        "related": [
+          "models-photoreal",
+          "hdri-library"
+        ]
+      },
+      {
+        "name": "icons-3d",
+        "category": "assets",
+        "path": "assets/icons-3d",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "3d",
+          "emoji",
+          "icons",
+          "feedback",
+          "empty-state",
+          "onboarding",
+          "3dicons"
+        ],
+        "source": "3dicons (CC0, 116 icons × clay/color) + Microsoft Fluent Emoji @1ffb34c (MIT, 92)",
+        "license": "CC0-1.0 / MIT",
+        "dependencies": [],
+        "use_cases": [
+          "success/error feedback",
+          "empty states",
+          "onboarding",
+          "reactions"
+        ],
+        "avoid_when": [
+          "inline in buttons or tables — use the flat icon family"
+        ],
+        "related": [
+          "icon-library",
+          "illustrations-people"
+        ]
+      },
+      {
+        "name": "illustrations-people",
+        "category": "assets",
+        "path": "assets/illustrations/people",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "illustration",
+          "people",
+          "svg",
+          "hand-drawn",
+          "themeable",
+          "open-peeps"
+        ],
+        "source": "Open Doodles, Open Peeps, Humaaans scenes (Pablo Stanley)",
+        "license": "CC0-1.0",
+        "dependencies": [],
+        "use_cases": [
+          "empty states",
+          "onboarding",
+          "friendly marketing sections"
+        ],
+        "avoid_when": [
+          "formal finance/healthcare surfaces where the tone is too playful"
+        ],
+        "related": [
+          "illustration-set",
+          "icons-3d"
+        ]
+      },
+      {
+        "name": "decorative-generators",
+        "category": "assets",
+        "path": "assets/decorative/generators",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "svg",
+          "generator",
+          "background",
+          "seeded",
+          "mesh-gradient",
+          "topographic",
+          "grain"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "node >= 20"
+        ],
+        "use_cases": [
+          "unique reproducible per-product backgrounds"
+        ],
+        "avoid_when": [
+          "data-dense screens — UI policy §7"
+        ],
+        "related": [
+          "decorative-graphics",
+          "xfam-design-tokens"
+        ]
+      },
+      {
+        "name": "asset-pipeline",
+        "category": "tools",
+        "path": "tools/assets",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "gltf",
+          "meshopt",
+          "webp",
+          "avif",
+          "svgo",
+          "thumbhash",
+          "fetch",
+          "manifest"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "@gltf-transform/* 4.5.1",
+          "sharp 0.35.5",
+          "svgo 4.1.0",
+          "meshoptimizer 1.3.0",
+          "thumbhash 0.1.1",
+          "gltf-validator"
+        ],
+        "use_cases": [
+          "ingesting new licensed assets",
+          "restoring git-ignored originals",
+          "budget and validity checks"
+        ],
+        "avoid_when": [
+          "runtime use — dev tooling only"
+        ],
+        "related": [
+          "hdri-library",
+          "models-stylized",
+          "icons-3d"
+        ]
+      },
+      {
+        "name": "web-3d-components",
+        "category": "components",
+        "path": "components/web/3d",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "3d",
+          "three",
+          "r3f",
+          "model-viewer",
+          "isometric",
+          "lottie",
+          "icon-3d",
+          "lazy",
+          "a11y"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "three 0.186.1",
+          "@react-three/fiber 9.8.1",
+          "lottie-web 5.13.0",
+          "react >=19 <19.4"
+        ],
+        "use_cases": [
+          "product viewers and turntables",
+          "isometric domain scenes",
+          "3D marketing heroes",
+          "3D icon accents",
+          "Lottie micro-animations"
+        ],
+        "avoid_when": [
+          "dense ops/admin screens (UI policy §7)",
+          "when no poster exists — render one first"
+        ],
+        "related": [
+          "hdri-library",
+          "models-photoreal",
+          "models-stylized",
+          "3d-renders",
+          "icons-3d",
+          "motion-primitives"
+        ]
+      },
+      {
+        "name": "flutter-visual-widgets",
+        "category": "components",
+        "path": "components/flutter/lib/src/visual",
+        "platform": [
+          "mobile"
+        ],
+        "tags": [
+          "flutter",
+          "3d",
+          "pre-rendered",
+          "frame-sequence",
+          "icon-3d"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "kit_ui (no new dependency)"
+        ],
+        "use_cases": [
+          "3D icon accents",
+          "hero artwork",
+          "product turntables from frame sequences"
+        ],
+        "avoid_when": [
+          "interactive 3D — out of scope; see decision 0002"
+        ],
+        "related": [
+          "kit-ui-flutter",
+          "3d-renders",
+          "icons-3d"
+        ]
+      },
+      {
+        "name": "3d-renders",
+        "category": "assets",
+        "path": "assets/3d/renders",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "3d",
+          "render",
+          "poster",
+          "sequence",
+          "isometric"
+        ],
+        "source": "kit-original (rendered from CC0 kit models)",
+        "license": "kit-original",
+        "dependencies": [],
+        "use_cases": [
+          "posters for web 3D components",
+          "Flutter turntable sequences",
+          "static 3D art"
+        ],
+        "avoid_when": [
+          "—"
+        ],
+        "related": [
+          "web-3d-components",
+          "flutter-visual-widgets",
+          "models-photoreal"
+        ]
+      },
+      {
+        "name": "showcase-harness",
+        "category": "tools",
+        "path": "docs/design-system/showcase",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "vite",
+          "vitest",
+          "playwright",
+          "typecheck",
+          "harness",
+          "showcase",
+          "render"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "react 19.3.0",
+          "vite 8.3.4",
+          "typescript 7.0.2",
+          "vitest 5.0.4",
+          "@playwright/test 1.64.0"
+        ],
+        "use_cases": [
+          "validating every components/web change (tsc strict, tests, build, e2e)",
+          "rendering 3D posters and sequences",
+          "design preset showcase (Phase 3)"
+        ],
+        "avoid_when": [
+          "shipping — dev only"
+        ],
+        "related": [
+          "web-3d-components",
+          "asset-pipeline"
+        ]
+      },
+      {
+        "name": "design-presets",
+        "category": "tokens",
+        "path": "tokens/themes",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "preset",
+          "theme",
+          "density",
+          "dtcg",
+          "admin",
+          "ops",
+          "portal",
+          "marketing",
+          "kiosk",
+          "price-board",
+          "wcag"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "node >= 20 (build)"
+        ],
+        "use_cases": [
+          "giving each panel type a distinct look from the same components",
+          "starting a product's palette/density/type"
+        ],
+        "avoid_when": [
+          "shipping as-is for a branded product — copy and re-palette"
+        ],
+        "related": [
+          "xfam-design-tokens",
+          "domain-design-presets",
+          "showcase-harness"
+        ]
+      },
+      {
+        "name": "domain-design-presets",
+        "category": "domains",
+        "path": "domains/design-presets.json",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "design",
+          "domain",
+          "roles",
+          "assets"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [],
+        "use_cases": [
+          "choosing presets per role and fitting 3D/illustration/icon assets for a domain (kb.py design)"
+        ],
+        "avoid_when": [
+          "—"
+        ],
+        "related": [
+          "design-presets",
+          "models-stylized",
+          "icons-3d"
+        ]
+      },
+      {
+        "name": "backend-database",
+        "category": "backend",
+        "path": "backend/database",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "drizzle",
+          "postgres",
+          "rls",
+          "tenant",
+          "uuidv7",
+          "outbox",
+          "money"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "drizzle-orm 0.45.4",
+          "pg 8.23.1",
+          "PostgreSQL 18"
+        ],
+        "use_cases": [
+          "tenant-isolated data access",
+          "column conventions",
+          "transactional outbox"
+        ],
+        "avoid_when": [
+          "non-Postgres stores"
+        ],
+        "related": [
+          "backend-jobs",
+          "patterns-database"
+        ]
+      },
+      {
+        "name": "backend-logging",
+        "category": "backend",
+        "path": "backend/logging",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "pino",
+          "logging",
+          "correlation-id",
+          "redaction",
+          "opentelemetry"
+        ],
+        "source": "kit-original (pattern from nestjs-starter, MIT)",
+        "license": "kit-original",
+        "dependencies": [
+          "nestjs-pino 5.3.1",
+          "pino 10.4.0",
+          "@opentelemetry/api 1.9.1"
+        ],
+        "use_cases": [
+          "structured JSON logs with request ids and secret redaction"
+        ],
+        "avoid_when": [
+          "—"
+        ],
+        "related": [
+          "backend-http"
+        ]
+      },
+      {
+        "name": "backend-http",
+        "category": "backend",
+        "path": "backend/http",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "problem+json",
+          "rfc9457",
+          "zod",
+          "openapi",
+          "idempotency",
+          "rate-limit",
+          "webhooks",
+          "valkey"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "zod 4.6.7",
+          "@nestjs/swagger 12.0.2",
+          "@nestjs/throttler 6.7.1",
+          "ioredis 6.0.0"
+        ],
+        "use_cases": [
+          "uniform API errors and validation",
+          "retry-safe POSTs",
+          "shared rate limits",
+          "signed webhooks"
+        ],
+        "avoid_when": [
+          "—"
+        ],
+        "related": [
+          "patterns-api",
+          "backend-logging"
+        ]
+      },
+      {
+        "name": "backend-authentication",
+        "category": "backend",
+        "path": "backend/authentication",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "better-auth",
+          "passkey",
+          "2fa",
+          "magic-link",
+          "organization",
+          "oauth",
+          "sessions"
+        ],
+        "source": "kit-original on Better Auth 1.7.7 (MIT)",
+        "license": "kit-original",
+        "dependencies": [
+          "better-auth 1.7.7",
+          "@better-auth/passkey 1.7.7",
+          "@thallesp/nestjs-better-auth 2.8.0"
+        ],
+        "use_cases": [
+          "sign-up/in, passkeys, 2FA, magic link, organizations as tenants"
+        ],
+        "avoid_when": [
+          "machine-to-machine auth — use API keys/service tokens"
+        ],
+        "related": [
+          "backend-permissions",
+          "backend-authorization"
+        ]
+      },
+      {
+        "name": "backend-permissions",
+        "category": "backend",
+        "path": "backend/permissions",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "rbac",
+          "roles",
+          "permissions",
+          "tenant"
+        ],
+        "source": "kit-original (model after BoxyHQ, Apache-2.0)",
+        "license": "kit-original",
+        "dependencies": [
+          "drizzle-orm"
+        ],
+        "use_cases": [
+          "role → resource:action permissions per tenant"
+        ],
+        "avoid_when": [
+          "ABAC needs — extend can() with attributes"
+        ],
+        "related": [
+          "backend-authorization"
+        ]
+      },
+      {
+        "name": "backend-authorization",
+        "category": "backend",
+        "path": "backend/authorization",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "guard",
+          "decorator",
+          "can",
+          "refine",
+          "access-control"
+        ],
+        "source": "kit-original (contract after Refine, MIT)",
+        "license": "kit-original",
+        "dependencies": [
+          "@nestjs/common 12"
+        ],
+        "use_cases": [
+          "@RequirePermission on every mutation, /access/can for UIs"
+        ],
+        "avoid_when": [
+          "—"
+        ],
+        "related": [
+          "backend-permissions",
+          "backend-database"
+        ]
+      },
+      {
+        "name": "backend-jobs",
+        "category": "backend",
+        "path": "backend/jobs",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "bullmq",
+          "valkey",
+          "queue",
+          "retries",
+          "dlq",
+          "outbox"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "bullmq 6.3.14",
+          "@nestjs/bullmq 12.0.0"
+        ],
+        "use_cases": [
+          "background work with retries, dead letters and outbox delivery"
+        ],
+        "avoid_when": [
+          "sub-second scheduling at huge scale — evaluate a stream processor"
+        ],
+        "related": [
+          "backend-database",
+          "backend-notifications"
+        ]
+      },
+      {
+        "name": "backend-file-storage",
+        "category": "backend",
+        "path": "backend/file-storage",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "s3",
+          "presigned",
+          "upload",
+          "virus-scan",
+          "sharp",
+          "variants"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "@aws-sdk/client-s3 3.1150.0",
+          "sharp 0.35.5"
+        ],
+        "use_cases": [
+          "direct-to-S3 uploads with scanning and image variants"
+        ],
+        "avoid_when": [
+          "files needing server-side streaming transforms beyond images"
+        ],
+        "related": [
+          "backend-jobs"
+        ]
+      },
+      {
+        "name": "backend-notifications",
+        "category": "backend",
+        "path": "backend/notifications",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "notifications",
+          "inbox",
+          "email",
+          "react-email",
+          "push",
+          "preferences",
+          "novu"
+        ],
+        "source": "kit-original (model after Novu, MIT outside enterprise/)",
+        "license": "kit-original",
+        "dependencies": [
+          "@react-email/components 1.0.12",
+          "@react-email/render 2.1.0",
+          "nodemailer 10.1.0 (MIT-0)"
+        ],
+        "use_cases": [
+          "in-app inbox, transactional email, per-channel preferences"
+        ],
+        "avoid_when": [
+          "marketing campaigns — use a dedicated tool"
+        ],
+        "related": [
+          "backend-jobs",
+          "backend-authentication"
+        ]
+      },
+      {
+        "name": "backend-audit-log",
+        "category": "backend",
+        "path": "backend/audit-log",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "audit",
+          "hash-chain",
+          "tamper-evident",
+          "compliance"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "drizzle-orm"
+        ],
+        "use_cases": [
+          "tamper-evident business event history per tenant"
+        ],
+        "avoid_when": [
+          "high-volume telemetry — use logs/analytics"
+        ],
+        "related": [
+          "backend-database"
+        ]
+      },
+      {
+        "name": "patterns-api",
+        "category": "patterns",
+        "path": "patterns/api",
+        "platform": [
+          "web",
+          "mobile",
+          "backend"
+        ],
+        "tags": [
+          "openapi",
+          "orval",
+          "contract",
+          "cors",
+          "csrf",
+          "idempotency",
+          "problem+json"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [],
+        "use_cases": [
+          "one OpenAPI 3.1 contract → generated clients; API conventions"
+        ],
+        "avoid_when": [
+          "—"
+        ],
+        "related": [
+          "backend-http"
+        ]
+      },
+      {
+        "name": "patterns-database",
+        "category": "patterns",
+        "path": "patterns/database",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "postgres",
+          "rls",
+          "migrations",
+          "seeds",
+          "pgvector",
+          "full-text",
+          "outbox",
+          "audit",
+          "replica"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [],
+        "use_cases": [
+          "schema conventions and verified SQL recipes"
+        ],
+        "avoid_when": [
+          "—"
+        ],
+        "related": [
+          "backend-database"
+        ]
+      },
+      {
+        "name": "starter-backend-api",
+        "category": "starters",
+        "path": "starters/backend-api",
+        "platform": [
+          "backend"
+        ],
+        "tags": [
+          "nestjs",
+          "starter",
+          "docker",
+          "e2e",
+          "openapi"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "NestJS 12.1.3",
+          "Node >= 22"
+        ],
+        "use_cases": [
+          "new API for a product — copy, vendor-kit.sh, adapt"
+        ],
+        "avoid_when": [
+          "—"
+        ],
+        "related": [
+          "backend-database",
+          "backend-http",
+          "patterns-api"
+        ]
+      },
+      {
+        "name": "starter-ai-service",
+        "category": "starters",
+        "path": "starters/ai-service",
+        "platform": [
+          "backend",
+          "ai"
+        ],
+        "tags": [
+          "fastapi",
+          "pydantic-ai",
+          "pgvector",
+          "rag",
+          "hybrid-search",
+          "sse",
+          "rls",
+          "ai-mock-mode"
+        ],
+        "source": "kit-original (patterns from full-stack-ai-agent-template, MIT)",
+        "license": "kit-original",
+        "dependencies": [
+          "fastapi 0.143.0",
+          "pydantic-ai-slim 2.55.0",
+          "asyncpg 0.32.0",
+          "pgvector 0.5.1",
+          "redis 8.1.0"
+        ],
+        "use_cases": [
+          "tenant-scoped RAG: ingest, hybrid search, cited chat with streaming",
+          "offline tests via AI_MOCK_MODE"
+        ],
+        "avoid_when": [
+          "no AI features in scope"
+        ],
+        "related": [
+          "starter-backend-api",
+          "patterns-database"
+        ]
+      },
+      {
+        "name": "starter-web-saas",
+        "category": "starters",
+        "path": "starters/web-saas",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "nextjs",
+          "react",
+          "tailwind",
+          "orval",
+          "tanstack-query",
+          "msw",
+          "better-auth",
+          "presets",
+          "playwright"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "next 16.4.0",
+          "react 19.3.0",
+          "better-auth 1.7.7",
+          "@tanstack/react-query 5.104.2",
+          "orval 8.41.0 (dev)",
+          "msw 3.0.3 (dev)"
+        ],
+        "use_cases": [
+          "product web app: auth, organisations, permission-aware UI, CRUD, uploads, notifications on the kit backend"
+        ],
+        "avoid_when": [
+          "static marketing-only sites"
+        ],
+        "related": [
+          "starter-backend-api",
+          "web-ui-primitives",
+          "design-presets",
+          "patterns-api"
+        ]
+      },
+      {
+        "name": "starter-flutter-app",
+        "category": "starters",
+        "path": "starters/flutter-app",
+        "platform": [
+          "mobile"
+        ],
+        "tags": [
+          "flutter",
+          "riverpod",
+          "go_router",
+          "dio",
+          "retrofit",
+          "swagger_parser",
+          "kit_ui",
+          "rtl",
+          "l10n"
+        ],
+        "source": "kit-original",
+        "license": "kit-original",
+        "dependencies": [
+          "Flutter 3.47 / Dart 3.13",
+          "flutter_riverpod 3.4.3",
+          "go_router 18.0.2",
+          "dio 5.11.1",
+          "retrofit 4.10.0",
+          "swagger_parser 1.45.0 (dev)"
+        ],
+        "use_cases": [
+          "mobile app on the kit backend: cookie sessions, organisations, projects, uploads, inbox; fa/en RTL"
+        ],
+        "avoid_when": [
+          "—"
+        ],
+        "related": [
+          "starter-backend-api",
+          "kit-ui-flutter",
+          "flutter-visual-widgets",
+          "design-presets"
+        ]
+      },
+      {
+        "name": "persian-localization-pack",
+        "category": "docs",
+        "path": "docs/localization/persian",
+        "platform": [
+          "web",
+          "mobile"
+        ],
+        "tags": [
+          "persian",
+          "farsi",
+          "rtl",
+          "i18n",
+          "ux-writing",
+          "glossary",
+          "jalali",
+          "fitness",
+          "original"
+        ],
+        "source": "kit-original",
+        "license": "same as kit",
+        "dependencies": [],
+        "use_cases": [
+          "Persian UX copy that reads native",
+          "approved UI terminology",
+          "fitness/gym Persian glossary",
+          "Jalali date and Persian digit policy"
+        ],
+        "avoid_when": [],
+        "related": [
+          "i18n-web",
+          "design-system-docs",
+          "font-vazirmatn"
+        ]
+      },
+      {
+        "name": "i18n-web",
+        "category": "components",
+        "path": "components/web/i18n",
+        "platform": [
+          "web"
+        ],
+        "tags": [
+          "i18n",
+          "typescript",
+          "persian",
+          "jalali",
+          "intl",
+          "digits",
+          "rtl",
+          "original"
+        ],
+        "source": "kit-original",
+        "license": "same as kit",
+        "dependencies": [],
+        "use_cases": [
+          "typed translation keys with missing-key type errors",
+          "Jalali dates via Intl",
+          "Persian digit display and parsing"
+        ],
+        "avoid_when": [
+          "project already uses i18next/FormatJS — reuse only the formatters"
+        ],
+        "related": [
+          "persian-localization-pack",
+          "design-system-docs"
+        ]
+      },
+      {
+        "name": "signing-tokens",
+        "category": "backend",
+        "path": "backend/signing-tokens",
+        "platform": "backend",
+        "tags": [
+          "e-signature",
+          "token",
+          "security"
+        ],
+        "source": "original (OWASP guidance)",
+        "license": "n/a (kit original)",
+        "dependencies": [],
+        "use_cases": [
+          "single-use hashed signing links",
+          "token rotation/revocation"
+        ],
+        "avoid_when": [
+          "you need long-lived sessions (use auth)"
+        ],
+        "related": [
+          "otp",
+          "backend/contracts"
+        ]
+      },
+      {
+        "name": "otp",
+        "category": "backend",
+        "path": "backend/otp",
+        "platform": "backend",
+        "tags": [
+          "e-signature",
+          "otp",
+          "security"
+        ],
+        "source": "original",
+        "license": "n/a (kit original)",
+        "dependencies": [],
+        "use_cases": [
+          "email/SMS verification codes with attempt limits and replay protection"
+        ],
+        "avoid_when": [
+          "TOTP authenticator apps (use otplib)"
+        ],
+        "related": [
+          "signing-tokens"
+        ]
+      },
+      {
+        "name": "webhooks",
+        "category": "backend",
+        "path": "backend/webhooks",
+        "platform": "backend",
+        "tags": [
+          "webhooks",
+          "hmac",
+          "ssrf",
+          "standard-webhooks"
+        ],
+        "source": "original; Standard Webhooks spec (Apache-2.0)",
+        "license": "n/a (kit original)",
+        "dependencies": [],
+        "use_cases": [
+          "outbound webhook signing/verification, secret rotation, SSRF guard, retry backoff"
+        ],
+        "avoid_when": [
+          "you host Svix instead"
+        ],
+        "related": [
+          "audit-log"
+        ]
+      },
+      {
+        "name": "audit-log",
+        "category": "backend",
+        "path": "backend/audit-log",
+        "platform": "backend",
+        "tags": [
+          "audit",
+          "hash-chain",
+          "immutable"
+        ],
+        "source": "original",
+        "license": "n/a (kit original)",
+        "dependencies": [],
+        "use_cases": [
+          "per-contract tamper-evident append-only audit chain + Postgres hardening SQL"
+        ],
+        "avoid_when": [
+          "a global chain across tenants"
+        ],
+        "related": [
+          "contracts"
+        ]
+      },
+      {
+        "name": "contracts",
+        "category": "backend",
+        "path": "backend/contracts",
+        "platform": "backend",
+        "tags": [
+          "state-machine",
+          "contract",
+          "lifecycle"
+        ],
+        "source": "original",
+        "license": "n/a (kit original)",
+        "dependencies": [],
+        "use_cases": [
+          "contract lifecycle state machine with CAS persistence guidance"
+        ],
+        "avoid_when": [
+          "per-recipient state (separate machine)"
+        ],
+        "related": [
+          "audit-log"
+        ]
+      },
+      {
+        "name": "tenancy",
+        "category": "backend",
+        "path": "backend/tenancy",
+        "platform": "backend",
+        "tags": [
+          "multi-tenant",
+          "rls",
+          "als"
+        ],
+        "source": "original",
+        "license": "n/a (kit original)",
+        "dependencies": [],
+        "use_cases": [
+          "tenant context, job payload contract, tenant-local transaction wrapper"
+        ],
+        "avoid_when": [
+          "schema-per-tenant designs"
+        ],
+        "related": [
+          "authorization"
+        ]
+      },
+      {
+        "name": "pdf-field-coordinates",
+        "category": "backend",
+        "path": "backend/pdf",
+        "platform": "backend",
+        "tags": [
+          "pdf",
+          "coordinates",
+          "fields"
+        ],
+        "source": "original",
+        "license": "n/a (kit original)",
+        "dependencies": [],
+        "use_cases": [
+          "relative field geometry <-> PDF points across /Rotate and CropBox"
+        ],
+        "avoid_when": [
+          "rendering or signing PDFs (see README library split)"
+        ],
+        "related": [
+          "components/web/signing"
+        ]
+      },
+      {
+        "name": "signature-capture",
+        "category": "web",
+        "path": "components/web/signing/signature-capture.tsx",
+        "platform": "web",
+        "tags": [
+          "e-signature",
+          "signature-pad",
+          "react"
+        ],
+        "source": "signature_pad (MIT) + original",
+        "license": "MIT (dependency)",
+        "dependencies": [
+          "signature_pad"
+        ],
+        "use_cases": [
+          "draw/type signature capture"
+        ],
+        "avoid_when": [
+          "cryptographic signing (server only)"
+        ],
+        "related": [
+          "field-overlay"
+        ]
+      },
+      {
+        "name": "field-overlay",
+        "category": "web",
+        "path": "components/web/signing/field-overlay.tsx",
+        "platform": "web",
+        "tags": [
+          "pdf",
+          "fields",
+          "overlay",
+          "react"
+        ],
+        "source": "original",
+        "license": "n/a (kit original)",
+        "dependencies": [],
+        "use_cases": [
+          "percent-positioned field layer over a PDF page; next-required-field navigation"
+        ],
+        "avoid_when": [
+          "field editing with drag/resize (compose dnd-kit)"
+        ],
+        "related": [
+          "signature-capture",
+          "pdf-field-coordinates"
+        ]
+      },
+      {
+        "name": "contract-status-badge",
+        "category": "web",
+        "path": "components/web/contract/contract-status-badge.tsx",
+        "platform": "web",
+        "tags": [
+          "contract",
+          "badge",
+          "react"
+        ],
+        "source": "original",
+        "license": "n/a (kit original)",
+        "dependencies": [],
+        "use_cases": [
+          "contract status chip"
+        ],
+        "avoid_when": [],
+        "related": [
+          "contracts"
+        ]
+      },
+      {
+        "name": "typography-fonts",
+        "category": "web",
+        "path": "components/web/typography",
+        "platform": "web",
+        "tags": [
+          "fonts",
+          "design-system",
+          "rtl",
+          "ofl"
+        ],
+        "source": "google/fonts (OFL-1.1)",
+        "license": "OFL-1.1",
+        "dependencies": [],
+        "use_cases": [
+          "Google Sans Flex / Google Sans / Vazirmatn self-hosted assets"
+        ],
+        "avoid_when": [
+          "using Google trademarks as product names"
+        ],
+        "related": []
+      }
   ],
   "sources": [
     {
@@ -3072,7 +3329,7 @@
         "screen-reader announcements"
       ],
       "caveats": [
-        "stale (2024-05): React 18, Tailwind v3 — port the logic, not the versions"
+        "stale (2024-05): React 18, Tailwind v3 \u2014 port the logic, not the versions"
       ]
     },
     {
@@ -3139,7 +3396,7 @@
         "file tree"
       ],
       "caveats": [
-        "decorative glow/particle/gradient effects conflict with ui-design-policy §7: use only when the product calls for them",
+        "decorative glow/particle/gradient effects conflict with ui-design-policy \u00a77: use only when the product calls for them",
         "skills/magic-ui/ is upstream agent config: never install"
       ]
     },

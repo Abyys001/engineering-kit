@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-09-27",
+  "generated": "2026-09-29",
   "generator": "tools/kb.py build",
   "domains": [
     {
@@ -16,7 +16,7 @@
         "N82.99"
       ],
       "maturity": "curated",
-      "last_reviewed": "2026-09-26",
+      "last_reviewed": "2026-09-27",
       "feature_count": 22,
       "features_by_classification": {
         "core": 5,
@@ -26,8 +26,8 @@
       },
       "features_by_confidence": {
         "high": 2,
-        "medium": 17,
-        "low": 3
+        "medium": 15,
+        "low": 5
       },
       "entity_count": 13,
       "role_count": 4,
@@ -41,9 +41,10 @@
       ],
       "implementation_references": [
         "caldiy",
-        "easyappointments"
+        "easyappointments",
+        "librebooking"
       ],
-      "source_count": 7,
+      "source_count": 8,
       "implementation_coverage": {
         "web": 0,
         "backend": 0,
@@ -62,26 +63,27 @@
       "nace": [
         "J62.01"
       ],
-      "maturity": "partial",
+      "maturity": "curated",
       "last_reviewed": "2026-09-27",
-      "feature_count": 19,
+      "feature_count": 21,
       "features_by_classification": {
         "core": 5,
-        "common": 9,
+        "common": 10,
         "recommended": 4,
-        "optional": 1
+        "optional": 1,
+        "compliance": 1
       },
       "features_by_confidence": {
-        "high": 5,
-        "medium": 5,
-        "low": 9
+        "high": 10,
+        "medium": 11,
+        "low": 0
       },
-      "entity_count": 13,
+      "entity_count": 14,
       "role_count": 5,
-      "workflow_count": 3,
-      "state_machine_count": 3,
-      "compliance_count": 2,
-      "integration_count": 2,
+      "workflow_count": 11,
+      "state_machine_count": 6,
+      "compliance_count": 5,
+      "integration_count": 8,
       "standards": [
         "gdpr-2016-679",
         "can-spam"
@@ -97,6 +99,84 @@
       "implementation_coverage": {
         "web": 0,
         "backend": 0,
+        "mobile": 0,
+        "ai": 0
+      }
+    },
+    {
+      "id": "e-signature",
+      "name": "Digital contracts and e-signature",
+      "aliases": [
+        "e-signature",
+        "electronic signature",
+        "contract management",
+        "document signing"
+      ],
+      "description": "Preparing documents, routing them to signers, capturing signatures with evidence, sealing the final PDF, and keeping a verifiable audit trail; with light contract lifecycle management around it.",
+      "nace": [
+        "J62.10",
+        "M69.10"
+      ],
+      "maturity": "partial",
+      "last_reviewed": "2026-09-29",
+      "feature_count": 69,
+      "features_by_classification": {
+        "core": 27,
+        "common": 22,
+        "compliance": 2,
+        "premium": 4,
+        "platform": 1,
+        "infrastructure": 2,
+        "optional": 11
+      },
+      "features_by_confidence": {
+        "high": 12,
+        "medium": 22,
+        "low": 35
+      },
+      "entity_count": 30,
+      "role_count": 11,
+      "workflow_count": 17,
+      "state_machine_count": 4,
+      "compliance_count": 10,
+      "integration_count": 13,
+      "standards": [
+        "standard-webhooks",
+        "owasp-forgot-password",
+        "iso-32000",
+        "rfc-3161",
+        "etsi-pades",
+        "eidas-910-2014",
+        "esign-act",
+        "ueta",
+        "uk-eidas-2016",
+        "uae-46-2021",
+        "gdpr-2016-679",
+        "owasp-asvs"
+      ],
+      "implementation_references": [
+        "documenso",
+        "docuseal",
+        "opensign",
+        "libresign",
+        "papermark",
+        "svix-webhooks",
+        "pdfjs",
+        "react-pdf",
+        "cantoo-pdf-lib",
+        "signpdf",
+        "pkijs",
+        "pdfkit",
+        "signature-pad",
+        "pdfme",
+        "embedpdf",
+        "docusign-esign-node",
+        "mupdf-js"
+      ],
+      "source_count": 30,
+      "implementation_coverage": {
+        "web": 4,
+        "backend": 11,
         "mobile": 0,
         "ai": 0
       }
@@ -223,37 +303,48 @@
       "nace": [
         "K64.99"
       ],
-      "maturity": "partial",
+      "maturity": "curated",
       "last_reviewed": "2026-09-27",
-      "feature_count": 18,
+      "feature_count": 23,
       "features_by_classification": {
         "core": 8,
-        "common": 6,
-        "compliance": 2,
+        "common": 9,
+        "compliance": 4,
         "optional": 2
       },
       "features_by_confidence": {
-        "high": 2,
-        "medium": 13,
-        "low": 3
+        "high": 4,
+        "medium": 14,
+        "low": 5
       },
-      "entity_count": 11,
+      "entity_count": 14,
       "role_count": 6,
-      "workflow_count": 4,
-      "state_machine_count": 3,
-      "compliance_count": 3,
-      "integration_count": 2,
+      "workflow_count": 10,
+      "state_machine_count": 9,
+      "compliance_count": 6,
+      "integration_count": 6,
       "standards": [
         "fatf-recommendations",
         "iso4217",
         "iso20022",
-        "eu-amld"
+        "eu-amld",
+        "pci-dss",
+        "eu-tfr-2023-1113",
+        "fincen-msb",
+        "hmrc-msb-guidance",
+        "wolfsberg-correspondent-banking"
       ],
       "implementation_references": [
         "bdc-api",
-        "chfx-odoo-modules"
+        "chfx-odoo-modules",
+        "blnk",
+        "moov-io-watchman",
+        "moov-io-customers",
+        "moov-io-ach",
+        "moov-io-iso20022",
+        "apache-fineract"
       ],
-      "source_count": 6,
+      "source_count": 17,
       "implementation_coverage": {
         "web": 0,
         "backend": 0,
@@ -277,7 +368,7 @@
         "K64.92",
         "K66.19"
       ],
-      "maturity": "partial",
+      "maturity": "curated",
       "last_reviewed": "2026-09-27",
       "feature_count": 29,
       "features_by_classification": {
@@ -290,14 +381,14 @@
       },
       "features_by_confidence": {
         "high": 7,
-        "medium": 13,
-        "low": 9
+        "medium": 22,
+        "low": 0
       },
       "entity_count": 16,
       "role_count": 8,
-      "workflow_count": 5,
-      "state_machine_count": 5,
-      "compliance_count": 6,
+      "workflow_count": 20,
+      "state_machine_count": 11,
+      "compliance_count": 7,
       "integration_count": 6,
       "standards": [
         "std:fibo",
@@ -309,14 +400,21 @@
         "us-bsa",
         "eu-psd2",
         "pci-dss",
-        "gdpr"
+        "gdpr",
+        "iso18245-mcc",
+        "reg-e-efta",
+        "emvco-specifications"
       ],
       "implementation_references": [
         "blnk",
         "apache-fineract",
-        "formance-ledger"
+        "formance-ledger",
+        "moov-io-iso8583",
+        "moov-io-metro2",
+        "moov-io-ach",
+        "actual-budget"
       ],
-      "source_count": 12,
+      "source_count": 19,
       "implementation_coverage": {
         "web": 0,
         "backend": 0,
@@ -336,7 +434,7 @@
       "nace": [
         "J62.01"
       ],
-      "maturity": "partial",
+      "maturity": "curated",
       "last_reviewed": "2026-09-27",
       "feature_count": 23,
       "features_by_classification": {
@@ -350,13 +448,13 @@
       },
       "features_by_confidence": {
         "high": 2,
-        "medium": 8,
-        "low": 13
+        "medium": 20,
+        "low": 1
       },
-      "entity_count": 14,
+      "entity_count": 15,
       "role_count": 6,
-      "workflow_count": 7,
-      "state_machine_count": 7,
+      "workflow_count": 22,
+      "state_machine_count": 12,
       "compliance_count": 4,
       "integration_count": 5,
       "standards": [
@@ -373,9 +471,14 @@
         "nextcrm",
         "unleash",
         "lago-api",
-        "cachet"
+        "cachet",
+        "chatwoot",
+        "twenty-crm",
+        "openstatus",
+        "flagsmith",
+        "openmeter"
       ],
-      "source_count": 12,
+      "source_count": 17,
       "implementation_coverage": {
         "web": 0,
         "backend": 0,
@@ -411,8 +514,8 @@
         "premium": 1
       },
       "features_by_confidence": {
-        "high": 14,
-        "medium": 10,
+        "high": 15,
+        "medium": 9,
         "low": 4
       },
       "entity_count": 24,
@@ -450,8 +553,8 @@
       "nace": [
         "I55.10"
       ],
-      "maturity": "partial",
-      "last_reviewed": "2026-09-26",
+      "maturity": "curated",
+      "last_reviewed": "2026-09-27",
       "feature_count": 24,
       "features_by_classification": {
         "core": 7,
@@ -461,13 +564,13 @@
       },
       "features_by_confidence": {
         "high": 0,
-        "medium": 13,
-        "low": 11
+        "medium": 19,
+        "low": 5
       },
       "entity_count": 18,
-      "role_count": 5,
-      "workflow_count": 5,
-      "state_machine_count": 4,
+      "role_count": 10,
+      "workflow_count": 12,
+      "state_machine_count": 8,
       "compliance_count": 3,
       "integration_count": 6,
       "standards": [
@@ -478,9 +581,12 @@
       ],
       "implementation_references": [
         "frappe-hospitality",
-        "qloapps"
+        "qloapps",
+        "woopms",
+        "hotelio",
+        "guesthub"
       ],
-      "source_count": 12,
+      "source_count": 15,
       "implementation_coverage": {
         "web": 0,
         "backend": 0,
@@ -507,7 +613,7 @@
         "H53.10",
         "H53.20"
       ],
-      "maturity": "partial",
+      "maturity": "curated",
       "last_reviewed": "2026-09-27",
       "feature_count": 30,
       "features_by_classification": {
@@ -517,24 +623,35 @@
         "optional": 7
       },
       "features_by_confidence": {
-        "high": 0,
-        "medium": 6,
-        "low": 24
+        "high": 8,
+        "medium": 13,
+        "low": 9
       },
       "entity_count": 26,
       "role_count": 9,
-      "workflow_count": 8,
-      "state_machine_count": 4,
+      "workflow_count": 15,
+      "state_machine_count": 11,
       "compliance_count": 3,
-      "integration_count": 7,
+      "integration_count": 8,
       "standards": [
-        "std:gs1-epcis"
+        "std:gs1-epcis",
+        "gs1-general-specifications",
+        "upu-s10",
+        "uncefact-iftmin-ifcsum",
+        "uncefact-mmt-rdm",
+        "iata-eawb-cargoxml",
+        "incoterms-2020",
+        "wco-data-model",
+        "adr-2025",
+        "iata-dgr-67",
+        "imdg-2024"
       ],
       "implementation_references": [
         "karrio",
-        "fleetbase"
+        "fleetbase",
+        "traccar"
       ],
-      "source_count": 2,
+      "source_count": 14,
       "implementation_coverage": {
         "web": 0,
         "backend": 0,
@@ -557,7 +674,7 @@
         "C28.29",
         "C33.12"
       ],
-      "maturity": "partial",
+      "maturity": "curated",
       "last_reviewed": "2026-09-27",
       "feature_count": 25,
       "features_by_classification": {
@@ -567,22 +684,34 @@
         "common": 5
       },
       "features_by_confidence": {
-        "high": 0,
-        "medium": 8,
-        "low": 17
+        "high": 4,
+        "medium": 20,
+        "low": 1
       },
-      "entity_count": 16,
+      "entity_count": 18,
       "role_count": 8,
-      "workflow_count": 6,
-      "state_machine_count": 2,
-      "compliance_count": 2,
-      "integration_count": 2,
-      "standards": [],
+      "workflow_count": 13,
+      "state_machine_count": 8,
+      "compliance_count": 7,
+      "integration_count": 8,
+      "standards": [
+        "isa-95-iec-62264",
+        "b2mml",
+        "gs1-general-specifications",
+        "opc-ua-iec-62541",
+        "iso-9001",
+        "iso-10012",
+        "fda-qmsr-21cfr820",
+        "fda-21cfr-part11",
+        "eu-mdr-2017-745",
+        "fda-fsma-204"
+      ],
       "implementation_references": [
         "inventree",
-        "odoo-mrp"
+        "odoo-mrp",
+        "erpnext-manufacturing"
       ],
-      "source_count": 2,
+      "source_count": 13,
       "implementation_coverage": {
         "web": 0,
         "backend": 0,
@@ -614,22 +743,35 @@
         "optional": 7
       },
       "features_by_confidence": {
-        "high": 0,
-        "medium": 7,
-        "low": 19
+        "high": 4,
+        "medium": 19,
+        "low": 3
       },
       "entity_count": 16,
       "role_count": 5,
-      "workflow_count": 6,
-      "state_machine_count": 1,
-      "compliance_count": 1,
-      "integration_count": 2,
-      "standards": [],
+      "workflow_count": 12,
+      "state_machine_count": 5,
+      "compliance_count": 3,
+      "integration_count": 5,
+      "standards": [
+        "scrum-guide-2020",
+        "iso-21502",
+        "pmbok-guide-7",
+        "kanban-method-guide",
+        "rfc6749-oauth2",
+        "rfc4791-caldav"
+      ],
       "implementation_references": [
         "plane",
-        "kanboard"
+        "kanboard",
+        "redmine",
+        "openproject",
+        "vikunja",
+        "focalboard",
+        "leantime",
+        "taiga-back"
       ],
-      "source_count": 2,
+      "source_count": 14,
       "implementation_coverage": {
         "web": 0,
         "backend": 0,
@@ -704,24 +846,24 @@
       "nace": [
         "I56.10"
       ],
-      "maturity": "partial",
-      "last_reviewed": "2026-09-26",
+      "maturity": "curated",
+      "last_reviewed": "2026-09-27",
       "feature_count": 25,
       "features_by_classification": {
         "core": 6,
-        "common": 12,
-        "recommended": 4,
-        "optional": 3
+        "common": 11,
+        "optional": 5,
+        "recommended": 3
       },
       "features_by_confidence": {
-        "high": 5,
-        "medium": 3,
-        "low": 17
+        "high": 10,
+        "medium": 14,
+        "low": 1
       },
-      "entity_count": 20,
+      "entity_count": 21,
       "role_count": 7,
-      "workflow_count": 6,
-      "state_machine_count": 6,
+      "workflow_count": 14,
+      "state_machine_count": 12,
       "compliance_count": 4,
       "integration_count": 7,
       "standards": [
@@ -733,9 +875,15 @@
       "implementation_references": [
         "frappe-hospitality",
         "odoo-pos-restaurant",
-        "ury"
+        "ury",
+        "satisfecho-pos",
+        "enatega-food-delivery-multivendor",
+        "restopos",
+        "flutter-pos-system",
+        "opensourcepos",
+        "square-nodejs-sdk"
       ],
-      "source_count": 14,
+      "source_count": 20,
       "implementation_coverage": {
         "web": 0,
         "backend": 0,
